@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T11:01:45Z",
+ "updated": "2026-11-28T13:01:55Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 564,
- "kept": 264,
- "count": 3914,
+ "kept": 265,
+ "count": 3915,
  "new_ids": [
-  "bda-d5686a0a-ba2b-435e-922c-d96961ff8381"
+  "bda-b793b95d-92c5-471f-93fb-f300ae00d344"
  ],
  "records": [
   {
@@ -29,6 +29,27 @@
    "procedure": "345e921d-a90c-49e1-a9c2-7f5040f89f4c",
    "dossier": "260706",
    "first_seen": "2026-11-28T11:01:45Z"
+  },
+  {
+   "id": "bda-b793b95d-92c5-471f-93fb-f300ae00d344",
+   "source_type": "BDA",
+   "nom": "Relance Rénovation de la cour de récréation et jardin Ecole « La clairière»",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Ecole La Clairière",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/b793b95d-92c5-471f-93fb-f300ae00d344",
+   "verif": "vérifié",
+   "verif_date": "2026-11-28",
+   "preuve": "Bulletin des Adjudications, réf. 260706 Bis (avis de marché, sous-type eForms E3), publié le 2026-11-28.",
+   "date_publication": "2026-11-28",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine. Rénovation de la cour de récréation et jardin JARDINS, COURS, TERRASSES ET RAMPES D’ACCÈS",
+   "procedure": "ed3bb8ad-70f9-4fb0-8ade-47a461caa895",
+   "dossier": "260706 Bis",
+   "first_seen": "2026-11-28T13:01:55Z"
   },
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
@@ -2564,7 +2585,7 @@
    "verif_date": "2026-11-28",
    "preuve": "Bulletin des Adjudications, réf. CP2021 HT/08 (avis de marché, sous-type eForms 16), publié le 2026-11-26.",
    "date_publication": "2026-11-26",
-   "cpv": "45000000,45400000,45310000,45210000,45260000,45330000,45112700",
+   "cpv": "45000000,45400000,45210000,45310000,45260000,45330000,45112700",
    "ted_ref": "",
    "notes": "Le présent marché de travaux a pour objet l'ensemble des prestations, la fourniture des matériaux, la main-d’œuvre, les transports ainsi que la mise en œuvre de tous les moyens nécessaires à l’exécution des travaux suivants : Construction d'une salle de sport équipée avec aménagement de ses abords, ",
    "procedure": "d43994b5-fe79-4adc-967a-e102b7f124ba",

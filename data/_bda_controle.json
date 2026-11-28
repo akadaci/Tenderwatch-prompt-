@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297461
+  "totalCount": 297462
  },
  "types": [
   "ACTIVE|14|['SERVICES']",
@@ -339,165 +339,153 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "22113000-5",
+     "code": "45000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Livres de bibliothèque"
-      },
-      {
-       "language": "DE",
-       "text": "Bücher für Bibliotheken"
-      },
-      {
        "language": "NL",
-       "text": "Bibliotheekboeken"
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
       },
       {
        "language": "EN",
-       "text": "Library books"
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "22113000-5",
+    "code": "45000000-7",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Livres de bibliothèque"
-     },
-     {
-      "language": "DE",
-      "text": "Bücher für Bibliotheken"
-     },
-     {
       "language": "NL",
-      "text": "Bibliotheekboeken"
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
      },
      {
       "language": "EN",
-      "text": "Library books"
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
      }
     ]
    },
-   "dispatchDate": "2026-11-27",
+   "dispatchDate": "2026-11-28",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D": 1
+    },
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Aankoop bibliotheekcollecties  2027-2030"
+      "language": "FR",
+      "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine. Rénovation de la cour de récréation et jardin JARDINS, COURS, TERRASSES ET RAMPES D’ACCÈS "
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D",
+      "levels": [
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP097-572/6040/2026243",
+    "number": "260706 Bis",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP097-572/6040/2026243",
+    "referenceNumber": "260706 Bis",
     "titles": [
      {
-      "language": "NL",
-      "text": "Aankoop bibliotheekcollecties  2027-2030"
+      "language": "FR",
+      "text": "Relance Rénovation de la cour de récréation et jardin Ecole « La clairière»"
      }
     ]
    },
-   "insertionDate": "2026-11-27",
+   "insertionDate": "2026-11-28",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Boeken( jeugd en volwassenen, fictie en informatief)"
+       "language": "FR",
+       "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine. Rénovation de la cour de récréation et jardin JARDINS, COURS, TERRASSES ET RAMPES D’ACCÈS "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Boeken( jeugd en volwassenen, fictie en informatief)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Strips(volwassen en jeugd)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Strips(volwassen en jeugd)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Periodieken(kranten- en tijdschriftenabonnementen)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Periodieken(kranten- en tijdschriftenabonnementen)"
+       "language": "FR",
+       "text": "260706 Bis - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "WORKS"
    ],
    "noticeIds": [
-    "d38f71af-13e7-41e6-86de-28604e040001"
+    "cdbf4a98-5658-421c-beaf-5317be6d38d2"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "E3",
    "nutsCodes": [
-    "BE241"
+    "BE323"
    ],
    "organisation": {
-    "organisationId": 593,
+    "organisationId": 2849,
     "organisationNames": [
      {
+      "language": "EN",
+      "text": "Ecole la Clairière"
+     },
+     {
       "language": "NL",
-      "text": "Affligem"
+      "text": "Ecole La Clairière"
      },
      {
       "language": "FR",
-      "text": "Affligem"
+      "text": "Ecole La Clairière"
      },
      {
       "language": "DE",
-      "text": "Affligem"
-     },
-     {
-      "language": "EN",
-      "text": "Affligem"
+      "text": "Ecole La Clairière"
      }
     ],
-    "tree": "200004.200021.593"
+    "tree": "200004.200026.2849"
    },
-   "procedureId": "bb495068-05fd-41a4-832a-a57d1d72af28",
-   "publicationDate": "2026-11-27",
+   "procedureId": "ed3bb8ad-70f9-4fb0-8ade-47a461caa895",
+   "publicationDate": "2026-11-28",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP097-572/6040/2026243_002"
+    "260706 Bis_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8bfd68d3-4bab-48f5-866c-b97d44ebfd97",
+   "publicationWorkspaceId": "b793b95d-92c5-471f-93fb-f300ae00d344",
    "publishedAt": [
-    "2026-11-27T11:06:46.02095"
+    "2026-11-28T12:05:45.021498"
    ],
-   "referenceNumber": "PPP097-572/6040/2026243_002",
+   "referenceNumber": "260706 Bis_pub01",
    "sentAt": [
-    "2026-11-27T11:06:46.02095"
+    "2026-11-28T12:05:45.021498"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-30T12:00:00"
   }
  ],
  "exemple_attribution": [
