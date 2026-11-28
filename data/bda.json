@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T14:31:24Z",
+ "updated": "2026-11-28T15:01:38Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 564,
- "kept": 265,
+ "kept": 266,
  "count": 3915,
  "new_ids": [],
  "records": [
@@ -48,6 +48,27 @@
    "procedure": "ed3bb8ad-70f9-4fb0-8ade-47a461caa895",
    "dossier": "260706 Bis",
    "first_seen": "2026-11-28T13:01:55Z"
+  },
+  {
+   "id": "bda-eae2dd0f-30ad-4c06-abe9-61b7c69cbe4c",
+   "source_type": "BDA",
+   "nom": "Inrichten watertoren De Haan naar uitkijkepunt",
+   "lieu": "Flandre-Occidentale",
+   "province": "Flandre-Occidentale",
+   "mo": "De Haan",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/eae2dd0f-30ad-4c06-abe9-61b7c69cbe4c",
+   "verif": "vérifié",
+   "verif_date": "2026-11-28",
+   "preuve": "Bulletin des Adjudications, réf. PPP01T-383/6175/1581/03 (avis de marché, sous-type eForms 16), publié le 2026-11-28.",
+   "date_publication": "2026-11-28",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "De opdracht betreft de inrichting van een watertoren tot een toeristisch uitkijkpunt.",
+   "procedure": "15be4bb7-50de-4486-886f-ef990e25616f",
+   "dossier": "PPP01T-383/6175/1581/03",
+   "first_seen": "2026-11-09T09:01:31Z"
   },
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
@@ -26718,27 +26739,6 @@
    "procedure": "bed4510a-4a41-4c34-9ebf-9be09553bf8a",
    "dossier": "PPP02D-460/6044/2026-284",
    "first_seen": "2026-10-12T09:45:58Z"
-  },
-  {
-   "id": "bda-eae2dd0f-30ad-4c06-abe9-61b7c69cbe4c",
-   "source_type": "BDA",
-   "nom": "Inrichten watertoren De Haan naar uitkijkepunt",
-   "lieu": "Flandre-Occidentale",
-   "province": "Flandre-Occidentale",
-   "mo": "De Haan",
-   "etape": 4,
-   "sur_ted": false,
-   "source": "https://www.publicprocurement.be/publication-workspaces/eae2dd0f-30ad-4c06-abe9-61b7c69cbe4c",
-   "verif": "vérifié",
-   "verif_date": "2026-11-12",
-   "preuve": "Bulletin des Adjudications, réf. PPP01T-383/6175/1581/03 (avis de marché, sous-type eForms 16), publié le 2026-11-09.",
-   "date_publication": "2026-11-09",
-   "cpv": "45000000",
-   "ted_ref": "",
-   "notes": "De opdracht betreft de inrichting van een watertoren tot een toeristisch uitkijkpunt.",
-   "procedure": "15be4bb7-50de-4486-886f-ef990e25616f",
-   "dossier": "PPP01T-383/6175/1581/03",
-   "first_seen": "2026-11-09T09:01:31Z"
   },
   {
    "id": "bda-39470edc-fa0e-4da2-baba-1d308c4ed35a",
