@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297462
+  "totalCount": 297464
  },
  "types": [
   "ACTIVE|14|['SERVICES']",
@@ -38,6 +38,309 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45234115-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de signalisation ferroviaire"
+      },
+      {
+       "language": "NL",
+       "text": "Werkzaamheden voor spoorseinen"
+      },
+      {
+       "language": "EN",
+       "text": "Railway signalling works"
+      },
+      {
+       "language": "DE",
+       "text": "Arbeiten für Eisenbahnsignalanlagen"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45234115-5",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Travaux de signalisation ferroviaire"
+     },
+     {
+      "language": "NL",
+      "text": "Werkzaamheden voor spoorseinen"
+     },
+     {
+      "language": "EN",
+      "text": "Railway signalling works"
+     },
+     {
+      "language": "DE",
+      "text": "Arbeiten für Eisenbahnsignalanlagen"
+     }
+    ]
+   },
+   "dispatchDate": "2026-11-30",
+   "dossier": {
+    "accreditations": {
+     "P2": 2
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le chantier consiste à réaliser 11 socles en béton pour poser les futures loges PLP."
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "P2",
+      "levels": [
+       1,
+       2
+      ]
+     }
+    ],
+    "legalBasis": "D25",
+    "number": "5733426096",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "5733426096",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "L43 Réalisation de socles Rivage-Bomal"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-30",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "L43 Réalisation de socles Rivage-Bomal"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "5733426096 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "1ca0bbea-4bb5-4074-b2bd-ad79a4ffaf4b"
+   ],
+   "noticeSubType": "17",
+   "nutsCodes": [
+    "BE341"
+   ],
+   "organisation": {
+    "organisationId": 17122,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "NL",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "FR",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "DE",
+      "text": "Infrabel Projects South"
+     }
+    ],
+    "tree": "200002.200014.4784.17122"
+   },
+   "procedureId": "dc185ef3-2146-4111-88fe-9f4981a043dc",
+   "publicationDate": "2026-11-30",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "5733426096_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "e87e3604-60e7-4f2e-98ce-86b9183898c3",
+   "publishedAt": [
+    "2026-11-30T00:00:47.343435"
+   ],
+   "referenceNumber": "5733426096_pub01",
+   "sentAt": [
+    "2026-11-30T00:00:47.343435"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-26T14:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45000000-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45000000-7",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-11-30",
+   "dossier": {
+    "accreditations": {
+     "E": 1
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Ce marché concerne le remplacement des garde-corps publics non conformes du passage supérieur et son entretien général"
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "E",
+      "levels": [
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D25",
+    "number": "5753426139",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "5753426139",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Mise en conformité des garde-corps du passage supérieur de la rue Docteur Pierre Lifrange"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-30",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Ce marché concerne le remplacement des garde-corps publics non conformes du passage supérieur et son entretien général"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "5753426139 Mise en conformité des garde-corps du passage supérieur de la rue Docteur Pierre Lifrange"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "3f35d5ee-4ac5-45b5-a364-14c7f8b81e58"
+   ],
+   "noticeSubType": "17",
+   "nutsCodes": [
+    "BE344"
+   ],
+   "organisation": {
+    "organisationId": 17122,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "NL",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "FR",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "DE",
+      "text": "Infrabel Projects South"
+     }
+    ],
+    "tree": "200002.200014.4784.17122"
+   },
+   "procedureId": "d9f7ca91-0001-4bd5-9953-dcfdac35ec2b",
+   "publicationDate": "2026-11-30",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "5753426139_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "627b9124-d555-4b2b-a081-6c7378ee194e",
+   "publishedAt": [
+    "2026-11-30T00:00:45.026401"
+   ],
+   "referenceNumber": "5753426139_pub01",
+   "sentAt": [
+    "2026-11-30T00:00:45.026401"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-12T14:00:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -184,301 +487,6 @@
     "2026-11-28T00:33:45.027996"
    ],
    "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-11-28",
-   "dossier": {
-    "accreditations": {
-     "D": 1
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine. Rénovation de la cour de récréation et jardin JARDINS, COURS, TERRASSES ET RAMPES D’ACCÈS "
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D",
-      "levels": [
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "260706",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "260706",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière»"
-     }
-    ]
-   },
-   "insertionDate": "2026-11-28",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "260706 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "f1cddad9-af1b-43eb-bf72-fcee554618ec"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE323"
-   ],
-   "organisation": {
-    "organisationId": 2849,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Ecole la Clairière"
-     },
-     {
-      "language": "NL",
-      "text": "Ecole La Clairière"
-     },
-     {
-      "language": "FR",
-      "text": "Ecole La Clairière"
-     },
-     {
-      "language": "DE",
-      "text": "Ecole La Clairière"
-     }
-    ],
-    "tree": "200004.200026.2849"
-   },
-   "procedureId": "345e921d-a90c-49e1-a9c2-7f5040f89f4c",
-   "publicationDate": "2026-11-28",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "260706_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d5686a0a-ba2b-435e-922c-d96961ff8381",
-   "publishedAt": [
-    "2026-11-28T11:58:45.018567"
-   ],
-   "referenceNumber": "260706_pub01",
-   "sentAt": [
-    "2026-11-28T11:58:45.018567"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-11-28",
-   "dossier": {
-    "accreditations": {
-     "D": 1
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine. Rénovation de la cour de récréation et jardin JARDINS, COURS, TERRASSES ET RAMPES D’ACCÈS "
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D",
-      "levels": [
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "260706 Bis",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "260706 Bis",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Relance Rénovation de la cour de récréation et jardin Ecole « La clairière»"
-     }
-    ]
-   },
-   "insertionDate": "2026-11-28",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Rénovation de la cour de récréation et jardin Ecole « La clairière» 161 rue du Berchon 7340 Colfontaine. Rénovation de la cour de récréation et jardin JARDINS, COURS, TERRASSES ET RAMPES D’ACCÈS "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "260706 Bis - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "cdbf4a98-5658-421c-beaf-5317be6d38d2"
-   ],
-   "noticeSubType": "E3",
-   "nutsCodes": [
-    "BE323"
-   ],
-   "organisation": {
-    "organisationId": 2849,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Ecole la Clairière"
-     },
-     {
-      "language": "NL",
-      "text": "Ecole La Clairière"
-     },
-     {
-      "language": "FR",
-      "text": "Ecole La Clairière"
-     },
-     {
-      "language": "DE",
-      "text": "Ecole La Clairière"
-     }
-    ],
-    "tree": "200004.200026.2849"
-   },
-   "procedureId": "ed3bb8ad-70f9-4fb0-8ade-47a461caa895",
-   "publicationDate": "2026-11-28",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "260706 Bis_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b793b95d-92c5-471f-93fb-f300ae00d344",
-   "publishedAt": [
-    "2026-11-28T12:05:45.021498"
-   ],
-   "referenceNumber": "260706 Bis_pub01",
-   "sentAt": [
-    "2026-11-28T12:05:45.021498"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-30T12:00:00"
   }
  ],
  "exemple_attribution": [
