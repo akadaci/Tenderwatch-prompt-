@@ -1,12 +1,11 @@
 {
  "meta": {
-  "totalCount": 297515
+  "totalCount": 297526
  },
  "types": [
   "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|12|['SERVICES']",
   "ACTIVE|14|['SERVICES']",
-  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES', 'WORKS']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
@@ -35,6 +34,7 @@
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
+  "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
@@ -346,219 +346,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45112000-5",
+     "code": "50000000-5",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de fouille et de terrassement"
+       "language": "DE",
+       "text": "Reparatur- und Wartungsdienste"
       },
       {
        "language": "EN",
-       "text": "Excavating and earthmoving work"
-      },
-      {
-       "language": "DE",
-       "text": "Aushub- und Erdbewegungsarbeiten"
+       "text": "Repair and maintenance services"
       },
       {
        "language": "NL",
-       "text": "Graafwerkzaamheden en grondverzet"
+       "text": "Reparatie- en onderhoudsdiensten"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45112000-5",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Travaux de fouille et de terrassement"
-     },
-     {
-      "language": "EN",
-      "text": "Excavating and earthmoving work"
-     },
-     {
-      "language": "DE",
-      "text": "Aushub- und Erdbewegungsarbeiten"
-     },
-     {
-      "language": "NL",
-      "text": "Graafwerkzaamheden en grondverzet"
-     }
-    ]
-   },
-   "dispatchDate": "2026-11-30",
-   "dossier": {
-    "accreditations": {
-     "B": 5,
-     "G": 5
-    },
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Grondverzet incl. verwijderen verontreinigde grond rooien en vellen van bomen "
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "G",
-      "levels": [
-       5,
-       4,
-       3,
-       2,
-       1
-      ]
-     },
-     {
-      "categoryCode": "B",
-      "levels": [
-       5,
-       4,
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "L2690I0015H2",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "L2690I0015H2",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Opwaardering van de Begijnebeek te Assent – Fase II"
-     }
-    ]
-   },
-   "insertionDate": "2026-11-05",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Grondverzet incl. verwijderen verontreinigde grond rooien en vellen van bomen "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "L2690I0015H2 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "d4066e04-a275-43ab-9543-fd6fdb060d5d",
-    "cb1ea804-a0df-4372-9dc3-46e6953e51ba",
-    "11173670-1fc4-4adf-b14a-23eed1335099"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE242"
-   ],
-   "organisation": {
-    "organisationId": 5721,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Vlaamse Milieumaatschappij"
-     },
-     {
-      "language": "FR",
-      "text": "Vlaamse Milieumaatschappij"
-     },
-     {
-      "language": "NL",
-      "text": "Vlaamse Milieumaatschappij"
-     },
-     {
-      "language": "EN",
-      "text": "Vlaamse Milieumaatschappij"
-     }
-    ],
-    "tree": "200003.200015.73.4646.5721"
-   },
-   "procedureId": "44d7e302-951f-463b-8422-e73f696218a4",
-   "publicationDate": "2026-11-30",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "L2690I0015H2_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "48b68d33-759f-430f-8365-1e0081cb7470",
-   "publishedAt": [
-    "2026-11-23T13:17:46.026632",
-    "2026-11-05T11:47:45.164315",
-    "2026-11-30T07:10:45.029426"
-   ],
-   "referenceNumber": "L2690I0015H2_pub01",
-   "sentAt": [
-    "2026-11-23T13:17:46.026632",
-    "2026-11-05T11:47:45.164315",
-    "2026-11-30T07:10:45.029426"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-07T10:00:00"
-  }
- ],
- "exemple_attribution": [
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "72000000-5",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      },
-      {
-       "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
-      },
-      {
-       "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "72000000-5",
+    "code": "50000000-5",
     "descriptions": [
      {
       "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
-      "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      "text": "Reparatur- und Wartungsdienste"
      },
      {
       "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
+      "text": "Repair and maintenance services"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie- en onderhoudsdiensten"
      },
      {
       "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      "text": "Services de réparation et d'entretien"
      }
     ]
    },
@@ -567,19 +393,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
+      "language": "FR",
+      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP06T-35227/6164/2027 D 4",
+    "number": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP06T-35227/6164/2027 D 4",
+    "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "NL",
-      "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
+      "language": "FR",
+      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
      }
     ]
    },
@@ -588,14 +415,14 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
+       "language": "FR",
+       "text": "ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
       }
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
+       "language": "FR",
+       "text": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA - 1"
       }
      ]
     }
@@ -604,51 +431,189 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "445881bf-95e5-43d3-b70e-916f9d0ba431"
+    "8bae5e6e-a039-4144-90d2-60a1b9bb20df"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE211"
+    "BE32B"
    ],
    "organisation": {
-    "organisationId": 242,
+    "organisationId": 104,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Mortsel"
-     },
-     {
       "language": "NL",
-      "text": "Stad Mortsel"
-     },
-     {
-      "language": "FR",
-      "text": "Mortsel"
+      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
      },
      {
       "language": "DE",
-      "text": "Mortsel"
+      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
+     },
+     {
+      "language": "EN",
+      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
+     },
+     {
+      "language": "FR",
+      "text": "Tibi - Société coopérative - Intercommunale - Entreprise publique de Gestion intégrée des Déchets"
      }
     ],
-    "tree": "200004.200021.242"
+    "tree": "200004.200023.104"
    },
-   "procedureId": "d2ea032a-47ec-46cb-9055-719fe99dab4d",
+   "procedureId": "06e12941-450e-441c-adce-64e3ff89d9ad",
    "publicationDate": "2026-11-30",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP06T-35227/6164/2027 D 4_003"
+    "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "952710e6-ed98-470b-a4f2-967ea759ac5d",
+   "publicationWorkspaceId": "909efd26-3932-4a81-a316-d2756da3e402",
    "publishedAt": [
-    "2026-11-30T07:59:45.020759"
+    "2026-11-30T09:19:45.035863"
    ],
-   "referenceNumber": "PPP06T-35227/6164/2027 D 4_003",
+   "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01",
    "sentAt": [
-    "2026-11-30T07:59:45.020759"
+    "2026-11-30T09:19:45.035863"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "50000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Reparatur- und Wartungsdienste"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie- en onderhoudsdiensten"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "50000000-5",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Reparatur- und Wartungsdienste"
+     },
+     {
+      "language": "EN",
+      "text": "Repair and maintenance services"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie- en onderhoudsdiensten"
+     },
+     {
+      "language": "FR",
+      "text": "Services de réparation et d'entretien"
+     }
+    ]
+   },
+   "dispatchDate": "2026-11-30",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-30",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "8bae5e6e-a039-4144-90d2-60a1b9bb20df"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE32B"
+   ],
+   "organisation": {
+    "organisationId": 104,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
+     },
+     {
+      "language": "DE",
+      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
+     },
+     {
+      "language": "EN",
+      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
+     },
+     {
+      "language": "FR",
+      "text": "Tibi - Société coopérative - Intercommunale - Entreprise publique de Gestion intégrée des Déchets"
+     }
+    ],
+    "tree": "200004.200023.104"
+   },
+   "procedureId": "06e12941-450e-441c-adce-64e3ff89d9ad",
+   "publicationDate": "2026-11-30",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "909efd26-3932-4a81-a316-d2756da3e402",
+   "publishedAt": [
+    "2026-11-30T09:19:45.035863"
+   ],
+   "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01",
+   "sentAt": [
+    "2026-11-30T09:19:45.035863"
    ],
    "tedPublished": false
   }
