@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297622
+  "totalCount": 297631
  },
  "types": [
   "ACTIVE|10|['SUPPLIES']",
@@ -46,154 +46,137 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45234115-5",
+     "code": "44312000-0",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Travaux de signalisation ferroviaire"
-      },
-      {
-       "language": "NL",
-       "text": "Werkzaamheden voor spoorseinen"
+       "text": "Fil de fer pour clôture"
       },
       {
        "language": "EN",
-       "text": "Railway signalling works"
+       "text": "Fencing wire"
+      },
+      {
+       "language": "NL",
+       "text": "Omheiningsdraad"
       },
       {
        "language": "DE",
-       "text": "Arbeiten für Eisenbahnsignalanlagen"
+       "text": "Zaundraht"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45234115-5",
+    "code": "44312000-0",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Travaux de signalisation ferroviaire"
-     },
-     {
-      "language": "NL",
-      "text": "Werkzaamheden voor spoorseinen"
+      "text": "Fil de fer pour clôture"
      },
      {
       "language": "EN",
-      "text": "Railway signalling works"
+      "text": "Fencing wire"
+     },
+     {
+      "language": "NL",
+      "text": "Omheiningsdraad"
      },
      {
       "language": "DE",
-      "text": "Arbeiten für Eisenbahnsignalanlagen"
+      "text": "Zaundraht"
      }
     ]
    },
-   "dispatchDate": "2026-11-30",
+   "dispatchDate": "2026-12-01",
    "dossier": {
-    "accreditations": {
-     "P2": 2
-    },
+    "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le chantier consiste à réaliser 11 socles en béton pour poser les futures loges PLP."
+      "language": "NL",
+      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "P2",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
-    "legalBasis": "D25",
-    "number": "5733426096",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "5733426096",
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP00T-4165/6724/2026148",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP00T-4165/6724/2026148",
     "titles": [
      {
-      "language": "FR",
-      "text": "L43 Réalisation de socles Rivage-Bomal"
+      "language": "NL",
+      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
      }
     ]
    },
-   "insertionDate": "2026-11-30",
+   "insertionDate": "2026-12-01",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "L43 Réalisation de socles Rivage-Bomal"
+       "language": "NL",
+       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "5733426096 - 1"
+       "language": "NL",
+       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "1ca0bbea-4bb5-4074-b2bd-ad79a4ffaf4b"
+    "84ff703a-aa58-4971-9091-2e7f075e4efc"
    ],
-   "noticeSubType": "17",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE341"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 17122,
+    "organisationId": 260,
     "organisationNames": [
      {
       "language": "EN",
-      "text": "Infrabel Projects South"
+      "text": "Koksijde"
      },
      {
       "language": "NL",
-      "text": "Infrabel Projects South"
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Infrabel Projects South"
+      "text": "Koksijde"
      },
      {
       "language": "DE",
-      "text": "Infrabel Projects South"
+      "text": "Koksijde"
      }
     ],
-    "tree": "200002.200014.4784.17122"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "dc185ef3-2146-4111-88fe-9f4981a043dc",
-   "publicationDate": "2026-11-30",
+   "procedureId": "09c13f2b-9740-4e24-9e59-9e0531965bcc",
+   "publicationDate": "2026-12-01",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "5733426096_pub01"
+    "PPP00T-4165/6724/2026148_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "e87e3604-60e7-4f2e-98ce-86b9183898c3",
+   "publicationWorkspaceId": "f9de03af-7a26-4d91-895e-7a6c8695f1de",
    "publishedAt": [
-    "2026-11-30T00:00:47.343435"
+    "2026-12-01T00:00:47.237015"
    ],
-   "referenceNumber": "5733426096_pub01",
+   "referenceNumber": "PPP00T-4165/6724/2026148_002",
    "sentAt": [
-    "2026-11-30T00:00:47.343435"
+    "2026-12-01T00:00:47.237015"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-26T14:00:00"
+   "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
@@ -217,66 +200,110 @@
        "text": "Bauarbeiten"
       }
      ]
+    },
+    {
+     "code": "45262660-5",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Asbestos-removal work"
+      },
+      {
+       "language": "DE",
+       "text": "Asbestbeseitigungsarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de désamiantage"
+      },
+      {
+       "language": "NL",
+       "text": "Verwijderen van asbest"
+      }
+     ]
+    },
+    {
+     "code": "45112000-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de fouille et de terrassement"
+      },
+      {
+       "language": "EN",
+       "text": "Excavating and earthmoving work"
+      },
+      {
+       "language": "DE",
+       "text": "Aushub- und Erdbewegungsarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Graafwerkzaamheden en grondverzet"
+      }
+     ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
+    "code": "45111000-8",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
       "language": "EN",
-      "text": "Construction work"
+      "text": "Demolition, site preparation and clearance work"
      },
      {
       "language": "DE",
-      "text": "Bauarbeiten"
+      "text": "Abbrucharbeiten, Baureifmachung und Abräumung"
+     },
+     {
+      "language": "NL",
+      "text": "Sloopwerkzaamheden, bouwrijp maken en ruimen van bouwterreinen"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de démolition, travaux de préparation et de dégagement de chantier"
      }
     ]
    },
-   "dispatchDate": "2026-11-30",
+   "dispatchDate": "2026-12-01",
    "dossier": {
     "accreditations": {
-     "E": 1
+     "G5": 3
     },
     "descriptions": [
      {
       "language": "FR",
-      "text": "Ce marché concerne le remplacement des garde-corps publics non conformes du passage supérieur et son entretien général"
+      "text": "Travaux préparatoires à la transformation du site de La Cité École Vivante, rue Bois d'Avroy 27 à 4000 Liège : désamiantage des bâtiments (sous permis d'environnement), démolitions totales et partielles des bâtiments A à E, abattages et essouchements, gestion des déchets, terrassements et excavations en zone polluée, et quelques travaux de maçonnerie (parements, couvre-murs). Ce marché précède un second marché de construction."
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "E",
+      "categoryCode": "G5",
       "levels": [
+       3,
+       2,
        1
       ]
      }
     ],
-    "legalBasis": "D25",
-    "number": "5753426139",
+    "legalBasis": "D24",
+    "number": "2026_1516_01",
     "procurementProcedureType": "OPEN",
-    "referenceNumber": "5753426139",
+    "referenceNumber": "2026_1516_01",
     "titles": [
      {
       "language": "FR",
-      "text": "Mise en conformité des garde-corps du passage supérieur de la rue Docteur Pierre Lifrange"
+      "text": "Travaux de mise à nu du site de Cointe (Liège) – Désamiantage, démolitions et terrassements – Marché 1"
      }
     ]
    },
-   "insertionDate": "2026-11-30",
+   "insertionDate": "2026-12-01",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Ce marché concerne le remplacement des garde-corps publics non conformes du passage supérieur et son entretien général"
+       "text": "Travaux préparatoires à la transformation du site de La Cité École Vivante, rue Bois d'Avroy 27 à 4000 Liège : désamiantage des bâtiments (sous permis d'environnement), démolitions totales et partielles des bâtiments A à E, abattages et essouchements, gestion des déchets, terrassements et excavations en zone polluée, et travaux ponctuels de maçonnerie (parements, couvre-murs). Ce marché précède un second marché de construction."
       }
      ],
      "reservedExecution": [
@@ -288,7 +315,7 @@
      "titles": [
       {
        "language": "FR",
-       "text": "5753426139 Mise en conformité des garde-corps du passage supérieur de la rue Docteur Pierre Lifrange"
+       "text": "2026_1516_01 - 1"
       }
      ]
     }
@@ -297,188 +324,178 @@
     "WORKS"
    ],
    "noticeIds": [
-    "3f35d5ee-4ac5-45b5-a364-14c7f8b81e58"
+    "8832aa7c-0884-4c13-a0d1-cc5d8dfc4257"
    ],
-   "noticeSubType": "17",
+   "noticeSubType": "E3",
    "nutsCodes": [
-    "BE344"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 17122,
+    "organisationId": 18321,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "NL",
-      "text": "Infrabel Projects South"
-     },
-     {
       "language": "FR",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "DE",
-      "text": "Infrabel Projects South"
+      "text": "La CEV-Liège"
      }
     ],
-    "tree": "200002.200014.4784.17122"
+    "tree": "200004.200026.18321"
    },
-   "procedureId": "d9f7ca91-0001-4bd5-9953-dcfdac35ec2b",
-   "publicationDate": "2026-11-30",
+   "procedureId": "b56f8243-79ca-43fe-bfb8-eb94dbe1d3c4",
+   "publicationDate": "2026-12-01",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "5753426139_pub01"
+    "2026_1516_01_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "627b9124-d555-4b2b-a081-6c7378ee194e",
+   "publicationWorkspaceId": "216c0659-67a1-4c73-b30b-e89be63f7a97",
    "publishedAt": [
-    "2026-11-30T00:00:45.026401"
+    "2026-12-01T00:00:46.251023"
    ],
-   "referenceNumber": "5753426139_pub01",
+   "referenceNumber": "2026_1516_01_pub01",
    "sentAt": [
-    "2026-11-30T00:00:45.026401"
+    "2026-12-01T00:00:46.251023"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-12T14:00:00"
+   "vaultSubmissionDeadline": "2027-01-15T14:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50000000-5",
+     "code": "03450000-9",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Reparatur- und Wartungsdienste"
-      },
-      {
        "language": "EN",
-       "text": "Repair and maintenance services"
+       "text": "Tree-nursery products"
       },
       {
-       "language": "NL",
-       "text": "Reparatie- en onderhoudsdiensten"
+       "language": "DE",
+       "text": "Erzeugnisse von Forstbaumschulen"
       },
       {
        "language": "FR",
-       "text": "Services de réparation et d'entretien"
+       "text": "Produits de pépinière"
+      },
+      {
+       "language": "NL",
+       "text": "Boomkwekerijproducten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "50000000-5",
+    "code": "03450000-9",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Reparatur- und Wartungsdienste"
-     },
-     {
       "language": "EN",
-      "text": "Repair and maintenance services"
+      "text": "Tree-nursery products"
      },
      {
-      "language": "NL",
-      "text": "Reparatie- en onderhoudsdiensten"
+      "language": "DE",
+      "text": "Erzeugnisse von Forstbaumschulen"
      },
      {
       "language": "FR",
-      "text": "Services de réparation et d'entretien"
+      "text": "Produits de pépinière"
+     },
+     {
+      "language": "NL",
+      "text": "Boomkwekerijproducten"
      }
     ]
    },
-   "dispatchDate": "2026-11-30",
+   "dispatchDate": "2026-12-01",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+      "language": "NL",
+      "text": "Aanleveren van inheems bosplantgoed, streekeigen hoogstamloof- en -fruitbomen, fruitstruiken van een  welomschreven soort, variëteit, grootte en kwaliteit. De opdracht is opgedeeld in 2 percelen: - -  Perceel 1:  het aanleveren van inheems bosplantgoed. De indicatieve hoeveelheid bosplantgoed bestaat uit 2 leveringen van elk 7500 stuks (vnl. 80/120 BW)  Perceel2: het aanleveren van streekeigen hoogstamfruitbomen en -loofbomen. De indicatieve hoeveelheid bestaat uit 2 leveringen van elk 75 st. streekeigen hoogstamfruitbomen (8/10 BW) & 50 st. inheemse hoogstamloofbomen (vnl. 8/10 BW)  Naast 2 bovenstaande percelen vraagt de opdrachtgever ook prijs voor het aanleveren van fruitstruiken.  Gezien de beperkte hoeveelheid (vermoedelijke hoeveelheid van 2 leveringen van elk 30st) worden deze  stukprijzen niet mee verrekend in het bepalen van de gunning."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
+    "number": "RLBK/2026-02/AanleverenPlantgoed_26-27",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
+    "referenceNumber": "RLBK/2026-02/AanleverenPlantgoed_26-27",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+      "language": "NL",
+      "text": "LEVEREN VAN BOSPLANTGOED & HOOGSTAM(FRUIT)BOMEN GEDURENDE PLANTSEIZOEN 2026-2027 "
      }
     ]
    },
-   "insertionDate": "2026-11-30",
+   "insertionDate": "2026-12-01",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+       "language": "NL",
+       "text": "Aanleveren van inheems bosplantgoed van een  welomschreven soort, variëteit, grootte en kwaliteit. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA - 1"
+       "language": "NL",
+       "text": "RLBK/2026-02/AanleverenPlantgoed_26-27 - 1"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Aanleveren van streekeigen hoogstamloof- en -fruitbomen, fruitstruiken van een  welomschreven soort, variëteit, grootte en kwaliteit. "
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "RLBK/2026-02/AanleverenPlantgoed_26-27 - 2"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "8bae5e6e-a039-4144-90d2-60a1b9bb20df"
+    "a309be68-2085-4ec9-b3be-cfcea436783c"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE241"
    ],
    "organisation": {
-    "organisationId": 104,
+    "organisationId": 17581,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
-     },
-     {
-      "language": "DE",
-      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
-     },
-     {
-      "language": "EN",
-      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
-     },
-     {
-      "language": "FR",
-      "text": "Tibi - Société coopérative - Intercommunale - Entreprise publique de Gestion intégrée des Déchets"
+      "text": "Regionaal Landschap Brabantse Kouters"
      }
     ],
-    "tree": "200004.200023.104"
+    "tree": "200004.200032.17581"
    },
-   "procedureId": "06e12941-450e-441c-adce-64e3ff89d9ad",
-   "publicationDate": "2026-11-30",
+   "procedureId": "89df79cc-3095-4cf3-9d8f-ceb95cd43e5d",
+   "publicationDate": "2026-12-01",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01"
+    "RLBK/2026-02/AanleverenPlantgoed_26-27_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "909efd26-3932-4a81-a316-d2756da3e402",
+   "publicationWorkspaceId": "b5fd5027-b852-4603-a9f5-2fd110e6afd2",
    "publishedAt": [
-    "2026-11-30T09:19:45.035863"
+    "2026-12-01T00:00:47.001167"
    ],
-   "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01",
+   "referenceNumber": "RLBK/2026-02/AanleverenPlantgoed_26-27_pub01",
    "sentAt": [
-    "2026-11-30T09:19:45.035863"
+    "2026-12-01T00:00:47.001167"
    ],
    "tedPublished": false
   }
@@ -487,136 +504,135 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50000000-5",
+     "code": "44312000-0",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Reparatur- und Wartungsdienste"
+       "language": "FR",
+       "text": "Fil de fer pour clôture"
       },
       {
        "language": "EN",
-       "text": "Repair and maintenance services"
+       "text": "Fencing wire"
       },
       {
        "language": "NL",
-       "text": "Reparatie- en onderhoudsdiensten"
+       "text": "Omheiningsdraad"
       },
       {
-       "language": "FR",
-       "text": "Services de réparation et d'entretien"
+       "language": "DE",
+       "text": "Zaundraht"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "50000000-5",
+    "code": "44312000-0",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Reparatur- und Wartungsdienste"
+      "language": "FR",
+      "text": "Fil de fer pour clôture"
      },
      {
       "language": "EN",
-      "text": "Repair and maintenance services"
+      "text": "Fencing wire"
      },
      {
       "language": "NL",
-      "text": "Reparatie- en onderhoudsdiensten"
+      "text": "Omheiningsdraad"
      },
      {
-      "language": "FR",
-      "text": "Services de réparation et d'entretien"
+      "language": "DE",
+      "text": "Zaundraht"
      }
     ]
    },
-   "dispatchDate": "2026-11-30",
+   "dispatchDate": "2026-12-01",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+      "language": "NL",
+      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
+    "number": "PPP00T-4165/6724/2026148",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "PPP00T-4165/6724/2026148",
     "titles": [
      {
-      "language": "FR",
-      "text": "2026-020 - ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+      "language": "NL",
+      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
      }
     ]
    },
-   "insertionDate": "2026-11-30",
+   "insertionDate": "2026-12-01",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "ACCORD-CADRE DE SERVICES (ACCOMPAGNÉS DE FOURNITURES CONNEXES) AYANT POUR OBJET DES PRESTATIONS DE DÉPANNAGE, D’ENTRETIEN ET DE RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA"
+       "language": "NL",
+       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA - 1"
+       "language": "NL",
+       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "8bae5e6e-a039-4144-90d2-60a1b9bb20df"
+    "84ff703a-aa58-4971-9091-2e7f075e4efc"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 104,
+    "organisationId": 260,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
-     },
-     {
-      "language": "DE",
-      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
-     },
-     {
       "language": "EN",
-      "text": "Tibi - Entreprise publique de gestion des déchets société coopérative - Intercommunale"
+      "text": "Koksijde"
+     },
+     {
+      "language": "NL",
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Tibi - Société coopérative - Intercommunale - Entreprise publique de Gestion intégrée des Déchets"
+      "text": "Koksijde"
+     },
+     {
+      "language": "DE",
+      "text": "Koksijde"
      }
     ],
-    "tree": "200004.200023.104"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "06e12941-450e-441c-adce-64e3ff89d9ad",
-   "publicationDate": "2026-11-30",
+   "procedureId": "09c13f2b-9740-4e24-9e59-9e0531965bcc",
+   "publicationDate": "2026-12-01",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01"
+    "PPP00T-4165/6724/2026148_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "909efd26-3932-4a81-a316-d2756da3e402",
+   "publicationWorkspaceId": "f9de03af-7a26-4d91-895e-7a6c8695f1de",
    "publishedAt": [
-    "2026-11-30T09:19:45.035863"
+    "2026-12-01T00:00:47.237015"
    ],
-   "referenceNumber": "2026-020 - PRESTATIONS DE DÉPANNAGE, ENTRETIEN ET RÉPARATION DE SUPERSTRUCTURES DE MARQUE MAZZOCCHIA_pub01",
+   "referenceNumber": "PPP00T-4165/6724/2026148_002",
    "sentAt": [
-    "2026-11-30T09:19:45.035863"
+    "2026-12-01T00:00:47.237015"
    ],
    "tedPublished": false
   }
