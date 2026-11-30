@@ -1,19 +1,11 @@
 {
- "updated": "2026-11-30T17:02:27Z",
+ "updated": "2026-11-30T19:01:33Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 370,
+ "received": 373,
  "kept": 165,
  "count": 3972,
- "new_ids": [
-  "bda-c808bcf3-c414-4198-9588-b0abd06198a1",
-  "bda-117a6b35-b2c7-41b3-b82e-daba84284884",
-  "bda-75dfb7db-b376-4344-8959-f17e4a05ecaf",
-  "bda-b76dd488-370d-40ca-953a-74fb62246297",
-  "bda-adf21c9f-318b-452e-80f8-567455666f33",
-  "bda-f7dacbf3-6666-4b9e-a5f6-1b8a5fd83c67",
-  "bda-a1f162bd-2f81-4b91-bbcb-8f2e7552405c"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-e87e3604-60e7-4f2e-98ce-86b9183898c3",
