@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297514
+  "totalCount": 297515
  },
  "types": [
   "ACTIVE|10|['SUPPLIES']",
@@ -346,296 +346,309 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "03111000-2",
+     "code": "45112000-5",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Graines"
+       "text": "Travaux de fouille et de terrassement"
       },
       {
        "language": "EN",
-       "text": "Seeds"
+       "text": "Excavating and earthmoving work"
       },
       {
        "language": "DE",
-       "text": "Saatgut"
+       "text": "Aushub- und Erdbewegungsarbeiten"
       },
       {
        "language": "NL",
-       "text": "Zaden"
+       "text": "Graafwerkzaamheden en grondverzet"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "03111000-2",
+    "code": "45112000-5",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Graines"
+      "text": "Travaux de fouille et de terrassement"
      },
      {
       "language": "EN",
-      "text": "Seeds"
+      "text": "Excavating and earthmoving work"
      },
      {
       "language": "DE",
-      "text": "Saatgut"
+      "text": "Aushub- und Erdbewegungsarbeiten"
      },
      {
       "language": "NL",
-      "text": "Zaden"
+      "text": "Graafwerkzaamheden en grondverzet"
      }
     ]
    },
-   "dispatchDate": "2026-11-28",
+   "dispatchDate": "2026-11-30",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "B": 5,
+     "G": 5
+    },
     "descriptions": [
      {
       "language": "NL",
-      "text": "Het betreft de levering van verschillende zaadmengsels bestemd voor de inzaai van fauna-akkers in de domeinen van het Agentschap Natuur en Bos. De leveringen hebben betrekking op de CPV-code(s):  03111000-2 Zaden. Deze opdracht is niet opgedeeld in percelen.  Deze opdracht is de eerste en enige herhaling van de opdracht ANB-TB-TOW-2025-275 die op 23 december 2025 werd gepubliceerd door middel van de openbare procedure. Deze herhaling is voorzien door de aanbestedende overheid in toepassing van art. 42, §1, 2° van de wet van 17 juni 2016 inzake overheidsopdrachten waarbij de gunning van de herhalingen binnen een termijn van 3 jaar na de sluiting van de oorspronkelijke opdracht moet gebeuren.  Een meer uitgebreide beschrijving is opgenomen in hoofdstuk 3 van het bestek.  "
+      "text": "Grondverzet incl. verwijderen verontreinigde grond rooien en vellen van bomen "
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "G",
+      "levels": [
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     },
+     {
+      "categoryCode": "B",
+      "levels": [
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "ANB-TB-NTBW-2026-221",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "ANB-TB-NTBW-2026-221",
+    "number": "L2690I0015H2",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "L2690I0015H2",
     "titles": [
      {
       "language": "NL",
-      "text": "Levering van zaadmengsels voor de domeinen van het ANB - eerste herhaling van ANB-TB-TOW-2025-275"
+      "text": "Opwaardering van de Begijnebeek te Assent – Fase II"
      }
     ]
    },
-   "insertionDate": "2026-11-28",
+   "insertionDate": "2026-11-05",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Het betreft de levering van verschillende zaadmengsels bestemd voor de inzaai van fauna-akkers in de domeinen van het Agentschap Natuur en Bos.  De leveringen hebben betrekking op de CPV-code(s):  03111000-2 Zaden  Een meer uitgebreide beschrijving is opgenomen in hoofdstuk 3 van het bestek. "
+       "text": "Grondverzet incl. verwijderen verontreinigde grond rooien en vellen van bomen "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "ANB-TB-NTBW-2026-221 - 1"
+       "text": "L2690I0015H2 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "WORKS"
    ],
    "noticeIds": [
-    "8f714aeb-1aec-4b19-a7d4-8c34c0b8522a"
+    "d4066e04-a275-43ab-9543-fd6fdb060d5d",
+    "cb1ea804-a0df-4372-9dc3-46e6953e51ba",
+    "11173670-1fc4-4adf-b14a-23eed1335099"
    ],
-   "noticeSubType": "29",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE225",
-    "BE223",
-    "BE213",
-    "BE258",
-    "BE211",
-    "BE253",
-    "BE252",
-    "BE251",
-    "BE242",
-    "BE241",
-    "BE235",
-    "BE234",
-    "BE232"
+    "BE242"
    ],
    "organisation": {
-    "organisationId": 5717,
+    "organisationId": 5721,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Agentschap voor Natuur en Bos"
-     },
-     {
-      "language": "NL",
-      "text": "Agentschap voor Natuur en Bos"
-     },
-     {
-      "language": "EN",
-      "text": "Agentschap voor Natuur en Bos"
+      "text": "Vlaamse Milieumaatschappij"
      },
      {
       "language": "FR",
-      "text": "Agentschap voor Natuur en Bos"
+      "text": "Vlaamse Milieumaatschappij"
+     },
+     {
+      "language": "NL",
+      "text": "Vlaamse Milieumaatschappij"
+     },
+     {
+      "language": "EN",
+      "text": "Vlaamse Milieumaatschappij"
      }
     ],
-    "tree": "200003.200015.73.4646.5717"
+    "tree": "200003.200015.73.4646.5721"
    },
-   "procedureId": "086bf8ae-99c9-4474-81e7-4a8d73822414",
-   "publicationDate": "2026-11-28",
+   "procedureId": "44d7e302-951f-463b-8422-e73f696218a4",
+   "publicationDate": "2026-11-30",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "ANB-TB-NTBW-2026-221_pub01"
+    "L2690I0015H2_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "201c5fc0-b410-4f2b-9d1e-03ebfa20f04b",
+   "publicationWorkspaceId": "48b68d33-759f-430f-8365-1e0081cb7470",
    "publishedAt": [
-    "2026-11-28T00:33:45.027996"
+    "2026-11-23T13:17:46.026632",
+    "2026-11-05T11:47:45.164315",
+    "2026-11-30T07:10:45.029426"
    ],
-   "referenceNumber": "ANB-TB-NTBW-2026-221_pub01",
+   "referenceNumber": "L2690I0015H2_pub01",
    "sentAt": [
-    "2026-11-28T00:33:45.027996"
+    "2026-11-23T13:17:46.026632",
+    "2026-11-05T11:47:45.164315",
+    "2026-11-30T07:10:45.029426"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-07T10:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "03111000-2",
+     "code": "72000000-5",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Graines"
-      },
-      {
-       "language": "EN",
-       "text": "Seeds"
-      },
-      {
        "language": "DE",
-       "text": "Saatgut"
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
       },
       {
        "language": "NL",
-       "text": "Zaden"
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "03111000-2",
+    "code": "72000000-5",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Graines"
-     },
-     {
-      "language": "EN",
-      "text": "Seeds"
-     },
-     {
       "language": "DE",
-      "text": "Saatgut"
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
      },
      {
       "language": "NL",
-      "text": "Zaden"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      }
     ]
    },
-   "dispatchDate": "2026-11-28",
+   "dispatchDate": "2026-11-30",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Het betreft de levering van verschillende zaadmengsels bestemd voor de inzaai van fauna-akkers in de domeinen van het Agentschap Natuur en Bos. De leveringen hebben betrekking op de CPV-code(s):  03111000-2 Zaden. Deze opdracht is niet opgedeeld in percelen.  Deze opdracht is de eerste en enige herhaling van de opdracht ANB-TB-TOW-2025-275 die op 23 december 2025 werd gepubliceerd door middel van de openbare procedure. Deze herhaling is voorzien door de aanbestedende overheid in toepassing van art. 42, §1, 2° van de wet van 17 juni 2016 inzake overheidsopdrachten waarbij de gunning van de herhalingen binnen een termijn van 3 jaar na de sluiting van de oorspronkelijke opdracht moet gebeuren.  Een meer uitgebreide beschrijving is opgenomen in hoofdstuk 3 van het bestek.  "
+      "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "ANB-TB-NTBW-2026-221",
+    "number": "PPP06T-35227/6164/2027 D 4",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "ANB-TB-NTBW-2026-221",
+    "referenceNumber": "PPP06T-35227/6164/2027 D 4",
     "titles": [
      {
       "language": "NL",
-      "text": "Levering van zaadmengsels voor de domeinen van het ANB - eerste herhaling van ANB-TB-TOW-2025-275"
+      "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
      }
     ]
    },
-   "insertionDate": "2026-11-28",
+   "insertionDate": "2026-11-30",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Het betreft de levering van verschillende zaadmengsels bestemd voor de inzaai van fauna-akkers in de domeinen van het Agentschap Natuur en Bos.  De leveringen hebben betrekking op de CPV-code(s):  03111000-2 Zaden  Een meer uitgebreide beschrijving is opgenomen in hoofdstuk 3 van het bestek. "
+       "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "ANB-TB-NTBW-2026-221 - 1"
+       "text": "Centraal digitaal platform voor het vrijetijdsaanbod in Stad Mortsel (BOA)"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "8f714aeb-1aec-4b19-a7d4-8c34c0b8522a"
+    "445881bf-95e5-43d3-b70e-916f9d0ba431"
    ],
-   "noticeSubType": "29",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE225",
-    "BE223",
-    "BE213",
-    "BE258",
-    "BE211",
-    "BE253",
-    "BE252",
-    "BE251",
-    "BE242",
-    "BE241",
-    "BE235",
-    "BE234",
-    "BE232"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 5717,
+    "organisationId": 242,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Agentschap voor Natuur en Bos"
+      "language": "EN",
+      "text": "Mortsel"
      },
      {
       "language": "NL",
-      "text": "Agentschap voor Natuur en Bos"
-     },
-     {
-      "language": "EN",
-      "text": "Agentschap voor Natuur en Bos"
+      "text": "Stad Mortsel"
      },
      {
       "language": "FR",
-      "text": "Agentschap voor Natuur en Bos"
+      "text": "Mortsel"
+     },
+     {
+      "language": "DE",
+      "text": "Mortsel"
      }
     ],
-    "tree": "200003.200015.73.4646.5717"
+    "tree": "200004.200021.242"
    },
-   "procedureId": "086bf8ae-99c9-4474-81e7-4a8d73822414",
-   "publicationDate": "2026-11-28",
+   "procedureId": "d2ea032a-47ec-46cb-9055-719fe99dab4d",
+   "publicationDate": "2026-11-30",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "ANB-TB-NTBW-2026-221_pub01"
+    "PPP06T-35227/6164/2027 D 4_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "201c5fc0-b410-4f2b-9d1e-03ebfa20f04b",
+   "publicationWorkspaceId": "952710e6-ed98-470b-a4f2-967ea759ac5d",
    "publishedAt": [
-    "2026-11-28T00:33:45.027996"
+    "2026-11-30T07:59:45.020759"
    ],
-   "referenceNumber": "ANB-TB-NTBW-2026-221_pub01",
+   "referenceNumber": "PPP06T-35227/6164/2027 D 4_003",
    "sentAt": [
-    "2026-11-28T00:33:45.027996"
+    "2026-11-30T07:59:45.020759"
    ],
    "tedPublished": false
   }

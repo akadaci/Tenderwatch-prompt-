@@ -1,22 +1,11 @@
 {
- "updated": "2026-11-30T05:01:34Z",
+ "updated": "2026-11-30T07:01:40Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 247,
- "kept": 109,
+ "received": 249,
+ "kept": 110,
  "count": 3927,
- "new_ids": [
-  "bda-e3411020-f27b-4820-a973-99458bae46a8",
-  "bda-d62efa33-7948-44b1-b10b-5a24ab5c8437",
-  "bda-9d008bbb-1aa1-4aef-aeaf-54ac8463aef9",
-  "bda-84d614a7-6d58-4c99-8022-592e0bd5ea70",
-  "bda-13fb02f0-bda0-4930-8de4-b265114e0f20",
-  "bda-ae2acf3f-051d-4c1e-852e-b69f89ceb84a",
-  "bda-c65be415-ac7c-4adc-bb87-6a870b5be16a",
-  "bda-09ea7920-40ed-490f-8c51-c881ae41eb50",
-  "bda-4b16bcd2-e1c0-4128-bad1-cb12ad083231",
-  "bda-73f7b669-e7b6-4a27-80fd-43b6127ce2f4"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-e87e3604-60e7-4f2e-98ce-86b9183898c3",
@@ -353,6 +342,27 @@
    "procedure": "e3edbd24-1ed1-4a5a-bff8-15eebbc5e30a",
    "dossier": "GAC_2026_03879",
    "first_seen": "2026-11-30T05:01:34Z"
+  },
+  {
+   "id": "bda-48b68d33-759f-430f-8365-1e0081cb7470",
+   "source_type": "BDA",
+   "nom": "Opwaardering van de Begijnebeek te Assent – Fase II",
+   "lieu": "Brabant flamand",
+   "province": "Brabant flamand",
+   "mo": "Vlaamse Milieumaatschappij",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/48b68d33-759f-430f-8365-1e0081cb7470",
+   "verif": "vérifié",
+   "verif_date": "2026-11-30",
+   "preuve": "Bulletin des Adjudications, réf. L2690I0015H2 (avis de marché, sous-type eForms 16), publié le 2026-11-30.",
+   "date_publication": "2026-11-30",
+   "cpv": "45112000",
+   "ted_ref": "",
+   "notes": "Grondverzet incl. verwijderen verontreinigde grond rooien en vellen van bomen",
+   "procedure": "44d7e302-951f-463b-8422-e73f696218a4",
+   "dossier": "L2690I0015H2",
+   "first_seen": "2026-11-05T11:01:56Z"
   },
   {
    "id": "bda-d5686a0a-ba2b-435e-922c-d96961ff8381",
@@ -9236,27 +9246,6 @@
    "procedure": "49c2ca2b-8e0d-40cd-b885-d66615f19f77",
    "dossier": "2026/01",
    "first_seen": "2026-11-23T11:01:32Z"
-  },
-  {
-   "id": "bda-48b68d33-759f-430f-8365-1e0081cb7470",
-   "source_type": "BDA",
-   "nom": "Opwaardering van de Begijnebeek te Assent – Fase II",
-   "lieu": "Brabant flamand",
-   "province": "Brabant flamand",
-   "mo": "Vlaamse Milieumaatschappij",
-   "etape": 4,
-   "sur_ted": false,
-   "source": "https://www.publicprocurement.be/publication-workspaces/48b68d33-759f-430f-8365-1e0081cb7470",
-   "verif": "vérifié",
-   "verif_date": "2026-11-26",
-   "preuve": "Bulletin des Adjudications, réf. L2690I0015H2 (avis de marché, sous-type eForms 16), publié le 2026-11-23.",
-   "date_publication": "2026-11-23",
-   "cpv": "45112000",
-   "ted_ref": "",
-   "notes": "Grondverzet incl. verwijderen verontreinigde grond rooien en vellen van bomen",
-   "procedure": "44d7e302-951f-463b-8422-e73f696218a4",
-   "dossier": "L2690I0015H2",
-   "first_seen": "2026-11-05T11:01:56Z"
   },
   {
    "id": "bda-97ed3cdd-fd2c-4803-abfd-4054e2253a25",
