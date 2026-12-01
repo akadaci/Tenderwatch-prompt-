@@ -1,15 +1,12 @@
 {
- "updated": "2026-12-01T17:01:42Z",
+ "updated": "2026-12-01T19:01:45Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 357,
- "kept": 156,
- "count": 4042,
+ "received": 361,
+ "kept": 157,
+ "count": 4043,
  "new_ids": [
-  "bda-b302280d-4e83-4de6-83ba-9745428702bd",
-  "bda-3379f80d-28ba-474e-ae30-c2a9665534cb",
-  "bda-85ae18e0-ec0f-410a-a2d8-391c440a95b7",
-  "bda-967c321b-cde4-4866-ac88-b0c62fa8d553"
+  "bda-279d8b36-6efd-4aa7-8926-0073b797199d"
  ],
  "records": [
   {
@@ -719,7 +716,7 @@
    "verif_date": "2026-12-01",
    "preuve": "Bulletin des Adjudications, réf. PPP00W-766/6090/OZVB/noodtrap-gevelherstel/2026/766 (avis de marché, sous-type eForms 16), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45000000,45262400,45262670",
+   "cpv": "45000000,45262670,45262400",
    "ted_ref": "",
    "notes": "Plaatsen van een noodtrap en gevelherstel",
    "procedure": "df2aa939-5271-4489-af5d-f53aa843253c",
@@ -1496,7 +1493,7 @@
    "verif_date": "2026-12-01",
    "preuve": "Bulletin des Adjudications, réf. 2026001 (attribution, sous-type eForms 29), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45317000,31625100,45316000,45317300,09330000,09331000,45312100,31430000,45343000,31158000",
+   "cpv": "45317000,45343000,45316000,45317300,09330000,09331000,45312100,31430000,31625100,31158000",
    "ted_ref": "",
    "notes": "Deze fase van het nieuwbouwproject voor Scouts Buken-Delle betreft de verdere realisatie van het bouwproject. Fase 1 (wind- en waterdicht) is reeds vergund en in uitvoer. Fase 2 (sanitair, verwarming, ventilatie & elektriciteit) is reeds vergund en is in uitvoer. Deze Fase 3 omvat alles wat veilghei",
    "procedure": "fee051f3-7855-45b7-a5b1-f6448cedb114",
@@ -2006,6 +2003,27 @@
    "procedure": "3d3253ba-ef02-46f3-b6b5-e081266b3d47",
    "dossier": "20261201- Lot 1",
    "first_seen": "2026-12-01T17:01:42Z"
+  },
+  {
+   "id": "bda-279d8b36-6efd-4aa7-8926-0073b797199d",
+   "source_type": "BDA",
+   "nom": "Vernieuwing verkeerslichten kruispunt Leuvensebaan-Tinstraat-Schrieksesteenweg.",
+   "lieu": "Anvers",
+   "province": "Anvers",
+   "mo": "Putte",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/279d8b36-6efd-4aa7-8926-0073b797199d",
+   "verif": "vérifié",
+   "verif_date": "2026-12-01",
+   "preuve": "Bulletin des Adjudications, réf. PPP07A-1425/6123/2026-641 (attribution, sous-type eForms E4), publié le 2026-12-01.",
+   "date_publication": "2026-12-01",
+   "cpv": "45316212",
+   "ted_ref": "",
+   "notes": "De bestaande verkeersregelinstallatie is verouderd en moet vernieuwd worden. • Kruispunt Leuvensebaan met Tinstraat en Schrieksesteenweg in Putte. • Leuvensebaan is voorrangsweg, geregeld met borden B15 en B5. • Leuvensebaan heeft aan elke zijde een eenrichtingsfietspad. • Tinstraat en Schrieksestee",
+   "procedure": "7a7113f6-9ce2-40a8-a1af-6e84462cd750",
+   "dossier": "PPP07A-1425/6123/2026-641",
+   "first_seen": "2026-12-01T19:01:45Z"
   },
   {
    "id": "bda-e87e3604-60e7-4f2e-98ce-86b9183898c3",
