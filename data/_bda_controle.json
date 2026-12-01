@@ -1,8 +1,9 @@
 {
  "meta": {
-  "totalCount": 297676
+  "totalCount": 297700
  },
  "types": [
+  "ACTIVE|10|['SERVICES']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
@@ -21,6 +22,8 @@
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|33|['SERVICES']",
+  "ACTIVE|33|['SUPPLIES']",
+  "ACTIVE|33|['WORKS']",
   "ACTIVE|38|['SUPPLIES']",
   "ACTIVE|E1|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
@@ -170,45 +173,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "73220000-0",
+     "code": "33122000-1",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Beratung im Bereich Entwicklung"
-      },
-      {
        "language": "NL",
-       "text": "Advies inzake ontwikkeling"
+       "text": "Oogheelkundige apparatuur"
       },
       {
        "language": "FR",
-       "text": "Services de conseil en développement"
+       "text": "Équipement d'ophthalmologie"
       },
       {
        "language": "EN",
-       "text": "Development consultancy services"
+       "text": "Ophthalmology equipment"
+      },
+      {
+       "language": "DE",
+       "text": "Ophtalmologische Geräte"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "73220000-0",
+    "code": "33122000-1",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Beratung im Bereich Entwicklung"
-     },
-     {
       "language": "NL",
-      "text": "Advies inzake ontwikkeling"
+      "text": "Oogheelkundige apparatuur"
      },
      {
       "language": "FR",
-      "text": "Services de conseil en développement"
+      "text": "Équipement d'ophthalmologie"
      },
      {
       "language": "EN",
-      "text": "Development consultancy services"
+      "text": "Ophthalmology equipment"
+     },
+     {
+      "language": "DE",
+      "text": "Ophtalmologische Geräte"
      }
     ]
    },
@@ -217,19 +220,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "1. Contexte et Objectifs de la Mission  La commune de Court-Saint-Etienne a initié en 2022 la mise à jour de son Plan Communal de Mobilité (PCM) qui est en voie de finalisation avec la mise en œuvre d’un plan de circulation ambitieux. L'enjeu actuel est de passer de la phase de conception à la phase opérationnelle. L’objectif de la mission est de favoriser l’acceptabilité sociale des changements de mobilité à chaque phase de la mise en œuvre de ce plan de circulation. Pour cela, le pouvoir adjudicateur confie à l’auteur de projet la mission d’accompagnement et de communication pour les différentes étapes de concrétisation du plan de circulation.  Les missions sont les suivantes :   A. Mission préalable: 1) Prendre connaissance du PCM et plus précisément son plan de circulation et ses enjeux. 2) Participer en tant qu’observateur aux présentations citoyennes du plan d’actions (septembre 2026). Sous réserve d’adjudication en temps utile. 3) Définition de la stratégie et développement d’une charte graphique spécifique au PCM. 4) Elaboration d’un plan de communication global en fonction des phases de mise en œuvre.  B. Missions d’accompagnements pour chaque mise en œuvre d’envergure : 1) Création de contenus pédagogiques 2) Rédaction d’argumentaire expliquant les biens faits des actions et les délais : Approche villageois / commerces (centre) 3) Gestion des réseaux sociaux et création d’une page dédiée sur le site communal 4) Rédaction de FAQ pour répondre aux inquiétudes/questions types 5) Participation citoyenne : animations de réunions publiques 6) Présentation aux commerçants : présentation des enjeux et des bénéfices à venir  2. Descriptions des missions attendues (voir exigences techniques)  Le succès d'un plan de circulation repose sur la compréhension des usagers des changements attendus et des conséquences sur le territoire. L’adjudicataire agira en tant que chargé de communication et d’accompagnement pour la mise en œuvres des différentes phases du plan de circulation afin que la population puisse se projeter, tout en étant conscient de la réalité d’exécution des travaux. "
+      "language": "NL",
+      "text": "Levering, installatie en indienststelling van toestellen voor gezichtsveldonderzoek en glaucoomopvolging met bijhorend onderhoudscontract voor de dienst Oogziekten van campus SFX"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP05G-1175/6139/2026-023",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP05G-1175/6139/2026-023",
+    "number": "PPP103-2802/6446/2026-SFX-01-188-AD",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP103-2802/6446/2026-SFX-01-188-AD",
     "titles": [
      {
-      "language": "FR",
-      "text": "Accompagnement à la mise en oeuvre du Plan Communal de Mobilité"
+      "language": "NL",
+      "text": "Levering, installatie en indienststelling van toestellen voor gezichtsveldonderzoek en glaucoomopvolging met bijhorend onderhoudscontract voor de dienst Oogziekten van campus SFX"
      }
     ]
    },
@@ -238,8 +241,169 @@
     {
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Systeem voor uitgebreid statisch en kinetisch gezichtsveldonderzoek"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Systeem voor uitgebreid statisch en kinetisch gezichtsveldonderzoek"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Compact systeem voor centraal statisch gezichtsveldonderzoek"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Compact systeem voor centraal statisch gezichtsveldonderzoek"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "1e17616a-2e95-4231-9733-3b61d96029ac"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE251"
+   ],
+   "organisation": {
+    "organisationId": 1111,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "AZ Sint-Jan Brugge-Oostende AV"
+     },
+     {
+      "language": "DE",
+      "text": "AZ Sint-Jan Brugge-Oostende AV"
+     },
+     {
+      "language": "EN",
+      "text": "AZ Sint-Jan Brugge-Oostende AV"
+     },
+     {
+      "language": "NL",
+      "text": "AZ Sint-Jan Brugge AV"
+     }
+    ],
+    "tree": "200004.200027.1111"
+   },
+   "procedureId": "e63a7623-8b90-4e60-b8e7-d4a33f422497",
+   "publicationDate": "2026-12-01",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP103-2802/6446/2026-SFX-01-188-AD_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "da1a686e-6701-4732-b3f8-3ebcc8fbb19d",
+   "publishedAt": [
+    "2026-12-01T09:07:45.141536"
+   ],
+   "referenceNumber": "PPP103-2802/6446/2026-SFX-01-188-AD_002",
+   "sentAt": [
+    "2026-12-01T09:07:45.141536"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "55000000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Diensten voor hotel, restaurant en detailhandel"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
+      },
+      {
+       "language": "EN",
+       "text": "Hotel, restaurant and retail trade services"
+      },
+      {
        "language": "FR",
-       "text": "1. Contexte et Objectifs de la Mission  La commune de Court-Saint-Etienne a initié en 2022 la mise à jour de son Plan Communal de Mobilité (PCM) qui est en voie de finalisation avec la mise en œuvre d’un plan de circulation ambitieux. L'enjeu actuel est de passer de la phase de conception à la phase opérationnelle. L’objectif de la mission est de favoriser l’acceptabilité sociale des changements de mobilité à chaque phase de la mise en œuvre de ce plan de circulation. Pour cela, le pouvoir adjudicateur confie à l’auteur de projet la mission d’accompagnement et de communication pour les différentes étapes de concrétisation du plan de circulation.  Les missions sont les suivantes :   A. Mission préalable: 1) Prendre connaissance du PCM et plus précisément son plan de circulation et ses enjeux. 2) Participer en tant qu’observateur aux présentations citoyennes du plan d’actions (septembre 2026). Sous réserve d’adjudication en temps utile. 3) Définition de la stratégie et développement d’une charte graphique spécifique au PCM. 4) Elaboration d’un plan de communication global en fonction des phases de mise en œuvre.  B. Missions d’accompagnements pour chaque mise en œuvre d’envergure : 1) Création de contenus pédagogiques 2) Rédaction d’argumentaire expliquant les biens faits des actions et les délais : Approche villageois / commerces (centre) 3) Gestion des réseaux sociaux et création d’une page dédiée sur le site communal 4) Rédaction de FAQ pour répondre aux inquiétudes/questions types 5) Participation citoyenne : animations de réunions publiques 6) Présentation aux commerçants : présentation des enjeux et des bénéfices à venir  2. Descriptions des missions attendues (voir exigences techniques)  Le succès d'un plan de circulation repose sur la compréhension des usagers des changements attendus et des conséquences sur le territoire. L’adjudicataire agira en tant que chargé de communication et d’accompagnement pour la mise en œuvres des différentes phases du plan de circulation afin que la population puisse se projeter, tout en étant conscient de la réalité d’exécution des travaux. "
+       "text": "Services d'hôtellerie, de restauration et de commerce au détail"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "55000000-0",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Diensten voor hotel, restaurant en detailhandel"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
+     },
+     {
+      "language": "EN",
+      "text": "Hotel, restaurant and retail trade services"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'hôtellerie, de restauration et de commerce au détail"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-01",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "NMBS behoudt zich het recht voor om aanvragen te weigeren die in strijd zijn met de bedrijfswaarden en -normen. Gezien de architectuur van het station zal er bijzondere aandacht worden besteed aan de kwaliteit van de inrichting van de ter beschikking gestelde ruimtes. "
+     },
+     {
+      "language": "FR",
+      "text": "La SNCB se réserve le droit de ne pas accepter des dossiers allant à l'encontre de ses valeurs. Etant donné l’architecture de la gare, une attention particulière sera portée à la qualité de l’aménagement des locaux mis à disposition."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D23",
+    "number": "CM019BU2026 – 0013264",
+    "procurementProcedureType": "NEG_W_CALL_23",
+    "referenceNumber": "CM019BU2026 – 0013264",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Deelnemen aan een markconsultatie in het station van BINCHE, VRIJ Concept."
+     },
+     {
+      "language": "FR",
+      "text": "Participer à une consultation de marché dans la gare de BINCHE, Concept Libre."
+     }
+    ]
+   },
+   "insertionDate": "2026-12-01",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "NMBS behoudt zich het recht voor om aanvragen te weigeren die in strijd zijn met de bedrijfswaarden en -normen. Gezien de architectuur van het station zal er bijzondere aandacht worden besteed aan de kwaliteit van de inrichting van de ter beschikking gestelde ruimtes. "
+      },
+      {
+       "language": "FR",
+       "text": "La SNCB se réserve le droit de ne pas accepter des dossiers allant à l'encontre de ses valeurs. Etant donné l’architecture de la gare, une attention particulière sera portée à la qualité de l’aménagement des locaux mis à disposition."
       }
      ],
      "reservedExecution": [
@@ -250,8 +414,12 @@
      ],
      "titles": [
       {
+       "language": "NL",
+       "text": "CM019BU2026 – 0013264 - 1"
+      },
+      {
        "language": "FR",
-       "text": "Accompagnement à la mise en oeuvre du Plan Communal de Mobilité"
+       "text": "CM019BU2026 – 0013264 - 1"
       }
      ]
     }
@@ -260,191 +428,55 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "595a514e-0ded-46df-b681-c996e4991e0a"
+    "97e14d2d-1b0e-4260-8268-e54ab296dce6"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "19",
    "nutsCodes": [
-    "BE310"
+    "BE32D"
    ],
    "organisation": {
-    "organisationId": 411,
+    "organisationId": 5644,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Court-Saint-Etienne"
-     },
-     {
       "language": "FR",
-      "text": "Court-Saint-Etienne"
+      "text": "SNCB-Stations Commercialisation"
      },
      {
-      "language": "NL",
-      "text": "Court-Saint-Etienne"
+      "language": "DE",
+      "text": "SNCB-Stations Commercialisation"
      },
      {
       "language": "EN",
-      "text": "Court-Saint-Etienne"
+      "text": "SNCB-Stations Commercialisation"
+     },
+     {
+      "language": "NL",
+      "text": "NMBS-Stations Commercialisation"
      }
     ],
-    "tree": "200004.200021.411"
+    "tree": "200002.200014.4613.5644"
    },
-   "procedureId": "bc6a790f-99f0-4278-ba92-9f655e4125c9",
+   "procedureId": "e141d8cd-7096-42a2-8e2d-d11d0d9bee57",
    "publicationDate": "2026-12-01",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP05G-1175/6139/2026-023_003"
+    "CM019BU2026 – 0013264_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3e693d6e-edfb-4f51-b143-3c38dc0f661c",
+   "publicationWorkspaceId": "e15c1a10-53b7-45d2-b573-3b310e0cacd9",
    "publishedAt": [
-    "2026-12-01T00:00:46.808048"
+    "2026-12-01T09:08:45.041874"
    ],
-   "referenceNumber": "PPP05G-1175/6139/2026-023_003",
+   "referenceNumber": "CM019BU2026 – 0013264_pub01",
    "sentAt": [
-    "2026-12-01T00:00:46.808048"
+    "2026-12-01T09:08:45.041874"
    ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "03450000-9",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Tree-nursery products"
-      },
-      {
-       "language": "DE",
-       "text": "Erzeugnisse von Forstbaumschulen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits de pépinière"
-      },
-      {
-       "language": "NL",
-       "text": "Boomkwekerijproducten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "03450000-9",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Tree-nursery products"
-     },
-     {
-      "language": "DE",
-      "text": "Erzeugnisse von Forstbaumschulen"
-     },
-     {
-      "language": "FR",
-      "text": "Produits de pépinière"
-     },
-     {
-      "language": "NL",
-      "text": "Boomkwekerijproducten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-01",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Aanleveren van inheems bosplantgoed, streekeigen hoogstamloof- en -fruitbomen, fruitstruiken van een  welomschreven soort, variëteit, grootte en kwaliteit. De opdracht is opgedeeld in 2 percelen: - -  Perceel 1:  het aanleveren van inheems bosplantgoed. De indicatieve hoeveelheid bosplantgoed bestaat uit 2 leveringen van elk 7500 stuks (vnl. 80/120 BW)  Perceel2: het aanleveren van streekeigen hoogstamfruitbomen en -loofbomen. De indicatieve hoeveelheid bestaat uit 2 leveringen van elk 75 st. streekeigen hoogstamfruitbomen (8/10 BW) & 50 st. inheemse hoogstamloofbomen (vnl. 8/10 BW)  Naast 2 bovenstaande percelen vraagt de opdrachtgever ook prijs voor het aanleveren van fruitstruiken.  Gezien de beperkte hoeveelheid (vermoedelijke hoeveelheid van 2 leveringen van elk 30st) worden deze  stukprijzen niet mee verrekend in het bepalen van de gunning."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "RLBK/2026-02/AanleverenPlantgoed_26-27",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "RLBK/2026-02/AanleverenPlantgoed_26-27",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "LEVEREN VAN BOSPLANTGOED & HOOGSTAM(FRUIT)BOMEN GEDURENDE PLANTSEIZOEN 2026-2027 "
-     }
-    ]
-   },
-   "insertionDate": "2026-12-01",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Aanleveren van inheems bosplantgoed van een  welomschreven soort, variëteit, grootte en kwaliteit. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "RLBK/2026-02/AanleverenPlantgoed_26-27 - 1"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Aanleveren van streekeigen hoogstamloof- en -fruitbomen, fruitstruiken van een  welomschreven soort, variëteit, grootte en kwaliteit. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "RLBK/2026-02/AanleverenPlantgoed_26-27 - 2"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "a309be68-2085-4ec9-b3be-cfcea436783c"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE241"
-   ],
-   "organisation": {
-    "organisationId": 17581,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Regionaal Landschap Brabantse Kouters"
-     }
-    ],
-    "tree": "200004.200032.17581"
-   },
-   "procedureId": "89df79cc-3095-4cf3-9d8f-ceb95cd43e5d",
-   "publicationDate": "2026-12-01",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "RLBK/2026-02/AanleverenPlantgoed_26-27_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b5fd5027-b852-4603-a9f5-2fd110e6afd2",
-   "publishedAt": [
-    "2026-12-01T00:00:47.001167"
-   ],
-   "referenceNumber": "RLBK/2026-02/AanleverenPlantgoed_26-27_pub01",
-   "sentAt": [
-    "2026-12-01T00:00:47.001167"
-   ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-01T12:00:00"
   }
  ],
  "exemple_attribution": [
