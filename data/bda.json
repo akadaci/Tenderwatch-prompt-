@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-01T19:01:45Z",
+ "updated": "2026-12-01T21:01:40Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 361,
+ "received": 362,
  "kept": 157,
  "count": 4043,
- "new_ids": [
-  "bda-279d8b36-6efd-4aa7-8926-0073b797199d"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-f9de03af-7a26-4d91-895e-7a6c8695f1de",
@@ -1493,7 +1491,7 @@
    "verif_date": "2026-12-01",
    "preuve": "Bulletin des Adjudications, réf. 2026001 (attribution, sous-type eForms 29), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45317000,45343000,45316000,45317300,09330000,09331000,45312100,31430000,31625100,31158000",
+   "cpv": "45317000,31625100,45316000,45317300,09330000,09331000,45312100,31430000,45343000,31158000",
    "ted_ref": "",
    "notes": "Deze fase van het nieuwbouwproject voor Scouts Buken-Delle betreft de verdere realisatie van het bouwproject. Fase 1 (wind- en waterdicht) is reeds vergund en in uitvoer. Fase 2 (sanitair, verwarming, ventilatie & elektriciteit) is reeds vergund en is in uitvoer. Deze Fase 3 omvat alles wat veilghei",
    "procedure": "fee051f3-7855-45b7-a5b1-f6448cedb114",
