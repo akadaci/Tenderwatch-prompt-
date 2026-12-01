@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297793
+  "totalCount": 297803
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -198,12 +198,12 @@
        "text": "Travaux de réparation de routes"
       },
       {
-       "language": "EN",
-       "text": "Road-repair works"
-      },
-      {
        "language": "NL",
        "text": "Herstellen van wegen"
+      },
+      {
+       "language": "EN",
+       "text": "Road-repair works"
       }
      ]
     },
@@ -505,12 +505,12 @@
        "text": "Travaux de réparation de routes"
       },
       {
-       "language": "EN",
-       "text": "Road-repair works"
-      },
-      {
        "language": "NL",
        "text": "Herstellen van wegen"
+      },
+      {
+       "language": "EN",
+       "text": "Road-repair works"
       }
      ]
     },
