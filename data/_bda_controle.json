@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297808
+  "totalCount": 297826
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -43,93 +43,82 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "77000000-0",
+     "code": "90713000-8",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Dienstleistungen in Landwirtschaft, Forstwirtschft, Gartenbau, Aquakultur und Bienenzucht"
+       "text": "Beratung in Umweltfragen"
       },
       {
        "language": "FR",
-       "text": "Services agricoles, sylvicoles, horticoles, d'aquaculture et d'apiculture"
-      },
-      {
-       "language": "EN",
-       "text": "Agricultural, forestry, horticultural, aquacultural and apicultural services"
+       "text": "Services de conseils environnementaux"
       },
       {
        "language": "NL",
-       "text": "Diensten voor land-, bos- en tuinbouw, aquicultuur en imkerij"
+       "text": "Adviesdiensten inzake milieuproblematiek"
+      },
+      {
+       "language": "EN",
+       "text": "Environmental issues consultancy services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "77000000-0",
+    "code": "90713000-8",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Dienstleistungen in Landwirtschaft, Forstwirtschft, Gartenbau, Aquakultur und Bienenzucht"
+      "text": "Beratung in Umweltfragen"
      },
      {
       "language": "FR",
-      "text": "Services agricoles, sylvicoles, horticoles, d'aquaculture et d'apiculture"
-     },
-     {
-      "language": "EN",
-      "text": "Agricultural, forestry, horticultural, aquacultural and apicultural services"
+      "text": "Services de conseils environnementaux"
      },
      {
       "language": "NL",
-      "text": "Diensten voor land-, bos- en tuinbouw, aquicultuur en imkerij"
+      "text": "Adviesdiensten inzake milieuproblematiek"
+     },
+     {
+      "language": "EN",
+      "text": "Environmental issues consultancy services"
      }
     ]
    },
-   "dispatchDate": "2026-12-01",
+   "dispatchDate": "2026-12-02",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Het Agentschap voor Natuur en Bos heeft besloten om het beheer van het FSC-groepscertificaat in de toekomst toe te vertrouwen aan een derde partij. In dat kader organiseert het ANB op 25/11/2026 een infosessie voor ondernemingen en organisaties die meer willen vernemen over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat."
+      "text": "De gevolgen van klimaatverandering zijn steeds sterker voelbaar in Haspengouw. Langere periodes van droogte worden afgewisseld met intense neerslag, terwijl het landschap vandaag onvoldoende in staat is om water vast te houden en te laten infiltreren. Ook de landbouwsector wordt hierdoor steeds vaker geconfronteerd met uitdagingen rond waterbeschikbaarheid, erosie en wateroverlast. Met deze opdracht wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op akkerpercelen stimuleren. Hiervoor wordt een lerend netwerk opgezet waarin akkerbouwers gedurende vier jaar worden samengebracht, begeleid en ondersteund bij de voorbereiding en implementatie van geschikte sponsmaatregelen. Naast kennis- en ervaringsuitwisseling wordt ingezet op individuele begeleiding, administratieve ontzorging en afstemming van maatregelen over perceels- en eigendomsgrenzen heen. De voorkeur gaat uit naar nature-based maatregelen die niet alleen bijdragen aan een betere waterinfiltratie en -buffering, maar waar mogelijk ook een positieve bijdrage leveren aan onder meer waterkwaliteit, biodiversiteit, erosiebestrijding en koolstofopbouw in de bodem."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat",
-    "referenceNumber": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat",
+    "number": "RLHV-2026-JF-02",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "RLHV-2026-JF-02",
     "titles": [
      {
       "language": "NL",
-      "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat"
+      "text": "Lerend netwerk sponsmaatregelen akkerteelt"
      }
     ]
    },
-   "insertionDate": "2026-12-01",
+   "insertionDate": "2026-12-02",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Het Agentschap voor Natuur en Bos heeft besloten om het beheer van het FSC-groepscertificaat in de toekomst toe te vertrouwen aan een derde partij. In dat kader organiseert het ANB op 25/11/2026 een infosessie voor ondernemingen en organisaties die meer willen vernemen over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat."
+       "text": "De gevolgen van klimaatverandering, met langere periodes van droogte en steeds vaker intense neerslag, stellen het Haspengouwse landschap en de landbouw voor belangrijke uitdagingen. Om het landschap klimaatrobuuster te maken, wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op landbouwpercelen stimuleren. Met deze opdracht wordt een lerend netwerk opgezet met akkerbouwers actief in het Landschapspark Haspengouw. De opdrachtnemer staat in voor het samenbrengen en begeleiden van deelnemende landbouwers, het stimuleren van kennis- en ervaringsuitwisseling en de ondersteuning bij de voorbereiding en implementatie van sponsmaatregelen op akkerpercelen. Daarbij gaat de voorkeur uit naar nature-based maatregelen die naast waterinfiltratie en -buffering waar mogelijk ook bijdragen aan onder meer biodiversiteit, waterkwaliteit, erosiebestrijding en bodemkwaliteit. De dienstverlening wordt uitgevoerd op het kantoor van de opdrachtnemer en op locaties relevant voor de uitvoering van de opdracht. Vergaderingen en participatiemomenten vinden plaats op locaties in Haspengouw, in overleg met het parkbureau van Landschapspark Haspengouw."
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
-      },
-      {
        "language": "NL",
-       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
-      },
-      {
-       "language": "DE",
-       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
-      },
-      {
-       "language": "EN",
-       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
+       "text": "RLHV-2026-JF-02 - 1"
       }
      ]
     }
@@ -138,288 +127,127 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "c420442d-b2a8-47c6-8d18-c444b02466f0"
-   ],
-   "noticeSubType": "4",
-   "nutsCodes": [],
-   "organisation": {
-    "organisationId": 5717,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Agentschap voor Natuur en Bos"
-     },
-     {
-      "language": "NL",
-      "text": "Agentschap voor Natuur en Bos"
-     },
-     {
-      "language": "EN",
-      "text": "Agentschap voor Natuur en Bos"
-     },
-     {
-      "language": "FR",
-      "text": "Agentschap voor Natuur en Bos"
-     }
-    ],
-    "tree": "200003.200015.73.4646.5717"
-   },
-   "procedureId": "d9740cf8-5528-4f67-ab0e-50501150b9d0",
-   "publicationDate": "2026-12-01",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat_pub02"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "75da9e3b-e946-428b-9324-06e07d93b55d",
-   "publishedAt": [
-    "2026-12-01T13:10:45.01547"
-   ],
-   "referenceNumber": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat_pub02",
-   "sentAt": [
-    "2026-12-01T13:10:45.01547"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45233142-6",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Straßenausbesserungsarbeiten"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de réparation de routes"
-      },
-      {
-       "language": "EN",
-       "text": "Road-repair works"
-      },
-      {
-       "language": "NL",
-       "text": "Herstellen van wegen"
-      }
-     ]
-    },
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-01",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP01Y-1956/6208/2026-FAC-002",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-01",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "e85afd87-b1f3-44bb-ae17-f2c8695121e0"
+    "be8c797c-37cd-4062-8a86-c7424d4c6d14"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE241"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 447,
+    "organisationId": 2604,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Halle"
+      "text": "Regionaal Landschap Haspengouw en Voeren"
      },
      {
       "language": "DE",
-      "text": "Halle"
-     },
-     {
-      "language": "NL",
-      "text": "Halle"
+      "text": "Regionaal Landschap Haspengouw en Voeren"
      },
      {
       "language": "EN",
-      "text": "Halle"
+      "text": "Regionaal Landschap Haspengouw en Voeren"
+     },
+     {
+      "language": "NL",
+      "text": "Regionaal Landschap Haspengouw en Voeren "
      }
     ],
-    "tree": "200004.200021.447"
+    "tree": "200004.200032.2604"
    },
-   "procedureId": "2e1eb2fe-e51c-4367-948f-00006efb6858",
-   "publicationDate": "2026-12-01",
+   "procedureId": "a7a3921c-16b7-4bdf-b256-a6304c085ab9",
+   "publicationDate": "2026-12-02",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP01Y-1956/6208/2026-FAC-002_002"
+    "RLHV-2026-JF-02_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ff098628-56d5-40c5-a9e2-78532c7e126c",
+   "publicationWorkspaceId": "a165597c-9da7-44c9-b2dd-8aacae56a398",
    "publishedAt": [
-    "2026-12-01T12:44:45.016702"
+    "2026-12-02T00:00:47.263609"
    ],
-   "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002_002",
+   "referenceNumber": "RLHV-2026-JF-02_pub01",
    "sentAt": [
-    "2026-12-01T12:44:45.016702"
+    "2026-12-02T00:00:47.263609"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45232411-6",
+     "code": "45232410-9",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Travaux de construction de canalisations d'eaux usées"
-      },
-      {
-       "language": "EN",
-       "text": "Foul-water piping construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bau von Schmutzwasserleitungen"
+       "text": "Travaux d'assainissement"
       },
       {
        "language": "NL",
-       "text": "Aanleggen van afvalwaterleidingen"
+       "text": "Waterzuiveringswerkzaamheden"
+      },
+      {
+       "language": "DE",
+       "text": "Kanalisationsarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Sewerage work"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45232411-6",
+    "code": "45232410-9",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Travaux de construction de canalisations d'eaux usées"
-     },
-     {
-      "language": "EN",
-      "text": "Foul-water piping construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bau von Schmutzwasserleitungen"
+      "text": "Travaux d'assainissement"
      },
      {
       "language": "NL",
-      "text": "Aanleggen van afvalwaterleidingen"
+      "text": "Waterzuiveringswerkzaamheden"
+     },
+     {
+      "language": "DE",
+      "text": "Kanalisationsarbeiten"
+     },
+     {
+      "language": "EN",
+      "text": "Sewerage work"
      }
     ]
    },
-   "dispatchDate": "2026-12-01",
+   "dispatchDate": "2026-12-02",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le projet de remplacement de la conduite de refoulement de la station de pompage de Wasseige (9200 EH)  est un dossier exclusif situé sur la Commune de Grâce-Hollogne et qui est inscrit dans le programme d'investissement de la SPGE  Ce projet fait suite à des problèmes de rupture de conduite, dues à la corrosion qui sont apparus à plusieurs reprises et ont fait l’objet de travaux de réparation en 2023, 2024 et 2026. Dès lors, afin de mettre un terme à ces conséquences couteuses et dommageables, un remplacement  complet de la conduite de refoulement est nécessaire. Par ailleurs, les dysfonctionnements de la station de pompage ont un impact direct sur la zone de prévention rapprochée du captage de la CILE via le ruisseau du Roua.   "
+      "text": "Travaux d’élimination de la mérule du Château de Templeuve"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0IV-2155/6441/62063/01/C191",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0IV-2155/6441/62063/01/C191",
+    "number": "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3",
     "titles": [
      {
       "language": "FR",
-      "text": "Remplacement de la conduite de refoulement de la station de pompage de Wasseige"
+      "text": "Travaux d’élimination de la mérule du Château de Templeuve"
      }
     ]
    },
-   "insertionDate": "2026-12-01",
+   "insertionDate": "2026-12-02",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Le projet de remplacement de la conduite de refoulement de la station de pompage de Wasseige (9200 EH)  est un dossier exclusif situé sur la Commune de Grâce-Hollogne et qui est inscrit dans le programme d'investissement de la SPGE  Ce projet fait suite à des problèmes de rupture de conduite, dues à la corrosion qui sont apparus à plusieurs reprises et ont fait l’objet de travaux de réparation en 2023, 2024 et 2026. Dès lors, afin de mettre un terme à ces conséquences couteuses et dommageables, un remplacement  complet de la conduite de refoulement est nécessaire. Par ailleurs, les dysfonctionnements de la station de pompage ont un impact direct sur la zone de prévention rapprochée du captage de la CILE via le ruisseau du Roua.   "
+       "text": "Travaux d’élimination de la mérule du Château de Templeuve"
       }
      ],
      "reservedExecution": [
@@ -431,7 +259,7 @@
      "titles": [
       {
        "language": "FR",
-       "text": "Remplacement de la conduite de refoulement de la station de pompage de Wasseige"
+       "text": "Travaux d’élimination de la mérule du Château de Templeuve"
       }
      ]
     }
@@ -440,217 +268,339 @@
     "WORKS"
    ],
    "noticeIds": [
-    "1bc8c801-9e4f-4b5f-b495-1ff44cb39abd"
+    "da25a921-15d3-4bc9-882b-009a4dac2294"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE328"
    ],
    "organisation": {
-    "organisationId": 780,
+    "organisationId": 574,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "l'Association Intercommunale pour le Démergement et l'Epuration"
+      "language": "EN",
+      "text": "Tournai"
      },
      {
       "language": "DE",
-      "text": "l'Association Intercommunale pour le Démergement et l'Epuration"
-     },
-     {
-      "language": "EN",
-      "text": "l'Association Intercommunale pour le Démergement et l'Epuration"
+      "text": "Tournai"
      },
      {
       "language": "FR",
-      "text": "Association Intercommunale pour le Démergement et l'Epuration des communes de la province de Liège"
+      "text": "Tournai"
+     },
+     {
+      "language": "NL",
+      "text": "Tournai"
      }
     ],
-    "tree": "200004.200023.780"
+    "tree": "200004.200021.574"
    },
-   "procedureId": "8f9e98e6-f509-48a4-982b-1263765f5fa0",
-   "publicationDate": "2026-12-01",
+   "procedureId": "b187a187-79bb-44a5-a024-0a1f1d33e493",
+   "publicationDate": "2026-12-02",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0IV-2155/6441/62063/01/C191_001"
+    "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "da1d4ec3-feaa-4717-9899-f5678868aba8",
+   "publicationWorkspaceId": "0df4d691-7200-48d4-a347-cf3f67ec9b92",
    "publishedAt": [
-    "2026-12-01T12:23:45.164357"
+    "2026-12-02T00:00:46.966983"
    ],
-   "referenceNumber": "PPP0IV-2155/6441/62063/01/C191_001",
+   "referenceNumber": "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3_002",
    "sentAt": [
-    "2026-12-01T12:23:45.164357"
+    "2026-12-02T00:00:46.966983"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-12T09:30:00"
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45261200-6",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Dachdeck- und Dachanstricharbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Dakbedekking en schilderen van daken"
+      },
+      {
+       "language": "EN",
+       "text": "Roof-covering and roof-painting work"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de couverture et de peinture de toiture"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45261900-3",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Dachreparatur und Dachwartung"
+     },
+     {
+      "language": "FR",
+      "text": "Réparation et entretien de toiture"
+     },
+     {
+      "language": "EN",
+      "text": "Roof repair and maintenance work"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie en onderhoud van daken"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-02",
+   "dossier": {
+    "accreditations": {
+     "D12": 2
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Plus en détail, les travaux comprennent : · Démontage des ardoises en asbeste-ciment ; · Démontage des zinc de chéneaux, des tuyaux de descente, des planches en bois cassées, de toute structure en bois qui serait abîmée ; · Fourniture et pose d’une sous-toiture et nouvelle couverture en ardoise artificielle; · Réalisation de nouveaux chéneaux en zinc, réfection des planches de rives, de face et planche de sous-face ; · Réalisation de noues, d’arêtiers, des bris, mise en place de solins ; · Peintures de toutes les corniches et rives. · Placement d’un isolant dans les combles."
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D12",
+      "levels": [
+       1,
+       2
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "AF 264 10656-11",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "AF 264 10656-11",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Ecole Fondamentale annexée AR Verdi: rénovation de la toiture du bâtiment 1"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-02",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Plus en détail, les travaux comprennent : · Démontage des ardoises en asbeste-ciment ; · Démontage des zinc de chéneaux, des tuyaux de descente, des planches en bois cassées, de toute structure en bois qui serait abîmée ; · Fourniture et pose d’une sous-toiture et nouvelle couverture en ardoise artificielle; · Réalisation de nouveaux chéneaux en zinc, réfection des planches de rives, de face et planche de sous-face ; · Réalisation de noues, d’arêtiers, des bris, mise en place de solins ; · Peintures de toutes les corniches et rives. · Placement d’un isolant dans les combles."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Ecole Fondamentale annexée AR Verdi: rénovation de la toiture du bâtiment 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "768c258e-e158-4a8c-bbc3-41cacb01c42c"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE331"
+   ],
+   "organisation": {
+    "organisationId": 7122,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "FR",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "NL",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "EN",
+      "text": "Direction régionale de Liège"
+     }
+    ],
+    "tree": "200003.200018.2560.5245.6216.6699.7122"
+   },
+   "procedureId": "233c5b63-d5e5-4f15-9c56-18086d5a470d",
+   "publicationDate": "2026-12-02",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "AF 264 10656-11_pub02"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "fa68867f-bfa2-4a0d-9372-cead1bd6fe1a",
+   "publishedAt": [
+    "2026-12-02T00:00:46.074677"
+   ],
+   "referenceNumber": "AF 264 10656-11_pub02",
+   "sentAt": [
+    "2026-12-02T00:00:46.074677"
+   ],
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233142-6",
+     "code": "90713000-8",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Straßenausbesserungsarbeiten"
+       "text": "Beratung in Umweltfragen"
       },
       {
        "language": "FR",
-       "text": "Travaux de réparation de routes"
-      },
-      {
-       "language": "EN",
-       "text": "Road-repair works"
+       "text": "Services de conseils environnementaux"
       },
       {
        "language": "NL",
-       "text": "Herstellen van wegen"
-      }
-     ]
-    },
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
+       "text": "Adviesdiensten inzake milieuproblematiek"
       },
       {
        "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
+       "text": "Environmental issues consultancy services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
+    "code": "90713000-8",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
+      "language": "DE",
+      "text": "Beratung in Umweltfragen"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction"
+      "text": "Services de conseils environnementaux"
+     },
+     {
+      "language": "NL",
+      "text": "Adviesdiensten inzake milieuproblematiek"
      },
      {
       "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
+      "text": "Environmental issues consultancy services"
      }
     ]
    },
-   "dispatchDate": "2026-12-01",
+   "dispatchDate": "2026-12-02",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
+      "text": "De gevolgen van klimaatverandering zijn steeds sterker voelbaar in Haspengouw. Langere periodes van droogte worden afgewisseld met intense neerslag, terwijl het landschap vandaag onvoldoende in staat is om water vast te houden en te laten infiltreren. Ook de landbouwsector wordt hierdoor steeds vaker geconfronteerd met uitdagingen rond waterbeschikbaarheid, erosie en wateroverlast. Met deze opdracht wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op akkerpercelen stimuleren. Hiervoor wordt een lerend netwerk opgezet waarin akkerbouwers gedurende vier jaar worden samengebracht, begeleid en ondersteund bij de voorbereiding en implementatie van geschikte sponsmaatregelen. Naast kennis- en ervaringsuitwisseling wordt ingezet op individuele begeleiding, administratieve ontzorging en afstemming van maatregelen over perceels- en eigendomsgrenzen heen. De voorkeur gaat uit naar nature-based maatregelen die niet alleen bijdragen aan een betere waterinfiltratie en -buffering, maar waar mogelijk ook een positieve bijdrage leveren aan onder meer waterkwaliteit, biodiversiteit, erosiebestrijding en koolstofopbouw in de bodem."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP01Y-1956/6208/2026-FAC-002",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "RLHV-2026-JF-02",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "RLHV-2026-JF-02",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
+      "text": "Lerend netwerk sponsmaatregelen akkerteelt"
      }
     ]
    },
-   "insertionDate": "2026-12-01",
+   "insertionDate": "2026-12-02",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
+       "text": "De gevolgen van klimaatverandering, met langere periodes van droogte en steeds vaker intense neerslag, stellen het Haspengouwse landschap en de landbouw voor belangrijke uitdagingen. Om het landschap klimaatrobuuster te maken, wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op landbouwpercelen stimuleren. Met deze opdracht wordt een lerend netwerk opgezet met akkerbouwers actief in het Landschapspark Haspengouw. De opdrachtnemer staat in voor het samenbrengen en begeleiden van deelnemende landbouwers, het stimuleren van kennis- en ervaringsuitwisseling en de ondersteuning bij de voorbereiding en implementatie van sponsmaatregelen op akkerpercelen. Daarbij gaat de voorkeur uit naar nature-based maatregelen die naast waterinfiltratie en -buffering waar mogelijk ook bijdragen aan onder meer biodiversiteit, waterkwaliteit, erosiebestrijding en bodemkwaliteit. De dienstverlening wordt uitgevoerd op het kantoor van de opdrachtnemer en op locaties relevant voor de uitvoering van de opdracht. Vergaderingen en participatiemomenten vinden plaats op locaties in Haspengouw, in overleg met het parkbureau van Landschapspark Haspengouw."
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
+       "text": "RLHV-2026-JF-02 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "e85afd87-b1f3-44bb-ae17-f2c8695121e0"
+    "be8c797c-37cd-4062-8a86-c7424d4c6d14"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE241"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 447,
+    "organisationId": 2604,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Halle"
+      "text": "Regionaal Landschap Haspengouw en Voeren"
      },
      {
       "language": "DE",
-      "text": "Halle"
-     },
-     {
-      "language": "NL",
-      "text": "Halle"
+      "text": "Regionaal Landschap Haspengouw en Voeren"
      },
      {
       "language": "EN",
-      "text": "Halle"
+      "text": "Regionaal Landschap Haspengouw en Voeren"
+     },
+     {
+      "language": "NL",
+      "text": "Regionaal Landschap Haspengouw en Voeren "
      }
     ],
-    "tree": "200004.200021.447"
+    "tree": "200004.200032.2604"
    },
-   "procedureId": "2e1eb2fe-e51c-4367-948f-00006efb6858",
-   "publicationDate": "2026-12-01",
+   "procedureId": "a7a3921c-16b7-4bdf-b256-a6304c085ab9",
+   "publicationDate": "2026-12-02",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP01Y-1956/6208/2026-FAC-002_002"
+    "RLHV-2026-JF-02_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ff098628-56d5-40c5-a9e2-78532c7e126c",
+   "publicationWorkspaceId": "a165597c-9da7-44c9-b2dd-8aacae56a398",
    "publishedAt": [
-    "2026-12-01T12:44:45.016702"
+    "2026-12-02T00:00:47.263609"
    ],
-   "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002_002",
+   "referenceNumber": "RLHV-2026-JF-02_pub01",
    "sentAt": [
-    "2026-12-01T12:44:45.016702"
+    "2026-12-02T00:00:47.263609"
    ],
    "tedPublished": false
   }
