@@ -1,21 +1,27 @@
 {
  "meta": {
-  "totalCount": 297631
+  "totalCount": 297676
  },
  "types": [
+  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
+  "ACTIVE|17|['SERVICES']",
+  "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
+  "ACTIVE|25|['SUPPLIES']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES', 'SERVICES']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|33|['SERVICES']",
+  "ACTIVE|38|['SUPPLIES']",
   "ACTIVE|E1|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES']",
@@ -164,119 +170,66 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    },
-    {
-     "code": "45262660-5",
+     "code": "73220000-0",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Asbestbeseitigungsarbeiten"
-      },
-      {
-       "language": "EN",
-       "text": "Asbestos-removal work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de désamiantage"
+       "text": "Beratung im Bereich Entwicklung"
       },
       {
        "language": "NL",
-       "text": "Verwijderen van asbest"
-      }
-     ]
-    },
-    {
-     "code": "45112000-5",
-     "descriptions": [
+       "text": "Advies inzake ontwikkeling"
+      },
       {
        "language": "FR",
-       "text": "Travaux de fouille et de terrassement"
+       "text": "Services de conseil en développement"
       },
       {
        "language": "EN",
-       "text": "Excavating and earthmoving work"
-      },
-      {
-       "language": "DE",
-       "text": "Aushub- und Erdbewegungsarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Graafwerkzaamheden en grondverzet"
+       "text": "Development consultancy services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45111000-8",
+    "code": "73220000-0",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Demolition, site preparation and clearance work"
-     },
-     {
       "language": "DE",
-      "text": "Abbrucharbeiten, Baureifmachung und Abräumung"
+      "text": "Beratung im Bereich Entwicklung"
      },
      {
       "language": "NL",
-      "text": "Sloopwerkzaamheden, bouwrijp maken en ruimen van bouwterreinen"
+      "text": "Advies inzake ontwikkeling"
      },
      {
       "language": "FR",
-      "text": "Travaux de démolition, travaux de préparation et de dégagement de chantier"
+      "text": "Services de conseil en développement"
+     },
+     {
+      "language": "EN",
+      "text": "Development consultancy services"
      }
     ]
    },
    "dispatchDate": "2026-12-01",
    "dossier": {
-    "accreditations": {
-     "G5": 3
-    },
+    "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Travaux préparatoires à la transformation du site de La Cité École Vivante, rue Bois d'Avroy 27 à 4000 Liège : désamiantage des bâtiments (sous permis d'environnement), démolitions totales et partielles des bâtiments A à E, abattages et essouchements, gestion des déchets, terrassements et excavations en zone polluée, et quelques travaux de maçonnerie (parements, couvre-murs). Ce marché précède un second marché de construction."
+      "text": "1. Contexte et Objectifs de la Mission  La commune de Court-Saint-Etienne a initié en 2022 la mise à jour de son Plan Communal de Mobilité (PCM) qui est en voie de finalisation avec la mise en œuvre d’un plan de circulation ambitieux. L'enjeu actuel est de passer de la phase de conception à la phase opérationnelle. L’objectif de la mission est de favoriser l’acceptabilité sociale des changements de mobilité à chaque phase de la mise en œuvre de ce plan de circulation. Pour cela, le pouvoir adjudicateur confie à l’auteur de projet la mission d’accompagnement et de communication pour les différentes étapes de concrétisation du plan de circulation.  Les missions sont les suivantes :   A. Mission préalable: 1) Prendre connaissance du PCM et plus précisément son plan de circulation et ses enjeux. 2) Participer en tant qu’observateur aux présentations citoyennes du plan d’actions (septembre 2026). Sous réserve d’adjudication en temps utile. 3) Définition de la stratégie et développement d’une charte graphique spécifique au PCM. 4) Elaboration d’un plan de communication global en fonction des phases de mise en œuvre.  B. Missions d’accompagnements pour chaque mise en œuvre d’envergure : 1) Création de contenus pédagogiques 2) Rédaction d’argumentaire expliquant les biens faits des actions et les délais : Approche villageois / commerces (centre) 3) Gestion des réseaux sociaux et création d’une page dédiée sur le site communal 4) Rédaction de FAQ pour répondre aux inquiétudes/questions types 5) Participation citoyenne : animations de réunions publiques 6) Présentation aux commerçants : présentation des enjeux et des bénéfices à venir  2. Descriptions des missions attendues (voir exigences techniques)  Le succès d'un plan de circulation repose sur la compréhension des usagers des changements attendus et des conséquences sur le territoire. L’adjudicataire agira en tant que chargé de communication et d’accompagnement pour la mise en œuvres des différentes phases du plan de circulation afin que la population puisse se projeter, tout en étant conscient de la réalité d’exécution des travaux. "
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "G5",
-      "levels": [
-       3,
-       2,
-       1
-      ]
-     }
-    ],
+    "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "2026_1516_01",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "2026_1516_01",
+    "number": "PPP05G-1175/6139/2026-023",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP05G-1175/6139/2026-023",
     "titles": [
      {
       "language": "FR",
-      "text": "Travaux de mise à nu du site de Cointe (Liège) – Désamiantage, démolitions et terrassements – Marché 1"
+      "text": "Accompagnement à la mise en oeuvre du Plan Communal de Mobilité"
      }
     ]
    },
@@ -286,7 +239,7 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Travaux préparatoires à la transformation du site de La Cité École Vivante, rue Bois d'Avroy 27 à 4000 Liège : désamiantage des bâtiments (sous permis d'environnement), démolitions totales et partielles des bâtiments A à E, abattages et essouchements, gestion des déchets, terrassements et excavations en zone polluée, et travaux ponctuels de maçonnerie (parements, couvre-murs). Ce marché précède un second marché de construction."
+       "text": "1. Contexte et Objectifs de la Mission  La commune de Court-Saint-Etienne a initié en 2022 la mise à jour de son Plan Communal de Mobilité (PCM) qui est en voie de finalisation avec la mise en œuvre d’un plan de circulation ambitieux. L'enjeu actuel est de passer de la phase de conception à la phase opérationnelle. L’objectif de la mission est de favoriser l’acceptabilité sociale des changements de mobilité à chaque phase de la mise en œuvre de ce plan de circulation. Pour cela, le pouvoir adjudicateur confie à l’auteur de projet la mission d’accompagnement et de communication pour les différentes étapes de concrétisation du plan de circulation.  Les missions sont les suivantes :   A. Mission préalable: 1) Prendre connaissance du PCM et plus précisément son plan de circulation et ses enjeux. 2) Participer en tant qu’observateur aux présentations citoyennes du plan d’actions (septembre 2026). Sous réserve d’adjudication en temps utile. 3) Définition de la stratégie et développement d’une charte graphique spécifique au PCM. 4) Elaboration d’un plan de communication global en fonction des phases de mise en œuvre.  B. Missions d’accompagnements pour chaque mise en œuvre d’envergure : 1) Création de contenus pédagogiques 2) Rédaction d’argumentaire expliquant les biens faits des actions et les délais : Approche villageois / commerces (centre) 3) Gestion des réseaux sociaux et création d’une page dédiée sur le site communal 4) Rédaction de FAQ pour répondre aux inquiétudes/questions types 5) Participation citoyenne : animations de réunions publiques 6) Présentation aux commerçants : présentation des enjeux et des bénéfices à venir  2. Descriptions des missions attendues (voir exigences techniques)  Le succès d'un plan de circulation repose sur la compréhension des usagers des changements attendus et des conséquences sur le territoire. L’adjudicataire agira en tant que chargé de communication et d’accompagnement pour la mise en œuvres des différentes phases du plan de circulation afin que la population puisse se projeter, tout en étant conscient de la réalité d’exécution des travaux. "
       }
      ],
      "reservedExecution": [
@@ -298,51 +251,62 @@
      "titles": [
       {
        "language": "FR",
-       "text": "2026_1516_01 - 1"
+       "text": "Accompagnement à la mise en oeuvre du Plan Communal de Mobilité"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "8832aa7c-0884-4c13-a0d1-cc5d8dfc4257"
+    "595a514e-0ded-46df-b681-c996e4991e0a"
    ],
-   "noticeSubType": "E3",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 18321,
+    "organisationId": 411,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "Court-Saint-Etienne"
+     },
+     {
       "language": "FR",
-      "text": "La CEV-Liège"
+      "text": "Court-Saint-Etienne"
+     },
+     {
+      "language": "NL",
+      "text": "Court-Saint-Etienne"
+     },
+     {
+      "language": "EN",
+      "text": "Court-Saint-Etienne"
      }
     ],
-    "tree": "200004.200026.18321"
+    "tree": "200004.200021.411"
    },
-   "procedureId": "b56f8243-79ca-43fe-bfb8-eb94dbe1d3c4",
+   "procedureId": "bc6a790f-99f0-4278-ba92-9f655e4125c9",
    "publicationDate": "2026-12-01",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "2026_1516_01_pub01"
+    "PPP05G-1175/6139/2026-023_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "216c0659-67a1-4c73-b30b-e89be63f7a97",
+   "publicationWorkspaceId": "3e693d6e-edfb-4f51-b143-3c38dc0f661c",
    "publishedAt": [
-    "2026-12-01T00:00:46.251023"
+    "2026-12-01T00:00:46.808048"
    ],
-   "referenceNumber": "2026_1516_01_pub01",
+   "referenceNumber": "PPP05G-1175/6139/2026-023_003",
    "sentAt": [
-    "2026-12-01T00:00:46.251023"
+    "2026-12-01T00:00:46.808048"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-15T14:00:00"
+   "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
