@@ -1,16 +1,19 @@
 {
- "updated": "2026-12-01T11:01:49Z",
+ "updated": "2026-12-01T13:01:41Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 43,
- "kept": 7,
- "count": 269,
- "new_ids": [],
+ "received": 53,
+ "kept": 9,
+ "count": 271,
+ "new_ids": [
+  "nova-13/PU/2054540",
+  "nova-09/PU/2054491"
+ ],
  "records": [
   {
    "id": "nova-07/PU/2054440",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme privé",
+   "nom": "Rénovation d'un atelier de production artisanale avec modification de volume",
    "lieu": "Avenue Van Volxem 170, 1190 Forest",
    "type": "Permis d'urbanisme privé",
    "mo": "",
@@ -26,7 +29,7 @@
   {
    "id": "nova-07/PU/2054410",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme privé",
+   "nom": "Isoler et modifier les façades avant et arrière",
    "lieu": "Avenue du Globe 57B, 1190 Forest",
    "type": "Permis d'urbanisme privé",
    "mo": "",
@@ -42,7 +45,7 @@
   {
    "id": "nova-04/PFD/2054526",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "RÉNOVER ET REQUALIFIER UN SITE INDUSTRIEL, SITUÉ DANS LE PARC DA VINCI, POUR EN FAIRE UN HUB DÉDIÉ AU RÉEMPLOI DE MATÉRIAUX ET DE MOBILIER, AINSI QUE D'AUTRES ACTIVITÉS CONNEXES",
    "lieu": "Avenue de Bâle 3, 1140 Evere",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -70,6 +73,38 @@
    "date_publication": "2026-11-30",
    "notes": "Autorité : Anderlecht",
    "first_seen": "2026-12-01T05:01:38Z"
+  },
+  {
+   "id": "nova-13/PU/2054540",
+   "source_type": "Permis",
+   "nom": "Division d'une maison unifamiliale et commerce en deux logements et commerce.",
+   "lieu": "Rue de Lombardie 19, 1060 Saint-Gilles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='13/PU/2054540'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-01",
+   "preuve": "Demande de permis 13/PU/2054540 reçue le 2026-11-30 (urban.brussels, service NOVA).",
+   "date_publication": "2026-11-30",
+   "notes": "Autorité : Saint-Gilles",
+   "first_seen": "2026-12-01T13:01:41Z"
+  },
+  {
+   "id": "nova-09/PU/2054491",
+   "source_type": "Permis",
+   "nom": "Placement de 4 unités extérieures de pompes à chaleur air/air sur les toitures plates d'un immeuble en copropriété : 2 sur la plate-forme avant, en retrait de la façade, et 2 sur la plate-forme arrièr",
+   "lieu": "Rue Armand Campenhout 46, 1050 Ixelles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='09/PU/2054491'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-01",
+   "preuve": "Demande de permis 09/PU/2054491 reçue le 2026-11-30 (urban.brussels, service NOVA).",
+   "date_publication": "2026-11-30",
+   "notes": "Autorité : Ixelles",
+   "first_seen": "2026-12-01T13:01:41Z"
   },
   {
    "id": "nova-04/PU/2054380",
