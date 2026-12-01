@@ -1,9 +1,10 @@
 {
  "meta": {
-  "totalCount": 297753
+  "totalCount": 297793
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
+  "ACTIVE|10|['WORKS']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES', 'WORKS']",
   "ACTIVE|16|['SERVICES']",
@@ -31,6 +32,7 @@
   "ACTIVE|E1|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES']",
+  "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
   "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
@@ -41,45 +43,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44312000-0",
+     "code": "77000000-0",
      "descriptions": [
       {
+       "language": "DE",
+       "text": "Dienstleistungen in Landwirtschaft, Forstwirtschft, Gartenbau, Aquakultur und Bienenzucht"
+      },
+      {
        "language": "FR",
-       "text": "Fil de fer pour clôture"
+       "text": "Services agricoles, sylvicoles, horticoles, d'aquaculture et d'apiculture"
       },
       {
        "language": "EN",
-       "text": "Fencing wire"
+       "text": "Agricultural, forestry, horticultural, aquacultural and apicultural services"
       },
       {
        "language": "NL",
-       "text": "Omheiningsdraad"
-      },
-      {
-       "language": "DE",
-       "text": "Zaundraht"
+       "text": "Diensten voor land-, bos- en tuinbouw, aquicultuur en imkerij"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "44312000-0",
+    "code": "77000000-0",
     "descriptions": [
      {
+      "language": "DE",
+      "text": "Dienstleistungen in Landwirtschaft, Forstwirtschft, Gartenbau, Aquakultur und Bienenzucht"
+     },
+     {
       "language": "FR",
-      "text": "Fil de fer pour clôture"
+      "text": "Services agricoles, sylvicoles, horticoles, d'aquaculture et d'apiculture"
      },
      {
       "language": "EN",
-      "text": "Fencing wire"
+      "text": "Agricultural, forestry, horticultural, aquacultural and apicultural services"
      },
      {
       "language": "NL",
-      "text": "Omheiningsdraad"
-     },
-     {
-      "language": "DE",
-      "text": "Zaundraht"
+      "text": "Diensten voor land-, bos- en tuinbouw, aquicultuur en imkerij"
      }
     ]
    },
@@ -89,18 +91,17 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+      "text": "Het Agentschap voor Natuur en Bos heeft besloten om het beheer van het FSC-groepscertificaat in de toekomst toe te vertrouwen aan een derde partij. In dat kader organiseert het ANB op 25/11/2026 een infosessie voor ondernemingen en organisaties die meer willen vernemen over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00T-4165/6724/2026148",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4165/6724/2026148",
+    "number": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat",
+    "referenceNumber": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat",
     "titles": [
      {
       "language": "NL",
-      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+      "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat"
      }
     ]
    },
@@ -110,260 +111,142 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+       "text": "Het Agentschap voor Natuur en Bos heeft besloten om het beheer van het FSC-groepscertificaat in de toekomst toe te vertrouwen aan een derde partij. In dat kader organiseert het ANB op 25/11/2026 een infosessie voor ondernemingen en organisaties die meer willen vernemen over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat."
       }
      ],
      "titles": [
       {
+       "language": "FR",
+       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
+      },
+      {
        "language": "NL",
-       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
+      },
+      {
+       "language": "DE",
+       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
+      },
+      {
+       "language": "EN",
+       "text": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "84ff703a-aa58-4971-9091-2e7f075e4efc"
+    "c420442d-b2a8-47c6-8d18-c444b02466f0"
    ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE258"
-   ],
+   "noticeSubType": "4",
+   "nutsCodes": [],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 5717,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Koksijde"
+      "language": "DE",
+      "text": "Agentschap voor Natuur en Bos"
      },
      {
       "language": "NL",
-      "text": "Koksijde"
+      "text": "Agentschap voor Natuur en Bos"
+     },
+     {
+      "language": "EN",
+      "text": "Agentschap voor Natuur en Bos"
      },
      {
       "language": "FR",
-      "text": "Koksijde"
-     },
-     {
-      "language": "DE",
-      "text": "Koksijde"
+      "text": "Agentschap voor Natuur en Bos"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200003.200015.73.4646.5717"
    },
-   "procedureId": "09c13f2b-9740-4e24-9e59-9e0531965bcc",
+   "procedureId": "d9740cf8-5528-4f67-ab0e-50501150b9d0",
    "publicationDate": "2026-12-01",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4165/6724/2026148_002"
+    "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f9de03af-7a26-4d91-895e-7a6c8695f1de",
+   "publicationWorkspaceId": "75da9e3b-e946-428b-9324-06e07d93b55d",
    "publishedAt": [
-    "2026-12-01T00:00:47.237015"
+    "2026-12-01T13:10:45.01547"
    ],
-   "referenceNumber": "PPP00T-4165/6724/2026148_002",
+   "referenceNumber": "Infosessie over de toekomstige aanpak voor het beheer van het FSC-groepscertificaat_pub02",
    "sentAt": [
-    "2026-12-01T00:00:47.237015"
+    "2026-12-01T13:10:45.01547"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "33122000-1",
+     "code": "45233142-6",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Oogheelkundige apparatuur"
+       "language": "DE",
+       "text": "Straßenausbesserungsarbeiten"
       },
       {
        "language": "FR",
-       "text": "Équipement d'ophthalmologie"
+       "text": "Travaux de réparation de routes"
       },
       {
        "language": "EN",
-       "text": "Ophthalmology equipment"
+       "text": "Road-repair works"
       },
       {
-       "language": "DE",
-       "text": "Ophtalmologische Geräte"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "33122000-1",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Oogheelkundige apparatuur"
-     },
-     {
-      "language": "FR",
-      "text": "Équipement d'ophthalmologie"
-     },
-     {
-      "language": "EN",
-      "text": "Ophthalmology equipment"
-     },
-     {
-      "language": "DE",
-      "text": "Ophtalmologische Geräte"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-01",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Levering, installatie en indienststelling van toestellen voor gezichtsveldonderzoek en glaucoomopvolging met bijhorend onderhoudscontract voor de dienst Oogziekten van campus SFX"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP103-2802/6446/2026-SFX-01-188-AD",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP103-2802/6446/2026-SFX-01-188-AD",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Levering, installatie en indienststelling van toestellen voor gezichtsveldonderzoek en glaucoomopvolging met bijhorend onderhoudscontract voor de dienst Oogziekten van campus SFX"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-01",
-   "lots": [
-    {
-     "descriptions": [
-      {
        "language": "NL",
-       "text": "Systeem voor uitgebreid statisch en kinetisch gezichtsveldonderzoek"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Systeem voor uitgebreid statisch en kinetisch gezichtsveldonderzoek"
+       "text": "Herstellen van wegen"
       }
      ]
     },
     {
+     "code": "45000000-7",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Compact systeem voor centraal statisch gezichtsveldonderzoek"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Compact systeem voor centraal statisch gezichtsveldonderzoek"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "1e17616a-2e95-4231-9733-3b61d96029ac"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE251"
-   ],
-   "organisation": {
-    "organisationId": 1111,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "AZ Sint-Jan Brugge-Oostende AV"
-     },
-     {
-      "language": "DE",
-      "text": "AZ Sint-Jan Brugge-Oostende AV"
-     },
-     {
-      "language": "EN",
-      "text": "AZ Sint-Jan Brugge-Oostende AV"
-     },
-     {
-      "language": "NL",
-      "text": "AZ Sint-Jan Brugge AV"
-     }
-    ],
-    "tree": "200004.200027.1111"
-   },
-   "procedureId": "e63a7623-8b90-4e60-b8e7-d4a33f422497",
-   "publicationDate": "2026-12-01",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP103-2802/6446/2026-SFX-01-188-AD_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "da1a686e-6701-4732-b3f8-3ebcc8fbb19d",
-   "publishedAt": [
-    "2026-12-01T09:07:45.141536"
-   ],
-   "referenceNumber": "PPP103-2802/6446/2026-SFX-01-188-AD_002",
-   "sentAt": [
-    "2026-12-01T09:07:45.141536"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "55000000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Diensten voor hotel, restaurant en detailhandel"
-      },
-      {
-       "language": "DE",
-       "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
-      },
-      {
-       "language": "EN",
-       "text": "Hotel, restaurant and retail trade services"
+       "text": "Bouwwerkzaamheden"
       },
       {
        "language": "FR",
-       "text": "Services d'hôtellerie, de restauration et de commerce au détail"
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "55000000-0",
+    "code": "45000000-7",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Diensten voor hotel, restaurant en detailhandel"
-     },
-     {
-      "language": "DE",
-      "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
-     },
-     {
-      "language": "EN",
-      "text": "Hotel, restaurant and retail trade services"
+      "text": "Bouwwerkzaamheden"
      },
      {
       "language": "FR",
-      "text": "Services d'hôtellerie, de restauration et de commerce au détail"
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
      }
     ]
    },
@@ -373,26 +256,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "NMBS behoudt zich het recht voor om aanvragen te weigeren die in strijd zijn met de bedrijfswaarden en -normen. Gezien de architectuur van het station zal er bijzondere aandacht worden besteed aan de kwaliteit van de inrichting van de ter beschikking gestelde ruimtes. "
-     },
-     {
-      "language": "FR",
-      "text": "La SNCB se réserve le droit de ne pas accepter des dossiers allant à l'encontre de ses valeurs. Etant donné l’architecture de la gare, une attention particulière sera portée à la qualité de l’aménagement des locaux mis à disposition."
+      "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D23",
-    "number": "CM019BU2026 – 0013264",
-    "procurementProcedureType": "NEG_W_CALL_23",
-    "referenceNumber": "CM019BU2026 – 0013264",
+    "legalBasis": "D24",
+    "number": "PPP01Y-1956/6208/2026-FAC-002",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Deelnemen aan een markconsultatie in het station van BINCHE, VRIJ Concept."
-     },
-     {
-      "language": "FR",
-      "text": "Participer à une consultation de marché dans la gare de BINCHE, Concept Libre."
+      "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
      }
     ]
    },
@@ -402,11 +278,7 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "NMBS behoudt zich het recht voor om aanvragen te weigeren die in strijd zijn met de bedrijfswaarden en -normen. Gezien de architectuur van het station zal er bijzondere aandacht worden besteed aan de kwaliteit van de inrichting van de ter beschikking gestelde ruimtes. "
-      },
-      {
-       "language": "FR",
-       "text": "La SNCB se réserve le droit de ne pas accepter des dossiers allant à l'encontre de ses valeurs. Etant donné l’architecture de la gare, une attention particulière sera portée à la qualité de l’aménagement des locaux mis à disposition."
+       "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
       }
      ],
      "reservedExecution": [
@@ -418,113 +290,270 @@
      "titles": [
       {
        "language": "NL",
-       "text": "CM019BU2026 – 0013264 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "CM019BU2026 – 0013264 - 1"
+       "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "97e14d2d-1b0e-4260-8268-e54ab296dce6"
+    "e85afd87-b1f3-44bb-ae17-f2c8695121e0"
    ],
-   "noticeSubType": "19",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32D"
+    "BE241"
    ],
    "organisation": {
-    "organisationId": 5644,
+    "organisationId": 447,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "SNCB-Stations Commercialisation"
+      "text": "Halle"
      },
      {
       "language": "DE",
-      "text": "SNCB-Stations Commercialisation"
-     },
-     {
-      "language": "EN",
-      "text": "SNCB-Stations Commercialisation"
+      "text": "Halle"
      },
      {
       "language": "NL",
-      "text": "NMBS-Stations Commercialisation"
+      "text": "Halle"
+     },
+     {
+      "language": "EN",
+      "text": "Halle"
      }
     ],
-    "tree": "200002.200014.4613.5644"
+    "tree": "200004.200021.447"
    },
-   "procedureId": "e141d8cd-7096-42a2-8e2d-d11d0d9bee57",
+   "procedureId": "2e1eb2fe-e51c-4367-948f-00006efb6858",
    "publicationDate": "2026-12-01",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "CM019BU2026 – 0013264_pub01"
+    "PPP01Y-1956/6208/2026-FAC-002_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "e15c1a10-53b7-45d2-b573-3b310e0cacd9",
+   "publicationWorkspaceId": "ff098628-56d5-40c5-a9e2-78532c7e126c",
    "publishedAt": [
-    "2026-12-01T09:08:45.041874"
+    "2026-12-01T12:44:45.016702"
    ],
-   "referenceNumber": "CM019BU2026 – 0013264_pub01",
+   "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002_002",
    "sentAt": [
-    "2026-12-01T09:08:45.041874"
+    "2026-12-01T12:44:45.016702"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45232411-6",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de construction de canalisations d'eaux usées"
+      },
+      {
+       "language": "EN",
+       "text": "Foul-water piping construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bau von Schmutzwasserleitungen"
+      },
+      {
+       "language": "NL",
+       "text": "Aanleggen van afvalwaterleidingen"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45232411-6",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Travaux de construction de canalisations d'eaux usées"
+     },
+     {
+      "language": "EN",
+      "text": "Foul-water piping construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bau von Schmutzwasserleitungen"
+     },
+     {
+      "language": "NL",
+      "text": "Aanleggen van afvalwaterleidingen"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-01",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le projet de remplacement de la conduite de refoulement de la station de pompage de Wasseige (9200 EH)  est un dossier exclusif situé sur la Commune de Grâce-Hollogne et qui est inscrit dans le programme d'investissement de la SPGE  Ce projet fait suite à des problèmes de rupture de conduite, dues à la corrosion qui sont apparus à plusieurs reprises et ont fait l’objet de travaux de réparation en 2023, 2024 et 2026. Dès lors, afin de mettre un terme à ces conséquences couteuses et dommageables, un remplacement  complet de la conduite de refoulement est nécessaire. Par ailleurs, les dysfonctionnements de la station de pompage ont un impact direct sur la zone de prévention rapprochée du captage de la CILE via le ruisseau du Roua.   "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0IV-2155/6441/62063/01/C191",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0IV-2155/6441/62063/01/C191",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Remplacement de la conduite de refoulement de la station de pompage de Wasseige"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-01",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le projet de remplacement de la conduite de refoulement de la station de pompage de Wasseige (9200 EH)  est un dossier exclusif situé sur la Commune de Grâce-Hollogne et qui est inscrit dans le programme d'investissement de la SPGE  Ce projet fait suite à des problèmes de rupture de conduite, dues à la corrosion qui sont apparus à plusieurs reprises et ont fait l’objet de travaux de réparation en 2023, 2024 et 2026. Dès lors, afin de mettre un terme à ces conséquences couteuses et dommageables, un remplacement  complet de la conduite de refoulement est nécessaire. Par ailleurs, les dysfonctionnements de la station de pompage ont un impact direct sur la zone de prévention rapprochée du captage de la CILE via le ruisseau du Roua.   "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Remplacement de la conduite de refoulement de la station de pompage de Wasseige"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "1bc8c801-9e4f-4b5f-b495-1ff44cb39abd"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 780,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "l'Association Intercommunale pour le Démergement et l'Epuration"
+     },
+     {
+      "language": "DE",
+      "text": "l'Association Intercommunale pour le Démergement et l'Epuration"
+     },
+     {
+      "language": "EN",
+      "text": "l'Association Intercommunale pour le Démergement et l'Epuration"
+     },
+     {
+      "language": "FR",
+      "text": "Association Intercommunale pour le Démergement et l'Epuration des communes de la province de Liège"
+     }
+    ],
+    "tree": "200004.200023.780"
+   },
+   "procedureId": "8f9e98e6-f509-48a4-982b-1263765f5fa0",
+   "publicationDate": "2026-12-01",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0IV-2155/6441/62063/01/C191_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "da1d4ec3-feaa-4717-9899-f5678868aba8",
+   "publishedAt": [
+    "2026-12-01T12:23:45.164357"
+   ],
+   "referenceNumber": "PPP0IV-2155/6441/62063/01/C191_001",
+   "sentAt": [
+    "2026-12-01T12:23:45.164357"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-01T12:00:00"
+   "vaultSubmissionDeadline": "2027-01-12T09:30:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44312000-0",
+     "code": "45233142-6",
      "descriptions": [
       {
+       "language": "DE",
+       "text": "Straßenausbesserungsarbeiten"
+      },
+      {
        "language": "FR",
-       "text": "Fil de fer pour clôture"
+       "text": "Travaux de réparation de routes"
       },
       {
        "language": "EN",
-       "text": "Fencing wire"
+       "text": "Road-repair works"
       },
       {
        "language": "NL",
-       "text": "Omheiningsdraad"
+       "text": "Herstellen van wegen"
+      }
+     ]
+    },
+    {
+     "code": "45000000-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
       },
       {
        "language": "DE",
-       "text": "Zaundraht"
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "44312000-0",
+    "code": "45000000-7",
     "descriptions": [
      {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
       "language": "FR",
-      "text": "Fil de fer pour clôture"
+      "text": "Travaux de construction"
      },
      {
       "language": "EN",
-      "text": "Fencing wire"
-     },
-     {
-      "language": "NL",
-      "text": "Omheiningsdraad"
+      "text": "Construction work"
      },
      {
       "language": "DE",
-      "text": "Zaundraht"
+      "text": "Bauarbeiten"
      }
     ]
    },
@@ -534,18 +563,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+      "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00T-4165/6724/2026148",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4165/6724/2026148",
+    "number": "PPP01Y-1956/6208/2026-FAC-002",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+      "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
      }
     ]
    },
@@ -555,66 +585,72 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+       "text": "Dit bestek omvat alle werkzaamheden die verband houden met het herstellen en vernieuwen van bestaande wegen, voetpaden en bijhorende infrastructuur. Het gaat om een breed scala aan activiteiten, waaronder:    * Herstellingen en vernieuwingen van voetpaden en wegen met verhardingen anders dan asfalt of beton. Dit omvat onder meer het gebruik van betontegels, klinkers, kasseien, dolomiet, grind en het plaatsen van alle types trottoirbanden in al hun aspecten (opsomming niet limitatief).   * Herstellen en vernieuwen van riolen, straatkolken en aanverwante elementen om de goede werking van de afwatering en riolering te garanderen.   * Herstellingen aan asfaltwegen: jaarlijks worden na de winterperiode (april/mei) herstellingen uitgevoerd met warm asfalt. Dit betreft het vervangen van tijdelijke herstellingen (zoals putten) die het afgelopen jaar met koud asfalt door eigen diensten werden uitgevoerd, evenals bijkomende herstellingen aan wegen waar tijdens de winter problemen zijn ontstaan. Gedurende het jaar kunnen ook dringende herstellingen en vernieuwingen van grotere oppervlakten worden uitgevoerd.   * Grootschalige vernieuwingen van asfaltwegen: opdrachten voor het herstellen en vernieuwen van bestaande wegen met warm asfalt kunnen betrekking hebben op oppervlakten groter dan 2000 m².    * Herstellen en vernieuwen van betonwegen: specifieke opdrachten voor het onderhoud en de vernieuwing van bestaande betonwegen vallen eveneens onder dit bestek.  "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Leveren, plaatsen, afregelen en bedrijfsklaar opleveren van afsluitingen, schuifpoorten en draaipoorten op diverse locaties"
+       "text": "Raamcontract voor het herstel en de vernieuwing van wegen, voetpaden en riolering"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "WORKS"
    ],
    "noticeIds": [
-    "84ff703a-aa58-4971-9091-2e7f075e4efc"
+    "e85afd87-b1f3-44bb-ae17-f2c8695121e0"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE258"
+    "BE241"
    ],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 447,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Koksijde"
-     },
-     {
-      "language": "NL",
-      "text": "Koksijde"
-     },
-     {
       "language": "FR",
-      "text": "Koksijde"
+      "text": "Halle"
      },
      {
       "language": "DE",
-      "text": "Koksijde"
+      "text": "Halle"
+     },
+     {
+      "language": "NL",
+      "text": "Halle"
+     },
+     {
+      "language": "EN",
+      "text": "Halle"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200004.200021.447"
    },
-   "procedureId": "09c13f2b-9740-4e24-9e59-9e0531965bcc",
+   "procedureId": "2e1eb2fe-e51c-4367-948f-00006efb6858",
    "publicationDate": "2026-12-01",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4165/6724/2026148_002"
+    "PPP01Y-1956/6208/2026-FAC-002_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f9de03af-7a26-4d91-895e-7a6c8695f1de",
+   "publicationWorkspaceId": "ff098628-56d5-40c5-a9e2-78532c7e126c",
    "publishedAt": [
-    "2026-12-01T00:00:47.237015"
+    "2026-12-01T12:44:45.016702"
    ],
-   "referenceNumber": "PPP00T-4165/6724/2026148_002",
+   "referenceNumber": "PPP01Y-1956/6208/2026-FAC-002_002",
    "sentAt": [
-    "2026-12-01T00:00:47.237015"
+    "2026-12-01T12:44:45.016702"
    ],
    "tedPublished": false
   }
