@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297894
+  "totalCount": 297932
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -33,6 +33,7 @@
   "ACTIVE|4|['SERVICES']",
   "ACTIVE|E1|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
+  "ACTIVE|E1|['WORKS']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
@@ -45,45 +46,66 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90713000-8",
+     "code": "79530000-8",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Beratung in Umweltfragen"
-      },
-      {
        "language": "FR",
-       "text": "Services de conseils environnementaux"
+       "text": "Services de traduction"
       },
       {
        "language": "NL",
-       "text": "Adviesdiensten inzake milieuproblematiek"
+       "text": "Vertaaldiensten"
       },
       {
        "language": "EN",
-       "text": "Environmental issues consultancy services"
+       "text": "Translation services"
+      },
+      {
+       "language": "DE",
+       "text": "Übersetzungsdienste"
+      }
+     ]
+    },
+    {
+     "code": "79540000-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Interpretation services"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'interprétation"
+      },
+      {
+       "language": "NL",
+       "text": "Tolkdiensten"
+      },
+      {
+       "language": "DE",
+       "text": "Dolmetscherdienste"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90713000-8",
+    "code": "79540000-1",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Beratung in Umweltfragen"
+      "language": "EN",
+      "text": "Interpretation services"
      },
      {
       "language": "FR",
-      "text": "Services de conseils environnementaux"
+      "text": "Services d'interprétation"
      },
      {
       "language": "NL",
-      "text": "Adviesdiensten inzake milieuproblematiek"
+      "text": "Tolkdiensten"
      },
      {
-      "language": "EN",
-      "text": "Environmental issues consultancy services"
+      "language": "DE",
+      "text": "Dolmetscherdienste"
      }
     ]
    },
@@ -92,19 +114,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "De gevolgen van klimaatverandering zijn steeds sterker voelbaar in Haspengouw. Langere periodes van droogte worden afgewisseld met intense neerslag, terwijl het landschap vandaag onvoldoende in staat is om water vast te houden en te laten infiltreren. Ook de landbouwsector wordt hierdoor steeds vaker geconfronteerd met uitdagingen rond waterbeschikbaarheid, erosie en wateroverlast. Met deze opdracht wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op akkerpercelen stimuleren. Hiervoor wordt een lerend netwerk opgezet waarin akkerbouwers gedurende vier jaar worden samengebracht, begeleid en ondersteund bij de voorbereiding en implementatie van geschikte sponsmaatregelen. Naast kennis- en ervaringsuitwisseling wordt ingezet op individuele begeleiding, administratieve ontzorging en afstemming van maatregelen over perceels- en eigendomsgrenzen heen. De voorkeur gaat uit naar nature-based maatregelen die niet alleen bijdragen aan een betere waterinfiltratie en -buffering, maar waar mogelijk ook een positieve bijdrage leveren aan onder meer waterkwaliteit, biodiversiteit, erosiebestrijding en koolstofopbouw in de bodem."
+      "language": "FR",
+      "text": "Le présent marché a pour objet l’acquisition de services pour la réalisation de missions d’interprétariat du français en langues étrangères (et inversement) et de missions de traduction, ainsi que des missions d’interprétariat du français en langue des signes (et inversement). Ce marché est principalement lancé dans le cadre de la poursuite du Projet MODA (Modalité Opératoire de Demande d’Accessibilité/Adaptation) qui permet aux chercheurs d’emploi recevant une convocation ou une invitation de la part d’un conseiller, d’un formateur, d’un assistant social ou d’un évaluateur du Forem, soit pour un entretien individuel, soit pour une séance collective, de signaler leur difficulté d’accessibilité en tant que personne sourde ou malentendante et/ou de faire part d’une difficulté de compréhension de la langue française.  Il est également possible de recourir à ce dispositif lors de convocations pour une visite médicale.   Pour une personne sourde ou malentendante, le Forem pourra également recourir à ce marché pour une prestation ponctuelle et de courte durée (maximum 1 journée) dans un centre de formation professionnelle."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "RLHV-2026-JF-02",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "RLHV-2026-JF-02",
+    "number": "DMP2600673/HTNMMN/MODA",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "DMP2600673/HTNMMN/MODA",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "NL",
-      "text": "Lerend netwerk sponsmaatregelen akkerteelt"
+      "language": "FR",
+      "text": "Marché de services pour la réalisation de missions d’interprétariat en langues étrangères et en langue des signes ainsi que de missions de traduction"
      }
     ]
    },
@@ -113,14 +136,100 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "De gevolgen van klimaatverandering, met langere periodes van droogte en steeds vaker intense neerslag, stellen het Haspengouwse landschap en de landbouw voor belangrijke uitdagingen. Om het landschap klimaatrobuuster te maken, wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op landbouwpercelen stimuleren. Met deze opdracht wordt een lerend netwerk opgezet met akkerbouwers actief in het Landschapspark Haspengouw. De opdrachtnemer staat in voor het samenbrengen en begeleiden van deelnemende landbouwers, het stimuleren van kennis- en ervaringsuitwisseling en de ondersteuning bij de voorbereiding en implementatie van sponsmaatregelen op akkerpercelen. Daarbij gaat de voorkeur uit naar nature-based maatregelen die naast waterinfiltratie en -buffering waar mogelijk ook bijdragen aan onder meer biodiversiteit, waterkwaliteit, erosiebestrijding en bodemkwaliteit. De dienstverlening wordt uitgevoerd op het kantoor van de opdrachtnemer en op locaties relevant voor de uitvoering van de opdracht. Vergaderingen en participatiemomenten vinden plaats op locaties in Haspengouw, in overleg met het parkbureau van Landschapspark Haspengouw."
+       "language": "FR",
+       "text": " * Poste 1 : Prestation d’interprétariat pour les séances d’information collectives ou des ateliers collectifs (en présentiel) * Poste 2 : Prestation d’interprétariat pour les entretiens individuels (en présentiel et par vidéoconférence) - 2.1 : Interprétariat en présentiel - 2.2 : Interprétariat par vidéoconférence * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) * Poste 4 : Prestation d’interprétariat pour des missions ponctuelles et de courtes durées (maximum 1 journée) dans un centre de formation professionnelle (en présentiel) "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "RLHV-2026-JF-02 - 1"
+       "language": "FR",
+       "text": "Missions d’interprétariat du français en langue des signes (et inversement)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "* Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 :  Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 1.2 : Autres langues disponibles  * Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 3.2 : Autres langues disponibles "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions d’interprétariat en langues hors de l’Union Européenne"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Langues concernées : pour le lot 5, les langues hors Union Européenne, au minimum arabe, pachto, dari, turc, russe, ukrainien, tigrinya et somali.   "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions de traduction écrite de documents du français - vers une langue hors de l’Union Européenne "
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Langues concernées : pour le lot 4, les langues officielles dans les états membres de l’Union Européenne, au minimum anglais, néerlandais, italien, espagnol et portugais.   "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions de traduction écrite de documents du français - vers une langue de l’Union Européenne"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": " * Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 1.2 : Autres langues officielles de l’Union Européenne disponibles  *Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues officielles de l’Union Européenne disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 3.2 : Autres langues officielles de l’Union Européenne disponibles "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions d’interprétariat en langues de l’Union Européenne"
       }
      ]
     }
@@ -129,96 +238,96 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "be8c797c-37cd-4062-8a86-c7424d4c6d14"
+    "060377bb-040a-46b4-a897-059a1bb8d4a6"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE224"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 2604,
+    "organisationId": 134,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Regionaal Landschap Haspengouw en Voeren"
-     },
-     {
-      "language": "DE",
-      "text": "Regionaal Landschap Haspengouw en Voeren"
-     },
-     {
-      "language": "EN",
-      "text": "Regionaal Landschap Haspengouw en Voeren"
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
      },
      {
       "language": "NL",
-      "text": "Regionaal Landschap Haspengouw en Voeren "
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+     },
+     {
+      "language": "DE",
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+     },
+     {
+      "language": "EN",
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
      }
     ],
-    "tree": "200004.200032.2604"
+    "tree": "200003.200016.134"
    },
-   "procedureId": "a7a3921c-16b7-4bdf-b256-a6304c085ab9",
+   "procedureId": "a7ac62ab-88ca-4630-b4af-b7ec7dfe2c8f",
    "publicationDate": "2026-12-02",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "RLHV-2026-JF-02_pub01"
+    "DMP2600673/HTNMMN/MODA_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a165597c-9da7-44c9-b2dd-8aacae56a398",
+   "publicationWorkspaceId": "9e0b816d-2889-48f9-a491-13390dd60a1d",
    "publishedAt": [
-    "2026-12-02T00:00:47.263609"
+    "2026-12-02T11:25:45.275191"
    ],
-   "referenceNumber": "RLHV-2026-JF-02_pub01",
+   "referenceNumber": "DMP2600673/HTNMMN/MODA_pub02",
    "sentAt": [
-    "2026-12-02T00:00:47.263609"
+    "2026-12-02T11:25:45.275191"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45232410-9",
+     "code": "60000000-8",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Travaux d'assainissement"
-      },
-      {
-       "language": "NL",
-       "text": "Waterzuiveringswerkzaamheden"
+       "text": "Services de transport (à l'exclusion du transport des déchets)"
       },
       {
        "language": "DE",
-       "text": "Kanalisationsarbeiten"
+       "text": "Transport- und Beförderungsdienstleistungen (außer Abfalltransport)"
       },
       {
        "language": "EN",
-       "text": "Sewerage work"
+       "text": "Transport services (excl. Waste transport)"
+      },
+      {
+       "language": "NL",
+       "text": "Vervoersdiensten (uitg. vervoer van afval)"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45232410-9",
+    "code": "60000000-8",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Travaux d'assainissement"
-     },
-     {
-      "language": "NL",
-      "text": "Waterzuiveringswerkzaamheden"
+      "text": "Services de transport (à l'exclusion du transport des déchets)"
      },
      {
       "language": "DE",
-      "text": "Kanalisationsarbeiten"
+      "text": "Transport- und Beförderungsdienstleistungen (außer Abfalltransport)"
      },
      {
       "language": "EN",
-      "text": "Sewerage work"
+      "text": "Transport services (excl. Waste transport)"
+     },
+     {
+      "language": "NL",
+      "text": "Vervoersdiensten (uitg. vervoer van afval)"
      }
     ]
    },
@@ -227,19 +336,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux d’élimination de la mérule du Château de Templeuve"
+      "language": "NL",
+      "text": "Raamovereenkomst voor chauffeurdiensten voor directieleden POAB"
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3",
+    "legalBasis": "D25",
+    "number": "PPP0B3-17127/4356/K3639",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP0B3-17127/4356/K3639",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Travaux d’élimination de la mérule du Château de Templeuve"
+      "language": "NL",
+      "text": "Raamovereenkomst voor chauffeurdiensten"
      }
     ]
    },
@@ -248,149 +358,161 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux d’élimination de la mérule du Château de Templeuve"
+       "language": "NL",
+       "text": "Chauffeursdiensten voor de regio Kortrijk"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Travaux d’élimination de la mérule du Château de Templeuve"
+       "language": "NL",
+       "text": "Chauffeursdiensten voor de regio Kortrijk"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Chauffeursdienst voor de regio Zeebrugge"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Chauffeursdienst voor de regio Zeebrugge"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Chauffeursdienst voor de regio Antwerpen"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Chauffeursdienst voor de regio Antwerpen"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "da25a921-15d3-4bc9-882b-009a4dac2294"
+    "b117031b-6a08-46cc-a41b-5af0aa8d4175"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE328"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 574,
+    "organisationId": 4277,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Tournai"
-     },
-     {
-      "language": "DE",
-      "text": "Tournai"
+      "language": "NL",
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      },
      {
       "language": "FR",
-      "text": "Tournai"
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      },
      {
-      "language": "NL",
-      "text": "Tournai"
+      "language": "DE",
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
+     },
+     {
+      "language": "EN",
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      }
     ],
-    "tree": "200004.200021.574"
+    "tree": "200004.200030.176.4277"
    },
-   "procedureId": "b187a187-79bb-44a5-a024-0a1f1d33e493",
+   "procedureId": "b56565fe-24fd-4b17-9a62-f51366f4ea1d",
    "publicationDate": "2026-12-02",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3_002"
+    "PPP0B3-17127/4356/K3639_005"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "0df4d691-7200-48d4-a347-cf3f67ec9b92",
+   "publicationWorkspaceId": "071ceaca-03fa-443e-9c93-aa4057cfcda0",
    "publishedAt": [
-    "2026-12-02T00:00:46.966983"
+    "2026-12-02T11:21:45.013831"
    ],
-   "referenceNumber": "PPP0FF-7115/6555/2026/Château de Templeuve/Dossier 3_002",
+   "referenceNumber": "PPP0B3-17127/4356/K3639_005",
    "sentAt": [
-    "2026-12-02T00:00:46.966983"
+    "2026-12-02T11:21:45.013831"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45261200-6",
+     "code": "66510000-8",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Dachdeck- und Dachanstricharbeiten"
+       "language": "FR",
+       "text": "Services d'assurance"
       },
       {
        "language": "NL",
-       "text": "Dakbedekking en schilderen van daken"
+       "text": "Verzekeringsdiensten"
+      },
+      {
+       "language": "DE",
+       "text": "Versicherungen"
       },
       {
        "language": "EN",
-       "text": "Roof-covering and roof-painting work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de couverture et de peinture de toiture"
+       "text": "Insurance services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45261900-3",
+    "code": "66510000-8",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Dachreparatur und Dachwartung"
-     },
-     {
       "language": "FR",
-      "text": "Réparation et entretien de toiture"
-     },
-     {
-      "language": "EN",
-      "text": "Roof repair and maintenance work"
+      "text": "Services d'assurance"
      },
      {
       "language": "NL",
-      "text": "Reparatie en onderhoud van daken"
+      "text": "Verzekeringsdiensten"
+     },
+     {
+      "language": "DE",
+      "text": "Versicherungen"
+     },
+     {
+      "language": "EN",
+      "text": "Insurance services"
      }
     ]
    },
    "dispatchDate": "2026-12-02",
    "dossier": {
-    "accreditations": {
-     "D12": 2
-    },
+    "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Plus en détail, les travaux comprennent : · Démontage des ardoises en asbeste-ciment ; · Démontage des zinc de chéneaux, des tuyaux de descente, des planches en bois cassées, de toute structure en bois qui serait abîmée ; · Fourniture et pose d’une sous-toiture et nouvelle couverture en ardoise artificielle; · Réalisation de nouveaux chéneaux en zinc, réfection des planches de rives, de face et planche de sous-face ; · Réalisation de noues, d’arêtiers, des bris, mise en place de solins ; · Peintures de toutes les corniches et rives. · Placement d’un isolant dans les combles."
+      "language": "NL",
+      "text": "POAB heeft een polis “Bestuurdersaansprakelijkheid” die op 31 maart 2025 afloopt.  De opdracht staat alleen open voor verzekeraars.  "
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D12",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "AF 264 10656-11",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "AF 264 10656-11",
+    "enterpriseCategories": [],
+    "legalBasis": "D25",
+    "number": "PPP0B3-17153/4602/K3646",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP0B3-17153/4602/K3646",
     "titles": [
      {
-      "language": "FR",
-      "text": "Ecole Fondamentale annexée AR Verdi: rénovation de la toiture du bâtiment 1"
+      "language": "NL",
+      "text": "Afsluiten van een verzekering \"Bestuurdersaansprakelijkheid”"
      }
     ]
    },
@@ -399,73 +521,81 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Plus en détail, les travaux comprennent : · Démontage des ardoises en asbeste-ciment ; · Démontage des zinc de chéneaux, des tuyaux de descente, des planches en bois cassées, de toute structure en bois qui serait abîmée ; · Fourniture et pose d’une sous-toiture et nouvelle couverture en ardoise artificielle; · Réalisation de nouveaux chéneaux en zinc, réfection des planches de rives, de face et planche de sous-face ; · Réalisation de noues, d’arêtiers, des bris, mise en place de solins ; · Peintures de toutes les corniches et rives. · Placement d’un isolant dans les combles."
+       "language": "NL",
+       "text": "Primary layer van 10 mln EUR per schadegeval en in the aggregate"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Ecole Fondamentale annexée AR Verdi: rénovation de la toiture du bâtiment 1"
+       "language": "NL",
+       "text": "Primary layer van 10 mln EUR per schadegeval en in the aggregate"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Excess layer van 5 mln EUR per schadegeval en in the aggregate"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Excess layer van 5 mln EUR per schadegeval en in the aggregate"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "768c258e-e158-4a8c-bbc3-41cacb01c42c"
+    "9ad7a0a4-2026-4af9-96c7-e7832b4734aa"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE331"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 7122,
+    "organisationId": 4277,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Direction régionale de Liège"
+      "language": "NL",
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      },
      {
       "language": "FR",
-      "text": "Direction régionale de Liège"
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      },
      {
-      "language": "NL",
-      "text": "Direction régionale de Liège"
+      "language": "DE",
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      },
      {
       "language": "EN",
-      "text": "Direction régionale de Liège"
+      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
      }
     ],
-    "tree": "200003.200018.2560.5245.6216.6699.7122"
+    "tree": "200004.200030.176.4277"
    },
-   "procedureId": "233c5b63-d5e5-4f15-9c56-18086d5a470d",
+   "procedureId": "2fe6a106-34ca-4602-b77b-3531d01e564e",
    "publicationDate": "2026-12-02",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "AF 264 10656-11_pub02"
+    "PPP0B3-17153/4602/K3646_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "fa68867f-bfa2-4a0d-9372-cead1bd6fe1a",
+   "publicationWorkspaceId": "bbb5e959-cdb6-4dd9-914f-f6787606e1f9",
    "publishedAt": [
-    "2026-12-02T00:00:46.074677"
+    "2026-12-02T11:25:45.014213"
    ],
-   "referenceNumber": "AF 264 10656-11_pub02",
+   "referenceNumber": "PPP0B3-17153/4602/K3646_002",
    "sentAt": [
-    "2026-12-02T00:00:46.074677"
+    "2026-12-02T11:25:45.014213"
    ],
    "tedPublished": false
   }
@@ -474,45 +604,66 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90713000-8",
+     "code": "79530000-8",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Beratung in Umweltfragen"
-      },
-      {
        "language": "FR",
-       "text": "Services de conseils environnementaux"
+       "text": "Services de traduction"
       },
       {
        "language": "NL",
-       "text": "Adviesdiensten inzake milieuproblematiek"
+       "text": "Vertaaldiensten"
       },
       {
        "language": "EN",
-       "text": "Environmental issues consultancy services"
+       "text": "Translation services"
+      },
+      {
+       "language": "DE",
+       "text": "Übersetzungsdienste"
+      }
+     ]
+    },
+    {
+     "code": "79540000-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Interpretation services"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'interprétation"
+      },
+      {
+       "language": "NL",
+       "text": "Tolkdiensten"
+      },
+      {
+       "language": "DE",
+       "text": "Dolmetscherdienste"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90713000-8",
+    "code": "79540000-1",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Beratung in Umweltfragen"
+      "language": "EN",
+      "text": "Interpretation services"
      },
      {
       "language": "FR",
-      "text": "Services de conseils environnementaux"
+      "text": "Services d'interprétation"
      },
      {
       "language": "NL",
-      "text": "Adviesdiensten inzake milieuproblematiek"
+      "text": "Tolkdiensten"
      },
      {
-      "language": "EN",
-      "text": "Environmental issues consultancy services"
+      "language": "DE",
+      "text": "Dolmetscherdienste"
      }
     ]
    },
@@ -521,19 +672,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "De gevolgen van klimaatverandering zijn steeds sterker voelbaar in Haspengouw. Langere periodes van droogte worden afgewisseld met intense neerslag, terwijl het landschap vandaag onvoldoende in staat is om water vast te houden en te laten infiltreren. Ook de landbouwsector wordt hierdoor steeds vaker geconfronteerd met uitdagingen rond waterbeschikbaarheid, erosie en wateroverlast. Met deze opdracht wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op akkerpercelen stimuleren. Hiervoor wordt een lerend netwerk opgezet waarin akkerbouwers gedurende vier jaar worden samengebracht, begeleid en ondersteund bij de voorbereiding en implementatie van geschikte sponsmaatregelen. Naast kennis- en ervaringsuitwisseling wordt ingezet op individuele begeleiding, administratieve ontzorging en afstemming van maatregelen over perceels- en eigendomsgrenzen heen. De voorkeur gaat uit naar nature-based maatregelen die niet alleen bijdragen aan een betere waterinfiltratie en -buffering, maar waar mogelijk ook een positieve bijdrage leveren aan onder meer waterkwaliteit, biodiversiteit, erosiebestrijding en koolstofopbouw in de bodem."
+      "language": "FR",
+      "text": "Le présent marché a pour objet l’acquisition de services pour la réalisation de missions d’interprétariat du français en langues étrangères (et inversement) et de missions de traduction, ainsi que des missions d’interprétariat du français en langue des signes (et inversement). Ce marché est principalement lancé dans le cadre de la poursuite du Projet MODA (Modalité Opératoire de Demande d’Accessibilité/Adaptation) qui permet aux chercheurs d’emploi recevant une convocation ou une invitation de la part d’un conseiller, d’un formateur, d’un assistant social ou d’un évaluateur du Forem, soit pour un entretien individuel, soit pour une séance collective, de signaler leur difficulté d’accessibilité en tant que personne sourde ou malentendante et/ou de faire part d’une difficulté de compréhension de la langue française.  Il est également possible de recourir à ce dispositif lors de convocations pour une visite médicale.   Pour une personne sourde ou malentendante, le Forem pourra également recourir à ce marché pour une prestation ponctuelle et de courte durée (maximum 1 journée) dans un centre de formation professionnelle."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "RLHV-2026-JF-02",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "RLHV-2026-JF-02",
+    "number": "DMP2600673/HTNMMN/MODA",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "DMP2600673/HTNMMN/MODA",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "NL",
-      "text": "Lerend netwerk sponsmaatregelen akkerteelt"
+      "language": "FR",
+      "text": "Marché de services pour la réalisation de missions d’interprétariat en langues étrangères et en langue des signes ainsi que de missions de traduction"
      }
     ]
    },
@@ -542,14 +694,100 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "De gevolgen van klimaatverandering, met langere periodes van droogte en steeds vaker intense neerslag, stellen het Haspengouwse landschap en de landbouw voor belangrijke uitdagingen. Om het landschap klimaatrobuuster te maken, wil Landschapspark Haspengouw de toepassing van sponsmaatregelen op landbouwpercelen stimuleren. Met deze opdracht wordt een lerend netwerk opgezet met akkerbouwers actief in het Landschapspark Haspengouw. De opdrachtnemer staat in voor het samenbrengen en begeleiden van deelnemende landbouwers, het stimuleren van kennis- en ervaringsuitwisseling en de ondersteuning bij de voorbereiding en implementatie van sponsmaatregelen op akkerpercelen. Daarbij gaat de voorkeur uit naar nature-based maatregelen die naast waterinfiltratie en -buffering waar mogelijk ook bijdragen aan onder meer biodiversiteit, waterkwaliteit, erosiebestrijding en bodemkwaliteit. De dienstverlening wordt uitgevoerd op het kantoor van de opdrachtnemer en op locaties relevant voor de uitvoering van de opdracht. Vergaderingen en participatiemomenten vinden plaats op locaties in Haspengouw, in overleg met het parkbureau van Landschapspark Haspengouw."
+       "language": "FR",
+       "text": " * Poste 1 : Prestation d’interprétariat pour les séances d’information collectives ou des ateliers collectifs (en présentiel) * Poste 2 : Prestation d’interprétariat pour les entretiens individuels (en présentiel et par vidéoconférence) - 2.1 : Interprétariat en présentiel - 2.2 : Interprétariat par vidéoconférence * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) * Poste 4 : Prestation d’interprétariat pour des missions ponctuelles et de courtes durées (maximum 1 journée) dans un centre de formation professionnelle (en présentiel) "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "RLHV-2026-JF-02 - 1"
+       "language": "FR",
+       "text": "Missions d’interprétariat du français en langue des signes (et inversement)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "* Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 :  Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 1.2 : Autres langues disponibles  * Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 3.2 : Autres langues disponibles "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions d’interprétariat en langues hors de l’Union Européenne"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Langues concernées : pour le lot 5, les langues hors Union Européenne, au minimum arabe, pachto, dari, turc, russe, ukrainien, tigrinya et somali.   "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions de traduction écrite de documents du français - vers une langue hors de l’Union Européenne "
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Langues concernées : pour le lot 4, les langues officielles dans les états membres de l’Union Européenne, au minimum anglais, néerlandais, italien, espagnol et portugais.   "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions de traduction écrite de documents du français - vers une langue de l’Union Européenne"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": " * Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 1.2 : Autres langues officielles de l’Union Européenne disponibles  *Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues officielles de l’Union Européenne disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 3.2 : Autres langues officielles de l’Union Européenne disponibles "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Missions d’interprétariat en langues de l’Union Européenne"
       }
      ]
     }
@@ -558,51 +796,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "be8c797c-37cd-4062-8a86-c7424d4c6d14"
+    "060377bb-040a-46b4-a897-059a1bb8d4a6"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE224"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 2604,
+    "organisationId": 134,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Regionaal Landschap Haspengouw en Voeren"
-     },
-     {
-      "language": "DE",
-      "text": "Regionaal Landschap Haspengouw en Voeren"
-     },
-     {
-      "language": "EN",
-      "text": "Regionaal Landschap Haspengouw en Voeren"
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
      },
      {
       "language": "NL",
-      "text": "Regionaal Landschap Haspengouw en Voeren "
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+     },
+     {
+      "language": "DE",
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+     },
+     {
+      "language": "EN",
+      "text": "Office Wallon de la formation professionnelle et de l'emploi"
      }
     ],
-    "tree": "200004.200032.2604"
+    "tree": "200003.200016.134"
    },
-   "procedureId": "a7a3921c-16b7-4bdf-b256-a6304c085ab9",
+   "procedureId": "a7ac62ab-88ca-4630-b4af-b7ec7dfe2c8f",
    "publicationDate": "2026-12-02",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "RLHV-2026-JF-02_pub01"
+    "DMP2600673/HTNMMN/MODA_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a165597c-9da7-44c9-b2dd-8aacae56a398",
+   "publicationWorkspaceId": "9e0b816d-2889-48f9-a491-13390dd60a1d",
    "publishedAt": [
-    "2026-12-02T00:00:47.263609"
+    "2026-12-02T11:25:45.275191"
    ],
-   "referenceNumber": "RLHV-2026-JF-02_pub01",
+   "referenceNumber": "DMP2600673/HTNMMN/MODA_pub02",
    "sentAt": [
-    "2026-12-02T00:00:47.263609"
+    "2026-12-02T11:25:45.275191"
    ],
    "tedPublished": false
   }
