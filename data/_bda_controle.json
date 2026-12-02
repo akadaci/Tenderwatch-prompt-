@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 297975
+  "totalCount": 297979
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -48,110 +48,231 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79530000-8",
+     "code": "43200000-5",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Services de traduction"
+       "text": "Machines de terrassement et d'excavation et pièces détachées"
       },
       {
        "language": "NL",
-       "text": "Vertaaldiensten"
-      },
-      {
-       "language": "EN",
-       "text": "Translation services"
+       "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
       },
       {
        "language": "DE",
-       "text": "Übersetzungsdienste"
-      }
-     ]
-    },
-    {
-     "code": "79540000-1",
-     "descriptions": [
+       "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+      },
       {
        "language": "EN",
-       "text": "Interpretation services"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'interprétation"
-      },
-      {
-       "language": "NL",
-       "text": "Tolkdiensten"
-      },
-      {
-       "language": "DE",
-       "text": "Dolmetscherdienste"
+       "text": "Earthmoving and excavating machinery, and associated parts"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79540000-1",
+    "code": "43200000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Interpretation services"
-     },
-     {
       "language": "FR",
-      "text": "Services d'interprétation"
+      "text": "Machines de terrassement et d'excavation et pièces détachées"
      },
      {
       "language": "NL",
-      "text": "Tolkdiensten"
+      "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
      },
      {
       "language": "DE",
-      "text": "Dolmetscherdienste"
+      "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+     },
+     {
+      "language": "EN",
+      "text": "Earthmoving and excavating machinery, and associated parts"
      }
     ]
    },
-   "dispatchDate": "2026-12-02",
+   "dispatchDate": "2026-12-03",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le présent marché a pour objet l’acquisition de services pour la réalisation de missions d’interprétariat du français en langues étrangères (et inversement) et de missions de traduction, ainsi que des missions d’interprétariat du français en langue des signes (et inversement). Ce marché est principalement lancé dans le cadre de la poursuite du Projet MODA (Modalité Opératoire de Demande d’Accessibilité/Adaptation) qui permet aux chercheurs d’emploi recevant une convocation ou une invitation de la part d’un conseiller, d’un formateur, d’un assistant social ou d’un évaluateur du Forem, soit pour un entretien individuel, soit pour une séance collective, de signaler leur difficulté d’accessibilité en tant que personne sourde ou malentendante et/ou de faire part d’une difficulté de compréhension de la langue française.  Il est également possible de recourir à ce dispositif lors de convocations pour une visite médicale.   Pour une personne sourde ou malentendante, le Forem pourra également recourir à ce marché pour une prestation ponctuelle et de courte durée (maximum 1 journée) dans un centre de formation professionnelle."
+      "language": "NL",
+      "text": "Leveren van een minigraver en compacte kniklader."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "DMP2600673/HTNMMN/MODA",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "DMP2600673/HTNMMN/MODA",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "PPP07A-1424/6100/2026-640",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07A-1424/6100/2026-640",
     "titles": [
      {
-      "language": "FR",
-      "text": "Marché de services pour la réalisation de missions d’interprétariat en langues étrangères et en langue des signes ainsi que de missions de traduction"
+      "language": "NL",
+      "text": "Leveren van een minigraver en compacte kniklader."
      }
     ]
    },
-   "insertionDate": "2026-12-02",
+   "insertionDate": "2026-12-03",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Leveren van een compacte kniklader"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Leveren van een compacte kniklader"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Leveren van een minigraver"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Leveren van een minigraver"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "b90fbe4f-f105-431a-bfc0-dd030015724f"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE212"
+   ],
+   "organisation": {
+    "organisationId": 185,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Putte"
+     },
+     {
+      "language": "DE",
+      "text": "Putte"
+     },
+     {
+      "language": "EN",
+      "text": "Putte"
+     },
+     {
+      "language": "NL",
+      "text": "Gemeente Putte"
+     }
+    ],
+    "tree": "200004.200021.185"
+   },
+   "procedureId": "2000e361-03d8-429f-83db-900cd5309cd1",
+   "publicationDate": "2026-12-03",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07A-1424/6100/2026-640_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "9e1cb80b-2a42-4700-a099-115b32061f31",
+   "publishedAt": [
+    "2026-12-03T00:00:45.020753"
+   ],
+   "referenceNumber": "PPP07A-1424/6100/2026-640_002",
+   "sentAt": [
+    "2026-12-03T00:00:45.020753"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "90620000-9",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Snow-clearing services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de déneigement"
+      },
+      {
+       "language": "NL",
+       "text": "Sneeuwruimingsdiensten"
+      },
+      {
+       "language": "DE",
+       "text": "Schneeräumung"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "90620000-9",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Snow-clearing services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de déneigement"
+     },
+     {
+      "language": "NL",
+      "text": "Sneeuwruimingsdiensten"
+     },
+     {
+      "language": "DE",
+      "text": "Schneeräumung"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-03",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Déneigement et salage des voiries pour la période hivernale 2026-2027 (2027-2028)"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP093-3267/6276/MS-PNSPP/26-3267",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP093-3267/6276/MS-PNSPP/26-3267",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Déneigement et salage des voiries pour la période hivernale 2026-2027 (2027-2028)"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-03",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": " * Poste 1 : Prestation d’interprétariat pour les séances d’information collectives ou des ateliers collectifs (en présentiel) * Poste 2 : Prestation d’interprétariat pour les entretiens individuels (en présentiel et par vidéoconférence) - 2.1 : Interprétariat en présentiel - 2.2 : Interprétariat par vidéoconférence * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) * Poste 4 : Prestation d’interprétariat pour des missions ponctuelles et de courtes durées (maximum 1 journée) dans un centre de formation professionnelle (en présentiel) "
+       "text": "Lot 4 (Villages de Toernich, Udange et Sesselich)"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Missions d’interprétariat du français en langue des signes (et inversement)"
+       "text": "Lot 4 (Villages de Toernich, Udange et Sesselich)"
       }
      ]
     },
@@ -159,19 +280,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "* Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 :  Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 1.2 : Autres langues disponibles  * Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 3.2 : Autres langues disponibles "
+       "text": "Lot 1 (Villages de Guirsch, Heckbous, Frassem et Seymerich)"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Missions d’interprétariat en langues hors de l’Union Européenne"
+       "text": "Lot 1 (Villages de Guirsch, Heckbous, Frassem et Seymerich)"
       }
      ]
     },
@@ -179,19 +294,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Langues concernées : pour le lot 5, les langues hors Union Européenne, au minimum arabe, pachto, dari, turc, russe, ukrainien, tigrinya et somali.   "
+       "text": "Lot 6 (Villages de Autelhaut, Autelbas-Barnich, Weyler, Stehnen et Sterpenich)"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Missions de traduction écrite de documents du français - vers une langue hors de l’Union Européenne "
+       "text": "Lot 6 (Villages de Autelhaut, Autelbas-Barnich, Weyler, Stehnen et Sterpenich)"
       }
      ]
     },
@@ -199,19 +308,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Langues concernées : pour le lot 4, les langues officielles dans les états membres de l’Union Européenne, au minimum anglais, néerlandais, italien, espagnol et portugais.   "
+       "text": "Lot 2 (Villages de Stockem, Fouches et Sampont)"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Missions de traduction écrite de documents du français - vers une langue de l’Union Européenne"
+       "text": "Lot 2 (Villages de Stockem, Fouches et Sampont)"
       }
      ]
     },
@@ -219,19 +322,27 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": " * Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 1.2 : Autres langues officielles de l’Union Européenne disponibles  *Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues officielles de l’Union Européenne disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 3.2 : Autres langues officielles de l’Union Européenne disponibles "
+       "text": "Lot 5 (Villages de Waltzing et Clairefontaine)"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Missions d’interprétariat en langues de l’Union Européenne"
+       "text": "Lot 5 (Villages de Waltzing et Clairefontaine)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Lot 3 (Villages de Viville, Freylange, Heinsch et Bonnert)"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Lot 3 (Villages de Viville, Freylange, Heinsch et Bonnert)"
       }
      ]
     }
@@ -240,162 +351,134 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "060377bb-040a-46b4-a897-059a1bb8d4a6"
+    "ffa319f3-62fd-44ac-939f-82d7336990be"
    ],
-   "noticeSubType": "29",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE"
+    "BE341"
    ],
    "organisation": {
-    "organisationId": 134,
+    "organisationId": 5462,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
-     },
-     {
-      "language": "NL",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "Administration Communale de la Ville d'Arlon"
      },
      {
       "language": "DE",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "Administration Communale de la Ville d'Arlon"
      },
      {
       "language": "EN",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "Administration Communale de la Ville d'Arlon"
+     },
+     {
+      "language": "NL",
+      "text": "Administration Communale de la Ville d'Arlon"
      }
     ],
-    "tree": "200003.200016.134"
+    "tree": "200004.200021.272.5462"
    },
-   "procedureId": "a7ac62ab-88ca-4630-b4af-b7ec7dfe2c8f",
-   "publicationDate": "2026-12-02",
+   "procedureId": "870770d4-a2f3-44ea-8078-9bca7afdcddb",
+   "publicationDate": "2026-12-03",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "DMP2600673/HTNMMN/MODA_pub02"
+    "PPP093-3267/6276/MS-PNSPP/26-3267_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9e0b816d-2889-48f9-a491-13390dd60a1d",
+   "publicationWorkspaceId": "d1311d92-5604-4f90-a29a-cef880b1c194",
    "publishedAt": [
-    "2026-12-02T11:25:45.275191"
+    "2026-12-03T00:00:46.268399"
    ],
-   "referenceNumber": "DMP2600673/HTNMMN/MODA_pub02",
+   "referenceNumber": "PPP093-3267/6276/MS-PNSPP/26-3267_002",
    "sentAt": [
-    "2026-12-02T11:25:45.275191"
+    "2026-12-03T00:00:46.268399"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "60000000-8",
+     "code": "79957000-7",
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Diensten voor het organiseren van veilingen"
+      },
+      {
        "language": "FR",
-       "text": "Services de transport (à l'exclusion du transport des déchets)"
+       "text": "Services d'organisation de ventes aux enchères"
       },
       {
        "language": "DE",
-       "text": "Transport- und Beförderungsdienstleistungen (außer Abfalltransport)"
+       "text": "Organisation von Auktionen"
       },
       {
        "language": "EN",
-       "text": "Transport services (excl. Waste transport)"
-      },
-      {
-       "language": "NL",
-       "text": "Vervoersdiensten (uitg. vervoer van afval)"
+       "text": "Auction organisation services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "60000000-8",
+    "code": "79957000-7",
     "descriptions": [
      {
+      "language": "NL",
+      "text": "Diensten voor het organiseren van veilingen"
+     },
+     {
       "language": "FR",
-      "text": "Services de transport (à l'exclusion du transport des déchets)"
+      "text": "Services d'organisation de ventes aux enchères"
      },
      {
       "language": "DE",
-      "text": "Transport- und Beförderungsdienstleistungen (außer Abfalltransport)"
+      "text": "Organisation von Auktionen"
      },
      {
       "language": "EN",
-      "text": "Transport services (excl. Waste transport)"
-     },
-     {
-      "language": "NL",
-      "text": "Vervoersdiensten (uitg. vervoer van afval)"
+      "text": "Auction organisation services"
      }
     ]
    },
-   "dispatchDate": "2026-12-02",
+   "dispatchDate": "2026-12-03",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor chauffeurdiensten voor directieleden POAB"
+      "text": "De verschillende aanbestedende overheden beschikken op regelmatige basis over diverse materialen, goederen en voertuigen die niet meer voldoen voor de dagelijkse werking maar die toch nog een financiële waarde hebben. Het is wenselijk een raamovereenkomst met één opdrachtnemer af te sluiten voor de duur van 4 jaar om de verkoop van deze items te behartigen"
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D25",
-    "number": "PPP0B3-17127/4356/K3639",
-    "procurementProcedureType": "NEG_WO_CALL_25",
-    "referenceNumber": "PPP0B3-17127/4356/K3639",
+    "legalBasis": "D24",
+    "number": "PPP0D1-6584/6784/2026-6584",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0D1-6584/6784/2026-6584",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor chauffeurdiensten"
+      "text": "Aankoopcentrale Stad Hasselt - Raamovereenkomst voor het aanstellen van een veilinghuis"
      }
     ]
    },
-   "insertionDate": "2026-12-02",
+   "insertionDate": "2026-12-03",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Chauffeursdiensten voor de regio Kortrijk"
+       "text": "De verschillende aanbestedende overheden beschikken op regelmatige basis over diverse materialen, goederen en voertuigen die niet meer voldoen voor de dagelijkse werking maar die toch nog een financiële waarde hebben. Het is wenselijk een raamovereenkomst met één opdrachtnemer af te sluiten voor de duur van 4 jaar om de verkoop van deze items te behartigen"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Chauffeursdiensten voor de regio Kortrijk"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Chauffeursdienst voor de regio Zeebrugge"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Chauffeursdienst voor de regio Zeebrugge"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Chauffeursdienst voor de regio Antwerpen"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Chauffeursdienst voor de regio Antwerpen"
+       "text": "Aankoopcentrale Stad Hasselt - Raamovereenkomst voor het aanstellen van een veilinghuis"
       }
      ]
     }
@@ -404,200 +487,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "b117031b-6a08-46cc-a41b-5af0aa8d4175"
+    "f2221758-0e54-4fb5-ac40-d8f25709ad4b"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE211"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 4277,
+    "organisationId": 685,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
-     },
-     {
-      "language": "FR",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
+      "text": "Stad Hasselt"
      },
      {
       "language": "DE",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
+      "text": "Stad Hasselt"
+     },
+     {
+      "language": "FR",
+      "text": "Hasselt"
      },
      {
       "language": "EN",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
+      "text": "Hasselt"
      }
     ],
-    "tree": "200004.200030.176.4277"
+    "tree": "200004.200021.685"
    },
-   "procedureId": "b56565fe-24fd-4b17-9a62-f51366f4ea1d",
-   "publicationDate": "2026-12-02",
+   "procedureId": "82b7420c-fd3b-4b40-91d5-fcce8d0db819",
+   "publicationDate": "2026-12-03",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0B3-17127/4356/K3639_005"
+    "PPP0D1-6584/6784/2026-6584_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "071ceaca-03fa-443e-9c93-aa4057cfcda0",
+   "publicationWorkspaceId": "f4d60ecf-e4c8-476d-a6fc-100ace4aa6d0",
    "publishedAt": [
-    "2026-12-02T11:21:45.013831"
+    "2026-12-03T00:00:46.090733"
    ],
-   "referenceNumber": "PPP0B3-17127/4356/K3639_005",
+   "referenceNumber": "PPP0D1-6584/6784/2026-6584_002",
    "sentAt": [
-    "2026-12-02T11:21:45.013831"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "66510000-8",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services d'assurance"
-      },
-      {
-       "language": "NL",
-       "text": "Verzekeringsdiensten"
-      },
-      {
-       "language": "DE",
-       "text": "Versicherungen"
-      },
-      {
-       "language": "EN",
-       "text": "Insurance services"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "66510000-8",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Services d'assurance"
-     },
-     {
-      "language": "NL",
-      "text": "Verzekeringsdiensten"
-     },
-     {
-      "language": "DE",
-      "text": "Versicherungen"
-     },
-     {
-      "language": "EN",
-      "text": "Insurance services"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-02",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "POAB heeft een polis “Bestuurdersaansprakelijkheid” die op 31 maart 2025 afloopt.  De opdracht staat alleen open voor verzekeraars.  "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D25",
-    "number": "PPP0B3-17153/4602/K3646",
-    "procurementProcedureType": "NEG_WO_CALL_25",
-    "referenceNumber": "PPP0B3-17153/4602/K3646",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Afsluiten van een verzekering \"Bestuurdersaansprakelijkheid”"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-02",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Primary layer van 10 mln EUR per schadegeval en in the aggregate"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Primary layer van 10 mln EUR per schadegeval en in the aggregate"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Excess layer van 5 mln EUR per schadegeval en in the aggregate"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Excess layer van 5 mln EUR per schadegeval en in the aggregate"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "9ad7a0a4-2026-4af9-96c7-e7832b4734aa"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE211"
-   ],
-   "organisation": {
-    "organisationId": 4277,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
-     },
-     {
-      "language": "FR",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
-     },
-     {
-      "language": "DE",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
-     },
-     {
-      "language": "EN",
-      "text": "Haven van Antwerpen-Brugge NV van publiek recht "
-     }
-    ],
-    "tree": "200004.200030.176.4277"
-   },
-   "procedureId": "2fe6a106-34ca-4602-b77b-3531d01e564e",
-   "publicationDate": "2026-12-02",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0B3-17153/4602/K3646_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "bbb5e959-cdb6-4dd9-914f-f6787606e1f9",
-   "publishedAt": [
-    "2026-12-02T11:25:45.014213"
-   ],
-   "referenceNumber": "PPP0B3-17153/4602/K3646_002",
-   "sentAt": [
-    "2026-12-02T11:25:45.014213"
+    "2026-12-03T00:00:46.090733"
    ],
    "tedPublished": false
   }
@@ -606,243 +540,149 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79530000-8",
+     "code": "43200000-5",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Services de traduction"
+       "text": "Machines de terrassement et d'excavation et pièces détachées"
       },
       {
        "language": "NL",
-       "text": "Vertaaldiensten"
-      },
-      {
-       "language": "EN",
-       "text": "Translation services"
+       "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
       },
       {
        "language": "DE",
-       "text": "Übersetzungsdienste"
-      }
-     ]
-    },
-    {
-     "code": "79540000-1",
-     "descriptions": [
+       "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+      },
       {
        "language": "EN",
-       "text": "Interpretation services"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'interprétation"
-      },
-      {
-       "language": "NL",
-       "text": "Tolkdiensten"
-      },
-      {
-       "language": "DE",
-       "text": "Dolmetscherdienste"
+       "text": "Earthmoving and excavating machinery, and associated parts"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79540000-1",
+    "code": "43200000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Interpretation services"
-     },
-     {
       "language": "FR",
-      "text": "Services d'interprétation"
+      "text": "Machines de terrassement et d'excavation et pièces détachées"
      },
      {
       "language": "NL",
-      "text": "Tolkdiensten"
+      "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
      },
      {
       "language": "DE",
-      "text": "Dolmetscherdienste"
+      "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+     },
+     {
+      "language": "EN",
+      "text": "Earthmoving and excavating machinery, and associated parts"
      }
     ]
    },
-   "dispatchDate": "2026-12-02",
+   "dispatchDate": "2026-12-03",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le présent marché a pour objet l’acquisition de services pour la réalisation de missions d’interprétariat du français en langues étrangères (et inversement) et de missions de traduction, ainsi que des missions d’interprétariat du français en langue des signes (et inversement). Ce marché est principalement lancé dans le cadre de la poursuite du Projet MODA (Modalité Opératoire de Demande d’Accessibilité/Adaptation) qui permet aux chercheurs d’emploi recevant une convocation ou une invitation de la part d’un conseiller, d’un formateur, d’un assistant social ou d’un évaluateur du Forem, soit pour un entretien individuel, soit pour une séance collective, de signaler leur difficulté d’accessibilité en tant que personne sourde ou malentendante et/ou de faire part d’une difficulté de compréhension de la langue française.  Il est également possible de recourir à ce dispositif lors de convocations pour une visite médicale.   Pour une personne sourde ou malentendante, le Forem pourra également recourir à ce marché pour une prestation ponctuelle et de courte durée (maximum 1 journée) dans un centre de formation professionnelle."
+      "language": "NL",
+      "text": "Leveren van een minigraver en compacte kniklader."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "DMP2600673/HTNMMN/MODA",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "DMP2600673/HTNMMN/MODA",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "PPP07A-1424/6100/2026-640",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07A-1424/6100/2026-640",
     "titles": [
      {
-      "language": "FR",
-      "text": "Marché de services pour la réalisation de missions d’interprétariat en langues étrangères et en langue des signes ainsi que de missions de traduction"
+      "language": "NL",
+      "text": "Leveren van een minigraver en compacte kniklader."
      }
     ]
    },
-   "insertionDate": "2026-12-02",
+   "insertionDate": "2026-12-03",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": " * Poste 1 : Prestation d’interprétariat pour les séances d’information collectives ou des ateliers collectifs (en présentiel) * Poste 2 : Prestation d’interprétariat pour les entretiens individuels (en présentiel et par vidéoconférence) - 2.1 : Interprétariat en présentiel - 2.2 : Interprétariat par vidéoconférence * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) * Poste 4 : Prestation d’interprétariat pour des missions ponctuelles et de courtes durées (maximum 1 journée) dans un centre de formation professionnelle (en présentiel) "
+       "language": "NL",
+       "text": "Leveren van een compacte kniklader"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Missions d’interprétariat du français en langue des signes (et inversement)"
+       "language": "NL",
+       "text": "Leveren van een compacte kniklader"
       }
      ]
     },
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "* Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 :  Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 1.2 : Autres langues disponibles  * Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : arabe, pachto, dari, turc, russe, ukrainien, tigrinya, somali - 3.2 : Autres langues disponibles "
+       "language": "NL",
+       "text": "Leveren van een minigraver"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Missions d’interprétariat en langues hors de l’Union Européenne"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Langues concernées : pour le lot 5, les langues hors Union Européenne, au minimum arabe, pachto, dari, turc, russe, ukrainien, tigrinya et somali.   "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Missions de traduction écrite de documents du français - vers une langue hors de l’Union Européenne "
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Langues concernées : pour le lot 4, les langues officielles dans les états membres de l’Union Européenne, au minimum anglais, néerlandais, italien, espagnol et portugais.   "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Missions de traduction écrite de documents du français - vers une langue de l’Union Européenne"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": " * Poste 1 : Prestation d’interprétariat - en séance d’information collective (en présentiel) - 1.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 1.2 : Autres langues officielles de l’Union Européenne disponibles  *Poste 2 : Prestation d’interprétariat - entretien individuel (en présentiel et à distance par téléphone ou par vidéoconférence) - 2.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais 2.1.1 : En présentiel 2.1.2 : A distance - 2.2 : Autres langues officielles de l’Union Européenne disponibles 2.2.1 : En présentiel 2.2.2 : A distance  * Poste 3 : Prestation d’interprétariat dans le cadre de visites médicales (en présentiel) - 3.1 : Langues principales : anglais, néerlandais, italien, espagnol, portugais - 3.2 : Autres langues officielles de l’Union Européenne disponibles "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Missions d’interprétariat en langues de l’Union Européenne"
+       "language": "NL",
+       "text": "Leveren van een minigraver"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "060377bb-040a-46b4-a897-059a1bb8d4a6"
+    "b90fbe4f-f105-431a-bfc0-dd030015724f"
    ],
-   "noticeSubType": "29",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE"
+    "BE212"
    ],
    "organisation": {
-    "organisationId": 134,
+    "organisationId": 185,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
-     },
-     {
-      "language": "NL",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "Putte"
      },
      {
       "language": "DE",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "Putte"
      },
      {
       "language": "EN",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "Putte"
+     },
+     {
+      "language": "NL",
+      "text": "Gemeente Putte"
      }
     ],
-    "tree": "200003.200016.134"
+    "tree": "200004.200021.185"
    },
-   "procedureId": "a7ac62ab-88ca-4630-b4af-b7ec7dfe2c8f",
-   "publicationDate": "2026-12-02",
+   "procedureId": "2000e361-03d8-429f-83db-900cd5309cd1",
+   "publicationDate": "2026-12-03",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "DMP2600673/HTNMMN/MODA_pub02"
+    "PPP07A-1424/6100/2026-640_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9e0b816d-2889-48f9-a491-13390dd60a1d",
+   "publicationWorkspaceId": "9e1cb80b-2a42-4700-a099-115b32061f31",
    "publishedAt": [
-    "2026-12-02T11:25:45.275191"
+    "2026-12-03T00:00:45.020753"
    ],
-   "referenceNumber": "DMP2600673/HTNMMN/MODA_pub02",
+   "referenceNumber": "PPP07A-1424/6100/2026-640_002",
    "sentAt": [
-    "2026-12-02T11:25:45.275191"
+    "2026-12-03T00:00:45.020753"
    ],
    "tedPublished": false
   }
