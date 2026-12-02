@@ -1,12 +1,31 @@
 {
- "updated": "2026-12-02T11:01:50Z",
+ "updated": "2026-12-02T13:01:48Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 69,
- "kept": 9,
- "count": 272,
- "new_ids": [],
+ "received": 75,
+ "kept": 10,
+ "count": 274,
+ "new_ids": [
+  "nova-04/PU/2054691",
+  "nova-09/PU/2054537"
+ ],
  "records": [
+  {
+   "id": "nova-04/PU/2054691",
+   "source_type": "Permis",
+   "nom": "Ajouter une toiture à mansardée à versant, aménager une partie des caves en habitation (vers la cour en sous sol) et réorganiser l'immeuble de 2 logements en 3 logements (1 duplex 1 chambre, un studio",
+   "lieu": "Rue Draps-Dom 1, 1020 Bruxelles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='04/PU/2054691'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-02",
+   "preuve": "Demande de permis 04/PU/2054691 reçue le 2026-12-01 (urban.brussels, service NOVA), surface projetée 235 m².",
+   "date_publication": "2026-12-01",
+   "notes": "Autorité : Bruxelles",
+   "first_seen": "2026-12-02T13:01:48Z"
+  },
   {
    "id": "nova-07/PU/2054440",
    "source_type": "Permis",
@@ -118,6 +137,22 @@
    "date_publication": "2026-11-30",
    "notes": "Autorité : BUP",
    "first_seen": "2026-12-02T05:01:39Z"
+  },
+  {
+   "id": "nova-09/PU/2054537",
+   "source_type": "Permis",
+   "nom": "Transformation des étages d'un immeuble de rapport",
+   "lieu": "Rue du Trône 132, 1050 Ixelles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='09/PU/2054537'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-02",
+   "preuve": "Demande de permis 09/PU/2054537 reçue le 2026-11-30 (urban.brussels, service NOVA), surface projetée 227 m².",
+   "date_publication": "2026-11-30",
+   "notes": "Autorité : Ixelles",
+   "first_seen": "2026-12-02T13:01:48Z"
   },
   {
    "id": "nova-04/PU/2054380",
