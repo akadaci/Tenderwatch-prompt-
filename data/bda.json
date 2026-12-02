@@ -1,18 +1,12 @@
 {
- "updated": "2026-12-02T17:01:38Z",
+ "updated": "2026-12-02T19:02:17Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 555,
- "kept": 249,
- "count": 4126,
+ "received": 556,
+ "kept": 250,
+ "count": 4127,
  "new_ids": [
-  "bda-99d9bea6-c967-4cc1-a895-7d2ea683fe0a",
-  "bda-08db6d2e-22c9-4654-9ca3-93f6867cb344",
-  "bda-8196d956-77f8-439f-bbe8-e678338ddfdb",
-  "bda-4dd98b5a-3e0a-4edc-ae90-df1285b3db16",
-  "bda-7181f929-da75-4d13-8ce8-ef7aaa9e4d4b",
-  "bda-b6eb0f25-511d-48ae-99a2-8042ff0f85c3",
-  "bda-25180e1a-5490-4ae0-9168-8001fe4d737c"
+  "bda-0285c805-662c-44f1-885f-64db50dfb296"
  ],
  "records": [
   {
@@ -2030,6 +2024,27 @@
    "procedure": "58c04991-d2e1-4910-a5c1-394881c24ca6",
    "dossier": "PPP04C-2073/6336/ODM2026-ST",
    "first_seen": "2026-12-02T17:01:38Z"
+  },
+  {
+   "id": "bda-0285c805-662c-44f1-885f-64db50dfb296",
+   "source_type": "BDA",
+   "nom": "Mise en conformité des installations électriques du Collège d'Azlon à Bure",
+   "lieu": "Luxembourg (prov.)",
+   "province": "Luxembourg (prov.)",
+   "mo": "Collège d'Alzon ASBL",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/0285c805-662c-44f1-885f-64db50dfb296",
+   "verif": "vérifié",
+   "verif_date": "2026-12-02",
+   "preuve": "Bulletin des Adjudications, réf. PPT_EU_202600480 (avis de marché, sous-type eForms 16), publié le 2026-12-02.",
+   "date_publication": "2026-12-02",
+   "cpv": "45310000,45311000",
+   "ted_ref": "",
+   "notes": "Mise en conformité des installations électriques",
+   "procedure": "7ec329a2-ea61-46dd-86c0-0d464f2ecdcb",
+   "dossier": "PPT_EU_202600480",
+   "first_seen": "2026-12-02T19:02:17Z"
   },
   {
    "id": "bda-f9de03af-7a26-4d91-895e-7a6c8695f1de",
