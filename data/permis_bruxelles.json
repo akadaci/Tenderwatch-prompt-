@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-03T03:02:00Z",
+ "updated": "2026-12-03T05:01:45Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 69,
- "kept": 8,
- "count": 274,
- "new_ids": [],
+ "received": 87,
+ "kept": 9,
+ "count": 275,
+ "new_ids": [
+  "nova-13/PU/2054954"
+ ],
  "records": [
+  {
+   "id": "nova-13/PU/2054954",
+   "source_type": "Permis",
+   "nom": "Régularisation simplifiée sur pied de l’article 330, §3 du CoBAT de la division d’un immeuble de commerce en un commerce et quatre unités de logement aux étages",
+   "lieu": "Chaussée de Waterloo 55, 1060 Saint-Gilles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='13/PU/2054954'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-03",
+   "preuve": "Demande de permis 13/PU/2054954 reçue le 2026-12-02 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-02",
+   "notes": "Autorité : Saint-Gilles",
+   "first_seen": "2026-12-03T05:01:45Z"
+  },
   {
    "id": "nova-04/PU/2054691",
    "source_type": "Permis",
@@ -90,7 +108,7 @@
   {
    "id": "nova-13/PU/2054540",
    "source_type": "Permis",
-   "nom": "Division d'une maison unifamiliale et commerce en deux logements et commerce.",
+   "nom": "modifier la répartition et le nombre de logements, les aménagements intérieurs avec travaux structurels et aménager des terrasses",
    "lieu": "Rue de Lombardie 19, 1060 Saint-Gilles",
    "type": "Permis d'urbanisme privé",
    "mo": "",
