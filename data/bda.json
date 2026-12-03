@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-03T21:01:39Z",
+ "updated": "2026-12-03T21:49:25Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 814,
  "kept": 350,
  "count": 4201,
- "new_ids": [
-  "bda-549bc68f-8bd7-49b1-bca6-bf57a7871e23"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
@@ -1997,7 +1995,7 @@
    "verif_date": "2026-12-03",
    "preuve": "Bulletin des Adjudications, réf. BRUGGE-2026-030-LD (avis de marché, sous-type eForms 16), publié le 2026-12-03.",
    "date_publication": "2026-12-03",
-   "cpv": "71410000,90711000,90711400",
+   "cpv": "71410000,90711400,90711000",
    "ted_ref": "",
    "notes": "Brugge wenst met deze opdracht 1 studiebureau aan te stellen voor het voldoen aan de plan-MER-procedure (het opmaken van de plan-MER-screening en de plan-MER) bij gemeentelijke stedenbouwkundige verordeningen en gemeentelijke Ruimtelijke Uitvoeringsplannen. Brugge beschikt vandaag over 3 gemeentelij",
    "procedure": "fbc9fc18-de80-462a-85e0-d92ae47b70ae",
@@ -5609,7 +5607,7 @@
    "verif_date": "2026-12-03",
    "preuve": "Bulletin des Adjudications, réf. 2026001 (attribution, sous-type eForms 29), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45317000,31625100,45316000,45317300,09330000,09331000,45312100,31430000,45343000,31158000",
+   "cpv": "45317000,45343000,45316000,45317300,09330000,09331000,45312100,31430000,31625100,31158000",
    "ted_ref": "",
    "notes": "Deze fase van het nieuwbouwproject voor Scouts Buken-Delle betreft de verdere realisatie van het bouwproject. Fase 1 (wind- en waterdicht) is reeds vergund en in uitvoer. Fase 2 (sanitair, verwarming, ventilatie & elektriciteit) is reeds vergund en is in uitvoer. Deze Fase 3 omvat alles wat veilghei",
    "procedure": "fee051f3-7855-45b7-a5b1-f6448cedb114",
