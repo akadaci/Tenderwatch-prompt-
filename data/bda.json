@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-03T19:02:33Z",
+ "updated": "2026-12-03T21:01:39Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 813,
- "kept": 349,
- "count": 4200,
- "new_ids": [],
+ "received": 814,
+ "kept": 350,
+ "count": 4201,
+ "new_ids": [
+  "bda-549bc68f-8bd7-49b1-bca6-bf57a7871e23"
+ ],
  "records": [
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
@@ -1995,7 +1997,7 @@
    "verif_date": "2026-12-03",
    "preuve": "Bulletin des Adjudications, réf. BRUGGE-2026-030-LD (avis de marché, sous-type eForms 16), publié le 2026-12-03.",
    "date_publication": "2026-12-03",
-   "cpv": "71410000,90711400,90711000",
+   "cpv": "71410000,90711000,90711400",
    "ted_ref": "",
    "notes": "Brugge wenst met deze opdracht 1 studiebureau aan te stellen voor het voldoen aan de plan-MER-procedure (het opmaken van de plan-MER-screening en de plan-MER) bij gemeentelijke stedenbouwkundige verordeningen en gemeentelijke Ruimtelijke Uitvoeringsplannen. Brugge beschikt vandaag over 3 gemeentelij",
    "procedure": "fbc9fc18-de80-462a-85e0-d92ae47b70ae",
@@ -2127,6 +2129,27 @@
    "procedure": "987d7b9d-140f-49d9-a4b5-2ebd4b66e965",
    "dossier": "PPP021-733/6089/2026/353",
    "first_seen": "2026-12-03T17:01:47Z"
+  },
+  {
+   "id": "bda-549bc68f-8bd7-49b1-bca6-bf57a7871e23",
+   "source_type": "BDA",
+   "nom": "Un accord-cadre avec une seule entreprise pour le renouvellement et la réparation des trottoirs et des réseaux d'assainissement dans les logements de l'Office Central d'Action Sociale et Culture du Mi",
+   "lieu": "Flandre-Occidentale",
+   "province": "Flandre-Occidentale",
+   "mo": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/549bc68f-8bd7-49b1-bca6-bf57a7871e23",
+   "verif": "vérifié",
+   "verif_date": "2026-12-03",
+   "preuve": "Bulletin des Adjudications, réf. 21045 (avis de marché, sous-type eForms E3), publié le 2026-12-03.",
+   "date_publication": "2026-12-03",
+   "cpv": "45233253,45233161,45232440",
+   "ted_ref": "",
+   "notes": "Le marché actuel porte sur un accord-cadre conclu avec une seule entreprise pour la rénovation des « trottoirs et des réseaux d'assainissement » dans (aux abords des) logements de l'Office Central d'Action Sociale et Culturelle du Ministère de la Défense (ci-après également dénommé « Def+ ») à Weste",
+   "procedure": "86d489b2-e914-4e44-9590-617fd420db01",
+   "dossier": "21045",
+   "first_seen": "2026-12-03T21:01:39Z"
   },
   {
    "id": "bda-0df4d691-7200-48d4-a347-cf3f67ec9b92",
