@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298186
+  "totalCount": 298193
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -56,82 +56,119 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "39110000-6",
+     "code": "16311000-8",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
-      },
-      {
-       "language": "FR",
-       "text": "Sièges, chaises et articles assimilés, et pièces connexes"
-      },
-      {
        "language": "DE",
-       "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
+       "text": "Rasenmäher"
+      },
+      {
+       "language": "NL",
+       "text": "Grasmaaiers"
       },
       {
        "language": "EN",
-       "text": "Seats, chairs and related products, and associated parts"
+       "text": "Lawnmowers"
+      },
+      {
+       "language": "FR",
+       "text": "Tondeuses à gazon"
+      }
+     ]
+    },
+    {
+     "code": "16311100-9",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Maaimachines voor gazons, parken of sportvelden"
+      },
+      {
+       "language": "DE",
+       "text": "Mäher für Rasenflächen, Parkanlagen oder Sportplätze"
+      },
+      {
+       "language": "FR",
+       "text": "Tondeuses à gazon pour pelouses, parcs ou terrains de sports"
+      },
+      {
+       "language": "EN",
+       "text": "Lawn, park or sports-ground mowers"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "39110000-6",
+    "code": "16311000-8",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
-     },
-     {
-      "language": "FR",
-      "text": "Sièges, chaises et articles assimilés, et pièces connexes"
-     },
-     {
       "language": "DE",
-      "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
+      "text": "Rasenmäher"
+     },
+     {
+      "language": "NL",
+      "text": "Grasmaaiers"
      },
      {
       "language": "EN",
-      "text": "Seats, chairs and related products, and associated parts"
+      "text": "Lawnmowers"
+     },
+     {
+      "language": "FR",
+      "text": "Tondeuses à gazon"
      }
     ]
    },
-   "dispatchDate": "2026-12-03",
+   "dispatchDate": "2026-12-04",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
+      "language": "FR",
+      "text": "Acquisition d'une tondeuse autoportée avec cabine"
+     },
+     {
       "language": "NL",
-      "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
+      "text": "Aankoop van een zitmaaier met cabine"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP088-2257/6441/2026/KAT_01/STAD",
+    "number": "PPP0QI-1432/6171/26-066 CAAC",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD",
+    "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC",
     "titles": [
      {
+      "language": "FR",
+      "text": "Acquisition d'une tondeuse autoportée avec cabine"
+     },
+     {
       "language": "NL",
-      "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
+      "text": "Aankoop van een zitmaaier met cabine"
      }
     ]
    },
-   "insertionDate": "2026-12-03",
+   "insertionDate": "2026-12-04",
    "lots": [
     {
      "descriptions": [
       {
+       "language": "FR",
+       "text": "Acquisition d'une tondeuse autoportée avec cabine"
+      },
+      {
        "language": "NL",
-       "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
+       "text": "Aankoop van een zitmaaier met cabine"
       }
      ],
      "titles": [
       {
+       "language": "FR",
+       "text": "Acquisition d'une tondeuse autoportée avec cabine"
+      },
+      {
        "language": "NL",
-       "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
+       "text": "Aankoop van een zitmaaier met cabine"
       }
      ]
     }
@@ -140,295 +177,171 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "ae99d533-6c50-40ad-b99e-1a61938f58a5"
+    "49d4e947-0af3-42d6-a04f-64b93c114e29"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE253"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 222,
+    "organisationId": 473,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Ieper"
-     },
-     {
       "language": "FR",
-      "text": "Ieper"
+      "text": "Anderlecht"
      },
      {
       "language": "DE",
-      "text": "Ieper"
+      "text": "Anderlecht"
+     },
+     {
+      "language": "NL",
+      "text": "Anderlecht"
      },
      {
       "language": "EN",
-      "text": "Ieper"
+      "text": "Anderlecht"
      }
     ],
-    "tree": "200004.200021.222"
+    "tree": "200004.200021.473"
    },
-   "procedureId": "e49f0334-9a1a-4f5e-b3ad-1d4651cc2257",
-   "publicationDate": "2026-12-03",
+   "procedureId": "f5e0c998-ed19-4a5b-8644-2d473c333f97",
+   "publicationDate": "2026-12-04",
    "publicationLanguages": [
-    "NL"
+    "NL",
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP088-2257/6441/2026/KAT_01/STAD_003"
+    "PPP0QI-1432/6171/26-066 CAAC_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4ed400ec-0ea1-40b2-975d-d1094e204bce",
+   "publicationWorkspaceId": "f4e2fb78-b556-4537-92e3-b6a524e8bdb3",
    "publishedAt": [
-    "2026-12-03T08:57:45.011158"
+    "2026-12-04T00:00:48.05475"
    ],
-   "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD_003",
+   "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC_002",
    "sentAt": [
-    "2026-12-03T08:57:45.011158"
+    "2026-12-04T00:00:48.05475"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "85311300-5",
+     "code": "45112712-9",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Welfare services for children and young people"
+       "language": "FR",
+       "text": "Travaux d'aménagement paysager de jardins"
       },
       {
-       "language": "DE",
-       "text": "Kinder- und Jugendfürsorgeleistungen"
+       "language": "EN",
+       "text": "Landscaping work for gardens"
       },
       {
        "language": "NL",
-       "text": "Welzijnszorg voor kinderen en jongeren"
+       "text": "Landschappelijk ontwerp voor tuinen"
       },
       {
-       "language": "FR",
-       "text": "Services sociaux pour les enfants et les adolescents"
+       "language": "DE",
+       "text": "Landschaftsgärtnerische Bauleistungen für Gartenanlagen"
       }
      ]
     },
     {
-     "code": "85000000-9",
+     "code": "45112700-2",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Dienstleistungen des Gesundheits- und Sozialwesens"
-      },
-      {
        "language": "EN",
-       "text": "Health and social work services"
+       "text": "Landscaping work"
       },
       {
        "language": "FR",
-       "text": "Services de santé et services sociaux"
+       "text": "Travaux d'aménagement paysager"
+      },
+      {
+       "language": "DE",
+       "text": "Landschaftsgärtnerische Arbeiten"
       },
       {
        "language": "NL",
-       "text": "Gezondheidszorg en maatschappelijk werk"
+       "text": "Werkzaamheden voor landschapsarchitectuur"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "85000000-9",
+    "code": "45112700-2",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Dienstleistungen des Gesundheits- und Sozialwesens"
-     },
-     {
       "language": "EN",
-      "text": "Health and social work services"
+      "text": "Landscaping work"
      },
      {
       "language": "FR",
-      "text": "Services de santé et services sociaux"
+      "text": "Travaux d'aménagement paysager"
+     },
+     {
+      "language": "DE",
+      "text": "Landschaftsgärtnerische Arbeiten"
      },
      {
       "language": "NL",
-      "text": "Gezondheidszorg en maatschappelijk werk"
+      "text": "Werkzaamheden voor landschapsarchitectuur"
      }
     ]
    },
-   "dispatchDate": "2026-12-03",
+   "dispatchDate": "2026-12-04",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
+      "language": "FR",
+      "text": "Projets de plantations"
+     },
+     {
       "language": "NL",
-      "text": "Het stadsbestuur wil 1,3 VTE jongerenopbouwwerker inzetten die actief is op het grondgebied. De jongerenopbouwwerker zal acties ondernemen om het welzijn en ontplooiingskansen van 10- tot 18-jarigen te versterken. Met een intensief flankerend vindplaatsgericht traject in buurten willen we jongeren, die opgroeien in een kwetsbare omgeving de kans bieden om:  - Hun netwerk positief uit te bouwen; - Hun veerkracht te verhogen; - Hun talenten te ontdekken.  We richten ons in eerste instantie op een aantal wijken die zullen bepaald worden in samenspraak tussen het Welzijnshuis - de dienst samenleven – beleidsontwikkeling mens directie Mens en de organisatie.  "
+      "text": "Beplantingsprojecten"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07I-3020/6539/JEU/095 W2606 368",
+    "number": "PPP0QI-1436/6180/26-064 CAAC",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07I-3020/6539/JEU/095 W2606 368",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Aanstellen externe mobiele jongerenopbouwwerker periode 2027-2030"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-03",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Het stadsbestuur wil 1,3 VTE jongerenopbouwwerker inzetten die actief is op het grondgebied. De jongerenopbouwwerker zal acties ondernemen om het welzijn en ontplooiingskansen van 10- tot 18-jarigen te versterken. Met een intensief flankerend vindplaatsgericht traject in buurten willen we jongeren, die opgroeien in een kwetsbare omgeving de kans bieden om:  - Hun netwerk positief uit te bouwen; - Hun veerkracht te verhogen; - Hun talenten te ontdekken.  We richten ons in eerste instantie op een aantal wijken die zullen bepaald worden in samenspraak tussen het Welzijnshuis - de dienst samenleven – beleidsontwikkeling mens directie Mens en de organisatie.  "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Aanstellen externe mobiele jongerenopbouwwerker periode 2027-2030"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "e72146da-51d0-4d0d-ac89-f10a2ee1cf41"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE256"
-   ],
-   "organisation": {
-    "organisationId": 390,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Roeselare"
-     },
-     {
-      "language": "DE",
-      "text": "Roeselare"
-     },
-     {
-      "language": "EN",
-      "text": "Roeselare"
-     },
-     {
-      "language": "NL",
-      "text": "Stad Roeselare"
-     }
-    ],
-    "tree": "200004.200021.390"
-   },
-   "procedureId": "0019daa5-121c-425d-86fb-7c7166c294f0",
-   "publicationDate": "2026-12-03",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP07I-3020/6539/JEU/095 W2606 368_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3687a9b9-4b98-40bc-b01a-8ea319ba6f71",
-   "publishedAt": [
-    "2026-12-03T09:07:45.013203"
-   ],
-   "referenceNumber": "PPP07I-3020/6539/JEU/095 W2606 368_002",
-   "sentAt": [
-    "2026-12-03T09:07:45.013203"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45314000-1",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van telecommunicatie-uitrusting"
-      },
-      {
-       "language": "EN",
-       "text": "Installation of telecommunications equipment"
-      },
-      {
-       "language": "FR",
-       "text": "Installation de matériel de télécommunications"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Fernmeldeanlagen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45314000-1",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Installeren van telecommunicatie-uitrusting"
-     },
-     {
-      "language": "EN",
-      "text": "Installation of telecommunications equipment"
-     },
-     {
-      "language": "FR",
-      "text": "Installation de matériel de télécommunications"
-     },
-     {
-      "language": "DE",
-      "text": "Installation von Fernmeldeanlagen"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-03",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché est un marché public de Travaux.  Il a pour objet l'exécution complète des travaux de pose, de câblage et d'aménagement d'une infrastructure réseau de données, le déploiement d'une couverture WiFi intégrale, ainsi que la fourniture, le raccordement électrique, la programmation et la mise en service des équipements centraux du système d'appel infirmier de la Maison de Repos et de Soins de Gosselies. Agréation requise : En application de la législation belge, les soumissionnaires (ou leurs sous-traitants désignés) doivent obligatoirement être titulaires au minimum de l'agréation suivante : Classe 3, Sous-catégorie P1 (Installations électriques des bâtiments)"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0G9-4922/6365/2026-SBat0205",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0G9-4922/6365/2026-SBat0205",
+    "referenceNumber": "PPP0QI-1436/6180/26-064 CAAC",
     "titles": [
      {
       "language": "FR",
-      "text": "Maison de Repos et de Soins de Gosselies - Installation d'une infrastructure réseau, WiFi et des équipements centraux du système d'appel infirmier"
+      "text": "Projets de plantations"
+     },
+     {
+      "language": "NL",
+      "text": "Beplantingsprojecten"
      }
     ]
    },
-   "insertionDate": "2026-10-14",
+   "insertionDate": "2026-12-04",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Le présent marché est un marché public de Travaux.  Il a pour objet l'exécution complète des travaux de pose, de câblage et d'aménagement d'une infrastructure réseau de données, le déploiement d'une couverture WiFi intégrale, ainsi que la fourniture, le raccordement électrique, la programmation et la mise en service des équipements centraux du système d'appel infirmier de la Maison de Repos et de Soins de Gosselies. Agréation requise : En application de la législation belge, les soumissionnaires (ou leurs sous-traitants désignés) doivent obligatoirement être titulaires au minimum de l'agréation suivante : Classe 3, Sous-catégorie P1 (Installations électriques des bâtiments)"
+       "text": "Projets de plantations"
+      },
+      {
+       "language": "NL",
+       "text": "Beplantingsprojecten"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Maison de Repos et de Soins de Gosselies - Installation d'une infrastructure réseau, WiFi et des équipements centraux du système d'appel infirmier"
+       "text": "Projets de plantations"
+      },
+      {
+       "language": "NL",
+       "text": "Beplantingsprojecten"
       }
      ]
     }
@@ -437,142 +350,150 @@
     "WORKS"
    ],
    "noticeIds": [
-    "55aad7b2-ce85-46d0-aa0b-ee104a56f9dc",
-    "2d6c8144-f45f-435c-a6c3-4ea0936329d8",
-    "d2f08ffc-1743-4f77-9640-35e1b1b03765"
+    "f8addfd4-b0a6-475c-9fb3-9ebc5a780d3c"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 319,
+    "organisationId": 473,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "CPAS de Charleroi"
-     },
-     {
-      "language": "EN",
-      "text": "CPAS de Charleroi"
+      "language": "FR",
+      "text": "Anderlecht"
      },
      {
       "language": "DE",
-      "text": "CPAS de Charleroi"
+      "text": "Anderlecht"
      },
      {
-      "language": "FR",
-      "text": "CPAS de Charleroi"
+      "language": "NL",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "EN",
+      "text": "Anderlecht"
      }
     ],
-    "tree": "200004.200022.319"
+    "tree": "200004.200021.473"
    },
-   "procedureId": "3141d3c4-4a45-4f08-b061-8265e68f4d2d",
-   "publicationDate": "2026-12-03",
+   "procedureId": "11a57136-2e7b-4385-96d4-57f36fb20163",
+   "publicationDate": "2026-12-04",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0G9-4922/6365/2026-SBat0205_001"
+    "PPP0QI-1436/6180/26-064 CAAC_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "cc23d820-e8c2-41cf-a99b-d00ecfc6c24c",
+   "publicationWorkspaceId": "2d098d7f-2e57-4663-a827-e1d2bac3597e",
    "publishedAt": [
-    "2026-10-14T13:24:45.020248",
-    "2026-12-03T08:59:45.014355",
-    "2026-11-18T12:36:46.011633"
+    "2026-12-04T00:00:46.994648"
    ],
-   "referenceNumber": "PPP0G9-4922/6365/2026-SBat0205_001",
+   "referenceNumber": "PPP0QI-1436/6180/26-064 CAAC_002",
    "sentAt": [
-    "2026-10-14T13:24:45.020248",
-    "2026-12-03T08:59:45.014355",
-    "2026-11-18T12:36:46.011633"
+    "2026-12-04T00:00:46.994648"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-18T08:00:00"
-  }
- ],
- "exemple_attribution": [
+   "tedPublished": false
+  },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "39110000-6",
+     "code": "39162000-5",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
-      },
-      {
        "language": "FR",
-       "text": "Sièges, chaises et articles assimilés, et pièces connexes"
-      },
-      {
-       "language": "DE",
-       "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
+       "text": "Matériel d'enseignement"
       },
       {
        "language": "EN",
-       "text": "Seats, chairs and related products, and associated parts"
+       "text": "Educational equipment"
+      },
+      {
+       "language": "DE",
+       "text": "Lehrmaterial"
+      },
+      {
+       "language": "NL",
+       "text": "Onderwijsuitrusting"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "39110000-6",
+    "code": "39162000-5",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
-     },
-     {
       "language": "FR",
-      "text": "Sièges, chaises et articles assimilés, et pièces connexes"
-     },
-     {
-      "language": "DE",
-      "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
+      "text": "Matériel d'enseignement"
      },
      {
       "language": "EN",
-      "text": "Seats, chairs and related products, and associated parts"
+      "text": "Educational equipment"
+     },
+     {
+      "language": "DE",
+      "text": "Lehrmaterial"
+     },
+     {
+      "language": "NL",
+      "text": "Onderwijsuitrusting"
      }
     ]
    },
-   "dispatchDate": "2026-12-03",
+   "dispatchDate": "2026-12-04",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
+      "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
+     },
+     {
+      "language": "FR",
+      "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP088-2257/6441/2026/KAT_01/STAD",
+    "number": "PPP0QI-1434/6168/26-057 CAAC",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD",
+    "referenceNumber": "PPP0QI-1434/6168/26-057 CAAC",
     "titles": [
      {
       "language": "NL",
-      "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
+      "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
+     },
+     {
+      "language": "FR",
+      "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
      }
     ]
    },
-   "insertionDate": "2026-12-03",
+   "insertionDate": "2026-12-04",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
+       "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
+      },
+      {
+       "language": "FR",
+       "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
+       "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
+      },
+      {
+       "language": "FR",
+       "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
       }
      ]
     }
@@ -581,51 +502,227 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "ae99d533-6c50-40ad-b99e-1a61938f58a5"
+    "7bb2dccc-2b3d-4061-b64a-a9e23c415933"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE253"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 222,
+    "organisationId": 473,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Ieper"
+      "language": "DE",
+      "text": "Anderlecht"
      },
      {
       "language": "FR",
-      "text": "Ieper"
+      "text": "Anderlecht"
      },
      {
-      "language": "DE",
-      "text": "Ieper"
+      "language": "NL",
+      "text": "Anderlecht"
      },
      {
       "language": "EN",
-      "text": "Ieper"
+      "text": "Anderlecht"
      }
     ],
-    "tree": "200004.200021.222"
+    "tree": "200004.200021.473"
    },
-   "procedureId": "e49f0334-9a1a-4f5e-b3ad-1d4651cc2257",
-   "publicationDate": "2026-12-03",
+   "procedureId": "923ddb83-4d09-421d-8645-3abe66a36034",
+   "publicationDate": "2026-12-04",
    "publicationLanguages": [
-    "NL"
+    "NL",
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP088-2257/6441/2026/KAT_01/STAD_003"
+    "PPP0QI-1434/6168/26-057 CAAC_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4ed400ec-0ea1-40b2-975d-d1094e204bce",
+   "publicationWorkspaceId": "90d60550-8539-4d3d-b532-57b5d4315725",
    "publishedAt": [
-    "2026-12-03T08:57:45.011158"
+    "2026-12-04T00:00:46.026508"
    ],
-   "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD_003",
+   "referenceNumber": "PPP0QI-1434/6168/26-057 CAAC_002",
    "sentAt": [
-    "2026-12-03T08:57:45.011158"
+    "2026-12-04T00:00:46.026508"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "16311000-8",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Rasenmäher"
+      },
+      {
+       "language": "NL",
+       "text": "Grasmaaiers"
+      },
+      {
+       "language": "EN",
+       "text": "Lawnmowers"
+      },
+      {
+       "language": "FR",
+       "text": "Tondeuses à gazon"
+      }
+     ]
+    },
+    {
+     "code": "16311100-9",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Maaimachines voor gazons, parken of sportvelden"
+      },
+      {
+       "language": "DE",
+       "text": "Mäher für Rasenflächen, Parkanlagen oder Sportplätze"
+      },
+      {
+       "language": "FR",
+       "text": "Tondeuses à gazon pour pelouses, parcs ou terrains de sports"
+      },
+      {
+       "language": "EN",
+       "text": "Lawn, park or sports-ground mowers"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "16311000-8",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Rasenmäher"
+     },
+     {
+      "language": "NL",
+      "text": "Grasmaaiers"
+     },
+     {
+      "language": "EN",
+      "text": "Lawnmowers"
+     },
+     {
+      "language": "FR",
+      "text": "Tondeuses à gazon"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-04",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Acquisition d'une tondeuse autoportée avec cabine"
+     },
+     {
+      "language": "NL",
+      "text": "Aankoop van een zitmaaier met cabine"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0QI-1432/6171/26-066 CAAC",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Acquisition d'une tondeuse autoportée avec cabine"
+     },
+     {
+      "language": "NL",
+      "text": "Aankoop van een zitmaaier met cabine"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-04",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Acquisition d'une tondeuse autoportée avec cabine"
+      },
+      {
+       "language": "NL",
+       "text": "Aankoop van een zitmaaier met cabine"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Acquisition d'une tondeuse autoportée avec cabine"
+      },
+      {
+       "language": "NL",
+       "text": "Aankoop van een zitmaaier met cabine"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "49d4e947-0af3-42d6-a04f-64b93c114e29"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 473,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "DE",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "NL",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "EN",
+      "text": "Anderlecht"
+     }
+    ],
+    "tree": "200004.200021.473"
+   },
+   "procedureId": "f5e0c998-ed19-4a5b-8644-2d473c333f97",
+   "publicationDate": "2026-12-04",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0QI-1432/6171/26-066 CAAC_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "f4e2fb78-b556-4537-92e3-b6a524e8bdb3",
+   "publishedAt": [
+    "2026-12-04T00:00:48.05475"
+   ],
+   "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC_002",
+   "sentAt": [
+    "2026-12-04T00:00:48.05475"
    ],
    "tedPublished": false
   }
