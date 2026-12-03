@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298066
+  "totalCount": 298104
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -35,6 +35,7 @@
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|33|['WORKS']",
+  "ACTIVE|34|['SERVICES']",
   "ACTIVE|34|['SUPPLIES']",
   "ACTIVE|38|['SUPPLIES']",
   "ACTIVE|4|['SERVICES']",
@@ -54,45 +55,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "43200000-5",
+     "code": "39110000-6",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Machines de terrassement et d'excavation et pièces détachées"
+       "language": "NL",
+       "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
       },
       {
-       "language": "NL",
-       "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
+       "language": "FR",
+       "text": "Sièges, chaises et articles assimilés, et pièces connexes"
       },
       {
        "language": "DE",
-       "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+       "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
       },
       {
        "language": "EN",
-       "text": "Earthmoving and excavating machinery, and associated parts"
+       "text": "Seats, chairs and related products, and associated parts"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "43200000-5",
+    "code": "39110000-6",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Machines de terrassement et d'excavation et pièces détachées"
+      "language": "NL",
+      "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
      },
      {
-      "language": "NL",
-      "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
+      "language": "FR",
+      "text": "Sièges, chaises et articles assimilés, et pièces connexes"
      },
      {
       "language": "DE",
-      "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+      "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
      },
      {
       "language": "EN",
-      "text": "Earthmoving and excavating machinery, and associated parts"
+      "text": "Seats, chairs and related products, and associated parts"
      }
     ]
    },
@@ -102,18 +103,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Leveren van een minigraver en compacte kniklader."
+      "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07A-1424/6100/2026-640",
+    "number": "PPP088-2257/6441/2026/KAT_01/STAD",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07A-1424/6100/2026-640",
+    "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD",
     "titles": [
      {
       "language": "NL",
-      "text": "Leveren van een minigraver en compacte kniklader."
+      "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
      }
     ]
    },
@@ -123,27 +124,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Leveren van een compacte kniklader"
+       "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Leveren van een compacte kniklader"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Leveren van een minigraver"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Leveren van een minigraver"
+       "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
       }
      ]
     }
@@ -152,96 +139,252 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "b90fbe4f-f105-431a-bfc0-dd030015724f"
+    "ae99d533-6c50-40ad-b99e-1a61938f58a5"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE212"
+    "BE253"
    ],
    "organisation": {
-    "organisationId": 185,
+    "organisationId": 222,
     "organisationNames": [
      {
+      "language": "NL",
+      "text": "Ieper"
+     },
+     {
       "language": "FR",
-      "text": "Putte"
+      "text": "Ieper"
      },
      {
       "language": "DE",
-      "text": "Putte"
+      "text": "Ieper"
      },
      {
       "language": "EN",
-      "text": "Putte"
-     },
-     {
-      "language": "NL",
-      "text": "Gemeente Putte"
+      "text": "Ieper"
      }
     ],
-    "tree": "200004.200021.185"
+    "tree": "200004.200021.222"
    },
-   "procedureId": "2000e361-03d8-429f-83db-900cd5309cd1",
+   "procedureId": "e49f0334-9a1a-4f5e-b3ad-1d4651cc2257",
    "publicationDate": "2026-12-03",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07A-1424/6100/2026-640_002"
+    "PPP088-2257/6441/2026/KAT_01/STAD_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9e1cb80b-2a42-4700-a099-115b32061f31",
+   "publicationWorkspaceId": "4ed400ec-0ea1-40b2-975d-d1094e204bce",
    "publishedAt": [
-    "2026-12-03T00:00:45.020753"
+    "2026-12-03T08:57:45.011158"
    ],
-   "referenceNumber": "PPP07A-1424/6100/2026-640_002",
+   "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD_003",
    "sentAt": [
-    "2026-12-03T00:00:45.020753"
+    "2026-12-03T08:57:45.011158"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90620000-9",
+     "code": "85311300-5",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Snow-clearing services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de déneigement"
-      },
-      {
-       "language": "NL",
-       "text": "Sneeuwruimingsdiensten"
+       "text": "Welfare services for children and young people"
       },
       {
        "language": "DE",
-       "text": "Schneeräumung"
+       "text": "Kinder- und Jugendfürsorgeleistungen"
+      },
+      {
+       "language": "NL",
+       "text": "Welzijnszorg voor kinderen en jongeren"
+      },
+      {
+       "language": "FR",
+       "text": "Services sociaux pour les enfants et les adolescents"
+      }
+     ]
+    },
+    {
+     "code": "85000000-9",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Dienstleistungen des Gesundheits- und Sozialwesens"
+      },
+      {
+       "language": "EN",
+       "text": "Health and social work services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de santé et services sociaux"
+      },
+      {
+       "language": "NL",
+       "text": "Gezondheidszorg en maatschappelijk werk"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90620000-9",
+    "code": "85000000-9",
     "descriptions": [
      {
+      "language": "DE",
+      "text": "Dienstleistungen des Gesundheits- und Sozialwesens"
+     },
+     {
       "language": "EN",
-      "text": "Snow-clearing services"
+      "text": "Health and social work services"
      },
      {
       "language": "FR",
-      "text": "Services de déneigement"
+      "text": "Services de santé et services sociaux"
      },
      {
       "language": "NL",
-      "text": "Sneeuwruimingsdiensten"
+      "text": "Gezondheidszorg en maatschappelijk werk"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-03",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Het stadsbestuur wil 1,3 VTE jongerenopbouwwerker inzetten die actief is op het grondgebied. De jongerenopbouwwerker zal acties ondernemen om het welzijn en ontplooiingskansen van 10- tot 18-jarigen te versterken. Met een intensief flankerend vindplaatsgericht traject in buurten willen we jongeren, die opgroeien in een kwetsbare omgeving de kans bieden om:  - Hun netwerk positief uit te bouwen; - Hun veerkracht te verhogen; - Hun talenten te ontdekken.  We richten ons in eerste instantie op een aantal wijken die zullen bepaald worden in samenspraak tussen het Welzijnshuis - de dienst samenleven – beleidsontwikkeling mens directie Mens en de organisatie.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP07I-3020/6539/JEU/095 W2606 368",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07I-3020/6539/JEU/095 W2606 368",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Aanstellen externe mobiele jongerenopbouwwerker periode 2027-2030"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-03",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Het stadsbestuur wil 1,3 VTE jongerenopbouwwerker inzetten die actief is op het grondgebied. De jongerenopbouwwerker zal acties ondernemen om het welzijn en ontplooiingskansen van 10- tot 18-jarigen te versterken. Met een intensief flankerend vindplaatsgericht traject in buurten willen we jongeren, die opgroeien in een kwetsbare omgeving de kans bieden om:  - Hun netwerk positief uit te bouwen; - Hun veerkracht te verhogen; - Hun talenten te ontdekken.  We richten ons in eerste instantie op een aantal wijken die zullen bepaald worden in samenspraak tussen het Welzijnshuis - de dienst samenleven – beleidsontwikkeling mens directie Mens en de organisatie.  "
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Aanstellen externe mobiele jongerenopbouwwerker periode 2027-2030"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "e72146da-51d0-4d0d-ac89-f10a2ee1cf41"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE256"
+   ],
+   "organisation": {
+    "organisationId": 390,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Roeselare"
      },
      {
       "language": "DE",
-      "text": "Schneeräumung"
+      "text": "Roeselare"
+     },
+     {
+      "language": "EN",
+      "text": "Roeselare"
+     },
+     {
+      "language": "NL",
+      "text": "Stad Roeselare"
+     }
+    ],
+    "tree": "200004.200021.390"
+   },
+   "procedureId": "0019daa5-121c-425d-86fb-7c7166c294f0",
+   "publicationDate": "2026-12-03",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07I-3020/6539/JEU/095 W2606 368_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "3687a9b9-4b98-40bc-b01a-8ea319ba6f71",
+   "publishedAt": [
+    "2026-12-03T09:07:45.013203"
+   ],
+   "referenceNumber": "PPP07I-3020/6539/JEU/095 W2606 368_002",
+   "sentAt": [
+    "2026-12-03T09:07:45.013203"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45314000-1",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Installeren van telecommunicatie-uitrusting"
+      },
+      {
+       "language": "EN",
+       "text": "Installation of telecommunications equipment"
+      },
+      {
+       "language": "FR",
+       "text": "Installation de matériel de télécommunications"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Fernmeldeanlagen"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45314000-1",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Installeren van telecommunicatie-uitrusting"
+     },
+     {
+      "language": "EN",
+      "text": "Installation of telecommunications equipment"
+     },
+     {
+      "language": "FR",
+      "text": "Installation de matériel de télécommunications"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Fernmeldeanlagen"
      }
     ]
    },
@@ -251,340 +394,147 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Déneigement et salage des voiries pour la période hivernale 2026-2027 (2027-2028)"
+      "text": "Le présent marché est un marché public de Travaux.  Il a pour objet l'exécution complète des travaux de pose, de câblage et d'aménagement d'une infrastructure réseau de données, le déploiement d'une couverture WiFi intégrale, ainsi que la fourniture, le raccordement électrique, la programmation et la mise en service des équipements centraux du système d'appel infirmier de la Maison de Repos et de Soins de Gosselies. Agréation requise : En application de la législation belge, les soumissionnaires (ou leurs sous-traitants désignés) doivent obligatoirement être titulaires au minimum de l'agréation suivante : Classe 3, Sous-catégorie P1 (Installations électriques des bâtiments)"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP093-3267/6276/MS-PNSPP/26-3267",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP093-3267/6276/MS-PNSPP/26-3267",
+    "number": "PPP0G9-4922/6365/2026-SBat0205",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP0G9-4922/6365/2026-SBat0205",
     "titles": [
      {
       "language": "FR",
-      "text": "Déneigement et salage des voiries pour la période hivernale 2026-2027 (2027-2028)"
+      "text": "Maison de Repos et de Soins de Gosselies - Installation d'une infrastructure réseau, WiFi et des équipements centraux du système d'appel infirmier"
      }
     ]
    },
-   "insertionDate": "2026-12-03",
+   "insertionDate": "2026-10-14",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Lot 4 (Villages de Toernich, Udange et Sesselich)"
+       "text": "Le présent marché est un marché public de Travaux.  Il a pour objet l'exécution complète des travaux de pose, de câblage et d'aménagement d'une infrastructure réseau de données, le déploiement d'une couverture WiFi intégrale, ainsi que la fourniture, le raccordement électrique, la programmation et la mise en service des équipements centraux du système d'appel infirmier de la Maison de Repos et de Soins de Gosselies. Agréation requise : En application de la législation belge, les soumissionnaires (ou leurs sous-traitants désignés) doivent obligatoirement être titulaires au minimum de l'agréation suivante : Classe 3, Sous-catégorie P1 (Installations électriques des bâtiments)"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Lot 4 (Villages de Toernich, Udange et Sesselich)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Lot 1 (Villages de Guirsch, Heckbous, Frassem et Seymerich)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Lot 1 (Villages de Guirsch, Heckbous, Frassem et Seymerich)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Lot 6 (Villages de Autelhaut, Autelbas-Barnich, Weyler, Stehnen et Sterpenich)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Lot 6 (Villages de Autelhaut, Autelbas-Barnich, Weyler, Stehnen et Sterpenich)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Lot 2 (Villages de Stockem, Fouches et Sampont)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Lot 2 (Villages de Stockem, Fouches et Sampont)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Lot 5 (Villages de Waltzing et Clairefontaine)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Lot 5 (Villages de Waltzing et Clairefontaine)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Lot 3 (Villages de Viville, Freylange, Heinsch et Bonnert)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Lot 3 (Villages de Viville, Freylange, Heinsch et Bonnert)"
+       "text": "Maison de Repos et de Soins de Gosselies - Installation d'une infrastructure réseau, WiFi et des équipements centraux du système d'appel infirmier"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "ffa319f3-62fd-44ac-939f-82d7336990be"
+    "55aad7b2-ce85-46d0-aa0b-ee104a56f9dc",
+    "2d6c8144-f45f-435c-a6c3-4ea0936329d8",
+    "d2f08ffc-1743-4f77-9640-35e1b1b03765"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE341"
+    "BE32B"
    ],
    "organisation": {
-    "organisationId": 5462,
+    "organisationId": 319,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "DE",
-      "text": "Administration Communale de la Ville d'Arlon"
+      "language": "NL",
+      "text": "CPAS de Charleroi"
      },
      {
       "language": "EN",
-      "text": "Administration Communale de la Ville d'Arlon"
+      "text": "CPAS de Charleroi"
      },
      {
-      "language": "NL",
-      "text": "Administration Communale de la Ville d'Arlon"
+      "language": "DE",
+      "text": "CPAS de Charleroi"
+     },
+     {
+      "language": "FR",
+      "text": "CPAS de Charleroi"
      }
     ],
-    "tree": "200004.200021.272.5462"
+    "tree": "200004.200022.319"
    },
-   "procedureId": "870770d4-a2f3-44ea-8078-9bca7afdcddb",
+   "procedureId": "3141d3c4-4a45-4f08-b061-8265e68f4d2d",
    "publicationDate": "2026-12-03",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP093-3267/6276/MS-PNSPP/26-3267_002"
+    "PPP0G9-4922/6365/2026-SBat0205_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d1311d92-5604-4f90-a29a-cef880b1c194",
+   "publicationWorkspaceId": "cc23d820-e8c2-41cf-a99b-d00ecfc6c24c",
    "publishedAt": [
-    "2026-12-03T00:00:46.268399"
+    "2026-10-14T13:24:45.020248",
+    "2026-12-03T08:59:45.014355",
+    "2026-11-18T12:36:46.011633"
    ],
-   "referenceNumber": "PPP093-3267/6276/MS-PNSPP/26-3267_002",
+   "referenceNumber": "PPP0G9-4922/6365/2026-SBat0205_001",
    "sentAt": [
-    "2026-12-03T00:00:46.268399"
+    "2026-10-14T13:24:45.020248",
+    "2026-12-03T08:59:45.014355",
+    "2026-11-18T12:36:46.011633"
    ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "79957000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Diensten voor het organiseren van veilingen"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'organisation de ventes aux enchères"
-      },
-      {
-       "language": "DE",
-       "text": "Organisation von Auktionen"
-      },
-      {
-       "language": "EN",
-       "text": "Auction organisation services"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "79957000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Diensten voor het organiseren van veilingen"
-     },
-     {
-      "language": "FR",
-      "text": "Services d'organisation de ventes aux enchères"
-     },
-     {
-      "language": "DE",
-      "text": "Organisation von Auktionen"
-     },
-     {
-      "language": "EN",
-      "text": "Auction organisation services"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-03",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "De verschillende aanbestedende overheden beschikken op regelmatige basis over diverse materialen, goederen en voertuigen die niet meer voldoen voor de dagelijkse werking maar die toch nog een financiële waarde hebben. Het is wenselijk een raamovereenkomst met één opdrachtnemer af te sluiten voor de duur van 4 jaar om de verkoop van deze items te behartigen"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0D1-6584/6784/2026-6584",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0D1-6584/6784/2026-6584",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Aankoopcentrale Stad Hasselt - Raamovereenkomst voor het aanstellen van een veilinghuis"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-03",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De verschillende aanbestedende overheden beschikken op regelmatige basis over diverse materialen, goederen en voertuigen die niet meer voldoen voor de dagelijkse werking maar die toch nog een financiële waarde hebben. Het is wenselijk een raamovereenkomst met één opdrachtnemer af te sluiten voor de duur van 4 jaar om de verkoop van deze items te behartigen"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Aankoopcentrale Stad Hasselt - Raamovereenkomst voor het aanstellen van een veilinghuis"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "f2221758-0e54-4fb5-ac40-d8f25709ad4b"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE224"
-   ],
-   "organisation": {
-    "organisationId": 685,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Stad Hasselt"
-     },
-     {
-      "language": "DE",
-      "text": "Stad Hasselt"
-     },
-     {
-      "language": "FR",
-      "text": "Hasselt"
-     },
-     {
-      "language": "EN",
-      "text": "Hasselt"
-     }
-    ],
-    "tree": "200004.200021.685"
-   },
-   "procedureId": "82b7420c-fd3b-4b40-91d5-fcce8d0db819",
-   "publicationDate": "2026-12-03",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0D1-6584/6784/2026-6584_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f4d60ecf-e4c8-476d-a6fc-100ace4aa6d0",
-   "publishedAt": [
-    "2026-12-03T00:00:46.090733"
-   ],
-   "referenceNumber": "PPP0D1-6584/6784/2026-6584_002",
-   "sentAt": [
-    "2026-12-03T00:00:46.090733"
-   ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-18T08:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "43200000-5",
+     "code": "39110000-6",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Machines de terrassement et d'excavation et pièces détachées"
+       "language": "NL",
+       "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
       },
       {
-       "language": "NL",
-       "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
+       "language": "FR",
+       "text": "Sièges, chaises et articles assimilés, et pièces connexes"
       },
       {
        "language": "DE",
-       "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+       "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
       },
       {
        "language": "EN",
-       "text": "Earthmoving and excavating machinery, and associated parts"
+       "text": "Seats, chairs and related products, and associated parts"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "43200000-5",
+    "code": "39110000-6",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Machines de terrassement et d'excavation et pièces détachées"
+      "language": "NL",
+      "text": "Zitmeubelen, stoelen en aanverwante producten, en bijbehorende onderdelen"
      },
      {
-      "language": "NL",
-      "text": "Grondverzet- en graafmachines, en bijbehorende onderdelen"
+      "language": "FR",
+      "text": "Sièges, chaises et articles assimilés, et pièces connexes"
      },
      {
       "language": "DE",
-      "text": "Erdbewegungs- und Erdaushubmaschinen sowie zugehörige Teile"
+      "text": "Sitze, Stühle sowie Zubehörprodukte und -teile"
      },
      {
       "language": "EN",
-      "text": "Earthmoving and excavating machinery, and associated parts"
+      "text": "Seats, chairs and related products, and associated parts"
      }
     ]
    },
@@ -594,18 +544,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Leveren van een minigraver en compacte kniklader."
+      "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07A-1424/6100/2026-640",
+    "number": "PPP088-2257/6441/2026/KAT_01/STAD",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07A-1424/6100/2026-640",
+    "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD",
     "titles": [
      {
       "language": "NL",
-      "text": "Leveren van een minigraver en compacte kniklader."
+      "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
      }
     ]
    },
@@ -615,27 +565,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Leveren van een compacte kniklader"
+       "text": "Huur, levering, transport, modulaire opbouw en afbouw van tijdelijke publiekstribunes met inklapbare kuipzetels voor de Kattenstoet in Ieper op 8 en 9 mei 2027.  Gewenste capaciteiten: Grote Markt A+B+C samen minimum 3.195 zitplaatsen; Fochlaan t.h.v. Belfius minimum 519 zitplaatsen; Vandenpeereboomplein minimum 893 zitplaatsen plus een bijkomende tribune van ca. 372 zitplaatsen; Elverdingestraat minimum 246 zitplaatsen.  De opgegeven capaciteit mag beperkt afwijken om technische redenen. De inschrijver vermeldt per tribune de effectieve capaciteit, afmetingen, aantal rijen en opgangen en bezorgt bij voorkeur een schematisch plan.  Na toewijzing kunnen alle locaties samen met de Technische Dienst worden afgestapt. De definitieve inplanting wordt in overleg vastgelegd, rekening houdend met beschikbare ruimte, zichtbaarheid, veiligheid, bereikbaarheid en parcours.  De offerte omvat alle kosten voor huur, transport, levering, opbouw en afbouw. De inschrijver vermeldt de startdatum en duur van de opbouw en de planning van de afbouw. Afbouw wordt in principe aangevat op maandag 10 mei 2027.   De tribunes moeten modulair zijn en voorzien van individuele inklapbare kuipzetels. Goede zichtbaarheid op de stoet en veilige toegangen/opgangen zijn vereist. De inschrijver vermeldt per locatie de voorgestelde afmetingen, het aantal rijen, het aantal zitplaatsen en het aantal/positie van de opgangen en bezorgt bij voorkeur een schematisch tribune- of inplantingsplan. De opdrachtnemer staat in voor correcte en veilige montage en bezorgt de nodige technische documenten en attesten. In de offerte wordt aangegeven welke keuringen/attesten inbegrepen zijn en welke eventueel ten laste van de opdrachtgever vallen (incl. de kosten om deze keuringen uit te voeren of attesten te behalen). Referentie vorige editie: Grote Markt A 417 plaatsen, B 1.731, C 1.047 (= 3.195); Vandenpeereboomplein A 807 en B 372; Elverdingestraat 249; Fochlaan A 186 en B 153 volgens de beschikbare plannen. Voor 2027 gelden de hierboven vermelde gewenste minimumcapaciteiten. "
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Leveren van een compacte kniklader"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Leveren van een minigraver"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Leveren van een minigraver"
+       "text": "Huur, levering, opbouw en afbouw van tijdelijke publiekstribunes voor Kattenstoet 2027"
       }
      ]
     }
@@ -644,51 +580,51 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "b90fbe4f-f105-431a-bfc0-dd030015724f"
+    "ae99d533-6c50-40ad-b99e-1a61938f58a5"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE212"
+    "BE253"
    ],
    "organisation": {
-    "organisationId": 185,
+    "organisationId": 222,
     "organisationNames": [
      {
+      "language": "NL",
+      "text": "Ieper"
+     },
+     {
       "language": "FR",
-      "text": "Putte"
+      "text": "Ieper"
      },
      {
       "language": "DE",
-      "text": "Putte"
+      "text": "Ieper"
      },
      {
       "language": "EN",
-      "text": "Putte"
-     },
-     {
-      "language": "NL",
-      "text": "Gemeente Putte"
+      "text": "Ieper"
      }
     ],
-    "tree": "200004.200021.185"
+    "tree": "200004.200021.222"
    },
-   "procedureId": "2000e361-03d8-429f-83db-900cd5309cd1",
+   "procedureId": "e49f0334-9a1a-4f5e-b3ad-1d4651cc2257",
    "publicationDate": "2026-12-03",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07A-1424/6100/2026-640_002"
+    "PPP088-2257/6441/2026/KAT_01/STAD_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9e1cb80b-2a42-4700-a099-115b32061f31",
+   "publicationWorkspaceId": "4ed400ec-0ea1-40b2-975d-d1094e204bce",
    "publishedAt": [
-    "2026-12-03T00:00:45.020753"
+    "2026-12-03T08:57:45.011158"
    ],
-   "referenceNumber": "PPP07A-1424/6100/2026-640_002",
+   "referenceNumber": "PPP088-2257/6441/2026/KAT_01/STAD_003",
    "sentAt": [
-    "2026-12-03T00:00:45.020753"
+    "2026-12-03T08:57:45.011158"
    ],
    "tedPublished": false
   }
