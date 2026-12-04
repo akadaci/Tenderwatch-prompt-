@@ -1,14 +1,35 @@
 {
- "updated": "2026-12-04T21:01:48Z",
+ "updated": "2026-12-04T23:02:15Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 833,
- "kept": 359,
- "count": 4264,
+ "received": 834,
+ "kept": 360,
+ "count": 4265,
  "new_ids": [
-  "bda-3c72585a-fa1e-486b-af1c-5c69bcb4b32b"
+  "bda-77fb1124-2b04-4e31-b2a4-0601dbf4d967"
  ],
  "records": [
+  {
+   "id": "bda-77fb1124-2b04-4e31-b2a4-0601dbf4d967",
+   "source_type": "BDA",
+   "nom": "Upgrade HVAC Control Building",
+   "lieu": "Flandre-Occidentale",
+   "province": "Flandre-Occidentale",
+   "mo": "Gassco AS",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/77fb1124-2b04-4e31-b2a4-0601dbf4d967",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Bulletin des Adjudications, réf. PPP11L-87/6056/2026/075 (attribution, sous-type eForms E4), publié le 2026-12-05.",
+   "date_publication": "2026-12-05",
+   "cpv": "45331000",
+   "ted_ref": "",
+   "notes": "Upgrade HVAC Control Building",
+   "procedure": "6d033ef7-00f0-4755-bb3c-6261bc65fd92",
+   "dossier": "PPP11L-87/6056/2026/075",
+   "first_seen": "2026-12-04T23:02:15Z"
+  },
   {
    "id": "bda-2d098d7f-2e57-4663-a827-e1d2bac3597e",
    "source_type": "BDA",
@@ -7289,7 +7310,7 @@
    "verif_date": "2026-12-04",
    "preuve": "Bulletin des Adjudications, réf. 2026001 (attribution, sous-type eForms 29), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45317000,45343000,45316000,45317300,09330000,09331000,45312100,31430000,31625100,31158000",
+   "cpv": "45317000,31625100,45316000,45317300,09330000,09331000,45312100,31430000,45343000,31158000",
    "ted_ref": "",
    "notes": "Deze fase van het nieuwbouwproject voor Scouts Buken-Delle betreft de verdere realisatie van het bouwproject. Fase 1 (wind- en waterdicht) is reeds vergund en in uitvoer. Fase 2 (sanitair, verwarming, ventilatie & elektriciteit) is reeds vergund en is in uitvoer. Deze Fase 3 omvat alles wat veilghei",
    "procedure": "fee051f3-7855-45b7-a5b1-f6448cedb114",

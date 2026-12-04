@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298350
+  "totalCount": 298351
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -57,6 +57,141 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45331000-6",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Installeren van verwarming, ventilatie en airconditioning"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
+      },
+      {
+       "language": "EN",
+       "text": "Heating, ventilation and air-conditioning installation work"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45331000-6",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Installeren van verwarming, ventilatie en airconditioning"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
+     },
+     {
+      "language": "EN",
+      "text": "Heating, ventilation and air-conditioning installation work"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-05",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Upgrade HVAC Control Building"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D25",
+    "number": "PPP11L-87/6056/2026/075",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP11L-87/6056/2026/075",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Upgrade HVAC Control Building"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-05",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Upgrade HVAC Control Building"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Upgrade HVAC Control Building"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "19bc1cdb-3b8a-40c2-8587-0de637ed8f7d"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE251"
+   ],
+   "organisation": {
+    "organisationId": 1828,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Gassco AS"
+     },
+     {
+      "language": "DE",
+      "text": "Gassco AS"
+     },
+     {
+      "language": "NL",
+      "text": "Gassco AS"
+     },
+     {
+      "language": "EN",
+      "text": "Gassco AS"
+     }
+    ],
+    "tree": "200004.200036.1828"
+   },
+   "procedureId": "6d033ef7-00f0-4755-bb3c-6261bc65fd92",
+   "publicationDate": "2026-12-05",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP11L-87/6056/2026/075_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "77fb1124-2b04-4e31-b2a4-0601dbf4d967",
+   "publishedAt": [
+    "2026-12-05T00:00:46.020675"
+   ],
+   "referenceNumber": "PPP11L-87/6056/2026/075_001",
+   "sentAt": [
+    "2026-12-05T00:00:46.020675"
+   ],
+   "tedPublished": false
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -354,119 +489,88 @@
    ],
    "tedPublished": false,
    "vaultSubmissionDeadline": "2026-12-11T10:00:00"
-  },
+  }
+ ],
+ "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45300000-0",
+     "code": "45331000-6",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Installatiewerkzaamheden in de bouw"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'équipement du bâtiment"
+       "text": "Installeren van verwarming, ventilatie en airconditioning"
       },
       {
        "language": "DE",
-       "text": "Bauinstallationsarbeiten"
+       "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
       },
       {
        "language": "EN",
-       "text": "Building installation work"
+       "text": "Heating, ventilation and air-conditioning installation work"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
+    "code": "45331000-6",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
+      "text": "Installeren van verwarming, ventilatie en airconditioning"
      },
      {
       "language": "DE",
-      "text": "Bauarbeiten"
+      "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
+     },
+     {
+      "language": "EN",
+      "text": "Heating, ventilation and air-conditioning installation work"
      }
     ]
    },
-   "dispatchDate": "2026-12-04",
+   "dispatchDate": "2026-12-05",
    "dossier": {
-    "accreditations": {
-     "N1": 2
-    },
+    "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le présent marché a pour objet de sécuriser certains volets télescopiques du réseau métro de Bruxelles avec un système qui empêchera le déplacement du volet si une personne est détectée dans le plan de fermeture de celui-ci. La détection, la sécurisation du volet et l’adaptation de la signalisation font l’objet du présent marché."
-     },
-     {
       "language": "NL",
-      "text": "Deze opdracht heeft als voorwerp de beveiliging van telescopîsche luiken van het brusselse metronet met een systeem dat verhindert het verplaatsting van het luik als er iemand wordt gedetecteerd in het sluitingsvlak ervan De detectie, de beveiligings en de signalisatieaanpassing maken deel uit van deze opdracht."
+      "text": "Upgrade HVAC Control Building"
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "N1",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
+    "enterpriseCategories": [],
     "legalBasis": "D25",
-    "number": "DITP-DIOV BM CSC-BB I3387",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "DITP-DIOV BM CSC-BB I3387",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "PPP11L-87/6056/2026/075",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP11L-87/6056/2026/075",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor de levering, de installatie en de indienststelling van beveiligingssysteem van telescopische luiken van het Brussels metronet van de M.I.V.B."
-     },
-     {
-      "language": "FR",
-      "text": "Accord-cadre pour la fourniture, l’installation et la mise en service d’une sécurisation de volets télescopiques pour le réseau de métro STIB de Bruxelles"
+      "text": "Upgrade HVAC Control Building"
      }
     ]
    },
-   "insertionDate": "2026-11-05",
+   "insertionDate": "2026-12-05",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Le présent marché a pour objet de sécuriser certains volets télescopiques du réseau métro de Bruxelles avec un système qui empêchera le déplacement du volet si une personne est détectée dans le plan de fermeture de celui-ci. La détection, la sécurisation du volet et l’adaptation de la signalisation font l’objet du présent marché"
-      },
-      {
        "language": "NL",
-       "text": "Deze opdracht heeft als voorwerp de beveiliging van telescopîsche luiken van het brusselse metronet met een systeem dat verhindert het verplaatsting van het luik als er iemand wordt gedetecteerd in het sluitingsvlak ervan De detectie, de beveiligings en de signalisatieaanpassing maken deel uit van deze opdracht."
+       "text": "Upgrade HVAC Control Building"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "DITP-DIOV BM CSC-BB I3387 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "DITP-DIOV BM CSC-BB I3387 - 1"
+       "text": "Upgrade HVAC Control Building"
       }
      ]
     }
@@ -475,189 +579,51 @@
     "WORKS"
    ],
    "noticeIds": [
-    "3a796ae8-d088-4531-aee3-61b628d936e9",
-    "360df42c-8aea-4983-97ba-4b357c6c8a38",
-    "98072eeb-8066-4289-bd37-7bdc547b184d"
-   ],
-   "noticeSubType": "17",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 7579,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Directie Infrastructuur Openbaar Vervoer"
-     },
-     {
-      "language": "FR",
-      "text": "Direction Infrastructure Transports Publics"
-     }
-    ],
-    "tree": "200003.200017.61.4632.7577.7579"
-   },
-   "procedureId": "f0d8184c-9e26-4fe1-a86e-1d125a3d86d5",
-   "publicationDate": "2026-12-04",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "DITP-DIOV BM CSC-BB I3387_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "01bd63e1-b761-45d2-9bb3-9f1d2f5c99f2",
-   "publishedAt": [
-    "2026-12-04T08:04:46.021356",
-    "2026-11-05T14:44:46.021152",
-    "2026-11-06T09:47:46.024531"
-   ],
-   "referenceNumber": "DITP-DIOV BM CSC-BB I3387_pub01",
-   "sentAt": [
-    "2026-12-04T08:04:46.021356",
-    "2026-11-05T14:44:46.021152",
-    "2026-11-06T09:47:46.024531"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-18T10:00:00"
-  }
- ],
- "exemple_attribution": [
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "60130000-8",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Diensten voor speciaal personenvervoer over land"
-      },
-      {
-       "language": "FR",
-       "text": "Services spécialisés de transport routier de passagers"
-      },
-      {
-       "language": "EN",
-       "text": "Special-purpose road passenger-transport services"
-      },
-      {
-       "language": "DE",
-       "text": "Personensonderbeförderung (Straße)"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "60130000-8",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Diensten voor speciaal personenvervoer over land"
-     },
-     {
-      "language": "FR",
-      "text": "Services spécialisés de transport routier de passagers"
-     },
-     {
-      "language": "EN",
-      "text": "Special-purpose road passenger-transport services"
-     },
-     {
-      "language": "DE",
-      "text": "Personensonderbeförderung (Straße)"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-04",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "VITO wenst een raamovereenkomst af te sluiten met een professionele dienstverlener voor het ter beschikking stellen van chauffeurs voor zakelijke verplaatsingen van VITO-medewerkers. De dienstverlening staat open voor alle medewerkers van VITO. Naar verwachting zal de dienstverlening in eerste instantie voornamelijk worden ingezet voor de CEO en leden van het directieteam. De chauffeur rijdt in principe met het voertuig dat door de betrokken VITO-medewerker ter beschikking wordt gesteld. Het betreft hoofdzakelijk elektrische voertuigen. De opdrachtnemer dient bijgevolg geen eigen voertuig ter beschikking te stellen, tenzij dit uitzonderlijk en afzonderlijk zou worden overeengekomen. VITO verwacht gemiddeld circa drie keer per week gebruik te maken van de dienstverlening. Dit volume is indicatief en houdt geen gegarandeerde minimale afname in. De opdrachten vinden hoofdzakelijk plaats in België. Occasioneel kunnen buitenlandse verplaatsingen worden gevraagd, voornamelijk naar Nederland, Duitsland, Luxemburg en Frankrijk en, in onderling overleg, naar andere Europese bestemmingen."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Raamovereenkomst voor professionele chauffeurdiensten"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-04",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "VITO wenst een raamovereenkomst af te sluiten met een professionele dienstverlener voor het ter beschikking stellen van chauffeurs voor zakelijke verplaatsingen van VITO-medewerkers. De dienstverlening staat open voor alle medewerkers van VITO. Naar verwachting zal de dienstverlening in eerste instantie voornamelijk worden ingezet voor de CEO en leden van het directieteam. De chauffeur rijdt in principe met het voertuig dat door de betrokken VITO-medewerker ter beschikking wordt gesteld. Het betreft hoofdzakelijk elektrische voertuigen. De opdrachtnemer dient bijgevolg geen eigen voertuig ter beschikking te stellen, tenzij dit uitzonderlijk en afzonderlijk zou worden overeengekomen. VITO verwacht gemiddeld circa drie keer per week gebruik te maken van de dienstverlening. Dit volume is indicatief en houdt geen gegarandeerde minimale afname in. De opdrachten vinden hoofdzakelijk plaats in België. Occasioneel kunnen buitenlandse verplaatsingen worden gevraagd, voornamelijk naar Nederland, Duitsland, Luxemburg en Frankrijk en, in onderling overleg, naar andere Europese bestemmingen."
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Raamovereenkomst voor professionele chauffeurdiensten"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "492b3fa1-d234-40b6-8316-c4e2d82d3ae1"
+    "19bc1cdb-3b8a-40c2-8587-0de637ed8f7d"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE213"
+    "BE251"
    ],
    "organisation": {
-    "organisationId": 5690,
+    "organisationId": 1828,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "VITO"
-     },
-     {
-      "language": "NL",
-      "text": "VITO"
-     },
-     {
       "language": "FR",
-      "text": "VITO"
+      "text": "Gassco AS"
      },
      {
       "language": "DE",
-      "text": "VITO"
+      "text": "Gassco AS"
+     },
+     {
+      "language": "NL",
+      "text": "Gassco AS"
+     },
+     {
+      "language": "EN",
+      "text": "Gassco AS"
      }
     ],
-    "tree": "200003.200015.73.4641.5690"
+    "tree": "200004.200036.1828"
    },
-   "procedureId": "60ae626e-cf20-4890-976f-94ccf4e0f19f",
-   "publicationDate": "2026-12-04",
+   "procedureId": "6d033ef7-00f0-4755-bb3c-6261bc65fd92",
+   "publicationDate": "2026-12-05",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027_002"
+    "PPP11L-87/6056/2026/075_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "37fa9234-6c08-41a0-ab47-569d580820b1",
+   "publicationWorkspaceId": "77fb1124-2b04-4e31-b2a4-0601dbf4d967",
    "publishedAt": [
-    "2026-12-04T07:46:45.032267"
+    "2026-12-05T00:00:46.020675"
    ],
-   "referenceNumber": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027_002",
+   "referenceNumber": "PPP11L-87/6056/2026/075_001",
    "sentAt": [
-    "2026-12-04T07:46:45.032267"
+    "2026-12-05T00:00:46.020675"
    ],
    "tedPublished": false
   }
