@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-04T19:01:44Z",
+ "updated": "2026-12-04T19:54:26Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 831,
- "kept": 357,
- "count": 4262,
- "new_ids": [],
+ "received": 832,
+ "kept": 358,
+ "count": 4263,
+ "new_ids": [
+  "bda-7dd3c4f9-eca9-498a-a2fa-8b90417914b7"
+ ],
  "records": [
   {
    "id": "bda-2d098d7f-2e57-4663-a827-e1d2bac3597e",
@@ -1728,6 +1730,27 @@
    "procedure": "80b92acc-9804-439d-9bdb-3d70a2b10612",
    "dossier": "PPP0IA-829/6683/26140",
    "first_seen": "2026-11-10T15:01:31Z"
+  },
+  {
+   "id": "bda-7dd3c4f9-eca9-498a-a2fa-8b90417914b7",
+   "source_type": "BDA",
+   "nom": "Het Groeipad - Renovatie kleuterklassen",
+   "lieu": "Anvers",
+   "province": "Anvers",
+   "mo": "Katholiek Onderwijs Bisdom Antwerpen ZuidkANT",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/7dd3c4f9-eca9-498a-a2fa-8b90417914b7",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Bulletin des Adjudications, réf. 8B211540 (avis de marché, sous-type eForms E3), publié le 2026-12-04.",
+   "date_publication": "2026-12-04",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "Renovatie kleuterklassen",
+   "procedure": "e86d6aeb-6ed0-4870-9607-08bbbd362471",
+   "dossier": "8B211540",
+   "first_seen": "2026-12-04T19:54:26Z"
   },
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
@@ -7245,7 +7268,7 @@
    "verif_date": "2026-12-04",
    "preuve": "Bulletin des Adjudications, réf. 2026001 (attribution, sous-type eForms 29), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45317000,31625100,45316000,45317300,09330000,09331000,45312100,31430000,45343000,31158000",
+   "cpv": "45317000,45343000,45316000,45317300,09330000,09331000,45312100,31430000,31625100,31158000",
    "ted_ref": "",
    "notes": "Deze fase van het nieuwbouwproject voor Scouts Buken-Delle betreft de verdere realisatie van het bouwproject. Fase 1 (wind- en waterdicht) is reeds vergund en in uitvoer. Fase 2 (sanitair, verwarming, ventilatie & elektriciteit) is reeds vergund en is in uitvoer. Deze Fase 3 omvat alles wat veilghei",
    "procedure": "fee051f3-7855-45b7-a5b1-f6448cedb114",
