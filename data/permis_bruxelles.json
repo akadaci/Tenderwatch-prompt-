@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-04T03:02:37Z",
+ "updated": "2026-12-04T05:01:50Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 62,
- "kept": 7,
- "count": 281,
- "new_ids": [],
+ "received": 79,
+ "kept": 11,
+ "count": 285,
+ "new_ids": [
+  "nova-04/PU/2055150",
+  "nova-03/PU/2054918",
+  "nova-03/PU/2054694",
+  "nova-16/PU/2054557"
+ ],
  "records": [
   {
    "id": "nova-01/PU/2055066",
@@ -72,6 +77,22 @@
    "first_seen": "2026-12-03T13:01:44Z"
   },
   {
+   "id": "nova-04/PU/2055150",
+   "source_type": "Permis",
+   "nom": "Permis d'urbanisme privé",
+   "lieu": "Rue Montoyer 24, 1000 Bruxelles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='04/PU/2055150'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Demande de permis 04/PU/2055150 reçue le 2026-12-03 (urban.brussels, service NOVA), surface projetée 3791 m².",
+   "date_publication": "2026-12-03",
+   "notes": "Autorité : Bruxelles",
+   "first_seen": "2026-12-04T05:01:50Z"
+  },
+  {
    "id": "nova-13/PU/2054954",
    "source_type": "Permis",
    "nom": "Régularisation simplifiée sur pied de l’article 330, §3 du CoBAT de la division d’un immeuble de commerce en un commerce et quatre unités de logement aux étages",
@@ -104,6 +125,22 @@
    "first_seen": "2026-12-03T13:01:44Z"
   },
   {
+   "id": "nova-03/PU/2054918",
+   "source_type": "Permis",
+   "nom": "mettre en conformité un immeuble en vue de la vente d’un appartement duplex +1 / +2",
+   "lieu": "Rue du Broek 1b, 1082 Berchem-Sainte-Agathe",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='03/PU/2054918'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Demande de permis 03/PU/2054918 reçue le 2026-12-02 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-02",
+   "notes": "Autorité : Berchem-Sainte-Agathe",
+   "first_seen": "2026-12-04T05:01:50Z"
+  },
+  {
    "id": "nova-04/PU/2054691",
    "source_type": "Permis",
    "nom": "Ajouter une toiture à mansardée à versant, aménager une partie des caves en habitation (vers la cour en sous sol) et réorganiser l'immeuble de 2 logements en 3 logements (1 duplex 1 chambre, un studio",
@@ -118,6 +155,38 @@
    "date_publication": "2026-12-01",
    "notes": "Autorité : Bruxelles",
    "first_seen": "2026-12-02T13:01:48Z"
+  },
+  {
+   "id": "nova-03/PU/2054694",
+   "source_type": "Permis",
+   "nom": "mettre en conformité deux immeubles comprenant en situation de fait deux commerces au rez-de-chaussée et quatre logements aux étages, vers un ensemble comprenant deux commerces au rez-de-chaussée et t",
+   "lieu": "Chaussée de Gand 1241, 1082 Berchem-Sainte-Agathe",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='03/PU/2054694'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Demande de permis 03/PU/2054694 reçue le 2026-12-01 (urban.brussels, service NOVA), surface projetée 701 m².",
+   "date_publication": "2026-12-01",
+   "notes": "Autorité : Berchem-Sainte-Agathe",
+   "first_seen": "2026-12-04T05:01:50Z"
+  },
+  {
+   "id": "nova-16/PU/2054557",
+   "source_type": "Permis",
+   "nom": "réaliser 3 balcons en façade arrière pour 3 appartements",
+   "lieu": "Chaussée de Waterloo 746, 1180 Uccle",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='16/PU/2054557'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Demande de permis 16/PU/2054557 reçue le 2026-12-01 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-01",
+   "notes": "Autorité : Uccle",
+   "first_seen": "2026-12-04T05:01:50Z"
   },
   {
    "id": "nova-07/PU/2054440",
