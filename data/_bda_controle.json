@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298251
+  "totalCount": 298268
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -64,12 +64,12 @@
        "text": "Rasenmäher"
       },
       {
-       "language": "NL",
-       "text": "Grasmaaiers"
-      },
-      {
        "language": "EN",
        "text": "Lawnmowers"
+      },
+      {
+       "language": "NL",
+       "text": "Grasmaaiers"
       },
       {
        "language": "FR",
@@ -496,11 +496,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -547,12 +547,12 @@
        "text": "Rasenmäher"
       },
       {
-       "language": "NL",
-       "text": "Grasmaaiers"
-      },
-      {
        "language": "EN",
        "text": "Lawnmowers"
+      },
+      {
+       "language": "NL",
+       "text": "Grasmaaiers"
       },
       {
        "language": "FR",
