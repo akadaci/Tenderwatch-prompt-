@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T19:54:26Z",
+ "updated": "2026-12-04T21:01:48Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 832,
- "kept": 358,
- "count": 4263,
+ "received": 833,
+ "kept": 359,
+ "count": 4264,
  "new_ids": [
-  "bda-7dd3c4f9-eca9-498a-a2fa-8b90417914b7"
+  "bda-3c72585a-fa1e-486b-af1c-5c69bcb4b32b"
  ],
  "records": [
   {
@@ -1682,7 +1682,7 @@
    "verif_date": "2026-12-04",
    "preuve": "Bulletin des Adjudications, réf. PPP0KV-560/6136/2026_AH_USI (avis de marché, sous-type eForms 16), publié le 2026-12-04.",
    "date_publication": "2026-12-04",
-   "cpv": "45000000,45311200,45400000,45331000,45300000",
+   "cpv": "45000000,45311200,45331000,45400000,45300000",
    "ted_ref": "",
    "notes": "Le présent marché a pour objet la rénovation du service de soins intensifs du site d’Ath. Cette rénovation aura lieu au sein du service préalablement déménagé de son activité dans des locaux provisoirement aménagés à cet effet. Cependant, le lieu où se dérouleront les travaux est adjacent au bloc op",
    "procedure": "00a40c12-664a-450b-a688-ae6f2ef5c899",
@@ -1751,6 +1751,27 @@
    "procedure": "e86d6aeb-6ed0-4870-9607-08bbbd362471",
    "dossier": "8B211540",
    "first_seen": "2026-12-04T19:54:26Z"
+  },
+  {
+   "id": "bda-3c72585a-fa1e-486b-af1c-5c69bcb4b32b",
+   "source_type": "BDA",
+   "nom": "Design & Build Moerbeke Kinderdagverblijf fase 1 en Design fase 2",
+   "lieu": "Flandre-Orientale",
+   "province": "Flandre-Orientale",
+   "mo": "i-mens",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/3c72585a-fa1e-486b-af1c-5c69bcb4b32b",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Bulletin des Adjudications, réf. PPP0ZJ-194/6281/2026/194 (avis de marché, sous-type eForms 16), publié le 2026-12-04.",
+   "date_publication": "2026-12-04",
+   "cpv": "45214100,45210000,45000000,45400000,45215221",
+   "ted_ref": "",
+   "notes": "Design & Build Moerbeke Kinderdagverblijf fase 1 en Design fase 2",
+   "procedure": "5f1bf9fa-909e-4879-8b83-6faea9d85da7",
+   "dossier": "PPP0ZJ-194/6281/2026/194",
+   "first_seen": "2026-12-04T21:01:48Z"
   },
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
@@ -3677,7 +3698,7 @@
    "verif_date": "2026-12-04",
    "preuve": "Bulletin des Adjudications, réf. BRUGGE-2026-030-LD (avis de marché, sous-type eForms 16), publié le 2026-12-03.",
    "date_publication": "2026-12-03",
-   "cpv": "71410000,90711000,90711400",
+   "cpv": "71410000,90711400,90711000",
    "ted_ref": "",
    "notes": "Brugge wenst met deze opdracht 1 studiebureau aan te stellen voor het voldoen aan de plan-MER-procedure (het opmaken van de plan-MER-screening en de plan-MER) bij gemeentelijke stedenbouwkundige verordeningen en gemeentelijke Ruimtelijke Uitvoeringsplannen. Brugge beschikt vandaag over 3 gemeentelij",
    "procedure": "fbc9fc18-de80-462a-85e0-d92ae47b70ae",
@@ -6491,7 +6512,7 @@
    "verif_date": "2026-12-04",
    "preuve": "Bulletin des Adjudications, réf. PPP00W-766/6090/OZVB/noodtrap-gevelherstel/2026/766 (avis de marché, sous-type eForms 16), publié le 2026-12-01.",
    "date_publication": "2026-12-01",
-   "cpv": "45000000,45262670,45262400",
+   "cpv": "45000000,45262400,45262670",
    "ted_ref": "",
    "notes": "Plaatsen van een noodtrap en gevelherstel",
    "procedure": "df2aa939-5271-4489-af5d-f53aa843253c",
