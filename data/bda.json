@@ -1,19 +1,12 @@
 {
- "updated": "2026-12-04T11:01:46Z",
+ "updated": "2026-12-04T11:16:59Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 759,
  "kept": 318,
- "count": 4227,
+ "count": 4228,
  "new_ids": [
-  "bda-e6043992-6fbf-4abd-8856-4356787fe11a",
-  "bda-aada9f7d-b2e3-43fa-8ce6-e23d70f25c91",
-  "bda-ac53376f-499a-43c0-8778-7739d8a115d8",
-  "bda-fa1dcc5a-4616-4287-92c0-51f66046efde",
-  "bda-fa596026-78b7-4231-a757-290c2323f0e1",
-  "bda-5fc7347d-0148-40d4-b402-37748799d8fe",
-  "bda-b282e9d7-c18a-4f5e-8bd0-5999520ccaf8",
-  "bda-f21b490c-1e72-4cbb-8618-bdf3e94f695d"
+  "bda-e44836a0-a319-46a2-8759-12105410cc9b"
  ],
  "records": [
   {
@@ -897,6 +890,27 @@
    "procedure": "c9781c91-dfc9-4a66-a0e7-f253b6365de3",
    "dossier": "PPP0CY-972/6051/2026-047",
    "first_seen": "2026-12-04T11:01:46Z"
+  },
+  {
+   "id": "bda-e44836a0-a319-46a2-8759-12105410cc9b",
+   "source_type": "BDA",
+   "nom": "Quincaillerie 2027",
+   "lieu": "Brabant wallon",
+   "province": "Brabant wallon",
+   "mo": "Commune de Grez-Doiceau",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/e44836a0-a319-46a2-8759-12105410cc9b",
+   "verif": "vérifié",
+   "verif_date": "2026-12-04",
+   "preuve": "Bulletin des Adjudications, réf. CMP2027-014 (attribution, sous-type eForms E4), publié le 2026-12-04.",
+   "date_publication": "2026-12-04",
+   "cpv": "44316400",
+   "ted_ref": "",
+   "notes": "Désigner le fournisseur de quincaillerie et petits outillages pour l'année 2027",
+   "procedure": "7de981af-5457-4040-aa07-992a8419e168",
+   "dossier": "CMP2027-014",
+   "first_seen": "2026-12-04T11:16:59Z"
   },
   {
    "id": "bda-6ef17c33-5bff-4aa5-8f0b-389a028fe03c",
