@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298268
+  "totalCount": 298292
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -57,239 +57,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "16311000-8",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Rasenmäher"
-      },
-      {
-       "language": "EN",
-       "text": "Lawnmowers"
-      },
-      {
-       "language": "NL",
-       "text": "Grasmaaiers"
-      },
-      {
-       "language": "FR",
-       "text": "Tondeuses à gazon"
-      }
-     ]
-    },
-    {
-     "code": "16311100-9",
+     "code": "60130000-8",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Maaimachines voor gazons, parken of sportvelden"
-      },
-      {
-       "language": "DE",
-       "text": "Mäher für Rasenflächen, Parkanlagen oder Sportplätze"
+       "text": "Diensten voor speciaal personenvervoer over land"
       },
       {
        "language": "FR",
-       "text": "Tondeuses à gazon pour pelouses, parcs ou terrains de sports"
+       "text": "Services spécialisés de transport routier de passagers"
       },
       {
        "language": "EN",
-       "text": "Lawn, park or sports-ground mowers"
+       "text": "Special-purpose road passenger-transport services"
+      },
+      {
+       "language": "DE",
+       "text": "Personensonderbeförderung (Straße)"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "16311000-8",
+    "code": "60130000-8",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Rasenmäher"
+      "language": "NL",
+      "text": "Diensten voor speciaal personenvervoer over land"
      },
      {
-      "language": "NL",
-      "text": "Grasmaaiers"
+      "language": "FR",
+      "text": "Services spécialisés de transport routier de passagers"
      },
      {
       "language": "EN",
-      "text": "Lawnmowers"
-     },
-     {
-      "language": "FR",
-      "text": "Tondeuses à gazon"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-04",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Acquisition d'une tondeuse autoportée avec cabine"
-     },
-     {
-      "language": "NL",
-      "text": "Aankoop van een zitmaaier met cabine"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0QI-1432/6171/26-066 CAAC",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Acquisition d'une tondeuse autoportée avec cabine"
-     },
-     {
-      "language": "NL",
-      "text": "Aankoop van een zitmaaier met cabine"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-04",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Acquisition d'une tondeuse autoportée avec cabine"
-      },
-      {
-       "language": "NL",
-       "text": "Aankoop van een zitmaaier met cabine"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Acquisition d'une tondeuse autoportée avec cabine"
-      },
-      {
-       "language": "NL",
-       "text": "Aankoop van een zitmaaier met cabine"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "49d4e947-0af3-42d6-a04f-64b93c114e29"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 473,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Anderlecht"
+      "text": "Special-purpose road passenger-transport services"
      },
      {
       "language": "DE",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "NL",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "EN",
-      "text": "Anderlecht"
-     }
-    ],
-    "tree": "200004.200021.473"
-   },
-   "procedureId": "f5e0c998-ed19-4a5b-8644-2d473c333f97",
-   "publicationDate": "2026-12-04",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0QI-1432/6171/26-066 CAAC_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f4e2fb78-b556-4537-92e3-b6a524e8bdb3",
-   "publishedAt": [
-    "2026-12-04T00:00:48.05475"
-   ],
-   "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC_002",
-   "sentAt": [
-    "2026-12-04T00:00:48.05475"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "38000000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
-      },
-      {
-       "language": "NL",
-       "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
-      },
-      {
-       "language": "EN",
-       "text": "Laboratory, optical and precision equipments (excl. glasses)"
-      },
-      {
-       "language": "DE",
-       "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
-      }
-     ]
-    },
-    {
-     "code": "33793000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Verrerie de laboratoire"
-      },
-      {
-       "language": "NL",
-       "text": "Glaswerk voor laboratoria"
-      },
-      {
-       "language": "EN",
-       "text": "Laboratory glassware"
-      },
-      {
-       "language": "DE",
-       "text": "Glaswaren für Laboratorien"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "38000000-5",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
-     },
-     {
-      "language": "NL",
-      "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
-     },
-     {
-      "language": "EN",
-      "text": "Laboratory, optical and precision equipments (excl. glasses)"
-     },
-     {
-      "language": "DE",
-      "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
+      "text": "Personensonderbeförderung (Straße)"
      }
     ]
    },
@@ -299,18 +105,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "In het kader van de uitbouw en ingebruikname van een nieuwe  state-of-the-art onderzoeksinfrastructuur in het Ostend Science Park wenst VITO diverse materialen, toestellen en laboratoriumbenodigdheden aan te kopen bij 1 coördinerende partij."
+      "text": "VITO wenst een raamovereenkomst af te sluiten met een professionele dienstverlener voor het ter beschikking stellen van chauffeurs voor zakelijke verplaatsingen van VITO-medewerkers. De dienstverlening staat open voor alle medewerkers van VITO. Naar verwachting zal de dienstverlening in eerste instantie voornamelijk worden ingezet voor de CEO en leden van het directieteam. De chauffeur rijdt in principe met het voertuig dat door de betrokken VITO-medewerker ter beschikking wordt gesteld. Het betreft hoofdzakelijk elektrische voertuigen. De opdrachtnemer dient bijgevolg geen eigen voertuig ter beschikking te stellen, tenzij dit uitzonderlijk en afzonderlijk zou worden overeengekomen. VITO verwacht gemiddeld circa drie keer per week gebruik te maken van de dienstverlening. Dit volume is indicatief en houdt geen gegarandeerde minimale afname in. De opdrachten vinden hoofdzakelijk plaats in België. Occasioneel kunnen buitenlandse verplaatsingen worden gevraagd, voornamelijk naar Nederland, Duitsland, Luxemburg en Frankrijk en, in onderling overleg, naar andere Europese bestemmingen."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP04G-1343/6427/1343-LABO-OST",
+    "number": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP04G-1343/6427/1343-LABO-OST",
+    "referenceNumber": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Laboglaswerk, -toestellen, toebehoren en consumables voor VITO Oostende"
+      "text": "Raamovereenkomst voor professionele chauffeurdiensten"
      }
     ]
    },
@@ -320,26 +127,26 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "In het kader van de uitbouw en ingebruikname van een nieuwe  state-of-the-art onderzoeksinfrastructuur in het Ostend Science Park wenst VITO diverse materialen, toestellen en laboratoriumbenodigdheden aan te kopen bij 1 coördinerende partij."
+       "text": "VITO wenst een raamovereenkomst af te sluiten met een professionele dienstverlener voor het ter beschikking stellen van chauffeurs voor zakelijke verplaatsingen van VITO-medewerkers. De dienstverlening staat open voor alle medewerkers van VITO. Naar verwachting zal de dienstverlening in eerste instantie voornamelijk worden ingezet voor de CEO en leden van het directieteam. De chauffeur rijdt in principe met het voertuig dat door de betrokken VITO-medewerker ter beschikking wordt gesteld. Het betreft hoofdzakelijk elektrische voertuigen. De opdrachtnemer dient bijgevolg geen eigen voertuig ter beschikking te stellen, tenzij dit uitzonderlijk en afzonderlijk zou worden overeengekomen. VITO verwacht gemiddeld circa drie keer per week gebruik te maken van de dienstverlening. Dit volume is indicatief en houdt geen gegarandeerde minimale afname in. De opdrachten vinden hoofdzakelijk plaats in België. Occasioneel kunnen buitenlandse verplaatsingen worden gevraagd, voornamelijk naar Nederland, Duitsland, Luxemburg en Frankrijk en, in onderling overleg, naar andere Europese bestemmingen."
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Laboglaswerk, -toestellen, toebehoren en consumables voor VITO Oostende"
+       "text": "Raamovereenkomst voor professionele chauffeurdiensten"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "9da508af-6a7e-463e-9faa-a3eb9c7a7bc4"
+    "492b3fa1-d234-40b6-8316-c4e2d82d3ae1"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE255"
+    "BE213"
    ],
    "organisation": {
     "organisationId": 5690,
@@ -363,243 +170,400 @@
     ],
     "tree": "200003.200015.73.4641.5690"
    },
-   "procedureId": "802b520f-c92c-4f91-a6ff-594b096c4525",
+   "procedureId": "60ae626e-cf20-4890-976f-94ccf4e0f19f",
    "publicationDate": "2026-12-04",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP04G-1343/6427/1343-LABO-OST_002"
+    "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3112c68f-f3fe-4f8b-91d0-a2578d27e145",
+   "publicationWorkspaceId": "37fa9234-6c08-41a0-ab47-569d580820b1",
    "publishedAt": [
-    "2026-12-04T00:00:47.818512"
+    "2026-12-04T07:46:45.032267"
    ],
-   "referenceNumber": "PPP04G-1343/6427/1343-LABO-OST_002",
+   "referenceNumber": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027_002",
    "sentAt": [
-    "2026-12-04T00:00:47.818512"
+    "2026-12-04T07:46:45.032267"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "39162000-5",
+     "code": "45316100-6",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Matériel d'enseignement"
-      },
-      {
-       "language": "EN",
-       "text": "Educational equipment"
-      },
-      {
        "language": "DE",
-       "text": "Lehrmaterial"
+       "text": "Installation von Beleuchtungsanlagen im Freien"
       },
       {
        "language": "NL",
-       "text": "Onderwijsuitrusting"
+       "text": "Installeren van buitenverlichting"
+      },
+      {
+       "language": "FR",
+       "text": "Installation d'appareils d'éclairage extérieur"
+      },
+      {
+       "language": "EN",
+       "text": "Installation of outdoor illumination equipment"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "39162000-5",
+    "code": "45316100-6",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Matériel d'enseignement"
-     },
-     {
-      "language": "EN",
-      "text": "Educational equipment"
-     },
-     {
       "language": "DE",
-      "text": "Lehrmaterial"
+      "text": "Installation von Beleuchtungsanlagen im Freien"
      },
      {
       "language": "NL",
-      "text": "Onderwijsuitrusting"
+      "text": "Installeren van buitenverlichting"
+     },
+     {
+      "language": "FR",
+      "text": "Installation d'appareils d'éclairage extérieur"
+     },
+     {
+      "language": "EN",
+      "text": "Installation of outdoor illumination equipment"
      }
     ]
    },
    "dispatchDate": "2026-12-04",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "P2": 3
+    },
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
-     },
-     {
       "language": "FR",
-      "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
+      "text": "Ce marché concerne: Les travaux visent  à équiper les zones de faisceaux  (B, D, K, trans-container et fais-ceau A Stand à gasoil) en gare de Châtelet, des poteaux basculants avec des lumi-naires à technologie LED pour de raisons sécuritaires lors des manœuvres et de cir-culations des personnes. Les travaux (voir annexe 2 plans) se dérouleront en deux phases avec interruption des travaux entre les deux phases dont la première partie, qui se fera sans coupures, concerne les faisceaux B (une grande partie), le faisceau K Nord et Sud (une grande partie), le faisceau Trans container et le faisceau stand à gasoil. La seconde partie qui se fera sous coupures concerne le cul de sac et la tête de faisceau K.  Les travaux comprennent en ordre principal : Sur base de l’étude photométrique complète remise en annexe 2 de ce présent cahier des charges, les travaux suivants seront exécutés :    La réalisation des études pour le dimensionnement des massifs d’ancrage des poteaux basculants fournis par Infrabel;   La réalisation des études relatives aux longueurs et sections de câbles à fournir et à poser ;   Analyse des terres excédentaires avant leur évacuation en dehors des installa-tions d’Infrabel;   La réalisation des massifs d’ancrage des poteaux basculants ;   La pose des poteaux basculants fournis par Infrabel ;   La pose des luminaires à technologie LED fournis par Infrabel ;    Pose et raccordement des armoires d’alimentation ;   La fourniture, le tirage et la pose de câbles (en tranchée) de puissance du Poste Moyenne Tension vers les armoires d’alimentation (fournies par Infrabel) et de ces armoires d’alimentation vers les poteaux basculants et raccordement des poteaux basculants avec luminaires à technologie LED ;   Fourniture et pose de câbles de terre entre armoires et poteaux et entre po-teaux ;   Raccordement de la mise à la terre des poteaux ;   La fourniture d’un plan AS-BUILT de l’implantation des poteaux basculants ;   La fourniture d’un plan AS-BUILT, en coordonnées Lambert, de la situation fi-nale de la pose de câbles permettant de retrouver l’emplacement de tous les câbles (repérage précis) ;"
      }
     ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0QI-1434/6168/26-057 CAAC",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1434/6168/26-057 CAAC",
+    "enterpriseCategories": [
+     {
+      "categoryCode": "P2",
+      "levels": [
+       3,
+       2,
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D25",
+    "number": "5743526063",
+    "procurementProcedureType": "S_NEG_W_CALL_25",
+    "referenceNumber": "5743526063",
     "titles": [
      {
-      "language": "NL",
-      "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
-     },
-     {
       "language": "FR",
-      "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
+      "text": "L130 Gare de Châtelet - Travaux d'installation d'un éclairage des faisceaux par des poteaux basculants"
      }
     ]
    },
-   "insertionDate": "2026-12-04",
+   "insertionDate": "2026-11-09",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
-      },
-      {
        "language": "FR",
-       "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
+       "text": "Ce marché concerne: Les travaux visent  à équiper les zones de faisceaux  (B, D, K, trans-container et fais-ceau A Stand à gasoil) en gare de Châtelet, des poteaux basculants avec des lumi-naires à technologie LED pour de raisons sécuritaires lors des manœuvres et de cir-culations des personnes. Les travaux (voir annexe 2 plans) se dérouleront en deux phases avec interruption des travaux entre les deux phases dont la première partie, qui se fera sans coupures, concerne les faisceaux B (une grande partie), le faisceau K Nord et Sud (une grande partie), le faisceau Trans container et le faisceau stand à gasoil. La seconde partie qui se fera sous coupures concerne le cul de sac et la tête de faisceau K.  Les travaux comprennent en ordre principal : Sur base de l’étude photométrique complète remise en annexe 2 de ce présent cahier des charges, les travaux suivants seront exécutés :    La réalisation des études pour le dimensionnement des massifs d’ancrage des poteaux basculants fournis par Infrabel;   La réalisation des études relatives aux longueurs et sections de câbles à fournir et à poser ;   Analyse des terres excédentaires avant leur évacuation en dehors des installa-tions d’Infrabel;   La réalisation des massifs d’ancrage des poteaux basculants ;   La pose des poteaux basculants fournis par Infrabel ;   La pose des luminaires à technologie LED fournis par Infrabel ;    Pose et raccordement des armoires d’alimentation ;   La fourniture, le tirage et la pose de câbles (en tranchée) de puissance du Poste Moyenne Tension vers les armoires d’alimentation (fournies par Infrabel) et de ces armoires d’alimentation vers les poteaux basculants et raccordement des poteaux basculants avec luminaires à technologie LED ;   Fourniture et pose de câbles de terre entre armoires et poteaux et entre po-teaux ;   Raccordement de la mise à la terre des poteaux ;   La fourniture d’un plan AS-BUILT de l’implantation des poteaux basculants ;   La fourniture d’un plan AS-BUILT, en coordonnées Lambert, de la situation fi-nale de la pose de câbles permettant de retrouver l’emplacement de tous les câbles (repérage précis)"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Aankoop van materiaal in het kader van redelijke aanpassingen voor de Franstalige gemeentelijke scholen."
-      },
-      {
        "language": "FR",
-       "text": "Acquisition de matériel lié aux \"Aménagements raisonnables\" dans les écoles communales francophones"
+       "text": "5743526063 -1-L130 Gare de Châtelet - Travaux d'installation d'un éclairage des faisceaux par des poteaux basculants"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "WORKS"
    ],
    "noticeIds": [
-    "7bb2dccc-2b3d-4061-b64a-a9e23c415933"
+    "c417cae3-664f-4334-99bc-861c75e6a73d",
+    "99fd5c82-17f1-4dc5-b87c-15a848c7e8ec",
+    "41be1981-6801-4218-8787-af5e936ec7cd",
+    "5118a751-0e4f-4a7f-a4bb-85b2cb01f8fc"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "17",
+   "nutsCodes": [
+    "BE32B"
+   ],
+   "organisation": {
+    "organisationId": 17122,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "NL",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "FR",
+      "text": "Infrabel Projects South"
+     },
+     {
+      "language": "DE",
+      "text": "Infrabel Projects South"
+     }
+    ],
+    "tree": "200002.200014.4784.17122"
+   },
+   "procedureId": "7f8b3e0c-9001-4531-a89a-b3964bf43571",
+   "publicationDate": "2026-12-04",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "5743526063_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "054c5d3f-7ec7-4ab3-bdd3-e17696eb52a2",
+   "publishedAt": [
+    "2026-11-09T10:20:46.020191",
+    "2026-11-26T13:58:46.017432",
+    "2026-11-09T00:00:47.814007",
+    "2026-12-04T09:04:46.014303"
+   ],
+   "referenceNumber": "5743526063_pub01",
+   "sentAt": [
+    "2026-11-09T10:20:46.020191",
+    "2026-11-26T13:58:46.017432",
+    "2026-11-09T00:00:47.814007",
+    "2026-12-04T09:04:46.014303"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-11T10:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45300000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Installatiewerkzaamheden in de bouw"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'équipement du bâtiment"
+      },
+      {
+       "language": "DE",
+       "text": "Bauinstallationsarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Building installation work"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45000000-7",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-04",
+   "dossier": {
+    "accreditations": {
+     "N1": 2
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le présent marché a pour objet de sécuriser certains volets télescopiques du réseau métro de Bruxelles avec un système qui empêchera le déplacement du volet si une personne est détectée dans le plan de fermeture de celui-ci. La détection, la sécurisation du volet et l’adaptation de la signalisation font l’objet du présent marché."
+     },
+     {
+      "language": "NL",
+      "text": "Deze opdracht heeft als voorwerp de beveiliging van telescopîsche luiken van het brusselse metronet met een systeem dat verhindert het verplaatsting van het luik als er iemand wordt gedetecteerd in het sluitingsvlak ervan De detectie, de beveiligings en de signalisatieaanpassing maken deel uit van deze opdracht."
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "N1",
+      "levels": [
+       1,
+       2
+      ]
+     }
+    ],
+    "legalBasis": "D25",
+    "number": "DITP-DIOV BM CSC-BB I3387",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "DITP-DIOV BM CSC-BB I3387",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Raamovereenkomst voor de levering, de installatie en de indienststelling van beveiligingssysteem van telescopische luiken van het Brussels metronet van de M.I.V.B."
+     },
+     {
+      "language": "FR",
+      "text": "Accord-cadre pour la fourniture, l’installation et la mise en service d’une sécurisation de volets télescopiques pour le réseau de métro STIB de Bruxelles"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-05",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le présent marché a pour objet de sécuriser certains volets télescopiques du réseau métro de Bruxelles avec un système qui empêchera le déplacement du volet si une personne est détectée dans le plan de fermeture de celui-ci. La détection, la sécurisation du volet et l’adaptation de la signalisation font l’objet du présent marché"
+      },
+      {
+       "language": "NL",
+       "text": "Deze opdracht heeft als voorwerp de beveiliging van telescopîsche luiken van het brusselse metronet met een systeem dat verhindert het verplaatsting van het luik als er iemand wordt gedetecteerd in het sluitingsvlak ervan De detectie, de beveiligings en de signalisatieaanpassing maken deel uit van deze opdracht."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "DITP-DIOV BM CSC-BB I3387 - 1"
+      },
+      {
+       "language": "FR",
+       "text": "DITP-DIOV BM CSC-BB I3387 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "3a796ae8-d088-4531-aee3-61b628d936e9",
+    "360df42c-8aea-4983-97ba-4b357c6c8a38",
+    "98072eeb-8066-4289-bd37-7bdc547b184d"
+   ],
+   "noticeSubType": "17",
    "nutsCodes": [
     "BE100"
    ],
    "organisation": {
-    "organisationId": 473,
+    "organisationId": 7579,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Anderlecht"
+      "language": "NL",
+      "text": "Directie Infrastructuur Openbaar Vervoer"
      },
      {
       "language": "FR",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "NL",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "EN",
-      "text": "Anderlecht"
+      "text": "Direction Infrastructure Transports Publics"
      }
     ],
-    "tree": "200004.200021.473"
+    "tree": "200003.200017.61.4632.7577.7579"
    },
-   "procedureId": "923ddb83-4d09-421d-8645-3abe66a36034",
+   "procedureId": "f0d8184c-9e26-4fe1-a86e-1d125a3d86d5",
    "publicationDate": "2026-12-04",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0QI-1434/6168/26-057 CAAC_002"
+    "DITP-DIOV BM CSC-BB I3387_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "90d60550-8539-4d3d-b532-57b5d4315725",
+   "publicationWorkspaceId": "01bd63e1-b761-45d2-9bb3-9f1d2f5c99f2",
    "publishedAt": [
-    "2026-12-04T00:00:46.026508"
+    "2026-12-04T08:04:46.021356",
+    "2026-11-05T14:44:46.021152",
+    "2026-11-06T09:47:46.024531"
    ],
-   "referenceNumber": "PPP0QI-1434/6168/26-057 CAAC_002",
+   "referenceNumber": "DITP-DIOV BM CSC-BB I3387_pub01",
    "sentAt": [
-    "2026-12-04T00:00:46.026508"
+    "2026-12-04T08:04:46.021356",
+    "2026-11-05T14:44:46.021152",
+    "2026-11-06T09:47:46.024531"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-18T10:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "16311000-8",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Rasenmäher"
-      },
-      {
-       "language": "EN",
-       "text": "Lawnmowers"
-      },
-      {
-       "language": "NL",
-       "text": "Grasmaaiers"
-      },
-      {
-       "language": "FR",
-       "text": "Tondeuses à gazon"
-      }
-     ]
-    },
-    {
-     "code": "16311100-9",
+     "code": "60130000-8",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Maaimachines voor gazons, parken of sportvelden"
-      },
-      {
-       "language": "DE",
-       "text": "Mäher für Rasenflächen, Parkanlagen oder Sportplätze"
+       "text": "Diensten voor speciaal personenvervoer over land"
       },
       {
        "language": "FR",
-       "text": "Tondeuses à gazon pour pelouses, parcs ou terrains de sports"
+       "text": "Services spécialisés de transport routier de passagers"
       },
       {
        "language": "EN",
-       "text": "Lawn, park or sports-ground mowers"
+       "text": "Special-purpose road passenger-transport services"
+      },
+      {
+       "language": "DE",
+       "text": "Personensonderbeförderung (Straße)"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "16311000-8",
+    "code": "60130000-8",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Rasenmäher"
-     },
-     {
       "language": "NL",
-      "text": "Grasmaaiers"
-     },
-     {
-      "language": "EN",
-      "text": "Lawnmowers"
+      "text": "Diensten voor speciaal personenvervoer over land"
      },
      {
       "language": "FR",
-      "text": "Tondeuses à gazon"
+      "text": "Services spécialisés de transport routier de passagers"
+     },
+     {
+      "language": "EN",
+      "text": "Special-purpose road passenger-transport services"
+     },
+     {
+      "language": "DE",
+      "text": "Personensonderbeförderung (Straße)"
      }
     ]
    },
@@ -608,27 +572,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Acquisition d'une tondeuse autoportée avec cabine"
-     },
-     {
       "language": "NL",
-      "text": "Aankoop van een zitmaaier met cabine"
+      "text": "VITO wenst een raamovereenkomst af te sluiten met een professionele dienstverlener voor het ter beschikking stellen van chauffeurs voor zakelijke verplaatsingen van VITO-medewerkers. De dienstverlening staat open voor alle medewerkers van VITO. Naar verwachting zal de dienstverlening in eerste instantie voornamelijk worden ingezet voor de CEO en leden van het directieteam. De chauffeur rijdt in principe met het voertuig dat door de betrokken VITO-medewerker ter beschikking wordt gesteld. Het betreft hoofdzakelijk elektrische voertuigen. De opdrachtnemer dient bijgevolg geen eigen voertuig ter beschikking te stellen, tenzij dit uitzonderlijk en afzonderlijk zou worden overeengekomen. VITO verwacht gemiddeld circa drie keer per week gebruik te maken van de dienstverlening. Dit volume is indicatief en houdt geen gegarandeerde minimale afname in. De opdrachten vinden hoofdzakelijk plaats in België. Occasioneel kunnen buitenlandse verplaatsingen worden gevraagd, voornamelijk naar Nederland, Duitsland, Luxemburg en Frankrijk en, in onderling overleg, naar andere Europese bestemmingen."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0QI-1432/6171/26-066 CAAC",
+    "number": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC",
+    "referenceNumber": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Acquisition d'une tondeuse autoportée avec cabine"
-     },
-     {
       "language": "NL",
-      "text": "Aankoop van een zitmaaier met cabine"
+      "text": "Raamovereenkomst voor professionele chauffeurdiensten"
      }
     ]
    },
@@ -637,76 +594,67 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Acquisition d'une tondeuse autoportée avec cabine"
-      },
-      {
        "language": "NL",
-       "text": "Aankoop van een zitmaaier met cabine"
+       "text": "VITO wenst een raamovereenkomst af te sluiten met een professionele dienstverlener voor het ter beschikking stellen van chauffeurs voor zakelijke verplaatsingen van VITO-medewerkers. De dienstverlening staat open voor alle medewerkers van VITO. Naar verwachting zal de dienstverlening in eerste instantie voornamelijk worden ingezet voor de CEO en leden van het directieteam. De chauffeur rijdt in principe met het voertuig dat door de betrokken VITO-medewerker ter beschikking wordt gesteld. Het betreft hoofdzakelijk elektrische voertuigen. De opdrachtnemer dient bijgevolg geen eigen voertuig ter beschikking te stellen, tenzij dit uitzonderlijk en afzonderlijk zou worden overeengekomen. VITO verwacht gemiddeld circa drie keer per week gebruik te maken van de dienstverlening. Dit volume is indicatief en houdt geen gegarandeerde minimale afname in. De opdrachten vinden hoofdzakelijk plaats in België. Occasioneel kunnen buitenlandse verplaatsingen worden gevraagd, voornamelijk naar Nederland, Duitsland, Luxemburg en Frankrijk en, in onderling overleg, naar andere Europese bestemmingen."
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Acquisition d'une tondeuse autoportée avec cabine"
-      },
-      {
        "language": "NL",
-       "text": "Aankoop van een zitmaaier met cabine"
+       "text": "Raamovereenkomst voor professionele chauffeurdiensten"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "49d4e947-0af3-42d6-a04f-64b93c114e29"
+    "492b3fa1-d234-40b6-8316-c4e2d82d3ae1"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE213"
    ],
    "organisation": {
-    "organisationId": 473,
+    "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "DE",
-      "text": "Anderlecht"
+      "language": "EN",
+      "text": "VITO"
      },
      {
       "language": "NL",
-      "text": "Anderlecht"
+      "text": "VITO"
      },
      {
-      "language": "EN",
-      "text": "Anderlecht"
+      "language": "FR",
+      "text": "VITO"
+     },
+     {
+      "language": "DE",
+      "text": "VITO"
      }
     ],
-    "tree": "200004.200021.473"
+    "tree": "200003.200015.73.4641.5690"
    },
-   "procedureId": "f5e0c998-ed19-4a5b-8644-2d473c333f97",
+   "procedureId": "60ae626e-cf20-4890-976f-94ccf4e0f19f",
    "publicationDate": "2026-12-04",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0QI-1432/6171/26-066 CAAC_002"
+    "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f4e2fb78-b556-4537-92e3-b6a524e8bdb3",
+   "publicationWorkspaceId": "37fa9234-6c08-41a0-ab47-569d580820b1",
    "publishedAt": [
-    "2026-12-04T00:00:48.05475"
+    "2026-12-04T07:46:45.032267"
    ],
-   "referenceNumber": "PPP0QI-1432/6171/26-066 CAAC_002",
+   "referenceNumber": "PPP04G-1375/6650/RO - inhuren chauffeur - VITO 2027_002",
    "sentAt": [
-    "2026-12-04T00:00:48.05475"
+    "2026-12-04T07:46:45.032267"
    ],
    "tedPublished": false
   }
