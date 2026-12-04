@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-04T05:01:46Z",
+ "updated": "2026-12-04T07:02:18Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 697,
+ "received": 698,
  "kept": 297,
  "count": 4212,
- "new_ids": [
-  "bda-da123f53-3f03-46ed-9530-5268529e5d60",
-  "bda-01403d58-54fb-4b39-b1ba-a66a64f019d7",
-  "bda-345fccc9-db8f-4883-a909-3786bbf77bc5",
-  "bda-c92c5ee9-9320-496b-a186-f5636d6d2afa",
-  "bda-d7d583d0-57e5-4457-8835-2b6d309c5872",
-  "bda-9c1ef601-e707-4d18-9029-471387a9a249",
-  "bda-3ce4a5a7-c310-459d-8a60-40cb3edf199a",
-  "bda-0471ae57-3025-4ba3-add2-476df7e435de"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-2d098d7f-2e57-4663-a827-e1d2bac3597e",
@@ -2445,7 +2436,7 @@
    "verif_date": "2026-12-04",
    "preuve": "Bulletin des Adjudications, réf. BRUGGE-2026-030-LD (avis de marché, sous-type eForms 16), publié le 2026-12-03.",
    "date_publication": "2026-12-03",
-   "cpv": "71410000,90711000,90711400",
+   "cpv": "71410000,90711400,90711000",
    "ted_ref": "",
    "notes": "Brugge wenst met deze opdracht 1 studiebureau aan te stellen voor het voldoen aan de plan-MER-procedure (het opmaken van de plan-MER-screening en de plan-MER) bij gemeentelijke stedenbouwkundige verordeningen en gemeentelijke Ruimtelijke Uitvoeringsplannen. Brugge beschikt vandaag over 3 gemeentelij",
    "procedure": "fbc9fc18-de80-462a-85e0-d92ae47b70ae",
