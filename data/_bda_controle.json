@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298351
+  "totalCount": 298352
  },
  "types": [
   "ACTIVE|10|['SERVICES']",
@@ -144,11 +144,11 @@
     "organisationId": 1828,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Gassco AS"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Gassco AS"
      },
      {
@@ -179,6 +179,142 @@
    "referenceNumber": "PPP11L-87/6056/2026/075_001",
    "sentAt": [
     "2026-12-05T00:00:46.020675"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72320000-4",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services de bases de données"
+      },
+      {
+       "language": "DE",
+       "text": "Datenbankdienste"
+      },
+      {
+       "language": "NL",
+       "text": "Databasediensten"
+      },
+      {
+       "language": "EN",
+       "text": "Database services"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72000000-5",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "NL",
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-05",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "aanleveren van hoteldata"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "GAC_2026_04053",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "GAC_2026_04053",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Meerjarenovereenkomst voor aankoop van hoteldata"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-05",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Meerjarenovereenkomst voor aankoop van hoteldata"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "GAC_2026_04053 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "80a8ad7b-8e5a-4e1a-a90d-af2695b451c5"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE211"
+   ],
+   "organisation": {
+    "organisationId": 711,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Antwerpen "
+     },
+     {
+      "language": "FR",
+      "text": "Antwerpen "
+     },
+     {
+      "language": "DE",
+      "text": "Antwerpen "
+     },
+     {
+      "language": "EN",
+      "text": "Antwerpen "
+     }
+    ],
+    "tree": "200004.200021.711"
+   },
+   "procedureId": "b7359ee1-b624-431f-90c6-7097f2a1d332",
+   "publicationDate": "2026-12-05",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "GAC_2026_04053_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "aa6b8112-8a58-4c33-b991-b00cb1cd923e",
+   "publishedAt": [
+    "2026-12-05T08:38:46.014249"
+   ],
+   "referenceNumber": "GAC_2026_04053_pub01",
+   "sentAt": [
+    "2026-12-05T08:38:46.014249"
    ],
    "tedPublished": false
   },
@@ -317,168 +453,6 @@
     "2026-12-04T07:46:45.032267"
    ],
    "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45316100-6",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installation von Beleuchtungsanlagen im Freien"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van buitenverlichting"
-      },
-      {
-       "language": "FR",
-       "text": "Installation d'appareils d'éclairage extérieur"
-      },
-      {
-       "language": "EN",
-       "text": "Installation of outdoor illumination equipment"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45316100-6",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Installation von Beleuchtungsanlagen im Freien"
-     },
-     {
-      "language": "NL",
-      "text": "Installeren van buitenverlichting"
-     },
-     {
-      "language": "FR",
-      "text": "Installation d'appareils d'éclairage extérieur"
-     },
-     {
-      "language": "EN",
-      "text": "Installation of outdoor illumination equipment"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-04",
-   "dossier": {
-    "accreditations": {
-     "P2": 3
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Ce marché concerne: Les travaux visent  à équiper les zones de faisceaux  (B, D, K, trans-container et fais-ceau A Stand à gasoil) en gare de Châtelet, des poteaux basculants avec des lumi-naires à technologie LED pour de raisons sécuritaires lors des manœuvres et de cir-culations des personnes. Les travaux (voir annexe 2 plans) se dérouleront en deux phases avec interruption des travaux entre les deux phases dont la première partie, qui se fera sans coupures, concerne les faisceaux B (une grande partie), le faisceau K Nord et Sud (une grande partie), le faisceau Trans container et le faisceau stand à gasoil. La seconde partie qui se fera sous coupures concerne le cul de sac et la tête de faisceau K.  Les travaux comprennent en ordre principal : Sur base de l’étude photométrique complète remise en annexe 2 de ce présent cahier des charges, les travaux suivants seront exécutés :    La réalisation des études pour le dimensionnement des massifs d’ancrage des poteaux basculants fournis par Infrabel;   La réalisation des études relatives aux longueurs et sections de câbles à fournir et à poser ;   Analyse des terres excédentaires avant leur évacuation en dehors des installa-tions d’Infrabel;   La réalisation des massifs d’ancrage des poteaux basculants ;   La pose des poteaux basculants fournis par Infrabel ;   La pose des luminaires à technologie LED fournis par Infrabel ;    Pose et raccordement des armoires d’alimentation ;   La fourniture, le tirage et la pose de câbles (en tranchée) de puissance du Poste Moyenne Tension vers les armoires d’alimentation (fournies par Infrabel) et de ces armoires d’alimentation vers les poteaux basculants et raccordement des poteaux basculants avec luminaires à technologie LED ;   Fourniture et pose de câbles de terre entre armoires et poteaux et entre po-teaux ;   Raccordement de la mise à la terre des poteaux ;   La fourniture d’un plan AS-BUILT de l’implantation des poteaux basculants ;   La fourniture d’un plan AS-BUILT, en coordonnées Lambert, de la situation fi-nale de la pose de câbles permettant de retrouver l’emplacement de tous les câbles (repérage précis) ;"
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "P2",
-      "levels": [
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D25",
-    "number": "5743526063",
-    "procurementProcedureType": "S_NEG_W_CALL_25",
-    "referenceNumber": "5743526063",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "L130 Gare de Châtelet - Travaux d'installation d'un éclairage des faisceaux par des poteaux basculants"
-     }
-    ]
-   },
-   "insertionDate": "2026-11-09",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Ce marché concerne: Les travaux visent  à équiper les zones de faisceaux  (B, D, K, trans-container et fais-ceau A Stand à gasoil) en gare de Châtelet, des poteaux basculants avec des lumi-naires à technologie LED pour de raisons sécuritaires lors des manœuvres et de cir-culations des personnes. Les travaux (voir annexe 2 plans) se dérouleront en deux phases avec interruption des travaux entre les deux phases dont la première partie, qui se fera sans coupures, concerne les faisceaux B (une grande partie), le faisceau K Nord et Sud (une grande partie), le faisceau Trans container et le faisceau stand à gasoil. La seconde partie qui se fera sous coupures concerne le cul de sac et la tête de faisceau K.  Les travaux comprennent en ordre principal : Sur base de l’étude photométrique complète remise en annexe 2 de ce présent cahier des charges, les travaux suivants seront exécutés :    La réalisation des études pour le dimensionnement des massifs d’ancrage des poteaux basculants fournis par Infrabel;   La réalisation des études relatives aux longueurs et sections de câbles à fournir et à poser ;   Analyse des terres excédentaires avant leur évacuation en dehors des installa-tions d’Infrabel;   La réalisation des massifs d’ancrage des poteaux basculants ;   La pose des poteaux basculants fournis par Infrabel ;   La pose des luminaires à technologie LED fournis par Infrabel ;    Pose et raccordement des armoires d’alimentation ;   La fourniture, le tirage et la pose de câbles (en tranchée) de puissance du Poste Moyenne Tension vers les armoires d’alimentation (fournies par Infrabel) et de ces armoires d’alimentation vers les poteaux basculants et raccordement des poteaux basculants avec luminaires à technologie LED ;   Fourniture et pose de câbles de terre entre armoires et poteaux et entre po-teaux ;   Raccordement de la mise à la terre des poteaux ;   La fourniture d’un plan AS-BUILT de l’implantation des poteaux basculants ;   La fourniture d’un plan AS-BUILT, en coordonnées Lambert, de la situation fi-nale de la pose de câbles permettant de retrouver l’emplacement de tous les câbles (repérage précis)"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "5743526063 -1-L130 Gare de Châtelet - Travaux d'installation d'un éclairage des faisceaux par des poteaux basculants"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "c417cae3-664f-4334-99bc-861c75e6a73d",
-    "99fd5c82-17f1-4dc5-b87c-15a848c7e8ec",
-    "41be1981-6801-4218-8787-af5e936ec7cd",
-    "5118a751-0e4f-4a7f-a4bb-85b2cb01f8fc"
-   ],
-   "noticeSubType": "17",
-   "nutsCodes": [
-    "BE32B"
-   ],
-   "organisation": {
-    "organisationId": 17122,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "NL",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "FR",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "DE",
-      "text": "Infrabel Projects South"
-     }
-    ],
-    "tree": "200002.200014.4784.17122"
-   },
-   "procedureId": "7f8b3e0c-9001-4531-a89a-b3964bf43571",
-   "publicationDate": "2026-12-04",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "5743526063_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "054c5d3f-7ec7-4ab3-bdd3-e17696eb52a2",
-   "publishedAt": [
-    "2026-11-09T10:20:46.020191",
-    "2026-11-26T13:58:46.017432",
-    "2026-11-09T00:00:47.814007",
-    "2026-12-04T09:04:46.014303"
-   ],
-   "referenceNumber": "5743526063_pub01",
-   "sentAt": [
-    "2026-11-09T10:20:46.020191",
-    "2026-11-26T13:58:46.017432",
-    "2026-11-09T00:00:47.814007",
-    "2026-12-04T09:04:46.014303"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-11T10:00:00"
   }
  ],
  "exemple_attribution": [
@@ -579,11 +553,11 @@
     "organisationId": 1828,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Gassco AS"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Gassco AS"
      },
      {
