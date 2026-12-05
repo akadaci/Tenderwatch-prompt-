@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-05T11:12:11Z",
+ "updated": "2026-12-05T13:01:37Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 67,
- "kept": 17,
- "count": 295,
- "new_ids": [],
+ "received": 65,
+ "kept": 18,
+ "count": 296,
+ "new_ids": [
+  "nova-07/PFD/2055342"
+ ],
  "records": [
+  {
+   "id": "nova-07/PFD/2055342",
+   "source_type": "Permis",
+   "nom": "Permis d'urbanisme délivré par le FD",
+   "lieu": "Chaussée de Neerstalle 91, 1190 Forest",
+   "type": "Permis d'urbanisme délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='07/PFD/2055342'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-05",
+   "preuve": "Demande de permis 07/PFD/2055342 reçue le 2026-12-05 (urban.brussels, service NOVA), surface projetée 3634 m².",
+   "date_publication": "2026-12-05",
+   "notes": "Autorité : BUP",
+   "first_seen": "2026-12-05T13:01:37Z"
+  },
   {
    "id": "nova-17/PU/2055208",
    "source_type": "Permis",
