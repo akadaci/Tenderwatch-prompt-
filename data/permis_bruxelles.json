@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-05T13:01:37Z",
+ "updated": "2026-12-05T15:01:51Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 65,
- "kept": 18,
+ "received": 62,
+ "kept": 17,
  "count": 296,
- "new_ids": [
-  "nova-07/PFD/2055342"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "nova-07/PFD/2055342",
