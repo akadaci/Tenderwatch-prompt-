@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298353
+  "totalCount": 298363
  },
  "types": [
   "ACTIVE|11|['WORKS']",
@@ -41,243 +41,372 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "51313000-9",
+     "code": "45233141-9",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Installatie van audio-uitrusting"
-      },
-      {
        "language": "DE",
-       "text": "Installation von Audiogeräten"
+       "text": "Straßeninstandhaltungsarbeiten"
       },
       {
        "language": "EN",
-       "text": "Installation services of sound equipment"
+       "text": "Road-maintenance works"
       },
       {
        "language": "FR",
-       "text": "Services d'installation de matériel audio"
-      }
-     ]
-    },
-    {
-     "code": "32342410-9",
-     "descriptions": [
+       "text": "Travaux d'entretien routier"
+      },
       {
        "language": "NL",
-       "text": "Geluidsuitrusting"
-      },
-      {
-       "language": "DE",
-       "text": "Akustische Ausrüstung"
-      },
-      {
-       "language": "FR",
-       "text": "Matériel de sonorisation"
-      },
-      {
-       "language": "EN",
-       "text": "Sound equipment"
+       "text": "Wegenonderhoud"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "32342410-9",
+    "code": "45233141-9",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Geluidsuitrusting"
-     },
-     {
       "language": "DE",
-      "text": "Akustische Ausrüstung"
-     },
-     {
-      "language": "FR",
-      "text": "Matériel de sonorisation"
+      "text": "Straßeninstandhaltungsarbeiten"
      },
      {
       "language": "EN",
-      "text": "Sound equipment"
+      "text": "Road-maintenance works"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'entretien routier"
+     },
+     {
+      "language": "NL",
+      "text": "Wegenonderhoud"
      }
     ]
    },
-   "dispatchDate": "2026-12-06",
+   "dispatchDate": "2026-12-07",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Betreft het leveren en plaatsen van een hoogwaardig geluidssysteem voor een theaterzaal. De inschrijver maakt een ontwerp met de vooropgestelde componenten, conform de technische beschrijving. "
+      "language": "FR",
+      "text": "Le présent projet, prévoit la réfection du chemin des fermes à Arville et des zones de la place du marché en recherche.   Concernant le chemin des fermes, les travaux comprennent notamment : - le délignage des bords de chaussées  - des purges localisées du revêtement dans des zones présentant des dégradations importantes - la pose d'une nouvelles couche de revêtement hydrocarboné  - la réalisation d'un enduit superficiel bicouche sur la chaussée  Concernant la place du marché, les travaux comprennent notamment :  - Le démontage en recherche des pavés de pierre existants  - La démolition en recherche de la fondation existante - La préparation et le compactage du fond de coffre - La mise en oeuvre d'une nouvelle fondation et sous fondation  - La repose des pavés de pierre et rejointoiement au mortier de ciment"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "2026/KAAI_TT_2",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "2026/KAAI_TT_2",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Transformatie en vernieuwing Kaaitheater - Geluidsinstallatie"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-01",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Betreft het leveren en plaatsen van een hoogwaardig geluidssysteem voor een theaterzaal. De inschrijver maakt een ontwerp met de vooropgestelde componenten. Het ontwerp bestaat uit luidsprekers, versterkers, processors, rocks en bekabeling samen met de noodzakelijke toebehoren voor een veilige montage"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "2026/KAAI_TT_2 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES",
-    "WORKS"
-   ],
-   "noticeIds": [
-    "a9e3b6d2-bf06-4cfe-89a3-dc432d2aeda5",
-    "e0517670-d1ef-4550-b56e-cd49f63f9886"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 3959,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Kaaitheater vzw"
-     },
-     {
-      "language": "NL",
-      "text": "Kaaitheater vzw"
-     },
-     {
-      "language": "FR",
-      "text": "Kaaitheater vzw"
-     },
-     {
-      "language": "DE",
-      "text": "Kaaitheater vzw"
-     }
-    ],
-    "tree": "200004.200032.3959"
-   },
-   "procedureId": "2e427484-62ff-4ae4-a6c9-c8b02abffc31",
-   "publicationDate": "2026-12-06",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "2026/KAAI_TT_2_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "135cb475-c90f-4f9a-bfd0-9edf2426039a",
-   "publishedAt": [
-    "2026-12-06T16:44:46.013372",
-    "2026-12-01T00:00:45.570182"
-   ],
-   "referenceNumber": "2026/KAAI_TT_2_pub01",
-   "sentAt": [
-    "2026-12-06T16:44:46.013372",
-    "2026-12-01T00:00:45.570182"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-19T15:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45261210-9",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Dakdekkerswerkzaamheden"
-      },
-      {
-       "language": "DE",
-       "text": "Dachdeckarbeiten"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de couverture"
-      },
-      {
-       "language": "EN",
-       "text": "Roof-covering work"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45261210-9",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Dakdekkerswerkzaamheden"
-     },
-     {
-      "language": "DE",
-      "text": "Dachdeckarbeiten"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de couverture"
-     },
-     {
-      "language": "EN",
-      "text": "Roof-covering work"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-06",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Verwijderen en vernieuwen van asbesthoudende leien, vernieuwen van dakhuid in roofing."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0OY-6898/6123/20261177",
+    "number": "PPP07P-1014/6139/2026-054",
     "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0OY-6898/6123/20261177",
+    "referenceNumber": "PPP07P-1014/6139/2026-054",
     "titles": [
      {
-      "language": "NL",
-      "text": "Nieuwe dakbedekking ATHENEUM SINT-TRUIDEN, CAMPUS TICHELRIJ"
+      "language": "FR",
+      "text": "Entretien ordinaire de voiries - 2025"
      }
     ]
    },
-   "insertionDate": "2026-11-16",
+   "insertionDate": "2026-12-07",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le présent projet, prévoit la réfection du chemin des fermes à Arville et des zones de la place du marché en recherche.   Concernant le chemin des fermes, les travaux comprennent notamment : - le délignage des bords de chaussées  - des purges localisées du revêtement dans des zones présentant des dégradations importantes - la pose d'une nouvelles couche de revêtement hydrocarboné  - la réalisation d'un enduit superficiel bicouche sur la chaussée  Concernant la place du marché, les travaux comprennent notamment :  - Le démontage en recherche des pavés de pierre existants  - La démolition en recherche de la fondation existante - La préparation et le compactage du fond de coffre - La mise en oeuvre d'une nouvelle fondation et sous fondation  - La repose des pavés de pierre et rejointoiement au mortier de ciment"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Entretien ordinaire de voiries - 2025"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "6314721d-8b90-4e0d-be94-ec591cbc4044"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE344"
+   ],
+   "organisation": {
+    "organisationId": 296,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Saint-Hubert"
+     },
+     {
+      "language": "DE",
+      "text": "Saint-Hubert"
+     },
+     {
+      "language": "FR",
+      "text": "Saint-Hubert"
+     },
+     {
+      "language": "NL",
+      "text": "Saint-Hubert"
+     }
+    ],
+    "tree": "200004.200021.296"
+   },
+   "procedureId": "5b1b8ad1-9588-4e3c-af79-34ee26358907",
+   "publicationDate": "2026-12-07",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07P-1014/6139/2026-054_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "474a56cb-2e1d-4824-a3aa-d827be7d3b8b",
+   "publishedAt": [
+    "2026-12-07T00:00:48.501511"
+   ],
+   "referenceNumber": "PPP07P-1014/6139/2026-054_001",
+   "sentAt": [
+    "2026-12-07T00:00:48.501511"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-18T00:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "73000000-2",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
+      },
+      {
+       "language": "FR",
+       "text": "Services de recherche et développement et services de conseil connexes"
+      },
+      {
+       "language": "DE",
+       "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+      },
+      {
+       "language": "EN",
+       "text": "Research and development services and related consultancy services"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "73000000-2",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
+     },
+     {
+      "language": "FR",
+      "text": "Services de recherche et développement et services de conseil connexes"
+     },
+     {
+      "language": "DE",
+      "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+     },
+     {
+      "language": "EN",
+      "text": "Research and development services and related consultancy services"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-07",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Ce marché porte sur une recherche rétrospective auprès de jeunes ayant connu, dans le contexte de l’aide à la jeunesse, une ou des mesures d’hébergement en famille d’accueil lors de leur enfance. L’objectif est de traiter la question suivante : « Lors d’un contexte d’hébergement en famille d’accueil, comment l’enfant parvient-il à développer ses liens avec les personnes significatives qui l'entourent, qu'il s'agisse des membres de sa famille d'origine, de sa famille d'accueil, de sa fratrie ou des professionnels intervenant dans son parcours ? »  Pour répondre à cet objectif, l’adjudicataire devra réaliser une démarche qualitative."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "011688",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "011688",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "MP011688_Liens dans famille d'accueil"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-07",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Ce marché porte sur une recherche rétrospective auprès de jeunes ayant connu, dans le contexte de l’aide à la jeunesse, une ou des mesures d’hébergement en famille d’accueil lors de leur enfance. L’objectif est de traiter la question suivante : « Lors d’un contexte d’hébergement en famille d’accueil, comment l’enfant parvient-il à développer ses liens avec les personnes significatives qui l'entourent, qu'il s'agisse des membres de sa famille d'origine, de sa famille d'accueil, de sa fratrie ou des professionnels intervenant dans son parcours ? »  Pour répondre à cet objectif, l’adjudicataire devra réaliser une démarche qualitative."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "011688 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "2ab00aa1-e949-48c2-91a0-4cc1a88dbddd"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE"
+   ],
+   "organisation": {
+    "organisationId": 5245,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Secrétariat général"
+     },
+     {
+      "language": "EN",
+      "text": "Secrétariat général"
+     },
+     {
+      "language": "DE",
+      "text": "Secrétariat général"
+     },
+     {
+      "language": "FR",
+      "text": "Secrétariat général"
+     }
+    ],
+    "tree": "200003.200018.2560.5245"
+   },
+   "procedureId": "f8110818-40e9-40be-b45c-823a18063887",
+   "publicationDate": "2026-12-07",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "011688_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "079b2c08-0bc9-4054-855d-5ba0c72998ef",
+   "publishedAt": [
+    "2026-12-07T00:00:48.179688"
+   ],
+   "referenceNumber": "011688_pub01",
+   "sentAt": [
+    "2026-12-07T00:00:48.179688"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-19T17:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "55000000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Diensten voor hotel, restaurant en detailhandel"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
+      },
+      {
+       "language": "EN",
+       "text": "Hotel, restaurant and retail trade services"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'hôtellerie, de restauration et de commerce au détail"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "55000000-0",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Diensten voor hotel, restaurant en detailhandel"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
+     },
+     {
+      "language": "EN",
+      "text": "Hotel, restaurant and retail trade services"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'hôtellerie, de restauration et de commerce au détail"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-07",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Concept Food&Beverage (met uitzondering van broodjes en viennoiseries)."
+     },
+     {
+      "language": "FR",
+      "text": "Concept Food&Beverage (à l’exception de sandwiches et viennoiseries)."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D23",
+    "number": "CM019BU2026-0012885",
+    "procurementProcedureType": "NEG_W_CALL_23",
+    "referenceNumber": "CM019BU2026-0012885",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Deelnemen aan een marktconsultatie in het station van DOORNIK, Concept FOOD&BEVERAGE."
+     },
+     {
+      "language": "FR",
+      "text": "Participer à une consultation de marché dans la gare de TOURNAI, Concept FOOD&BEVERAGE."
+     }
+    ]
+   },
+   "insertionDate": "2026-12-07",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Verwijderen en vernieuwen van asbesthoudende leien, vernieuwen van dakhuid in roofing."
+       "text": "Concept Food&Beverage (met uitzondering van broodjes en viennoiseries)."
+      },
+      {
+       "language": "FR",
+       "text": "Concept Food&Beverage (à l’exception de sandwiches et viennoiseries)."
       }
      ],
      "reservedExecution": [
@@ -289,287 +418,156 @@
      "titles": [
       {
        "language": "NL",
-       "text": "Nieuwe dakbedekking ATHENEUM SINT-TRUIDEN, CAMPUS TICHELRIJ"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "acb209af-e316-4128-ae63-7de058e0911a",
-    "bf051970-69ff-4007-ac86-ce014506c423"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE224",
-    "BE223",
-    "BE225"
-   ],
-   "organisation": {
-    "organisationId": 1153,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Scholengroep 13 Zuid-Limburg"
-     },
-     {
-      "language": "DE",
-      "text": "Scholengroep 13 Zuid-Limburg"
-     },
-     {
-      "language": "EN",
-      "text": "Scholengroep 13 Zuid-Limburg"
-     },
-     {
-      "language": "NL",
-      "text": "Scholengroep Wijs"
-     }
-    ],
-    "tree": "200004.200026.1153"
-   },
-   "procedureId": "b148d45f-f024-45e6-a590-d634c15da3ee",
-   "publicationDate": "2026-12-06",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0OY-6898/6123/20261177_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "e254ee47-cbf6-4f79-98ae-3402b9a12372",
-   "publishedAt": [
-    "2026-11-16T15:53:45.056929",
-    "2026-12-06T15:03:46.027665"
-   ],
-   "referenceNumber": "PPP0OY-6898/6123/20261177_001",
-   "sentAt": [
-    "2026-11-16T15:53:45.056929",
-    "2026-12-06T15:03:46.027665"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-17T14:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "15811100-7",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Bread"
+       "text": "CM019BU2026-0012885 - 1"
       },
       {
        "language": "FR",
-       "text": "Pain"
-      },
-      {
-       "language": "NL",
-       "text": "Brood"
-      },
-      {
-       "language": "DE",
-       "text": "Brot"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "15811000-6",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Produits de panification"
-     },
-     {
-      "language": "DE",
-      "text": "Brotwaren"
-     },
-     {
-      "language": "NL",
-      "text": "Broodproducten"
-     },
-     {
-      "language": "EN",
-      "text": "Bread products"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-06",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Raamovereenkomst voor het leveren van brood"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "GAC_2026_04075",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "GAC_2026_04075",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Raamovereenkomst voor het leveren van brood"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-06",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Antwerpen-Noord"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "GAC_2026_04075 - 1"
+       "text": "CM019BU2026-0012885 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "2d902e0d-9096-445e-8e4e-129b0e3e10c2"
+    "8214d2a9-0619-486c-bf76-0b9b1335994b"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "19",
    "nutsCodes": [
-    "BE211"
+    "BE328"
    ],
    "organisation": {
-    "organisationId": 711,
+    "organisationId": 5644,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Antwerpen "
-     },
-     {
       "language": "FR",
-      "text": "Antwerpen "
+      "text": "SNCB-Stations Commercialisation"
      },
      {
       "language": "DE",
-      "text": "Antwerpen "
+      "text": "SNCB-Stations Commercialisation"
      },
      {
       "language": "EN",
-      "text": "Antwerpen "
+      "text": "SNCB-Stations Commercialisation"
+     },
+     {
+      "language": "NL",
+      "text": "NMBS-Stations Commercialisation"
      }
     ],
-    "tree": "200004.200021.711"
+    "tree": "200002.200014.4613.5644"
    },
-   "procedureId": "3f18eadb-a604-4aa1-b2cd-a307a2cb9e21",
-   "publicationDate": "2026-12-06",
+   "procedureId": "2469c33a-5c46-446e-94ed-6a007dfd7d38",
+   "publicationDate": "2026-12-07",
    "publicationLanguages": [
-    "NL"
+    "NL",
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "GAC_2026_04075_pub01"
+    "CM019BU2026-0012885_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "497ce182-0f79-4e58-8083-3c3e19a0cd9f",
+   "publicationWorkspaceId": "5f6be68c-789c-48c9-ae69-20e5f5b20bc8",
    "publishedAt": [
-    "2026-12-06T15:35:46.039337"
+    "2026-12-07T00:00:48.793144"
    ],
-   "referenceNumber": "GAC_2026_04075_pub01",
+   "referenceNumber": "CM019BU2026-0012885_pub01",
    "sentAt": [
-    "2026-12-06T15:35:46.039337"
+    "2026-12-07T00:00:48.793144"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-02T12:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "15811100-7",
+     "code": "39111200-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Bread"
-      },
-      {
        "language": "FR",
-       "text": "Pain"
-      },
-      {
-       "language": "NL",
-       "text": "Brood"
+       "text": "Sièges de théâtre"
       },
       {
        "language": "DE",
-       "text": "Brot"
+       "text": "Theatersitze"
+      },
+      {
+       "language": "NL",
+       "text": "Theaterstoelen"
+      },
+      {
+       "language": "EN",
+       "text": "Theatre seats"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "15811000-6",
+    "code": "39111200-5",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Produits de panification"
+      "text": "Sièges de théâtre"
      },
      {
       "language": "DE",
-      "text": "Brotwaren"
+      "text": "Theatersitze"
      },
      {
       "language": "NL",
-      "text": "Broodproducten"
+      "text": "Theaterstoelen"
      },
      {
       "language": "EN",
-      "text": "Bread products"
+      "text": "Theatre seats"
      }
     ]
    },
-   "dispatchDate": "2026-12-06",
+   "dispatchDate": "2026-12-07",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor het leveren van brood"
+      "text": "Vernieuwen theaterstoelen en vervanging van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene   - Verwijderen huidige stoelen en plaatsen nieuwe stoelen  - verwijderen en plaatsen nieuw tapijt  - tredeverlichting vervangen door LED   "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "GAC_2026_04075",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "GAC_2026_04075",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "PPP0F6-1023/6026/2026/01",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0F6-1023/6026/2026/01",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor het leveren van brood"
+      "text": "Vernieuwen theaterstoelen en vervangen van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene"
      }
     ]
    },
-   "insertionDate": "2026-12-06",
+   "insertionDate": "2026-12-07",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Antwerpen-Noord"
+       "text": "Vernieuwen theaterstoelen en vervanging van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene   - Verwijderen huidige stoelen en plaatsen nieuwe stoelen  - verwijderen en plaatsen nieuw tapijt  - tredeverlichting vervangen door LED   "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "GAC_2026_04075 - 1"
+       "text": "Vernieuwen theaterstoelen en vervangen van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene"
       }
      ]
     }
@@ -578,51 +576,58 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "2d902e0d-9096-445e-8e4e-129b0e3e10c2"
+    "282ff857-7bc9-4af8-898f-8ec40fe0405b"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE211"
+    "BE256",
+    "BE255",
+    "BE254",
+    "BE253",
+    "BE252",
+    "BE251",
+    "BE258",
+    "BE257"
    ],
    "organisation": {
-    "organisationId": 711,
+    "organisationId": 4337,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Antwerpen "
-     },
-     {
-      "language": "FR",
-      "text": "Antwerpen "
-     },
-     {
-      "language": "DE",
-      "text": "Antwerpen "
+      "text": "Autonoom Gemeentebedrijf Bredene"
      },
      {
       "language": "EN",
-      "text": "Antwerpen "
+      "text": "Autonoom Gemeentebedrijf Bredene"
+     },
+     {
+      "language": "FR",
+      "text": "Autonoom Gemeentebedrijf Bredene"
+     },
+     {
+      "language": "DE",
+      "text": "Autonoom Gemeentebedrijf Bredene"
      }
     ],
-    "tree": "200004.200021.711"
+    "tree": "200004.200036.4337"
    },
-   "procedureId": "3f18eadb-a604-4aa1-b2cd-a307a2cb9e21",
-   "publicationDate": "2026-12-06",
+   "procedureId": "aa923506-d3f1-4fe6-ad55-3fc2d5aa87ca",
+   "publicationDate": "2026-12-07",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "GAC_2026_04075_pub01"
+    "PPP0F6-1023/6026/2026/01_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "497ce182-0f79-4e58-8083-3c3e19a0cd9f",
+   "publicationWorkspaceId": "a59d6042-df85-44c1-a982-c116dfd80184",
    "publishedAt": [
-    "2026-12-06T15:35:46.039337"
+    "2026-12-07T00:00:46.845842"
    ],
-   "referenceNumber": "GAC_2026_04075_pub01",
+   "referenceNumber": "PPP0F6-1023/6026/2026/01_002",
    "sentAt": [
-    "2026-12-06T15:35:46.039337"
+    "2026-12-07T00:00:46.845842"
    ],
    "tedPublished": false
   }
