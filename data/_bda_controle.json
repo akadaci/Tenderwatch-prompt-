@@ -7,6 +7,7 @@
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
   "ACTIVE|17|['SERVICES']",
@@ -37,6 +38,173 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "51313000-9",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Installatie van audio-uitrusting"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Audiogeräten"
+      },
+      {
+       "language": "EN",
+       "text": "Installation services of sound equipment"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'installation de matériel audio"
+      }
+     ]
+    },
+    {
+     "code": "32342410-9",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Geluidsuitrusting"
+      },
+      {
+       "language": "DE",
+       "text": "Akustische Ausrüstung"
+      },
+      {
+       "language": "FR",
+       "text": "Matériel de sonorisation"
+      },
+      {
+       "language": "EN",
+       "text": "Sound equipment"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "32342410-9",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Geluidsuitrusting"
+     },
+     {
+      "language": "DE",
+      "text": "Akustische Ausrüstung"
+     },
+     {
+      "language": "FR",
+      "text": "Matériel de sonorisation"
+     },
+     {
+      "language": "EN",
+      "text": "Sound equipment"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-06",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Betreft het leveren en plaatsen van een hoogwaardig geluidssysteem voor een theaterzaal. De inschrijver maakt een ontwerp met de vooropgestelde componenten, conform de technische beschrijving. "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "2026/KAAI_TT_2",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "2026/KAAI_TT_2",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Transformatie en vernieuwing Kaaitheater - Geluidsinstallatie"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-01",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Betreft het leveren en plaatsen van een hoogwaardig geluidssysteem voor een theaterzaal. De inschrijver maakt een ontwerp met de vooropgestelde componenten. Het ontwerp bestaat uit luidsprekers, versterkers, processors, rocks en bekabeling samen met de noodzakelijke toebehoren voor een veilige montage"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "2026/KAAI_TT_2 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES",
+    "WORKS"
+   ],
+   "noticeIds": [
+    "a9e3b6d2-bf06-4cfe-89a3-dc432d2aeda5",
+    "e0517670-d1ef-4550-b56e-cd49f63f9886"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 3959,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Kaaitheater vzw"
+     },
+     {
+      "language": "NL",
+      "text": "Kaaitheater vzw"
+     },
+     {
+      "language": "FR",
+      "text": "Kaaitheater vzw"
+     },
+     {
+      "language": "DE",
+      "text": "Kaaitheater vzw"
+     }
+    ],
+    "tree": "200004.200032.3959"
+   },
+   "procedureId": "2e427484-62ff-4ae4-a6c9-c8b02abffc31",
+   "publicationDate": "2026-12-06",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "2026/KAAI_TT_2_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "135cb475-c90f-4f9a-bfd0-9edf2426039a",
+   "publishedAt": [
+    "2026-12-06T16:44:46.013372",
+    "2026-12-01T00:00:45.570182"
+   ],
+   "referenceNumber": "2026/KAAI_TT_2_pub01",
+   "sentAt": [
+    "2026-12-06T16:44:46.013372",
+    "2026-12-01T00:00:45.570182"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-19T15:00:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -317,141 +485,6 @@
    "referenceNumber": "GAC_2026_04075_pub01",
    "sentAt": [
     "2026-12-06T15:35:46.039337"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45331000-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van verwarming, ventilatie en airconditioning"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
-      },
-      {
-       "language": "EN",
-       "text": "Heating, ventilation and air-conditioning installation work"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45331000-6",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Installeren van verwarming, ventilatie en airconditioning"
-     },
-     {
-      "language": "DE",
-      "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
-     },
-     {
-      "language": "EN",
-      "text": "Heating, ventilation and air-conditioning installation work"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-05",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Upgrade HVAC Control Building"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D25",
-    "number": "PPP11L-87/6056/2026/075",
-    "procurementProcedureType": "NEG_WO_CALL_25",
-    "referenceNumber": "PPP11L-87/6056/2026/075",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Upgrade HVAC Control Building"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-05",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Upgrade HVAC Control Building"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Upgrade HVAC Control Building"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "19bc1cdb-3b8a-40c2-8587-0de637ed8f7d"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE251"
-   ],
-   "organisation": {
-    "organisationId": 1828,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Gassco AS"
-     },
-     {
-      "language": "DE",
-      "text": "Gassco AS"
-     },
-     {
-      "language": "NL",
-      "text": "Gassco AS"
-     },
-     {
-      "language": "EN",
-      "text": "Gassco AS"
-     }
-    ],
-    "tree": "200004.200036.1828"
-   },
-   "procedureId": "6d033ef7-00f0-4755-bb3c-6261bc65fd92",
-   "publicationDate": "2026-12-05",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP11L-87/6056/2026/075_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "77fb1124-2b04-4e31-b2a4-0601dbf4d967",
-   "publishedAt": [
-    "2026-12-05T00:00:46.020675"
-   ],
-   "referenceNumber": "PPP11L-87/6056/2026/075_001",
-   "sentAt": [
-    "2026-12-05T00:00:46.020675"
    ],
    "tedPublished": false
   }
