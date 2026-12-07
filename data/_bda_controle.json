@@ -71,12 +71,12 @@
       "text": "Services d'orientation et de conseil professionnel"
      },
      {
-      "language": "NL",
-      "text": "Diensten voor begeleiding en adviesverlening"
-     },
-     {
       "language": "DE",
       "text": "Orientierungs- und Beratungsdienste"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten voor begeleiding en adviesverlening"
      },
      {
       "language": "EN",
@@ -230,27 +230,6 @@
      ]
     },
     {
-     "code": "72260000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services relatifs aux logiciels"
-      },
-      {
-       "language": "DE",
-       "text": "Dienstleistungen in Verbindung mit Software"
-      },
-      {
-       "language": "EN",
-       "text": "Software-related services"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten in verband met software"
-      }
-     ]
-    },
-    {
      "code": "72200000-7",
      "descriptions": [
       {
@@ -268,6 +247,27 @@
       {
        "language": "NL",
        "text": "Softwareprogrammering en -advies"
+      }
+     ]
+    },
+    {
+     "code": "72260000-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services relatifs aux logiciels"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen in Verbindung mit Software"
+      },
+      {
+       "language": "EN",
+       "text": "Software-related services"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten in verband met software"
       }
      ]
     },
@@ -475,16 +475,16 @@
     "organisationId": 4906,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Pôle Formation Emploi des métiers du numérique Digitalcity.brussels ASBL"
+      "language": "DE",
+      "text": "Digitalcity.brussels"
      },
      {
       "language": "NL",
       "text": "Pôle Formation Emploi des métiers du Numérique"
      },
      {
-      "language": "DE",
-      "text": "Digitalcity.brussels"
+      "language": "FR",
+      "text": "Pôle Formation Emploi des métiers du numérique Digitalcity.brussels ASBL"
      },
      {
       "language": "EN",
