@@ -1,14 +1,11 @@
 {
- "updated": "2026-12-07T23:01:40Z",
+ "updated": "2026-12-07T23:17:48Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 362,
  "kept": 171,
  "count": 4340,
- "new_ids": [
-  "bda-625f9d57-4d91-470d-9b2f-7377dd89540c",
-  "bda-4abb41fb-5feb-4bc7-bc2e-77a631236c19"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-b7b7e77e-d080-4c9f-a7c0-83020104784e",
@@ -1032,7 +1029,7 @@
    "verif_date": "2026-12-07",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45216121,45331000,45210000,45310000,45313100,45111000,45233250,45332400",
+   "cpv": "45216121,45331000,45111000,45310000,45313100,45210000,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
@@ -3804,7 +3801,7 @@
    "verif_date": "2026-12-07",
    "preuve": "Bulletin des Adjudications, réf. PPP0KV-560/6136/2026_AH_USI (avis de marché, sous-type eForms 16), publié le 2026-12-04.",
    "date_publication": "2026-12-04",
-   "cpv": "45000000,45311200,45400000,45331000,45300000",
+   "cpv": "45000000,45311200,45331000,45400000,45300000",
    "ted_ref": "",
    "notes": "Le présent marché a pour objet la rénovation du service de soins intensifs du site d’Ath. Cette rénovation aura lieu au sein du service préalablement déménagé de son activité dans des locaux provisoirement aménagés à cet effet. Cependant, le lieu où se dérouleront les travaux est adjacent au bloc op",
    "procedure": "00a40c12-664a-450b-a688-ae6f2ef5c899",
