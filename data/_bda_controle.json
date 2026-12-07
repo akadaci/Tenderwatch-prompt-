@@ -1,8 +1,12 @@
 {
  "meta": {
-  "totalCount": 298363
+  "totalCount": 298412
  },
  "types": [
+  "ACTIVE|10|['SERVICES', 'SUPPLIES']",
+  "ACTIVE|10|['SERVICES']",
+  "ACTIVE|10|['SUPPLIES']",
+  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
@@ -14,7 +18,7 @@
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
   "ACTIVE|20|['WORKS']",
-  "ACTIVE|29|['SERVICES', 'WORKS']",
+  "ACTIVE|25|['SUPPLIES']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|30|['SERVICES']",
@@ -26,6 +30,141 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "34390000-7",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Tractor accessories"
+      },
+      {
+       "language": "NL",
+       "text": "Toebehoren voor trekkers"
+      },
+      {
+       "language": "DE",
+       "text": "Zubehör für Zugfahrzeuge"
+      },
+      {
+       "language": "FR",
+       "text": "Accessoires pour tracteurs"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "34390000-7",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Tractor accessories"
+     },
+     {
+      "language": "NL",
+      "text": "Toebehoren voor trekkers"
+     },
+     {
+      "language": "DE",
+      "text": "Zubehör für Zugfahrzeuge"
+     },
+     {
+      "language": "FR",
+      "text": "Accessoires pour tracteurs"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-07",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Acquisition d'un bras débroussailleur"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP07K-1483/6130/-2.073.537/1483-2026",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Acquisition d'un bras débroussailleur"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-07",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Acquisition d'un bras débroussailleur"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Acquisition d'un bras débroussailleur"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "44336cdc-ad63-40a4-8f26-cae5b08d70e7"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE335"
+   ],
+   "organisation": {
+    "organisationId": 410,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Herve"
+     },
+     {
+      "language": "DE",
+      "text": "Herve"
+     },
+     {
+      "language": "NL",
+      "text": "Herve"
+     },
+     {
+      "language": "EN",
+      "text": "Herve"
+     }
+    ],
+    "tree": "200004.200021.410"
+   },
+   "procedureId": "20d073a4-9abc-438f-a10e-b161c860e761",
+   "publicationDate": "2026-12-07",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07K-1483/6130/-2.073.537/1483-2026_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "8b42b625-011f-4129-b43c-db7e7b7e49d0",
+   "publishedAt": [
+    "2026-12-07T00:00:47.946024"
+   ],
+   "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026_002",
+   "sentAt": [
+    "2026-12-07T00:00:47.946024"
+   ],
+   "tedPublished": false
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -309,210 +448,51 @@
    ],
    "tedPublished": false,
    "vaultSubmissionDeadline": "2027-02-19T17:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "55000000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Diensten voor hotel, restaurant en detailhandel"
-      },
-      {
-       "language": "DE",
-       "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
-      },
-      {
-       "language": "EN",
-       "text": "Hotel, restaurant and retail trade services"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'hôtellerie, de restauration et de commerce au détail"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "55000000-0",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Diensten voor hotel, restaurant en detailhandel"
-     },
-     {
-      "language": "DE",
-      "text": "Dienstleistungen des Hotel- und Gaststättengewerbes und des Einzelhandels"
-     },
-     {
-      "language": "EN",
-      "text": "Hotel, restaurant and retail trade services"
-     },
-     {
-      "language": "FR",
-      "text": "Services d'hôtellerie, de restauration et de commerce au détail"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-07",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Concept Food&Beverage (met uitzondering van broodjes en viennoiseries)."
-     },
-     {
-      "language": "FR",
-      "text": "Concept Food&Beverage (à l’exception de sandwiches et viennoiseries)."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D23",
-    "number": "CM019BU2026-0012885",
-    "procurementProcedureType": "NEG_W_CALL_23",
-    "referenceNumber": "CM019BU2026-0012885",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Deelnemen aan een marktconsultatie in het station van DOORNIK, Concept FOOD&BEVERAGE."
-     },
-     {
-      "language": "FR",
-      "text": "Participer à une consultation de marché dans la gare de TOURNAI, Concept FOOD&BEVERAGE."
-     }
-    ]
-   },
-   "insertionDate": "2026-12-07",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Concept Food&Beverage (met uitzondering van broodjes en viennoiseries)."
-      },
-      {
-       "language": "FR",
-       "text": "Concept Food&Beverage (à l’exception de sandwiches et viennoiseries)."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "CM019BU2026-0012885 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "CM019BU2026-0012885 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "8214d2a9-0619-486c-bf76-0b9b1335994b"
-   ],
-   "noticeSubType": "19",
-   "nutsCodes": [
-    "BE328"
-   ],
-   "organisation": {
-    "organisationId": 5644,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "SNCB-Stations Commercialisation"
-     },
-     {
-      "language": "DE",
-      "text": "SNCB-Stations Commercialisation"
-     },
-     {
-      "language": "EN",
-      "text": "SNCB-Stations Commercialisation"
-     },
-     {
-      "language": "NL",
-      "text": "NMBS-Stations Commercialisation"
-     }
-    ],
-    "tree": "200002.200014.4613.5644"
-   },
-   "procedureId": "2469c33a-5c46-446e-94ed-6a007dfd7d38",
-   "publicationDate": "2026-12-07",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "CM019BU2026-0012885_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5f6be68c-789c-48c9-ae69-20e5f5b20bc8",
-   "publishedAt": [
-    "2026-12-07T00:00:48.793144"
-   ],
-   "referenceNumber": "CM019BU2026-0012885_pub01",
-   "sentAt": [
-    "2026-12-07T00:00:48.793144"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-02T12:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "39111200-5",
+     "code": "34390000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Sièges de théâtre"
-      },
-      {
-       "language": "DE",
-       "text": "Theatersitze"
+       "language": "EN",
+       "text": "Tractor accessories"
       },
       {
        "language": "NL",
-       "text": "Theaterstoelen"
+       "text": "Toebehoren voor trekkers"
       },
       {
-       "language": "EN",
-       "text": "Theatre seats"
+       "language": "DE",
+       "text": "Zubehör für Zugfahrzeuge"
+      },
+      {
+       "language": "FR",
+       "text": "Accessoires pour tracteurs"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "39111200-5",
+    "code": "34390000-7",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Sièges de théâtre"
-     },
-     {
-      "language": "DE",
-      "text": "Theatersitze"
+      "language": "EN",
+      "text": "Tractor accessories"
      },
      {
       "language": "NL",
-      "text": "Theaterstoelen"
+      "text": "Toebehoren voor trekkers"
      },
      {
-      "language": "EN",
-      "text": "Theatre seats"
+      "language": "DE",
+      "text": "Zubehör für Zugfahrzeuge"
+     },
+     {
+      "language": "FR",
+      "text": "Accessoires pour tracteurs"
      }
     ]
    },
@@ -521,19 +501,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Vernieuwen theaterstoelen en vervanging van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene   - Verwijderen huidige stoelen en plaatsen nieuwe stoelen  - verwijderen en plaatsen nieuw tapijt  - tredeverlichting vervangen door LED   "
+      "language": "FR",
+      "text": "Acquisition d'un bras débroussailleur"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0F6-1023/6026/2026/01",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0F6-1023/6026/2026/01",
+    "number": "PPP07K-1483/6130/-2.073.537/1483-2026",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026",
     "titles": [
      {
-      "language": "NL",
-      "text": "Vernieuwen theaterstoelen en vervangen van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene"
+      "language": "FR",
+      "text": "Acquisition d'un bras débroussailleur"
      }
     ]
    },
@@ -542,20 +522,14 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Vernieuwen theaterstoelen en vervanging van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene   - Verwijderen huidige stoelen en plaatsen nieuwe stoelen  - verwijderen en plaatsen nieuw tapijt  - tredeverlichting vervangen door LED   "
+       "language": "FR",
+       "text": "Acquisition d'un bras débroussailleur"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Vernieuwen theaterstoelen en vervangen van het tapijt en tredeverlichting in het Meeting & Eventcentrum Staf Versluys in Bredene"
+       "language": "FR",
+       "text": "Acquisition d'un bras débroussailleur"
       }
      ]
     }
@@ -564,58 +538,51 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "282ff857-7bc9-4af8-898f-8ec40fe0405b"
+    "44336cdc-ad63-40a4-8f26-cae5b08d70e7"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE256",
-    "BE255",
-    "BE254",
-    "BE253",
-    "BE252",
-    "BE251",
-    "BE258",
-    "BE257"
+    "BE335"
    ],
    "organisation": {
-    "organisationId": 4337,
+    "organisationId": 410,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Autonoom Gemeentebedrijf Bredene"
-     },
-     {
-      "language": "EN",
-      "text": "Autonoom Gemeentebedrijf Bredene"
-     },
-     {
       "language": "FR",
-      "text": "Autonoom Gemeentebedrijf Bredene"
+      "text": "Herve"
      },
      {
       "language": "DE",
-      "text": "Autonoom Gemeentebedrijf Bredene"
+      "text": "Herve"
+     },
+     {
+      "language": "NL",
+      "text": "Herve"
+     },
+     {
+      "language": "EN",
+      "text": "Herve"
      }
     ],
-    "tree": "200004.200036.4337"
+    "tree": "200004.200021.410"
    },
-   "procedureId": "aa923506-d3f1-4fe6-ad55-3fc2d5aa87ca",
+   "procedureId": "20d073a4-9abc-438f-a10e-b161c860e761",
    "publicationDate": "2026-12-07",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0F6-1023/6026/2026/01_002"
+    "PPP07K-1483/6130/-2.073.537/1483-2026_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a59d6042-df85-44c1-a982-c116dfd80184",
+   "publicationWorkspaceId": "8b42b625-011f-4129-b43c-db7e7b7e49d0",
    "publishedAt": [
-    "2026-12-07T00:00:46.845842"
+    "2026-12-07T00:00:47.946024"
    ],
-   "referenceNumber": "PPP0F6-1023/6026/2026/01_002",
+   "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026_002",
    "sentAt": [
-    "2026-12-07T00:00:46.845842"
+    "2026-12-07T00:00:47.946024"
    ],
    "tedPublished": false
   }
