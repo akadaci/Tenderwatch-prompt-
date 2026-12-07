@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-07T08:57:28Z",
+ "updated": "2026-12-07T09:01:38Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 233,
  "kept": 101,
  "count": 4285,
- "new_ids": [
-  "bda-b0e32ef4-440f-4e3d-9644-7241f9c9790d",
-  "bda-2e931cfa-4648-4f3b-9fe7-7a26366f2c43",
-  "bda-6a87816c-da36-4e0e-bda9-3747458a513e",
-  "bda-a4ffb048-bfbf-4172-9f27-61a8450c2426",
-  "bda-28b29cad-670c-4cc4-aa55-d11d16ee50da"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-474a56cb-2e1d-4824-a3aa-d827be7d3b8b",
@@ -2337,7 +2331,7 @@
    "verif_date": "2026-12-07",
    "preuve": "Bulletin des Adjudications, réf. PPP0KV-560/6136/2026_AH_USI (avis de marché, sous-type eForms 16), publié le 2026-12-04.",
    "date_publication": "2026-12-04",
-   "cpv": "45000000,45311200,45400000,45331000,45300000",
+   "cpv": "45000000,45311200,45331000,45400000,45300000",
    "ted_ref": "",
    "notes": "Le présent marché a pour objet la rénovation du service de soins intensifs du site d’Ath. Cette rénovation aura lieu au sein du service préalablement déménagé de son activité dans des locaux provisoirement aménagés à cet effet. Cependant, le lieu où se dérouleront les travaux est adjacent au bloc op",
    "procedure": "00a40c12-664a-450b-a688-ae6f2ef5c899",
