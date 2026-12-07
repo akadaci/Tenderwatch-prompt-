@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298489
+  "totalCount": 298519
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -18,6 +18,7 @@
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
   "ACTIVE|20|['WORKS']",
+  "ACTIVE|23|['SERVICES']",
   "ACTIVE|23|['WORKS']",
   "ACTIVE|25|['SUPPLIES']",
   "ACTIVE|29|['SERVICES', 'WORKS']",
@@ -69,12 +70,12 @@
       "text": "Services d'orientation et de conseil professionnel"
      },
      {
-      "language": "NL",
-      "text": "Diensten voor begeleiding en adviesverlening"
-     },
-     {
       "language": "DE",
       "text": "Orientierungs- und Beratungsdienste"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten voor begeleiding en adviesverlening"
      },
      {
       "language": "EN",
@@ -228,27 +229,6 @@
      ]
     },
     {
-     "code": "72260000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services relatifs aux logiciels"
-      },
-      {
-       "language": "DE",
-       "text": "Dienstleistungen in Verbindung mit Software"
-      },
-      {
-       "language": "EN",
-       "text": "Software-related services"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten in verband met software"
-      }
-     ]
-    },
-    {
      "code": "72200000-7",
      "descriptions": [
       {
@@ -266,6 +246,27 @@
       {
        "language": "NL",
        "text": "Softwareprogrammering en -advies"
+      }
+     ]
+    },
+    {
+     "code": "72260000-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services relatifs aux logiciels"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen in Verbindung mit Software"
+      },
+      {
+       "language": "EN",
+       "text": "Software-related services"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten in verband met software"
       }
      ]
     },
