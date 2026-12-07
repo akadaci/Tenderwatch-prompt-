@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298537
+  "totalCount": 298543
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -42,88 +42,83 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "85312300-2",
+     "code": "90919200-4",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Services d'orientation et de conseil professionnel"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten voor begeleiding en adviesverlening"
-      },
-      {
        "language": "DE",
-       "text": "Orientierungs- und Beratungsdienste"
+       "text": "Büroreinigung"
       },
       {
        "language": "EN",
-       "text": "Guidance and counselling services"
+       "text": "Office cleaning services"
+      },
+      {
+       "language": "NL",
+       "text": "Schoonmaken van kantoren"
+      },
+      {
+       "language": "FR",
+       "text": "Services de nettoyage de bureaux"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "85312300-2",
+    "code": "90919200-4",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services d'orientation et de conseil professionnel"
-     },
-     {
       "language": "DE",
-      "text": "Orientierungs- und Beratungsdienste"
-     },
-     {
-      "language": "NL",
-      "text": "Diensten voor begeleiding en adviesverlening"
+      "text": "Büroreinigung"
      },
      {
       "language": "EN",
-      "text": "Guidance and counselling services"
+      "text": "Office cleaning services"
+     },
+     {
+      "language": "NL",
+      "text": "Schoonmaken van kantoren"
+     },
+     {
+      "language": "FR",
+      "text": "Services de nettoyage de bureaux"
      }
     ]
    },
-   "dispatchDate": "2026-12-07",
+   "dispatchDate": "2026-12-08",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "De Stad Bilzen-Hoeselt wenst de site Ganshof, de voormalige ziekenhuissite van AZ Vesalius in het centrum van Bilzen, integraal te herontwikkelen tot een toekomstgerichte voorzieningencluster met onder meer een nieuw stadskantoor, publieke voorzieningen, een kwalitatieve publieke ruimte en een private ontwikkeling. Gelet op de omvang, complexiteit en strategische impact van dit project kiest de stad ervoor om de herontwikkeling via een publiek-private samenwerking (PPS) in de markt te zetten.   Voor de voorbereiding en begeleiding van deze PPS-procedure beschikt de stad reeds over diverse studies en voorbereidende trajecten, waaronder een marktconsultatie, een programma van eisen voor het nieuwe stadskantoor, ruimtelijke randvoorwaarden, mobiliteitsstudies en een lopend RUP-traject. De integratie van deze verschillende bouwstenen vereist echter gespecialiseerde technische, financiële, juridische en strategische expertise om te komen tot een realiseerbare projectdefinitie, een financieel onderbouwde ontwikkelingsstrategie en een juridisch sluitende aanbestedingsprocedure.   Met deze opdracht wordt een multidisciplinaire dienstverlener aangesteld die het stadsbestuur ondersteunt bij het uitwerken van de projectdefinitie, het analyseren van ontwikkelings- en PPS-scenario's, het opmaken van de aanbestedingsdocumenten en het begeleiden van de PPS-procedure tot en met de realisatiefase. De externe begeleiding moet bijdragen tot een optimale risicoverdeling, een maximale marktinteresse, een financieel haalbaar project en een kwalitatieve uitvoering. "
+      "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP04D-4096/6463/ID4096",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP04D-4096/6463/ID4096",
+    "number": "PPP00T-4179/6808/2026162",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP00T-4179/6808/2026162",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Trajectbegeleiding opmaak en begeleiding PPS procedure herontwikkeling Site Ganshof"
+      "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
      }
     ]
    },
-   "insertionDate": "2026-12-01",
+   "insertionDate": "2026-12-08",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "De Stad Bilzen-Hoeselt wenst de site Ganshof, de voormalige ziekenhuissite van AZ Vesalius in het centrum van Bilzen, integraal te herontwikkelen tot een toekomstgerichte voorzieningencluster met onder meer een nieuw stadskantoor, publieke voorzieningen, een kwalitatieve publieke ruimte en een private ontwikkeling. Gelet op de omvang, complexiteit en strategische impact van dit project kiest de stad ervoor om de herontwikkeling via een publiek-private samenwerking (PPS) in de markt te zetten.   Voor de voorbereiding en begeleiding van deze PPS-procedure beschikt de stad reeds over diverse studies en voorbereidende trajecten, waaronder een marktconsultatie, een programma van eisen voor het nieuwe stadskantoor, ruimtelijke randvoorwaarden, mobiliteitsstudies en een lopend RUP-traject. De integratie van deze verschillende bouwstenen vereist echter gespecialiseerde technische, financiële, juridische en strategische expertise om te komen tot een realiseerbare projectdefinitie, een financieel onderbouwde ontwikkelingsstrategie en een juridisch sluitende aanbestedingsprocedure.   Met deze opdracht wordt een multidisciplinaire dienstverlener aangesteld die het stadsbestuur ondersteunt bij het uitwerken van de projectdefinitie, het analyseren van ontwikkelings- en PPS-scenario's, het opmaken van de aanbestedingsdocumenten en het begeleiden van de PPS-procedure tot en met de realisatiefase. De externe begeleiding moet bijdragen tot een optimale risicoverdeling, een maximale marktinteresse, een financieel haalbaar project en een kwalitatieve uitvoering. "
+       "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Trajectbegeleiding opmaak en begeleiding PPS procedure herontwikkeling Site Ganshof"
+       "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
       }
      ]
     }
@@ -132,328 +127,134 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "6e7ab91c-ef28-4196-ad5f-831c693ecb60",
-    "14b4777f-7c22-4bb0-8391-0d8ed2f17cda"
+    "13246f7b-d138-4770-902c-cf27543516a2"
    ],
-   "noticeSubType": "20",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE223"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 311,
+    "organisationId": 260,
     "organisationNames": [
      {
       "language": "EN",
-      "text": "Bilzen"
+      "text": "Koksijde"
      },
      {
       "language": "NL",
-      "text": "Bilzen-Hoeselt"
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Bilzen"
+      "text": "Koksijde"
      },
      {
       "language": "DE",
-      "text": "Bilzen"
+      "text": "Koksijde"
      }
     ],
-    "tree": "200004.200021.311"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "2498ad07-b106-4746-9e65-6ea4de20e8e3",
-   "publicationDate": "2026-12-07",
+   "procedureId": "a1d5e5f3-17b3-4573-819a-eff5a81ead83",
+   "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP04D-4096/6463/ID4096_001"
+    "PPP00T-4179/6808/2026162_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b1109e85-f1b0-4f8e-92ce-bb8bfceb427a",
+   "publicationWorkspaceId": "250575ff-402b-44e0-ae8c-6be2f04f6d31",
    "publishedAt": [
-    "2026-12-01T15:08:45.099035",
-    "2026-12-07T11:29:46.013856"
+    "2026-12-08T00:00:45.369346"
    ],
-   "referenceNumber": "PPP04D-4096/6463/ID4096_001",
+   "referenceNumber": "PPP00T-4179/6808/2026162_002",
    "sentAt": [
-    "2026-12-01T15:08:45.099035",
-    "2026-12-07T11:29:46.013856"
+    "2026-12-08T00:00:45.369346"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-21T11:00:00"
+   "tedPublished": false
   },
   {
-   "cancelledAt": "2026-12-07T12:02:46.173242",
    "cpvAdditionalCodes": [
     {
-     "code": "72261000-2",
+     "code": "90919200-4",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Software-Unterstützung"
+       "text": "Büroreinigung"
       },
       {
        "language": "EN",
-       "text": "Software support services"
+       "text": "Office cleaning services"
       },
       {
        "language": "NL",
-       "text": "Softwareondersteuningsdiensten"
+       "text": "Schoonmaken van kantoren"
       },
       {
        "language": "FR",
-       "text": "Services d'assistance relative aux logiciels"
-      }
-     ]
-    },
-    {
-     "code": "72250000-2",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Systemdienstleistungen und Unterstützungsdienste"
-      },
-      {
-       "language": "EN",
-       "text": "System and support services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de maintenance des systèmes et services d'assistance"
-      },
-      {
-       "language": "NL",
-       "text": "Systeem- en ondersteuningsdiensten"
-      }
-     ]
-    },
-    {
-     "code": "72260000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services relatifs aux logiciels"
-      },
-      {
-       "language": "DE",
-       "text": "Dienstleistungen in Verbindung mit Software"
-      },
-      {
-       "language": "EN",
-       "text": "Software-related services"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten in verband met software"
-      }
-     ]
-    },
-    {
-     "code": "72200000-7",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Software programming and consultancy services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de programmation et de conseil en logiciels"
-      },
-      {
-       "language": "DE",
-       "text": "Softwareprogrammierung und -beratung"
-      },
-      {
-       "language": "NL",
-       "text": "Softwareprogrammering en -advies"
-      }
-     ]
-    },
-    {
-     "code": "72263000-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Software-implementatiediensten"
-      },
-      {
-       "language": "EN",
-       "text": "Software implementation services"
-      },
-      {
-       "language": "DE",
-       "text": "Software-Implementierung"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'implémentation de logiciels"
-      }
-     ]
-    },
-    {
-     "code": "72000000-5",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      },
-      {
-       "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
-      },
-      {
-       "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-      }
-     ]
-    },
-    {
-     "code": "72262000-9",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Ontwikkeling van software"
-      },
-      {
-       "language": "DE",
-       "text": "Software-Entwicklung"
-      },
-      {
-       "language": "FR",
-       "text": "Services de développement de logiciels"
-      },
-      {
-       "language": "EN",
-       "text": "Software development services"
-      }
-     ]
-    },
-    {
-     "code": "72267000-4",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Onderhouds- en reparatiediensten voor software"
-      },
-      {
-       "language": "DE",
-       "text": "Software-Wartung und -Reparatur"
-      },
-      {
-       "language": "EN",
-       "text": "Software maintenance and repair services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de maintenance et de réparation de logiciels"
-      }
-     ]
-    },
-    {
-     "code": "72254000-0",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Software testing"
-      },
-      {
-       "language": "NL",
-       "text": "Testen van software"
-      },
-      {
-       "language": "DE",
-       "text": "Softwaretests"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'essais de logiciels"
+       "text": "Services de nettoyage de bureaux"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "72262000-9",
+    "code": "90919200-4",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Ontwikkeling van software"
-     },
-     {
       "language": "DE",
-      "text": "Software-Entwicklung"
-     },
-     {
-      "language": "FR",
-      "text": "Services de développement de logiciels"
+      "text": "Büroreinigung"
      },
      {
       "language": "EN",
-      "text": "Software development services"
+      "text": "Office cleaning services"
+     },
+     {
+      "language": "NL",
+      "text": "Schoonmaken van kantoren"
+     },
+     {
+      "language": "FR",
+      "text": "Services de nettoyage de bureaux"
      }
     ]
    },
-   "dispatchDate": "2026-12-07",
+   "dispatchDate": "2026-12-08",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Ontwikkeling en onderhoud van ondersteunende software & ERP-integratie voor een aankoopcentrale"
-     },
-     {
-      "language": "FR",
-      "text": "Développement d'un système qui permettra de gérer les adhérents à la Centrale d'achats."
+      "text": "Deze opdracht behelst het schoonmaken van de Buitenschoolse Kinderopvang, gelegen Dorpsstraat 19 te 8670 Koksijde (Oostduinkerke). De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Dagen dat er gepoetst moet worden: - Maandag-dinsdag-woensdag en vrijdag vanaf 8u30 - Donderdag vanaf 11u45 - Tijdens de vakantiedagen voor 8 's morgens  - Bubbel 1 is het hele jaar geopend elke dag uitgezonderd op zon -en feestdagen - Bubbel 2 en de motorische ruimte enkel geopend op woensdagen, schoolvrije dagen en vakantiedagen  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "IT/2026/001",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "IT/2026/001",
+    "number": "PPP00T-4178/6778/2026161",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP00T-4178/6778/2026161",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Ontwikkeling en onderhoud van ondersteunende software & ERP-integratie voor een aankoopcentrale"
-     },
-     {
-      "language": "FR",
-      "text": "Développement et maintenance d’un logiciel de support & intégration ERP d’une centrale d’achat"
+      "text": "Schoonmaak Buitenschoolse Kinderopvang - dienstjaar 2027"
      }
     ]
    },
-   "insertionDate": "2026-10-20",
+   "insertionDate": "2026-12-08",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Ontwikkeling en onderhoud van ondersteunende software & ERP-integratie voor een aankoopcentrale"
-      },
-      {
-       "language": "FR",
-       "text": "Développement et maintenance d’un logiciel de support & intégration ERP d’une centrale d’achat"
+       "text": "Deze opdracht behelst het schoonmaken van de Buitenschoolse Kinderopvang, gelegen Dorpsstraat 19 te 8670 Koksijde (Oostduinkerke). De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Dagen dat er gepoetst moet worden: - Maandag-dinsdag-woensdag en vrijdag vanaf 8u30 - Donderdag vanaf 11u45 - Tijdens de vakantiedagen voor 8 's morgens  - Bubbel 1 is het hele jaar geopend elke dag uitgezonderd op zon -en feestdagen - Bubbel 2 en de motorische ruimte enkel geopend op woensdagen, schoolvrije dagen en vakantiedagen  "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "IT/2026/001- "
-      },
-      {
        "language": "NL",
-       "text": "IT/2026/001"
+       "text": "Schoonmaak Buitenschoolse Kinderopvang - dienstjaar 2027"
       }
      ]
     }
@@ -462,201 +263,186 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "1b725921-dc2d-4cb0-af15-0c81209ee940",
-    "fdbae04a-39df-41e7-9cd7-50ded5159a53",
-    "cd3f6875-23f9-4696-b2e6-23db4e04e822",
-    "cc313794-1932-4548-8cae-ae010fc7ea65"
-   ],
-   "noticeSubType": "E3",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 4906,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Digitalcity.brussels"
-     },
-     {
-      "language": "NL",
-      "text": "Pôle Formation Emploi des métiers du Numérique"
-     },
-     {
-      "language": "FR",
-      "text": "Pôle Formation Emploi des métiers du numérique Digitalcity.brussels ASBL"
-     },
-     {
-      "language": "EN",
-      "text": "Evoliris ASBL"
-     }
-    ],
-    "tree": "200003.200017.61.4906"
-   },
-   "procedureId": "d3d760d8-8c64-4d35-9993-89b49aacfda2",
-   "publicationDate": "2026-12-07",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "IT/2026/001_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8e78d99f-54d5-41b0-98e1-d3293bd28d84",
-   "publishedAt": [
-    "2026-10-20T00:00:48.118422",
-    "2026-12-07T12:02:46.022259",
-    "2026-12-04T10:17:46.025727"
-   ],
-   "referenceNumber": "IT/2026/001_pub01",
-   "sentAt": [
-    "2026-10-20T00:00:48.118422",
-    "2026-12-07T12:02:46.022259",
-    "2026-12-04T10:17:46.025727"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-11T00:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "90640000-5",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Gully cleaning and emptying services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de nettoyage et de vidange des avaloirs"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten voor het reinigen en leeghalen van kolken"
-      },
-      {
-       "language": "DE",
-       "text": "Reinigung und Entleerung von Einlaufschächten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "90640000-5",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Gully cleaning and emptying services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de nettoyage et de vidange des avaloirs"
-     },
-     {
-      "language": "NL",
-      "text": "Diensten voor het reinigen en leeghalen van kolken"
-     },
-     {
-      "language": "DE",
-      "text": "Reinigung und Entleerung von Einlaufschächten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-07",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "L’objet du présent marché porte sur les prestations de services visant l’entretien préventif et curatif, le curage, le nettoyage, l’inspection et l’évacuation des déchets issus des fosses et avaloirs des sites de l’entreprise IRE. Le périmètre de la présente prestation couvre l’ensemble des avaloirs, fosses septiques et fosses hydrocarbures repris dans le champ d’application. La liste des équipements peut être évolutive et fera, le cas échéant, l’objet d’un avenant ou d’une mise à jour contractuelle. L’adjudicataire s’assurera de la disponibilité du personnel qualifié, du matériel adapté et des moyens nécessaires à la réalisation des interventions dans les conditions de sécurité requises. L’ensemble des informations techniques se trouve au sein du document CT26-217 - 20.2 - URS-STECH-SGRU-2026-01-V1 - Fosses et avaloirs."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "CT26-217",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "CT26-217",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Contrat de service – Fosses et avaloirs"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-07",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "L’objet du présent marché porte sur les prestations de services visant l’entretien préventif et curatif, le curage, le nettoyage, l’inspection et l’évacuation des déchets issus des fosses et avaloirs des sites de l’entreprise IRE. Le périmètre de la présente prestation couvre l’ensemble des avaloirs, fosses septiques et fosses hydrocarbures repris dans le champ d’application. La liste des équipements peut être évolutive et fera, le cas échéant, l’objet d’un avenant ou d’une mise à jour contractuelle. L’adjudicataire s’assurera de la disponibilité du personnel qualifié, du matériel adapté et des moyens nécessaires à la réalisation des interventions dans les conditions de sécurité requises. L’ensemble des informations techniques se trouve au sein du document CT26-217 - 20.2 - URS-STECH-SGRU-2026-01-V1 - Fosses et avaloirs."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "CT26-217 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "bdcbb81e-23bb-49ed-9aec-02e0adb704eb"
+    "11fc6884-8573-470a-a7da-69b68deae75d"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 659,
+    "organisationId": 260,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Nationaal Instituut voor Radio-elementen"
+      "language": "EN",
+      "text": "Koksijde"
      },
      {
-      "language": "EN",
-      "text": "Institute for Radioelements"
+      "language": "NL",
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Institut National des radioéléments"
+      "text": "Koksijde"
      },
      {
       "language": "DE",
-      "text": "Institut National des radioéléments"
+      "text": "Koksijde"
      }
     ],
-    "tree": "200002.200014.659"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "1ced3073-0a94-4997-9131-5734d9027763",
-   "publicationDate": "2026-12-07",
+   "procedureId": "a74192d9-df8c-4611-b89c-880eb7b7df86",
+   "publicationDate": "2026-12-08",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "CT26-217_pub02"
+    "PPP00T-4178/6778/2026161_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "062ed11a-aace-4d77-93c1-af33d6a7636d",
+   "publicationWorkspaceId": "2998f5ad-4f09-46d4-a608-390f5755397c",
    "publishedAt": [
-    "2026-12-07T11:36:46.020498"
+    "2026-12-08T00:00:46.266232"
    ],
-   "referenceNumber": "CT26-217_pub02",
+   "referenceNumber": "PPP00T-4178/6778/2026161_002",
    "sentAt": [
-    "2026-12-07T11:36:46.020498"
+    "2026-12-08T00:00:46.266232"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "51330000-4",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services d'installation d'appareils de radiotéléphonie"
+      },
+      {
+       "language": "NL",
+       "text": "Installatie van radiotelefonieapparatuur"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Funktelefongeräten"
+      },
+      {
+       "language": "EN",
+       "text": "Installation services of radiotelephony apparatus"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "51330000-4",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services d'installation d'appareils de radiotéléphonie"
+     },
+     {
+      "language": "NL",
+      "text": "Installatie van radiotelefonieapparatuur"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Funktelefongeräten"
+     },
+     {
+      "language": "EN",
+      "text": "Installation services of radiotelephony apparatus"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-08",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Realisatie (plaatsing, indienststelling, onderhoud) van een toekomstbestendige indoor mobiele dekking voor spraak en data (4G/5G/...) in parking Blauwe Boulevard d.m.v. installatie van een DAS-systeem (indoorantennesysteem) inclusief het onderhoud van de installatie gedurende 10 jaar, via terbeschikkingstelling/huur van de installatie.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0D1-6586/6836/2026-6586",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0D1-6586/6836/2026-6586",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Installeren en indienststelling Distributed Antenna System (DAS-systeem) parking Blauwe Boulevard"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-08",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Realisatie (plaatsing, indienststelling, onderhoud) van een toekomstbestendige indoor mobiele dekking voor spraak en data (4G/5G/...) in parking Blauwe Boulevard d.m.v. installatie van een DAS-systeem (indoorantennesysteem) inclusief het onderhoud van de installatie gedurende 10 jaar, via terbeschikkingstelling/huur van de installatie.  "
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Installeren en indienststelling Distributed Antenna System (DAS-systeem) parking Blauwe Boulevard"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "e44d481e-5648-46e2-b3d5-51441bcc3974"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE224"
+   ],
+   "organisation": {
+    "organisationId": 685,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Stad Hasselt"
+     },
+     {
+      "language": "DE",
+      "text": "Stad Hasselt"
+     },
+     {
+      "language": "FR",
+      "text": "Hasselt"
+     },
+     {
+      "language": "EN",
+      "text": "Hasselt"
+     }
+    ],
+    "tree": "200004.200021.685"
+   },
+   "procedureId": "e1fe59d9-b785-42d6-a965-cbdc49f98355",
+   "publicationDate": "2026-12-08",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0D1-6586/6836/2026-6586_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "741d8e45-43c4-48b1-b6bf-c0074dcca9b0",
+   "publishedAt": [
+    "2026-12-08T00:00:46.066782"
+   ],
+   "referenceNumber": "PPP0D1-6586/6836/2026-6586_002",
+   "sentAt": [
+    "2026-12-08T00:00:46.066782"
    ],
    "tedPublished": false
   }
@@ -665,88 +451,83 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90640000-5",
+     "code": "90919200-4",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Gully cleaning and emptying services"
+       "language": "DE",
+       "text": "Büroreinigung"
       },
       {
-       "language": "FR",
-       "text": "Services de nettoyage et de vidange des avaloirs"
+       "language": "EN",
+       "text": "Office cleaning services"
       },
       {
        "language": "NL",
-       "text": "Diensten voor het reinigen en leeghalen van kolken"
+       "text": "Schoonmaken van kantoren"
       },
       {
-       "language": "DE",
-       "text": "Reinigung und Entleerung von Einlaufschächten"
+       "language": "FR",
+       "text": "Services de nettoyage de bureaux"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90640000-5",
+    "code": "90919200-4",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Gully cleaning and emptying services"
+      "language": "DE",
+      "text": "Büroreinigung"
      },
      {
-      "language": "FR",
-      "text": "Services de nettoyage et de vidange des avaloirs"
+      "language": "EN",
+      "text": "Office cleaning services"
      },
      {
       "language": "NL",
-      "text": "Diensten voor het reinigen en leeghalen van kolken"
+      "text": "Schoonmaken van kantoren"
      },
      {
-      "language": "DE",
-      "text": "Reinigung und Entleerung von Einlaufschächten"
+      "language": "FR",
+      "text": "Services de nettoyage de bureaux"
      }
     ]
    },
-   "dispatchDate": "2026-12-07",
+   "dispatchDate": "2026-12-08",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "L’objet du présent marché porte sur les prestations de services visant l’entretien préventif et curatif, le curage, le nettoyage, l’inspection et l’évacuation des déchets issus des fosses et avaloirs des sites de l’entreprise IRE. Le périmètre de la présente prestation couvre l’ensemble des avaloirs, fosses septiques et fosses hydrocarbures repris dans le champ d’application. La liste des équipements peut être évolutive et fera, le cas échéant, l’objet d’un avenant ou d’une mise à jour contractuelle. L’adjudicataire s’assurera de la disponibilité du personnel qualifié, du matériel adapté et des moyens nécessaires à la réalisation des interventions dans les conditions de sécurité requises. L’ensemble des informations techniques se trouve au sein du document CT26-217 - 20.2 - URS-STECH-SGRU-2026-01-V1 - Fosses et avaloirs."
+      "language": "NL",
+      "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "CT26-217",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "CT26-217",
+    "number": "PPP00T-4179/6808/2026162",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP00T-4179/6808/2026162",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Contrat de service – Fosses et avaloirs"
+      "language": "NL",
+      "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
      }
     ]
    },
-   "insertionDate": "2026-12-07",
+   "insertionDate": "2026-12-08",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "L’objet du présent marché porte sur les prestations de services visant l’entretien préventif et curatif, le curage, le nettoyage, l’inspection et l’évacuation des déchets issus des fosses et avaloirs des sites de l’entreprise IRE. Le périmètre de la présente prestation couvre l’ensemble des avaloirs, fosses septiques et fosses hydrocarbures repris dans le champ d’application. La liste des équipements peut être évolutive et fera, le cas échéant, l’objet d’un avenant ou d’une mise à jour contractuelle. L’adjudicataire s’assurera de la disponibilité du personnel qualifié, du matériel adapté et des moyens nécessaires à la réalisation des interventions dans les conditions de sécurité requises. L’ensemble des informations techniques se trouve au sein du document CT26-217 - 20.2 - URS-STECH-SGRU-2026-01-V1 - Fosses et avaloirs."
+       "language": "NL",
+       "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "CT26-217 - 1"
+       "language": "NL",
+       "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
       }
      ]
     }
@@ -755,51 +536,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "bdcbb81e-23bb-49ed-9aec-02e0adb704eb"
+    "13246f7b-d138-4770-902c-cf27543516a2"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 659,
+    "organisationId": 260,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Nationaal Instituut voor Radio-elementen"
+      "language": "EN",
+      "text": "Koksijde"
      },
      {
-      "language": "EN",
-      "text": "Institute for Radioelements"
+      "language": "NL",
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Institut National des radioéléments"
+      "text": "Koksijde"
      },
      {
       "language": "DE",
-      "text": "Institut National des radioéléments"
+      "text": "Koksijde"
      }
     ],
-    "tree": "200002.200014.659"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "1ced3073-0a94-4997-9131-5734d9027763",
-   "publicationDate": "2026-12-07",
+   "procedureId": "a1d5e5f3-17b3-4573-819a-eff5a81ead83",
+   "publicationDate": "2026-12-08",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "CT26-217_pub02"
+    "PPP00T-4179/6808/2026162_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "062ed11a-aace-4d77-93c1-af33d6a7636d",
+   "publicationWorkspaceId": "250575ff-402b-44e0-ae8c-6be2f04f6d31",
    "publishedAt": [
-    "2026-12-07T11:36:46.020498"
+    "2026-12-08T00:00:45.369346"
    ],
-   "referenceNumber": "CT26-217_pub02",
+   "referenceNumber": "PPP00T-4179/6808/2026162_002",
    "sentAt": [
-    "2026-12-07T11:36:46.020498"
+    "2026-12-08T00:00:45.369346"
    ],
    "tedPublished": false
   }
