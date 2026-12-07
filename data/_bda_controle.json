@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298532
+  "totalCount": 298537
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -230,27 +230,6 @@
      ]
     },
     {
-     "code": "72200000-7",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Software programming and consultancy services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de programmation et de conseil en logiciels"
-      },
-      {
-       "language": "DE",
-       "text": "Softwareprogrammierung und -beratung"
-      },
-      {
-       "language": "NL",
-       "text": "Softwareprogrammering en -advies"
-      }
-     ]
-    },
-    {
      "code": "72260000-5",
      "descriptions": [
       {
@@ -268,6 +247,27 @@
       {
        "language": "NL",
        "text": "Diensten in verband met software"
+      }
+     ]
+    },
+    {
+     "code": "72200000-7",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Software programming and consultancy services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de programmation et de conseil en logiciels"
+      },
+      {
+       "language": "DE",
+       "text": "Softwareprogrammierung und -beratung"
+      },
+      {
+       "language": "NL",
+       "text": "Softwareprogrammering en -advies"
       }
      ]
     },
