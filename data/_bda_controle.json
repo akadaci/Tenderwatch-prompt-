@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298415
+  "totalCount": 298437
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -19,10 +19,12 @@
   "ACTIVE|20|['SUPPLIES']",
   "ACTIVE|20|['WORKS']",
   "ACTIVE|25|['SUPPLIES']",
+  "ACTIVE|29|['SERVICES', 'WORKS']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|30|['WORKS']",
+  "ACTIVE|33|['SERVICES']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['WORKS']",
   "ACTIVE|E4|['SERVICES', 'WORKS']",
@@ -34,66 +36,126 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "34390000-7",
+     "code": "50720000-8",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Tractor accessories"
+       "text": "Repair and maintenance services of central heating"
       },
       {
        "language": "NL",
-       "text": "Toebehoren voor trekkers"
-      },
-      {
-       "language": "DE",
-       "text": "Zubehör für Zugfahrzeuge"
+       "text": "Reparatie en onderhoud van centrale verwarming"
       },
       {
        "language": "FR",
-       "text": "Accessoires pour tracteurs"
+       "text": "Services de réparation et d'entretien de chauffage central"
+      },
+      {
+       "language": "DE",
+       "text": "Reparatur und Wartung von Zentralheizungen"
+      }
+     ]
+    },
+    {
+     "code": "50721000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Betriebsbereitmachung von Heizanlagen"
+      },
+      {
+       "language": "EN",
+       "text": "Commissioning of heating installations"
+      },
+      {
+       "language": "NL",
+       "text": "Gebruiksklaarmaken van verwarmingsinstallaties"
+      },
+      {
+       "language": "FR",
+       "text": "Mise en état d'exploitation d'installations de chauffage"
+      }
+     ]
+    },
+    {
+     "code": "45331100-7",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de chauffage central"
+      },
+      {
+       "language": "EN",
+       "text": "Central-heating installation work"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van centrale verwarming"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Zentralheizungen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "34390000-7",
+    "code": "45331100-7",
     "descriptions": [
      {
+      "language": "FR",
+      "text": "Travaux d'installation de chauffage central"
+     },
+     {
       "language": "EN",
-      "text": "Tractor accessories"
+      "text": "Central-heating installation work"
      },
      {
       "language": "NL",
-      "text": "Toebehoren voor trekkers"
+      "text": "Installeren van centrale verwarming"
      },
      {
       "language": "DE",
-      "text": "Zubehör für Zugfahrzeuge"
-     },
-     {
-      "language": "FR",
-      "text": "Accessoires pour tracteurs"
+      "text": "Installation von Zentralheizungen"
      }
     ]
    },
    "dispatchDate": "2026-12-07",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D17": 1
+    },
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Acquisition d'un bras débroussailleur"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP07K-1483/6130/-2.073.537/1483-2026",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026",
-    "titles": [
+      "language": "NL",
+      "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, aardgas en warmwaterproductie van sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te perceel 1 Chièvres: 52 woningen waarvan de lijst in bijlage is opgenomen. Perceel 2 Tournai: 64 woningen en Rumes: 1 woning waarvan de lijsten in bijlage zijn opgenomen. De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 7 maanden met de mogelijkheid om het contract jaarlijks (voor een periode van één jaar) stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract bedraagt €300.000, als volgt verdeeld: perceel 1: €100.000, perceel 2: €200.000. Het contract eindigt automatisch wanneer deze bedragen zijn bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. Wij willen slechts één bedrijf voor deze regio. Het bedrag is hoog omdat wij inschatten dat er aanzienlijke kosten zullen zijn voor de vervanging van de verwarmingsketels. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+     },
      {
       "language": "FR",
-      "text": "Acquisition d'un bras débroussailleur"
+      "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz naturel et de production d'au chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Lot 1 Chièvres: 52 logements dont la liste est reprise en annexe. Lot 2 Tournai: 64 logements et Rumes: 1 logement dont les listes sont reprises en annexe. Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 7 mois avec la possibilité de prolonger le contrat annuellement (pour une durée d’un an) d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur totale maximale du marché est de 300.000 €, reparti comme suit: lot 1: 100.000 €, lot 2: 200.000 €. Le marché prend fin de plein droit soit au moment où ces montants seraient atteints soit à l’expiration de la dernière prolongation possible, selon la première de ces deux éventualités. Nous souhaitons n’avoir qu’une seule entreprise pour cette même région. Le montant est élevé car nous estimons qu’il y aura des coûts importants pour le remplacement des chaudières. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, les marchés sont exclusivement exécutés par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D17",
+      "levels": [
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "30268-30269",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "30268-30269",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout en aardgas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (perceel 1 - réf. 30268) en Tournai en Rumes (perceel 2 - réf. 30269)"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'entretien et de dépannage des installations de chauffage central au mazout et au gaz naturel et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres (lot 1 - réf. 30268) et Tournai et Rumes (lot 2 - réf. 30269)"
      }
     ]
    },
@@ -102,133 +164,238 @@
     {
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, aardgas en warmwaterproductie van sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te perceel 2 Tournai: 64 woningen en Rumes: 1 woning waarvan de lijsten in bijlage zijn opgenomen. De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 7 maanden met de mogelijkheid om het contract jaarlijks (voor een periode van één jaar) stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract bedraagt €200.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. Wij willen slechts één bedrijf voor deze regio. Het bedrag is hoog omdat wij inschatten dat er aanzienlijke kosten zullen zijn voor de vervanging van de verwarmingsketels. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+      },
+      {
        "language": "FR",
-       "text": "Acquisition d'un bras débroussailleur"
+       "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz naturel et de production d'au chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Lot 2 Tournai: 64 logements et Rumes: 1 logement dont les listes sont reprises en annexe. Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 7 mois avec la possibilité de prolonger le contrat annuellement (pour une durée d’un an) d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur totale maximale de ce lot est de 200.000 €. Le marché prend fin de plein droit soit au moment où ces montants seraient atteints soit à l’expiration de la dernière prolongation possible, selon la première de ces deux éventualités. Nous souhaitons n’avoir qu’une seule entreprise pour cette même région. Le montant est élevé car nous estimons qu’il y aura des coûts importants pour le remplacement des chaudières. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, les marchés sont exclusivement exécutés par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Acquisition d'un bras débroussailleur"
+       "text": "30268-30269 - Travaux d'entretien et de dépannage des installations de chauffage central au mazout et au gaz naturel et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Tournai et Rumes (lot 2 - réf. 30269)"
+      },
+      {
+       "language": "NL",
+       "text": "30268-30269 - Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout en aardgas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Tournai en Rumes (perceel 2 - réf. 30269)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz naturel et de production d'au chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Lot 1 Chièvres: 52 logements dont la liste est reprise en annexe. Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 7 mois avec la possibilité de prolonger le contrat annuellement (pour une durée d’un an) d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur totale maximale de ce lot est de 100.000 €. Le marché prend fin de plein droit soit au moment où ces montants seraient atteints soit à l’expiration de la dernière prolongation possible, selon la première de ces deux éventualités. Nous souhaitons n’avoir qu’une seule entreprise pour cette même région. Le montant est élevé car nous estimons qu’il y aura des coûts importants pour le remplacement des chaudières. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, les marchés sont exclusivement exécutés par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
+      },
+      {
+       "language": "NL",
+       "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, aardgas en warmwaterproductie van sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te perceel 1 Chièvres: 52 woningen waarvan de lijst in bijlage is opgenomen. De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 7 maanden met de mogelijkheid om het contract jaarlijks (voor een periode van één jaar) stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract bedraagt €100.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. Wij willen slechts één bedrijf voor deze regio. Het bedrag is hoog omdat wij inschatten dat er aanzienlijke kosten zullen zijn voor de vervanging van de verwarmingsketels. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "30268-30269 - Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout en aardgas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (perceel 1 - réf. 30268)"
+      },
+      {
+       "language": "FR",
+       "text": "30268-30269 - Travaux d'entretien et de dépannage des installations de chauffage central au mazout et au gaz naturel et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres (lot 1 - réf. 30268)"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES",
+    "WORKS"
    ],
    "noticeIds": [
-    "44336cdc-ad63-40a4-8f26-cae5b08d70e7"
+    "c6d6ae98-165e-40ad-a38e-e8b3ab1cebe2"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE335"
+    "BE328",
+    "BE32A"
    ],
    "organisation": {
-    "organisationId": 410,
+    "organisationId": 3,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Herve"
-     },
-     {
       "language": "DE",
-      "text": "Herve"
+      "text": "Office Central d'Action Sociale et Culturelle"
      },
      {
       "language": "NL",
-      "text": "Herve"
+      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
+     },
+     {
+      "language": "FR",
+      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
      },
      {
       "language": "EN",
-      "text": "Herve"
+      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
      }
     ],
-    "tree": "200004.200021.410"
+    "tree": "200002.200010.3"
    },
-   "procedureId": "20d073a4-9abc-438f-a10e-b161c860e761",
+   "procedureId": "cd306c6c-ca54-4bd6-be3d-564a93918d83",
    "publicationDate": "2026-12-07",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07K-1483/6130/-2.073.537/1483-2026_002"
+    "30268-30269_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8b42b625-011f-4129-b43c-db7e7b7e49d0",
+   "publicationWorkspaceId": "a52f4bab-7296-4f5f-b65e-78acad014257",
    "publishedAt": [
-    "2026-12-07T00:00:47.946024"
+    "2026-12-07T07:38:46.029465"
    ],
-   "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026_002",
+   "referenceNumber": "30268-30269_pub02",
    "sentAt": [
-    "2026-12-07T00:00:47.946024"
+    "2026-12-07T07:38:46.029465"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233141-9",
+     "code": "50720000-8",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Straßeninstandhaltungsarbeiten"
-      },
-      {
        "language": "EN",
-       "text": "Road-maintenance works"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'entretien routier"
+       "text": "Repair and maintenance services of central heating"
       },
       {
        "language": "NL",
-       "text": "Wegenonderhoud"
+       "text": "Reparatie en onderhoud van centrale verwarming"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien de chauffage central"
+      },
+      {
+       "language": "DE",
+       "text": "Reparatur und Wartung von Zentralheizungen"
+      }
+     ]
+    },
+    {
+     "code": "50721000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Betriebsbereitmachung von Heizanlagen"
+      },
+      {
+       "language": "EN",
+       "text": "Commissioning of heating installations"
+      },
+      {
+       "language": "NL",
+       "text": "Gebruiksklaarmaken van verwarmingsinstallaties"
+      },
+      {
+       "language": "FR",
+       "text": "Mise en état d'exploitation d'installations de chauffage"
+      }
+     ]
+    },
+    {
+     "code": "45331100-7",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de chauffage central"
+      },
+      {
+       "language": "EN",
+       "text": "Central-heating installation work"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van centrale verwarming"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Zentralheizungen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45233141-9",
+    "code": "45331100-7",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Straßeninstandhaltungsarbeiten"
+      "language": "FR",
+      "text": "Travaux d'installation de chauffage central"
      },
      {
       "language": "EN",
-      "text": "Road-maintenance works"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'entretien routier"
+      "text": "Central-heating installation work"
      },
      {
       "language": "NL",
-      "text": "Wegenonderhoud"
+      "text": "Installeren van centrale verwarming"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Zentralheizungen"
      }
     ]
    },
    "dispatchDate": "2026-12-07",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D17": 1
+    },
     "descriptions": [
      {
+      "language": "NL",
+      "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op gas, waaronder: gasconvectoren, gasketels, boilers, badverwarmers, gasfornuizen in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te Senonchamps „Vakantiecentrum“ (Bastogne). De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract is €60.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of na 4 jaar. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op  basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+     },
+     {
       "language": "FR",
-      "text": "Le présent projet, prévoit la réfection du chemin des fermes à Arville et des zones de la place du marché en recherche.   Concernant le chemin des fermes, les travaux comprennent notamment : - le délignage des bords de chaussées  - des purges localisées du revêtement dans des zones présentant des dégradations importantes - la pose d'une nouvelles couche de revêtement hydrocarboné  - la réalisation d'un enduit superficiel bicouche sur la chaussée  Concernant la place du marché, les travaux comprennent notamment :  - Le démontage en recherche des pavés de pierre existants  - La démolition en recherche de la fondation existante - La préparation et le compactage du fond de coffre - La mise en oeuvre d'une nouvelle fondation et sous fondation  - La repose des pavés de pierre et rejointoiement au mortier de ciment"
+      "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au gaz qui comprennent : des convecteurs gaz, des chaudières au gaz, boilers, chauffe-bains, cuisinières au gaz dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Senonchamps « Centre de vacances » (Bastogne). Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale du marché est de 60.000 €. Le marché prend fin de plein droit soit au moment où ce montant serait atteint soit après 4 ans. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, le marché est exclusivement exécuté par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D17",
+      "levels": [
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP07P-1014/6139/2026-054",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP07P-1014/6139/2026-054",
+    "number": "30251",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "30251",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "FR",
-      "text": "Entretien ordinaire de voiries - 2025"
+      "text": "Travaux d'entretien et de dépannage des installations de chauffage central au gaz et de production d'eau chaude sanitaire – des convecteurs gaz pour chauffage – boilers – chauffe-bains – cuisinières au gaz et du matériel sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense à Senonchamps « Centre de vacances »"
+     },
+     {
+      "language": "NL",
+      "text": "Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op gas en warmwaterproductie van sanitair - gasconvectoren voor verwarming – boilers – badverwarmers – gasfornuizen en sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Senonchamps, „Vakantiecentrum”"
      }
     ]
    },
@@ -237,8 +404,12 @@
     {
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op gas, waaronder: gasconvectoren, gasketels, boilers, badverwarmers, gasfornuizen in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te Senonchamps „Vakantiecentrum“ (Bastogne). De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract is €60.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of na 4 jaar. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op  basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+      },
+      {
        "language": "FR",
-       "text": "Le présent projet, prévoit la réfection du chemin des fermes à Arville et des zones de la place du marché en recherche.   Concernant le chemin des fermes, les travaux comprennent notamment : - le délignage des bords de chaussées  - des purges localisées du revêtement dans des zones présentant des dégradations importantes - la pose d'une nouvelles couche de revêtement hydrocarboné  - la réalisation d'un enduit superficiel bicouche sur la chaussée  Concernant la place du marché, les travaux comprennent notamment :  - Le démontage en recherche des pavés de pierre existants  - La démolition en recherche de la fondation existante - La préparation et le compactage du fond de coffre - La mise en oeuvre d'une nouvelle fondation et sous fondation  - La repose des pavés de pierre et rejointoiement au mortier de ciment"
+       "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au gaz qui comprennent : des convecteurs gaz, des chaudières au gaz, boilers, chauffe-bains, cuisinières au gaz dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Senonchamps « Centre de vacances » (Bastogne). Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale du marché est de 60.000 €. Le marché prend fin de plein droit soit au moment où ce montant serait atteint soit après 4 ans. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, le marché est exclusivement exécuté par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
       }
      ],
      "reservedExecution": [
@@ -250,127 +421,192 @@
      "titles": [
       {
        "language": "FR",
-       "text": "Entretien ordinaire de voiries - 2025"
+       "text": "30251 - Travaux d'entretien et de dépannage des installations de chauffage central au gaz et de production d'eau chaude sanitaire – des convecteurs gaz pour chauffage – boilers – chauffe-bains – cuisinières au gaz et du matériel sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense à Senonchamps « Centre de vacances »"
+      },
+      {
+       "language": "NL",
+       "text": "30251 - Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op gas en warmwaterproductie van sanitair - gasconvectoren voor verwarming – boilers – badverwarmers – gasfornuizen en sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Senonchamps, „Vakantiecentrum”"
       }
      ]
     }
    ],
    "natures": [
+    "SERVICES",
     "WORKS"
    ],
    "noticeIds": [
-    "6314721d-8b90-4e0d-be94-ec591cbc4044"
+    "1106cc69-cd24-4634-b0df-3e03eccf464c"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE344"
+    "BE342"
    ],
    "organisation": {
-    "organisationId": 296,
+    "organisationId": 3,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Saint-Hubert"
-     },
-     {
       "language": "DE",
-      "text": "Saint-Hubert"
-     },
-     {
-      "language": "FR",
-      "text": "Saint-Hubert"
+      "text": "Office Central d'Action Sociale et Culturelle"
      },
      {
       "language": "NL",
-      "text": "Saint-Hubert"
+      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
+     },
+     {
+      "language": "FR",
+      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
+     },
+     {
+      "language": "EN",
+      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
      }
     ],
-    "tree": "200004.200021.296"
+    "tree": "200002.200010.3"
    },
-   "procedureId": "5b1b8ad1-9588-4e3c-af79-34ee26358907",
+   "procedureId": "f2fa9ee5-76d4-4df7-a462-d8b2d8f05d32",
    "publicationDate": "2026-12-07",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07P-1014/6139/2026-054_001"
+    "30251_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "474a56cb-2e1d-4824-a3aa-d827be7d3b8b",
+   "publicationWorkspaceId": "a6031436-63d3-47c1-8f5a-1efcc54bbe25",
    "publishedAt": [
-    "2026-12-07T00:00:48.501511"
+    "2026-12-07T07:28:46.028224"
    ],
-   "referenceNumber": "PPP07P-1014/6139/2026-054_001",
+   "referenceNumber": "30251_pub02",
    "sentAt": [
-    "2026-12-07T00:00:48.501511"
+    "2026-12-07T07:28:46.028224"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-18T00:00:00"
+   "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "73000000-2",
+     "code": "50720000-8",
      "descriptions": [
       {
+       "language": "EN",
+       "text": "Repair and maintenance services of central heating"
+      },
+      {
        "language": "NL",
-       "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
+       "text": "Reparatie en onderhoud van centrale verwarming"
       },
       {
        "language": "FR",
-       "text": "Services de recherche et développement et services de conseil connexes"
+       "text": "Services de réparation et d'entretien de chauffage central"
       },
       {
        "language": "DE",
-       "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+       "text": "Reparatur und Wartung von Zentralheizungen"
+      }
+     ]
+    },
+    {
+     "code": "50721000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Betriebsbereitmachung von Heizanlagen"
       },
       {
        "language": "EN",
-       "text": "Research and development services and related consultancy services"
+       "text": "Commissioning of heating installations"
+      },
+      {
+       "language": "NL",
+       "text": "Gebruiksklaarmaken van verwarmingsinstallaties"
+      },
+      {
+       "language": "FR",
+       "text": "Mise en état d'exploitation d'installations de chauffage"
+      }
+     ]
+    },
+    {
+     "code": "45331100-7",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de chauffage central"
+      },
+      {
+       "language": "EN",
+       "text": "Central-heating installation work"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van centrale verwarming"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Zentralheizungen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "73000000-2",
+    "code": "45331100-7",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
-     },
-     {
       "language": "FR",
-      "text": "Services de recherche et développement et services de conseil connexes"
-     },
-     {
-      "language": "DE",
-      "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+      "text": "Travaux d'installation de chauffage central"
      },
      {
       "language": "EN",
-      "text": "Research and development services and related consultancy services"
+      "text": "Central-heating installation work"
+     },
+     {
+      "language": "NL",
+      "text": "Installeren van centrale verwarming"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Zentralheizungen"
      }
     ]
    },
    "dispatchDate": "2026-12-07",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D17": 1
+    },
     "descriptions": [
      {
       "language": "FR",
-      "text": "Ce marché porte sur une recherche rétrospective auprès de jeunes ayant connu, dans le contexte de l’aide à la jeunesse, une ou des mesures d’hébergement en famille d’accueil lors de leur enfance. L’objectif est de traiter la question suivante : « Lors d’un contexte d’hébergement en famille d’accueil, comment l’enfant parvient-il à développer ses liens avec les personnes significatives qui l'entourent, qu'il s'agisse des membres de sa famille d'origine, de sa famille d'accueil, de sa fratrie ou des professionnels intervenant dans son parcours ? »  Pour répondre à cet objectif, l’adjudicataire devra réaliser une démarche qualitative."
+      "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz et de production d'eau chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Bastogne -complexe de 84 logements- et Vielsalm constitué de 46 logements. Les travaux peuvent comprendre également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale du marché est de 80.000 €. Le marché prend fin de plein droit soit au moment où ce montant serait atteint soit après 4 ans. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, le marché est exclusivement exécuté par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
+     },
+     {
+      "language": "NL",
+      "text": "Deze opdracht betreft een raamovereenkomst met één enkele onderneming voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, op gas en warmwaterproductie in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te Bastogne – een complex van 84 woningen – en Vielsalm, bestaande uit 46 woningen. De werkzaamheden kunnen, op verzoek van de aanbestedende dienst, ook de vervanging van enkele sanitaire installaties omvatten. Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract is €80.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of na 4 jaar. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op  basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D17",
+      "levels": [
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "011688",
+    "number": "30255",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "011688",
+    "referenceNumber": "30255",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "FR",
-      "text": "MP011688_Liens dans famille d'accueil"
+      "text": "Un contrat avec une seule entreprise pour des travaux d'entretien et de dépannage des installations de chauffage central au mazout, au gaz et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense à Bastogne et Vielsalm"
+     },
+     {
+      "language": "NL",
+      "text": "Een overeenkomst met één enkele onderneming voor onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout, op gas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Bastogne en Vielsalm"
      }
     ]
    },
@@ -380,7 +616,11 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Ce marché porte sur une recherche rétrospective auprès de jeunes ayant connu, dans le contexte de l’aide à la jeunesse, une ou des mesures d’hébergement en famille d’accueil lors de leur enfance. L’objectif est de traiter la question suivante : « Lors d’un contexte d’hébergement en famille d’accueil, comment l’enfant parvient-il à développer ses liens avec les personnes significatives qui l'entourent, qu'il s'agisse des membres de sa famille d'origine, de sa famille d'accueil, de sa fratrie ou des professionnels intervenant dans son parcours ? »  Pour répondre à cet objectif, l’adjudicataire devra réaliser une démarche qualitative."
+       "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz et de production d'eau chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Bastogne -complexe de 84 logements- et Vielsalm constitué de 46 logements. Les travaux peuvent comprendre également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale du marché est de 80.000 €. Le marché prend fin de plein droit soit au moment où ce montant serait atteint soit après 4 ans. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, le marché est exclusivement exécuté par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
+      },
+      {
+       "language": "NL",
+       "text": "Deze opdracht betreft een raamovereenkomst met één enkele onderneming voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, op gas en warmwaterproductie in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te Bastogne – een complex van 84 woningen – en Vielsalm, bestaande uit 46 woningen. De werkzaamheden kunnen, op verzoek van de aanbestedende dienst, ook de vervanging van enkele sanitaire installaties omvatten. Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract is €80.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of na 4 jaar. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op  basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
       }
      ],
      "reservedExecution": [
@@ -392,129 +632,194 @@
      "titles": [
       {
        "language": "FR",
-       "text": "011688 - 1"
+       "text": "30255 - Un contrat avec une seule entreprise pour des travaux d'entretien et de dépannage des installations de chauffage central au mazout, op gaz et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense à Bastogne et Vielsalm"
+      },
+      {
+       "language": "NL",
+       "text": "30255 - Een overeenkomst met één enkele onderneming voor onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout, op gas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Bastogne en Vielsalm"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SERVICES",
+    "WORKS"
    ],
    "noticeIds": [
-    "2ab00aa1-e949-48c2-91a0-4cc1a88dbddd"
+    "1a0ca77c-d212-4358-b7bd-e47180df7f0d"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE"
+    "BE342"
    ],
    "organisation": {
-    "organisationId": 5245,
+    "organisationId": 3,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Secrétariat général"
-     },
-     {
-      "language": "EN",
-      "text": "Secrétariat général"
-     },
-     {
       "language": "DE",
-      "text": "Secrétariat général"
+      "text": "Office Central d'Action Sociale et Culturelle"
+     },
+     {
+      "language": "NL",
+      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
      },
      {
       "language": "FR",
-      "text": "Secrétariat général"
+      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
+     },
+     {
+      "language": "EN",
+      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
      }
     ],
-    "tree": "200003.200018.2560.5245"
+    "tree": "200002.200010.3"
    },
-   "procedureId": "f8110818-40e9-40be-b45c-823a18063887",
+   "procedureId": "25d0aea9-3c01-4a5d-9fb3-e3b50d530fa5",
    "publicationDate": "2026-12-07",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "011688_pub01"
+    "30255_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "079b2c08-0bc9-4054-855d-5ba0c72998ef",
+   "publicationWorkspaceId": "e6eb1d43-07f1-4d64-b48a-97810aa2d70f",
    "publishedAt": [
-    "2026-12-07T00:00:48.179688"
+    "2026-12-07T07:30:45.010479"
    ],
-   "referenceNumber": "011688_pub01",
+   "referenceNumber": "30255_pub02",
    "sentAt": [
-    "2026-12-07T00:00:48.179688"
+    "2026-12-07T07:30:45.010479"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-19T17:00:00"
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "34390000-7",
+     "code": "50720000-8",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Tractor accessories"
+       "text": "Repair and maintenance services of central heating"
       },
       {
        "language": "NL",
-       "text": "Toebehoren voor trekkers"
-      },
-      {
-       "language": "DE",
-       "text": "Zubehör für Zugfahrzeuge"
+       "text": "Reparatie en onderhoud van centrale verwarming"
       },
       {
        "language": "FR",
-       "text": "Accessoires pour tracteurs"
+       "text": "Services de réparation et d'entretien de chauffage central"
+      },
+      {
+       "language": "DE",
+       "text": "Reparatur und Wartung von Zentralheizungen"
+      }
+     ]
+    },
+    {
+     "code": "50721000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Betriebsbereitmachung von Heizanlagen"
+      },
+      {
+       "language": "EN",
+       "text": "Commissioning of heating installations"
+      },
+      {
+       "language": "NL",
+       "text": "Gebruiksklaarmaken van verwarmingsinstallaties"
+      },
+      {
+       "language": "FR",
+       "text": "Mise en état d'exploitation d'installations de chauffage"
+      }
+     ]
+    },
+    {
+     "code": "45331100-7",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de chauffage central"
+      },
+      {
+       "language": "EN",
+       "text": "Central-heating installation work"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van centrale verwarming"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Zentralheizungen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "34390000-7",
+    "code": "45331100-7",
     "descriptions": [
      {
+      "language": "FR",
+      "text": "Travaux d'installation de chauffage central"
+     },
+     {
       "language": "EN",
-      "text": "Tractor accessories"
+      "text": "Central-heating installation work"
      },
      {
       "language": "NL",
-      "text": "Toebehoren voor trekkers"
+      "text": "Installeren van centrale verwarming"
      },
      {
       "language": "DE",
-      "text": "Zubehör für Zugfahrzeuge"
-     },
-     {
-      "language": "FR",
-      "text": "Accessoires pour tracteurs"
+      "text": "Installation von Zentralheizungen"
      }
     ]
    },
    "dispatchDate": "2026-12-07",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D17": 1
+    },
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Acquisition d'un bras débroussailleur"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP07K-1483/6130/-2.073.537/1483-2026",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026",
-    "titles": [
+      "language": "NL",
+      "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, aardgas en warmwaterproductie van sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te perceel 1 Chièvres: 52 woningen waarvan de lijst in bijlage is opgenomen. Perceel 2 Tournai: 64 woningen en Rumes: 1 woning waarvan de lijsten in bijlage zijn opgenomen. De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 7 maanden met de mogelijkheid om het contract jaarlijks (voor een periode van één jaar) stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract bedraagt €300.000, als volgt verdeeld: perceel 1: €100.000, perceel 2: €200.000. Het contract eindigt automatisch wanneer deze bedragen zijn bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. Wij willen slechts één bedrijf voor deze regio. Het bedrag is hoog omdat wij inschatten dat er aanzienlijke kosten zullen zijn voor de vervanging van de verwarmingsketels. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+     },
      {
       "language": "FR",
-      "text": "Acquisition d'un bras débroussailleur"
+      "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz naturel et de production d'au chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Lot 1 Chièvres: 52 logements dont la liste est reprise en annexe. Lot 2 Tournai: 64 logements et Rumes: 1 logement dont les listes sont reprises en annexe. Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 7 mois avec la possibilité de prolonger le contrat annuellement (pour une durée d’un an) d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur totale maximale du marché est de 300.000 €, reparti comme suit: lot 1: 100.000 €, lot 2: 200.000 €. Le marché prend fin de plein droit soit au moment où ces montants seraient atteints soit à l’expiration de la dernière prolongation possible, selon la première de ces deux éventualités. Nous souhaitons n’avoir qu’une seule entreprise pour cette même région. Le montant est élevé car nous estimons qu’il y aura des coûts importants pour le remplacement des chaudières. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, les marchés sont exclusivement exécutés par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D17",
+      "levels": [
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "30268-30269",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "30268-30269",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout en aardgas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (perceel 1 - réf. 30268) en Tournai en Rumes (perceel 2 - réf. 30269)"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'entretien et de dépannage des installations de chauffage central au mazout et au gaz naturel et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres (lot 1 - réf. 30268) et Tournai et Rumes (lot 2 - réf. 30269)"
      }
     ]
    },
@@ -523,67 +828,112 @@
     {
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, aardgas en warmwaterproductie van sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te perceel 2 Tournai: 64 woningen en Rumes: 1 woning waarvan de lijsten in bijlage zijn opgenomen. De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 7 maanden met de mogelijkheid om het contract jaarlijks (voor een periode van één jaar) stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract bedraagt €200.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. Wij willen slechts één bedrijf voor deze regio. Het bedrag is hoog omdat wij inschatten dat er aanzienlijke kosten zullen zijn voor de vervanging van de verwarmingsketels. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+      },
+      {
        "language": "FR",
-       "text": "Acquisition d'un bras débroussailleur"
+       "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz naturel et de production d'au chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Lot 2 Tournai: 64 logements et Rumes: 1 logement dont les listes sont reprises en annexe. Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 7 mois avec la possibilité de prolonger le contrat annuellement (pour une durée d’un an) d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur totale maximale de ce lot est de 200.000 €. Le marché prend fin de plein droit soit au moment où ces montants seraient atteints soit à l’expiration de la dernière prolongation possible, selon la première de ces deux éventualités. Nous souhaitons n’avoir qu’une seule entreprise pour cette même région. Le montant est élevé car nous estimons qu’il y aura des coûts importants pour le remplacement des chaudières. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, les marchés sont exclusivement exécutés par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Acquisition d'un bras débroussailleur"
+       "text": "30268-30269 - Travaux d'entretien et de dépannage des installations de chauffage central au mazout et au gaz naturel et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Tournai et Rumes (lot 2 - réf. 30269)"
+      },
+      {
+       "language": "NL",
+       "text": "30268-30269 - Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout en aardgas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Tournai en Rumes (perceel 2 - réf. 30269)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le présent marché porte sur un accord-cadre relatif à l’entretien annuel tant à charge du locataire que du propriétaire et les dépannages éventuels des installations de chauffage central au mazout, au gaz naturel et de production d'au chaude sanitaire dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Lot 1 Chièvres: 52 logements dont la liste est reprise en annexe. Les travaux comprennent également le remplacement de quelques installations sanitaires, à la demande du pouvoir adjudicateur. Il s’agit d’un contrat de 7 mois avec la possibilité de prolonger le contrat annuellement (pour une durée d’un an) d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur totale maximale de ce lot est de 100.000 €. Le marché prend fin de plein droit soit au moment où ces montants seraient atteints soit à l’expiration de la dernière prolongation possible, selon la première de ces deux éventualités. Nous souhaitons n’avoir qu’une seule entreprise pour cette même région. Le montant est élevé car nous estimons qu’il y aura des coûts importants pour le remplacement des chaudières. ATTENTION ! Pour des travaux importants et de même nature à réaliser en une fois dans un ensemble de plusieurs logements, le pouvoir adjudicateur se réserve le droit, sur base de documents établis par elle (un cahier spécial des charges), de créer un autre marché à part du présent marché. Dans ce cas, l’adjudicataire du présent marché sera invité et ne sera pas fondé à réclamer la réparation sur base du présent marché. Dans des circonstances normales, les marchés sont exclusivement exécutés par le soumissionnaire classé en première position. Si celui-ci se trouve temporairement ou définitivement dans l'impossibilité d'exécuter les prestations, le pouvoir adjudicateur peut passer commande auprès des soumissionnaires suivants dans le classement, selon leur ordre de classement au moment de l'attribution du marché. Dans ce cas, les prix de l'entreprise retenue sont majorés d'un coefficient forfaitaire de 10 %."
+      },
+      {
+       "language": "NL",
+       "text": "Deze opdracht betreft een raamovereenkomst voor het jaarlijks onderhoud, ten laste van zowel de huurder als de eigenaar, en eventuele herstellingen aan de centrale verwarmingsinstallaties op mazout, aardgas en warmwaterproductie van sanitair in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (hierna “Def+” genoemd) te perceel 1 Chièvres: 52 woningen waarvan de lijst in bijlage is opgenomen. De werkzaamheden omvatten ook de vervanging van enkele sanitaire installaties, op verzoek van de aanbestedende dienst. Het gaat om een contract van 7 maanden met de mogelijkheid om het contract jaarlijks (voor een periode van één jaar) stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer (zie punt 2.5 van de bestek). De maximale waarde van het contract bedraagt €100.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. Wij willen slechts één bedrijf voor deze regio. Het bedrag is hoog omdat wij inschatten dat er aanzienlijke kosten zullen zijn voor de vervanging van de verwarmingsketels. LET OP! Voor grote werken van dezelfde aard die in één keer moeten worden uitgevoerd in een complex met meerdere woningen, behoudt de aanbestedende dienst zich het recht voor om op basis van door hem opgestelde documenten (speciale specificaties) een andere opdracht te creëren die losstaat van de huidige opdracht. In dat geval wordt de inschrijver aan wie deze opdracht is gegund, uitgenodigd en kan hij geen schadevergoeding eisen op grond van deze opdracht. De opdracht wordt in normale omstandigheden uitsluitend uitgevoerd door de eerst gerangschikte opdrachtnemer. Indien deze tijdelijk of definitief niet in staat is de prestaties uit te voeren, kan de aanbestedende overheid bestellingen plaatsen bij de eerstvolgende gerangschikte opdrachtnemers volgens hun plaats in het klassement op het ogenblik van de gunning. De prijzen van de gekozen firma worden in dat geval verhoogd met een forfaitaire coëfficiënt van 10%."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "30268-30269 - Onderhouds- en reparatiewerkzaamheden aan centrale verwarmingsinstallaties op mazout en aardgas en de productie van sanitair warm water in de woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (perceel 1 - réf. 30268)"
+      },
+      {
+       "language": "FR",
+       "text": "30268-30269 - Travaux d'entretien et de dépannage des installations de chauffage central au mazout et au gaz naturel et de production d'eau chaude sanitaire dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres (lot 1 - réf. 30268)"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES",
+    "WORKS"
    ],
    "noticeIds": [
-    "44336cdc-ad63-40a4-8f26-cae5b08d70e7"
+    "c6d6ae98-165e-40ad-a38e-e8b3ab1cebe2"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE335"
+    "BE328",
+    "BE32A"
    ],
    "organisation": {
-    "organisationId": 410,
+    "organisationId": 3,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Herve"
-     },
-     {
       "language": "DE",
-      "text": "Herve"
+      "text": "Office Central d'Action Sociale et Culturelle"
      },
      {
       "language": "NL",
-      "text": "Herve"
+      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
+     },
+     {
+      "language": "FR",
+      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
      },
      {
       "language": "EN",
-      "text": "Herve"
+      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
      }
     ],
-    "tree": "200004.200021.410"
+    "tree": "200002.200010.3"
    },
-   "procedureId": "20d073a4-9abc-438f-a10e-b161c860e761",
+   "procedureId": "cd306c6c-ca54-4bd6-be3d-564a93918d83",
    "publicationDate": "2026-12-07",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07K-1483/6130/-2.073.537/1483-2026_002"
+    "30268-30269_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8b42b625-011f-4129-b43c-db7e7b7e49d0",
+   "publicationWorkspaceId": "a52f4bab-7296-4f5f-b65e-78acad014257",
    "publishedAt": [
-    "2026-12-07T00:00:47.946024"
+    "2026-12-07T07:38:46.029465"
    ],
-   "referenceNumber": "PPP07K-1483/6130/-2.073.537/1483-2026_002",
+   "referenceNumber": "30268-30269_pub02",
    "sentAt": [
-    "2026-12-07T00:00:47.946024"
+    "2026-12-07T07:38:46.029465"
    ],
    "tedPublished": false
   }
