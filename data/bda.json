@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-08T17:01:41Z",
+ "updated": "2026-12-08T19:01:37Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 417,
  "kept": 211,
  "count": 4427,
- "new_ids": [
-  "bda-6bcc1d55-3e1e-449e-9624-c48d6eaeb2a0",
-  "bda-ffade462-26e4-48e4-b84f-776e9532a895",
-  "bda-e6b7d8fb-15e1-4f96-819f-dcc94f4a6099",
-  "bda-da9d43c1-187a-4ae5-9707-aa40c122d792",
-  "bda-a1fd3fa0-3197-41ae-abf9-dcb1c54466a4"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-b7b7e77e-d080-4c9f-a7c0-83020104784e",
@@ -3471,7 +3465,7 @@
    "verif_date": "2026-12-08",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45216121,45331000,45210000,45310000,45313100,45111000,45233250,45332400",
+   "cpv": "45216121,45331000,45111000,45310000,45313100,45210000,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
