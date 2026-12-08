@@ -1,22 +1,11 @@
 {
- "updated": "2026-12-08T05:01:45Z",
+ "updated": "2026-12-08T07:01:32Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 229,
  "kept": 107,
  "count": 4350,
- "new_ids": [
-  "bda-ddc2fd0c-173d-4955-9e86-4c54bacb74e6",
-  "bda-492860ea-5e70-41fb-90a9-5978bfdf145e",
-  "bda-bedb8488-1227-4462-87f4-0e01786afd59",
-  "bda-c975a037-cfe5-4c39-807d-97ff37fb757f",
-  "bda-c1a8ace7-1f2d-4a18-87c5-5d65ed9feedd",
-  "bda-d9e262b8-faa1-4b3d-bdf6-9c11311b45c0",
-  "bda-63a9f4ba-d8bb-4895-810b-8be303b3b248",
-  "bda-45831f21-57d5-4f5b-b93c-f09f6622f06a",
-  "bda-5bde17bc-5df7-4390-a61a-a73cc91165c3",
-  "bda-39c15e2a-9eea-4f3e-994c-e7a275e446c7"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-b7b7e77e-d080-4c9f-a7c0-83020104784e",
@@ -1271,7 +1260,7 @@
    "verif_date": "2026-12-08",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45216121,45331000,45210000,45310000,45313100,45111000,45233250,45332400",
+   "cpv": "45216121,45331000,45111000,45310000,45313100,45210000,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
@@ -2300,7 +2289,7 @@
    "verif_date": "2026-12-08",
    "preuve": "Bulletin des Adjudications, réf. 2026009_ZS_STV-OZ-STE_Facilitair_Stookplaatsen (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45331100,45331220,51100000,45259000,45331000,45331200",
+   "cpv": "45331100,45331220,51100000,45259000,45331200,45331000",
    "ted_ref": "",
    "notes": "De opdracht heeft betrekking op de vervanging en vernieuwing van de warmteopwekking in de stookplaatsen van drie woonzorgcentra van Zorg-Saam Zusters Kindsheid Jesu vzw: WZC Sint-Vincentius, Vrouwstraat 1 te 9970 Kaprijke, WZC Ons Zomerheem, Dreef 47 te 9930 Lievegem en WZC Sint-Elisabeth, Tieltsest",
    "procedure": "57ed3c14-027b-46ed-bbc8-77fb65c99890",
