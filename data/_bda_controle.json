@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298661
+  "totalCount": 298688
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -21,6 +21,7 @@
   "ACTIVE|30|['SUPPLIES', 'SERVICES']",
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|33|['SERVICES']",
+  "ACTIVE|33|['WORKS']",
   "ACTIVE|34|['SERVICES']",
   "ACTIVE|5|['SUPPLIES']",
   "ACTIVE|E1|['SUPPLIES']",
@@ -34,68 +35,69 @@
  ],
  "exemples": [
   {
+   "cancelledAt": "2026-12-08T11:55:45.176003",
    "cpvAdditionalCodes": [
     {
-     "code": "71330000-0",
+     "code": "79421000-1",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Diverse technische dienstverlening"
-      },
-      {
-       "language": "DE",
-       "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
-      },
-      {
-       "language": "EN",
-       "text": "Miscellaneous engineering services"
+       "text": "Projectbeheerdiensten, met uitzondering van projecten bij bouwwerkzaamheden"
       },
       {
        "language": "FR",
-       "text": "Services divers d'ingénierie"
+       "text": "Services de gestion de projets autres que pour les travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Project-management services other than for construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Projektmanagement, außer Projektüberwachung von Bauarbeiten"
       }
      ]
     },
     {
-     "code": "71355000-1",
+     "code": "79211000-6",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Surveying services"
+       "language": "FR",
+       "text": "Services de comptabilité"
       },
       {
-       "language": "DE",
-       "text": "Vermessungsarbeiten"
+       "language": "EN",
+       "text": "Accounting services"
       },
       {
        "language": "NL",
-       "text": "Landmeetkundige diensten"
+       "text": "Boekhoudingsdiensten"
       },
       {
-       "language": "FR",
-       "text": "Services d'arpentage"
+       "language": "DE",
+       "text": "Buchhaltung"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71330000-0",
+    "code": "79421000-1",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Diverse technische dienstverlening"
-     },
-     {
-      "language": "DE",
-      "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
-     },
-     {
-      "language": "EN",
-      "text": "Miscellaneous engineering services"
+      "text": "Projectbeheerdiensten, met uitzondering van projecten bij bouwwerkzaamheden"
      },
      {
       "language": "FR",
-      "text": "Services divers d'ingénierie"
+      "text": "Services de gestion de projets autres que pour les travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Project-management services other than for construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Projektmanagement, außer Projektüberwachung von Bauarbeiten"
      }
     ]
    },
@@ -105,297 +107,28 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
+      "text": "Gemeente Dilbeek zoekt externe ondersteuning voor de uitvoering van het Europese project AAM4ALL (EUI04-096), medegefinancierd door de Europese Unie (EFRO) via de European Urban Initiative, Innovative Actions. De opdracht bestaat uit twee percelen. Perceel 1: externe projectcoördinator, vermoedelijk 100 dagen. Perceel 2: financiële en administratieve ondersteuning door een financieel expert (vermoedelijk 40 dagen) en een administratieve ondersteuner (vermoedelijk 35 dagen) van één dienstverlener. De opdracht start bij de aanvang van het project, verwacht in januari 2027, en loopt tot het einde van de uitvoering in 2029. De gunning gebeurt onder opschortende voorwaarde van de toekenning van de Europese subsidie. Inschrijven kan op één of op beide percelen."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP08K-1098/6154/2026-092",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP08K-1098/6154/2026-092",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "2026322",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "2026322",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
+      "text": "Externe projectondersteuning AAM4ALL (EUI04-096): projectcoördinatie en financiële en administratieve ondersteuning"
      }
     ]
    },
-   "insertionDate": "2026-12-08",
+   "insertionDate": "2026-11-12",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "8175cfee-d644-4beb-b9c3-5bcecf2a4256"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE232"
-   ],
-   "organisation": {
-    "organisationId": 198,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Buggenhout"
-     },
-     {
-      "language": "DE",
-      "text": "Buggenhout"
-     },
-     {
-      "language": "NL",
-      "text": "Buggenhout"
-     },
-     {
-      "language": "EN",
-      "text": "Buggenhout"
-     }
-    ],
-    "tree": "200004.200021.198"
-   },
-   "procedureId": "1225b3b3-75b4-4b59-8278-a7bd8dc1e92d",
-   "publicationDate": "2026-12-08",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP08K-1098/6154/2026-092_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "cdfba358-f769-494a-b777-baa92818088c",
-   "publishedAt": [
-    "2026-12-08T09:03:45.054202"
-   ],
-   "referenceNumber": "PPP08K-1098/6154/2026-092_002",
-   "sentAt": [
-    "2026-12-08T09:03:45.054202"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45111220-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Verwijderen van begroeiing op bouwterreinen"
-      },
-      {
-       "language": "DE",
-       "text": "Gestrüppentfernungsarbeiten"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de débroussaillage"
-      },
-      {
-       "language": "EN",
-       "text": "Scrub-removal work"
-      }
-     ]
-    },
-    {
-     "code": "45112000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de fouille et de terrassement"
-      },
-      {
-       "language": "EN",
-       "text": "Excavating and earthmoving work"
-      },
-      {
-       "language": "DE",
-       "text": "Aushub- und Erdbewegungsarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Graafwerkzaamheden en grondverzet"
-      }
-     ]
-    },
-    {
-     "code": "77310000-6",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Réalisation et entretien d'espaces verts"
-      },
-      {
-       "language": "EN",
-       "text": "Planting and maintenance services of green areas"
-      },
-      {
-       "language": "DE",
-       "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
-      },
-      {
-       "language": "NL",
-       "text": "Beplanten en onderhouden van groengebieden"
-      }
-     ]
-    },
-    {
-     "code": "45112500-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Grondverzet"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de terrassement"
-      },
-      {
-       "language": "EN",
-       "text": "Earthmoving work"
-      },
-      {
-       "language": "DE",
-       "text": "Erdbewegungsarbeiten"
-      }
-     ]
-    },
-    {
-     "code": "77211300-5",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Rodung"
-      },
-      {
-       "language": "FR",
-       "text": "Services de défrichement"
-      },
-      {
-       "language": "EN",
-       "text": "Tree-clearing services"
-      },
-      {
-       "language": "NL",
-       "text": "Rooien van bomen"
-      }
-     ]
-    },
-    {
-     "code": "45232451-8",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Entwässerungs- und Oberflächenarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Afwaterings- en oppervlaktewerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de drainage et travaux de surface"
-      },
-      {
-       "language": "EN",
-       "text": "Drainage and surface works"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45112500-0",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Grondverzet"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de terrassement"
-     },
-     {
-      "language": "EN",
-      "text": "Earthmoving work"
-     },
-     {
-      "language": "DE",
-      "text": "Erdbewegungsarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-08",
-   "dossier": {
-    "accreditations": {
-     "G": 6
-    },
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Het voorwerp van de opdracht is een aanneming van werken met betrekking tot de eindafdekking (cf. voorwaarden categorie 3-stortplaatsen, artikel 5.2.4.5.3 §1 VLAREM) en de landschappelijke inpassing door (her)bebossing van de voormalige monostortplaats Laag-Vlaanderen in Wervik. De site is gelegen langs de Leie en een oude Leie-arm (eiland) op het grondgebied van de stad Wervik."
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "G",
-      "levels": [
-       6,
-       5,
-       4,
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "ARW-26-021",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "ARW-26-021",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Afdekken baggerstort Laag-Vlaanderen Wervik."
-     }
-    ]
-   },
-   "insertionDate": "2026-12-08",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Het voorwerp van de opdracht is een aanneming van werken met betrekking tot de eindafdekking (cf. voorwaarden categorie 3-stortplaatsen, artikel 5.2.4.5.3 §1 VLAREM) en de landschappelijke inpassing door (her)bebossing van de voormalige monostortplaats voor baggerspecie Laag-Vlaanderen in Wervik. De site is gelegen langs de Leie en een oude Leie-arm (eiland) op het grondgebied van de stad Wervik. "
+       "text": "De externe projectcoördinator bewaakt op elk moment het overzicht over het hele project AAM4ALL: alle werkpakketten en alle partners, niet enkel het deel van de gemeente. De opdracht omvat de opstart, de planning en voortgang, de inhoudelijke voorbereiding van de stuurgroep, de rapportering aan Europa in EUI.Connect (in het Engels), de opvolging van de partners en onderaannemers, en een toets van de aanbestedingen van de gemeente aan de Europese regels. Vermoedelijk 100 dagen, gemiddeld ongeveer één dag per week, vanaf de start van het project (verwacht januari 2027) tot het einde van de uitvoering (verwacht 31 maart 2029). Er is geen verlenging voorzien."
       }
      ],
      "reservedExecution": [
@@ -407,7 +140,287 @@
      "titles": [
       {
        "language": "NL",
-       "text": "ARW-26-021 - 1"
+       "text": "Externe projectcoördinator"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Eén dienstverlener levert twee profielen: een financieel expert en een administratieve ondersteuner. De financieel expert verzorgt de budgetopvolging, de forecast, de kostendeclaraties en de voorbereiding van de controles, en bewaakt het auditspoor en de spelregels van het programma. De administratieve ondersteuner beheert het auditdossier, de bewijsstukken en de deadlinekalender, en organiseert de stuurgroep en de werkgroep praktisch. Perceel 2 toetst ook de aanbestedingen en uitgaven van perceel 1. Vermoedelijk 40 werkdagen voor de financieel expert en 35 werkdagen voor de administratieve ondersteuner, vanaf de start van het project (verwacht januari 2027) tot de indiening van de laatste financiële claim (verwacht 30 juni 2029). Er is geen verlenging voorzien."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Financiële en administratieve ondersteuning"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "6b01c406-99f3-4f9c-88ca-791cc6df0d45",
+    "2546c947-f811-42db-8cce-62fd7553c111",
+    "c6eae856-cd34-4fb1-9b6f-eca9dc687c07",
+    "177d9e99-9c24-4328-8747-98fb3036ef97",
+    "8763b082-1b43-46d4-91cf-c38794edb7ef",
+    "ddfe0081-bafa-4a0c-8870-140937319621"
+   ],
+   "noticeSubType": "E3",
+   "nutsCodes": [
+    "BE241"
+   ],
+   "organisation": {
+    "organisationId": 207,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Dilbeek"
+     },
+     {
+      "language": "NL",
+      "text": "Dilbeek"
+     },
+     {
+      "language": "EN",
+      "text": "Dilbeek"
+     },
+     {
+      "language": "FR",
+      "text": "Dilbeek"
+     }
+    ],
+    "tree": "200004.200021.207"
+   },
+   "procedureId": "a6ac7d20-f830-4042-8475-39ab221b5cdf",
+   "publicationDate": "2026-12-08",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "2026322_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "68449e96-cedd-43fe-9cf9-274e26b93082",
+   "publishedAt": [
+    "2026-11-30T12:33:45.027426",
+    "2026-11-16T16:55:45.014333",
+    "2026-12-08T11:55:45.02657",
+    "2026-11-12T17:27:45.011535",
+    "2026-11-25T10:00:46.023864"
+   ],
+   "referenceNumber": "2026322_pub01",
+   "sentAt": [
+    "2026-11-30T12:33:45.027426",
+    "2026-11-16T16:55:45.014333",
+    "2026-12-08T11:55:45.02657",
+    "2026-11-12T17:27:45.011535",
+    "2026-11-25T10:00:46.023864"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-09T11:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45420000-7",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Joinery and carpentry installation work"
+      },
+      {
+       "language": "NL",
+       "text": "Bouwtimmerwerk en plaatsen van schrijnwerk"
+      },
+      {
+       "language": "DE",
+       "text": "Bautischlerei-Einbauarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de menuiserie et de charpenterie"
+      }
+     ]
+    },
+    {
+     "code": "45400000-1",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Baufertigstellung"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de parachèvement de bâtiment"
+      },
+      {
+       "language": "EN",
+       "text": "Building completion work"
+      },
+      {
+       "language": "NL",
+       "text": "Afwerking van gebouwen"
+      }
+     ]
+    },
+    {
+     "code": "45324000-4",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Aanbrengen van gipsplaten"
+      },
+      {
+       "language": "DE",
+       "text": "Gipskartonarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Plasterboard works"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de pose de plaques de plâtre"
+      }
+     ]
+    },
+    {
+     "code": "45442100-8",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Anstricharbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Schilderwerk"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de peinture"
+      },
+      {
+       "language": "EN",
+       "text": "Painting work"
+      }
+     ]
+    },
+    {
+     "code": "45443000-4",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Fassadenarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Facade work"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de façade"
+      },
+      {
+       "language": "NL",
+       "text": "Gevelwerkzaamheden"
+      }
+     ]
+    },
+    {
+     "code": "45000000-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45000000-7",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-08",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Toegankelijkheid Cultuurcentrum C-Mine - Perceel 1 - Binnenschrijnwerk - traplift - sanitaire werken"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0D3-6062/6719/2026-2715",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP0D3-6062/6719/2026-2715",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Toegankelijkheid Cultuurcentrum C-Mine - Perceel 1 - Binnenschrijnwerk - traplift - sanitaire werken"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-04",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Toegankelijkheid Cultuurcentrum C-Mine - Perceel 1 - Binnenschrijnwerk - traplift - sanitaire werken"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Toegankelijkheid Cultuurcentrum C-Mine - Perceel 1 - Binnenschrijnwerk - traplift - sanitaire werken"
       }
      ]
     }
@@ -416,118 +429,103 @@
     "WORKS"
    ],
    "noticeIds": [
-    "fe8cb594-7d42-45bb-98a9-6e940b78b93a"
+    "71e8e2f0-b1bf-46e3-baef-b915ff53ce10",
+    "3c58fe09-d356-4c24-bb67-fdc79f4260c5",
+    "efd8d9da-647f-4d85-90c6-4aaf9b3c9616"
    ],
    "noticeSubType": "16",
    "nutsCodes": [
-    "BE253"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 5672,
+    "organisationId": 288,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "Genk"
+     },
+     {
       "language": "FR",
-      "text": "De Vlaamse Waterweg nv"
+      "text": "Genk"
      },
      {
       "language": "NL",
-      "text": "De Vlaamse Waterweg nv"
+      "text": "Genk"
      },
      {
       "language": "EN",
-      "text": "De Vlaamse Waterweg nv"
-     },
-     {
-      "language": "DE",
-      "text": "De Vlaamse Waterweg nv"
+      "text": "Genk"
      }
     ],
-    "tree": "200003.200015.73.4638.5672"
+    "tree": "200004.200021.288"
    },
-   "procedureId": "368b7d9e-058d-449a-998b-248dc6cfadea",
+   "procedureId": "e0b5d615-3a17-400e-b5f9-49f5c856d0b2",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "ARW-26-021_pub01"
+    "PPP0D3-6062/6719/2026-2715_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "aedd2393-47e1-403a-9efb-e3631e5e2eb2",
+   "publicationWorkspaceId": "a8ffaeb4-ed6d-41e9-9a45-627847db8f14",
    "publishedAt": [
-    "2026-12-08T09:20:45.02575"
+    "2026-12-08T12:12:46.014532",
+    "2026-11-04T15:17:46.018047",
+    "2026-11-23T10:46:45.022279"
    ],
-   "referenceNumber": "ARW-26-021_pub01",
+   "referenceNumber": "PPP0D3-6062/6719/2026-2715_001",
    "sentAt": [
-    "2026-12-08T09:20:45.02575"
+    "2026-12-08T12:12:46.014532",
+    "2026-11-04T15:17:46.018047",
+    "2026-11-23T10:46:45.022279"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-25T09:30:00"
+   "vaultSubmissionDeadline": "2027-01-14T10:30:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79315000-5",
+     "code": "45212000-6",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Sociaal onderzoek"
-      },
-      {
-       "language": "DE",
-       "text": "Sozialforschung"
+       "text": "Gebouwen voor vrijetijdsbesteding, sport, cultuur, logies en restaurant"
       },
       {
        "language": "EN",
-       "text": "Social research services"
+       "text": "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants"
       },
       {
        "language": "FR",
-       "text": "Services de recherche sociale"
-      }
-     ]
-    },
-    {
-     "code": "79311000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Uitvoeren van studies"
+       "text": "Travaux de construction de bâtiments destinés aux loisirs, aux sports, à la culture, à l'hébergement et de restaurants"
       },
       {
        "language": "DE",
-       "text": "Umfragen"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'études"
-      },
-      {
-       "language": "EN",
-       "text": "Survey services"
+       "text": "Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79315000-5",
+    "code": "45212000-6",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Sociaal onderzoek"
-     },
-     {
-      "language": "DE",
-      "text": "Sozialforschung"
+      "text": "Gebouwen voor vrijetijdsbesteding, sport, cultuur, logies en restaurant"
      },
      {
       "language": "EN",
-      "text": "Social research services"
+      "text": "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants"
      },
      {
       "language": "FR",
-      "text": "Services de recherche sociale"
+      "text": "Travaux de construction de bâtiments destinés aux loisirs, aux sports, à la culture, à l'hébergement et de restaurants"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen"
      }
     ]
    },
@@ -537,28 +535,28 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Marché de services portant sur la réalisation d'une enquête sociologique sur le bénévolat nature à l'échelle transfrontalière, dans les trois territoires du programme : Hauts-de-France, Wallonie, Flandre.  L'étude combine une revue de littérature, un volet qualitatif d'entretiens collectifs et d'ateliers participatifs auprès des volontaires, des salariés encadrants, des candidats volontaires et des personnes ayant cessé leur engagement, et une phase de synthèse assortie de recommandations opérationnelles pour renforcer le volontariat. "
+      "text": "Rénovation et extension des locaux de la balle Pelote de Mont Gauthier"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "Natagora_All4Biodiv2026_1",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "Natagora_All4Biodiv2026_1",
+    "number": "PPP0AZ-3510/6217/3P-3510/2026",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0AZ-3510/6217/3P-3510/2026",
     "titles": [
      {
       "language": "FR",
-      "text": "Marché de services relatif à la réalisation d’une enquête sociologique sur le bénévolat dans le domaine de la protection de la nature à l’échelle transfrontalière "
+      "text": "Rénovation et extension des locaux de la balle Pelote de Mont Gauthier"
      }
     ]
    },
-   "insertionDate": "2026-12-08",
+   "insertionDate": "2026-11-20",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Marché de services portant sur la réalisation d'une enquête sociologique sur le bénévolat nature à l'échelle transfrontalière, dans les trois territoires du programme : Hauts-de-France, Wallonie, Flandre.   L'étude combine une revue de littérature, un volet qualitatif d'entretiens collectifs et d'ateliers participatifs auprès des volontaires, des salariés encadrants, des candidats volontaires et des personnes ayant cessé leur engagement, et une phase de synthèse assortie de recommandations opérationnelles"
+       "text": "Lot 1 : Gros oeuvre couvert-fermé, parachèvements extérieurs et intérieurs"
       }
      ],
      "reservedExecution": [
@@ -570,117 +568,151 @@
      "titles": [
       {
        "language": "FR",
-       "text": "Natagora_All4Biodiv2026_1_Lot1"
+       "text": "Lot 1 : Gros oeuvre couvert-fermé, parachèvements extérieurs et intérieurs"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Lot 3 : HVAC : Sanitaire, plomberie / chauffage / ventilation"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Lot 3 : HVAC : Sanitaire, plomberie / chauffage / ventilation"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Lot 2 : HVAC : Électricité - sécurité incendie"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Lot 2 : HVAC : Électricité - sécurité incendie"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "319a732d-304e-4669-a56c-9e5f4310fa0f"
+    "373c07a5-9e2d-414b-9d43-98a302b0363c",
+    "9cfe4e68-bd0c-42e9-8919-5a18a8160b74"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE",
-    "FR"
+    "BE351"
    ],
    "organisation": {
-    "organisationId": 11601,
+    "organisationId": 240,
     "organisationNames": [
      {
+      "language": "EN",
+      "text": "Rochefort"
+     },
+     {
+      "language": "DE",
+      "text": "Rochefort"
+     },
+     {
       "language": "FR",
-      "text": "NATAGORA"
+      "text": "Rochefort"
+     },
+     {
+      "language": "NL",
+      "text": "Rochefort"
      }
     ],
-    "tree": "200004.200032.11601"
+    "tree": "200004.200021.240"
    },
-   "procedureId": "83920ca4-9e65-4361-b5ca-ba324eba9690",
+   "procedureId": "08014b92-1820-4960-9066-e333fd53a72a",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "Natagora_All4Biodiv2026_1_pub02"
+    "PPP0AZ-3510/6217/3P-3510/2026_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8cfa4322-ddbe-4a09-990b-df141c191a7b",
+   "publicationWorkspaceId": "6b23c1a7-7835-45f3-91cf-d25af5b27771",
    "publishedAt": [
-    "2026-12-08T09:14:46.022357"
+    "2026-12-08T12:07:46.021825",
+    "2026-11-20T14:34:46.021661"
    ],
-   "referenceNumber": "Natagora_All4Biodiv2026_1_pub02",
+   "referenceNumber": "PPP0AZ-3510/6217/3P-3510/2026_001",
    "sentAt": [
-    "2026-12-08T09:14:46.022357"
+    "2026-12-08T12:07:46.021825",
+    "2026-11-20T14:34:46.021661"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-22T14:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71330000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Diverse technische dienstverlening"
-      },
-      {
-       "language": "DE",
-       "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
-      },
-      {
-       "language": "EN",
-       "text": "Miscellaneous engineering services"
-      },
-      {
-       "language": "FR",
-       "text": "Services divers d'ingénierie"
-      }
-     ]
-    },
-    {
-     "code": "71355000-1",
+     "code": "50413200-5",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Surveying services"
+       "text": "Repair and maintenance services of firefighting equipment"
       },
       {
        "language": "DE",
-       "text": "Vermessungsarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Landmeetkundige diensten"
+       "text": "Reparatur und Wartung von Feuerlöschanlagen"
       },
       {
        "language": "FR",
-       "text": "Services d'arpentage"
+       "text": "Services de réparation et d'entretien d'installations d'extinction d'incendie"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie en onderhoud van brandblusinstallaties"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71330000-0",
+    "code": "50413200-5",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Diverse technische dienstverlening"
+      "language": "EN",
+      "text": "Repair and maintenance services of firefighting equipment"
      },
      {
       "language": "DE",
-      "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
-     },
-     {
-      "language": "EN",
-      "text": "Miscellaneous engineering services"
+      "text": "Reparatur und Wartung von Feuerlöschanlagen"
      },
      {
       "language": "FR",
-      "text": "Services divers d'ingénierie"
+      "text": "Services de réparation et d'entretien d'installations d'extinction d'incendie"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie en onderhoud van brandblusinstallaties"
      }
     ]
    },
@@ -690,19 +722,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
+      "text": "De opdracht omvat de jaarlijkse controle en de eventuele herstellingen, hervullingen of vervangingen van de brandblustoestellen en de jaarlijkse controle en de eventuele herstellingen van brandhaspels van het lokaal bestuur Mortsel."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP08K-1098/6154/2026-092",
+    "number": "PPP06T-35239/6187/2026 D 31",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP08K-1098/6154/2026-092",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "PPP06T-35239/6187/2026 D 31",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
+      "text": "onderhoud brandblusapparaten en brandhaspels lokaal bestuur 2027-2031"
      }
     ]
    },
@@ -712,27 +743,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
+       "text": "De opdracht omvat de jaarlijkse controle en de eventuele herstellingen, hervullingen of vervangingen van de brandblustoestellen en de jaarlijkse controle en de eventuele herstellingen van brandhaspels van het lokaal bestuur Mortsel."
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
+       "text": "onderhoud brandblusapparaten en brandhaspels lokaal bestuur 2027-2031"
       }
      ]
     }
@@ -741,51 +758,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "8175cfee-d644-4beb-b9c3-5bcecf2a4256"
+    "c7a0502a-25e3-4026-af51-16c804132ed8"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE232"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 198,
+    "organisationId": 242,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Buggenhout"
-     },
-     {
-      "language": "DE",
-      "text": "Buggenhout"
+      "language": "EN",
+      "text": "Mortsel"
      },
      {
       "language": "NL",
-      "text": "Buggenhout"
+      "text": "Stad Mortsel"
      },
      {
-      "language": "EN",
-      "text": "Buggenhout"
+      "language": "FR",
+      "text": "Mortsel"
+     },
+     {
+      "language": "DE",
+      "text": "Mortsel"
      }
     ],
-    "tree": "200004.200021.198"
+    "tree": "200004.200021.242"
    },
-   "procedureId": "1225b3b3-75b4-4b59-8278-a7bd8dc1e92d",
+   "procedureId": "714df07d-73e8-4c52-b3cd-a70d77a831be",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP08K-1098/6154/2026-092_002"
+    "PPP06T-35239/6187/2026 D 31_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "cdfba358-f769-494a-b777-baa92818088c",
+   "publicationWorkspaceId": "9e7f8cc5-723f-448c-af9d-d04eed9cafb5",
    "publishedAt": [
-    "2026-12-08T09:03:45.054202"
+    "2026-12-08T12:16:46.015341"
    ],
-   "referenceNumber": "PPP08K-1098/6154/2026-092_002",
+   "referenceNumber": "PPP06T-35239/6187/2026 D 31_002",
    "sentAt": [
-    "2026-12-08T09:03:45.054202"
+    "2026-12-08T12:16:46.015341"
    ],
    "tedPublished": false
   }
