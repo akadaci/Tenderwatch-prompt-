@@ -1,9 +1,8 @@
 {
  "meta": {
-  "totalCount": 298739
+  "totalCount": 298743
  },
  "types": [
-  "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
@@ -38,130 +37,63 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45232454-9",
+     "code": "45000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de construction de bassins d'eaux pluviales"
-      },
-      {
        "language": "NL",
-       "text": "Bouwen van regenwateropvangbekken"
-      },
-      {
-       "language": "DE",
-       "text": "Bau von Regenwasserbecken"
-      },
-      {
-       "language": "EN",
-       "text": "Rain-water basin construction work"
-      }
-     ]
-    },
-    {
-     "code": "45232452-5",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Drainage works"
-      },
-      {
-       "language": "DE",
-       "text": "Entwässerungsarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Afwateringswerkzaamheden"
+       "text": "Bouwwerkzaamheden"
       },
       {
        "language": "FR",
-       "text": "Ouvrages de drainage"
-      }
-     ]
-    },
-    {
-     "code": "45213312-3",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Car park building construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bau von Parkhäusern"
-      },
-      {
-       "language": "NL",
-       "text": "Bouwen van parkeergarage"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction de parkings à étages"
-      }
-     ]
-    },
-    {
-     "code": "45232410-9",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux d'assainissement"
-      },
-      {
-       "language": "NL",
-       "text": "Waterzuiveringswerkzaamheden"
-      },
-      {
-       "language": "DE",
-       "text": "Kanalisationsarbeiten"
+       "text": "Travaux de construction"
       },
       {
        "language": "EN",
-       "text": "Sewerage work"
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45213312-3",
+    "code": "45000000-7",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Car park building construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bau von Parkhäusern"
-     },
-     {
       "language": "NL",
-      "text": "Bouwen van parkeergarage"
+      "text": "Bouwwerkzaamheden"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction de parkings à étages"
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
      }
     ]
    },
-   "dispatchDate": "2026-12-08",
+   "dispatchDate": "2026-12-09",
    "dossier": {
     "accreditations": {
-     "D": 8
+     "D": 4
     },
     "descriptions": [
      {
       "language": "NL",
-      "text": "De onderhavige opdracht betreft de heraanleg van parking “ De Gooikenaar”, de bouw van een parkeerconstructie met bergbezinkingsbekken en infrastructuur-, riolerings- en omgevingswerken. Het project omhelst het opbreken van de bestaande verhardingen van de huidige parking en enerzijds de aanleg van een nieuwe parkeerconstructie met twee lagen voor parkeergelegenheden en 1 laag met een ondergronds bergbezinkingsbekken en anderzijds de nodige infrastructuur-, riolerings- en omgevingswerken voor de heraanleg van de parking zelf. "
+      "text": "Het Vlaams Energiebedrijf nv richt een open Kwalificatiesysteem “Totaalrenovatie” in voor ondernemingen die in aanmerking komen voor kwalificatie met het oog op de uitvoering van totaalrenovaties van gebouwen en infrastructuur.  Gekwalificeerde ondernemingen worden opgenomen in het Kwalificatiesysteem en kunnen tijdens de looptijd ervan worden uitgenodigd om deel te nemen aan plaatsingsprocedures voor concrete opdrachten.  Ondernemingen kunnen gedurende de volledige looptijd van het Kwalificatiesysteem een aanvraag tot kwalificatie indienen. De toelating tot het Kwalificatiesysteem is afhankelijk van het voldoen aan de in de Kwalificatieleidraad vastgelegde uitsluitingsgronden en selectiecriteria, waaronder de criteria inzake technische en beroepsbekwaamheid en economische en financiële draagkracht."
      }
     ],
     "enterpriseCategories": [
      {
       "categoryCode": "D",
       "levels": [
-       8,
-       7,
-       6,
-       5,
        4,
        3,
        2,
@@ -169,24 +101,25 @@
       ]
      }
     ],
-    "legalBasis": "D25",
-    "number": "Z-068-24-000 (DOM-068/22/002-Z)",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "Z-068-24-000 (DOM-068/22/002-Z)",
+    "legalBasis": "D24",
+    "number": "EE_2026_0_054",
+    "procurementProcedureType": "NEG_W_CALL_24",
+    "referenceNumber": "EE_2026_0_054",
+    "specialPurchasingTechnique": "QUALIFICATION_SYSTEM",
     "titles": [
      {
       "language": "NL",
-      "text": "Heraanleg Parking Gooikenaar – Bouw van een parkeerconstructie met bergbezinkingsbekken en infrastructuur-, riolerings- en omgevingswerken op het grondgebied van de stad Halle"
+      "text": "Kwalificatiesysteem: Totaalrenovatie"
      }
     ]
    },
-   "insertionDate": "2026-11-05",
+   "insertionDate": "2026-12-09",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "De onderhavige opdracht betreft de heraanleg van parking “ De Gooikenaar”, de bouw van een parkeerconstructie met bergbezinkingsbekken en infrastructuur-, riolerings- en omgevingswerken. Het project omhelst het opbreken van de bestaande verhardingen van de huidige parking en enerzijds de aanleg van een nieuwe parkeerconstructie met twee lagen voor parkeergelegenheden en 1 laag met een ondergronds bergbezinkingsbekken en anderzijds de nodige infrastructuur-, riolerings- en omgevingswerken voor de heraanleg van de parking zelf. "
+       "text": "Perceel 1: Uitvoering van Totaalrenovaties met een geraamde investeringswaarde tot en met € 850.000"
       }
      ],
      "reservedExecution": [
@@ -198,7 +131,27 @@
      "titles": [
       {
        "language": "NL",
-       "text": "Z-068-24-000 (DOM-068/22/002-Z) - 1"
+       "text": "EE_2026_0_054 - 1"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Perceel 2: Uitvoering van Totaalrenovaties met een geraamde investeringswaarde hoger dan € 850.000"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "EE_2026_0_054 - 2"
       }
      ]
     }
@@ -207,369 +160,206 @@
     "WORKS"
    ],
    "noticeIds": [
-    "66f785a9-589f-4c96-8642-676d1dd4fcf6",
-    "3aac6939-b30d-4258-994c-1123f1e3cd36"
+    "67a4b401-4e2f-43ca-8a2b-2a88c600c65f"
    ],
-   "noticeSubType": "17",
+   "noticeSubType": "E3",
    "nutsCodes": [
-    "BE241"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 5748,
+    "organisationId": 5724,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Farys"
+      "text": "Vlaams EnergieBedrijf"
      },
      {
       "language": "DE",
-      "text": "Farys"
-     },
-     {
-      "language": "NL",
-      "text": "Farys"
+      "text": "Vlaams EnergieBedrijf"
      },
      {
       "language": "EN",
-      "text": "Farys"
+      "text": "Vlaams EnergieBedrijf"
+     },
+     {
+      "language": "NL",
+      "text": "Vlaams EnergieBedrijf NV"
      }
     ],
-    "tree": "200003.200015.73.4648.5748"
+    "tree": "200004.200036.5724"
    },
-   "procedureId": "26d388dc-2565-4d5b-a8a6-55c884a2b34f",
-   "publicationDate": "2026-12-08",
+   "procedureId": "e85fd18c-7c65-4ca9-8609-1fb55fec571f",
+   "publicationDate": "2026-12-09",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "Z-068-24-000 (DOM-068/22/002-Z)_pub01"
+    "EE_2026_0_054_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "6d8dc85a-20c2-4b9b-aed7-67fd5baecd70",
+   "publicationWorkspaceId": "a372d374-0dbf-4428-8c50-835a86d11b66",
    "publishedAt": [
-    "2026-12-08T14:13:46.029589",
-    "2026-11-05T14:20:46.356129"
+    "2026-12-09T00:00:46.015483"
    ],
-   "referenceNumber": "Z-068-24-000 (DOM-068/22/002-Z)_pub01",
+   "referenceNumber": "EE_2026_0_054_pub01",
    "sentAt": [
-    "2026-12-08T14:13:46.029589",
-    "2026-11-05T14:20:46.356129"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-16T10:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-08",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché est un marché de travaux. Il porte sur la réhabilitation de 11 caveaux au cimetière de Voroux-Goreux.  Les travaux consistent en : - Démontage du monument existant (pierre bleu), avec mise en dépôt ; - Démolition sélective, en vue d’une évacuation, de massif en béton non armé des caveaux d’épaisseurs différentes ; - Démolition sélective, en vue d’une évacuation, de massif de maçonnerie (mise à niveau) ; - Mise en Centre de Traitement Autorisé de déchets valorisables de béton non armé ; - Mise en Centre de Traitement Autorisé de déchets valorisables de maçonnerie ; - Maçonnerie de l’ancienne ouverture par devant, en bloc de béton de 19 cm ; - Fourniture et pose d’une poutre de ceinture en BA ; - Fourniture et pose de hourdis ép. 12cm ; - Pose d’une chape de compression de 4cm ; - Percement d’une nouvelle trémie. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "MT/2026-351/Réhabilitation caveaux",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "MT/2026-351/Réhabilitation caveaux",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Réhabilitation des caveaux exhumés du cimetière de Voroux"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-08",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Le présent marché est un marché de travaux. Il porte sur la réhabilitation de 11 caveaux au cimetière de Voroux-Goreux.  Les travaux consistent en : - Démontage du monument existant (pierre bleu), avec mise en dépôt ; - Démolition sélective, en vue d’une évacuation, de massif en béton non armé des caveaux d’épaisseurs différentes ; - Démolition sélective, en vue d’une évacuation, de massif de maçonnerie (mise à niveau) ; - Mise en Centre de Traitement Autorisé de déchets valorisables de béton non armé ; - Mise en Centre de Traitement Autorisé de déchets valorisables de maçonnerie ; - Maçonnerie de l’ancienne ouverture par devant, en bloc de béton de 19 cm ; - Fourniture et pose d’une poutre de ceinture en BA ; - Fourniture et pose de hourdis ép. 12cm ; - Pose d’une chape de compression de 4cm ; - Percement d’une nouvelle trémie.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "MT/2026-351/Réhabilitation caveaux - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "92ee0513-39a2-45e8-abd8-d82dcebea088"
-   ],
-   "noticeSubType": "33",
-   "nutsCodes": [
-    "BE334"
-   ],
-   "organisation": {
-    "organisationId": 467,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Fexhe-Le-Haut-Clocher"
-     },
-     {
-      "language": "NL",
-      "text": "Fexhe-Le-Haut-Clocher"
-     },
-     {
-      "language": "EN",
-      "text": "Fexhe-Le-Haut-Clocher"
-     },
-     {
-      "language": "FR",
-      "text": "Fexhe-Le-Haut-Clocher"
-     }
-    ],
-    "tree": "200004.200021.467"
-   },
-   "procedureId": "850969e9-55e8-4e84-931d-746d1dbd4bdc",
-   "publicationDate": "2026-12-08",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "MT/2026-351/Réhabilitation caveaux_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "40514c52-471c-4485-9ce4-bc4473494bdd",
-   "publishedAt": [
-    "2026-12-08T14:26:46.019512"
-   ],
-   "referenceNumber": "MT/2026-351/Réhabilitation caveaux_pub01",
-   "sentAt": [
-    "2026-12-08T14:26:46.019512"
+    "2026-12-09T00:00:46.015483"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45261100-5",
+     "code": "51110000-6",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Roof-framing work"
-      },
-      {
-       "language": "NL",
-       "text": "Dakconstructiewerkzaamheden"
-      },
-      {
        "language": "FR",
-       "text": "Travaux de charpente"
+       "text": "Services d'installation de matériel électrique"
+      },
+      {
+       "language": "EN",
+       "text": "Installation services of electrical equipment"
       },
       {
        "language": "DE",
-       "text": "Errichtung von Dachstühlen"
+       "text": "Installation von elektrischen Einrichtungen"
+      },
+      {
+       "language": "NL",
+       "text": "Installatie van elektrische uitrusting"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45261100-5",
+    "code": "51110000-6",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Roof-framing work"
-     },
-     {
-      "language": "NL",
-      "text": "Dakconstructiewerkzaamheden"
-     },
-     {
       "language": "FR",
-      "text": "Travaux de charpente"
+      "text": "Services d'installation de matériel électrique"
+     },
+     {
+      "language": "EN",
+      "text": "Installation services of electrical equipment"
      },
      {
       "language": "DE",
-      "text": "Errichtung von Dachstühlen"
+      "text": "Installation von elektrischen Einrichtungen"
+     },
+     {
+      "language": "NL",
+      "text": "Installatie van elektrische uitrusting"
      }
     ]
    },
-   "dispatchDate": "2026-12-08",
+   "dispatchDate": "2026-12-09",
    "dossier": {
-    "accreditations": {
-     "D": 1
-    },
+    "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "- Wegnemen van de bestaande waterdichting en isolatie - Plaatsen van isolatie -Aanbrengen van nieuwe dakdichtingsmembraan op basis van kunstharsen."
+      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
      },
      {
       "language": "FR",
-      "text": "- Retrait de l'étanchéité et de l'isolation existantes - Installation de l'isolation - Application d'une nouvelle étanchéité de toiture à base de résine."
+      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D",
-      "levels": [
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D25",
-    "number": "5754126137",
-    "procurementProcedureType": "NEG_W_CALL_25",
-    "referenceNumber": "5754126137",
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC",
     "titles": [
      {
       "language": "NL",
-      "text": "Cabine Bleue te Schaarbeek-Vorming Gedeeltelijke vernieuwing van de dakbedekking"
+      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
      },
      {
       "language": "FR",
-      "text": "Cabine Bleue à Schaerbeek-Formation Rénovation partielle de la couverture de toiture"
+      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
      }
     ]
    },
-   "insertionDate": "2026-11-02",
+   "insertionDate": "2026-12-09",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "- Wegnemen van de bestaande waterdichting en isolatie - Plaatsen van isolatie -Aanbrengen van nieuwe dakdichtingsmembraan op basis van kunstharsen."
+       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
       },
       {
        "language": "FR",
-       "text": "- Retrait de l'étanchéité et de l'isolation existantes - Installation de l'isolation - Application d'une nouvelle étanchéité de toiture à base de résine."
+       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "5754126137 - Cabine Bleue te Schaarbeek-Vorming Gedeeltelijke vernieuwing van de dakbedekking"
+       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
       },
       {
        "language": "FR",
-       "text": "5754126137 - Cabine Bleue à Schaerbeek-Formation Rénovation partielle de la couverture de toiture"
+       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "8ba08849-be39-4fd3-b002-00d11d305976",
-    "fc0181e7-8ea1-4426-8e69-7cb86c7374ea",
-    "eb91548f-46ab-4e2f-bb71-812a6763e6fe"
+    "dcbb4bdf-6e7d-4931-bd88-7bd5239885b9"
    ],
-   "noticeSubType": "17",
+   "noticeSubType": "E4",
    "nutsCodes": [
     "BE100"
    ],
    "organisation": {
-    "organisationId": 6624,
+    "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Infrabel "
-     },
-     {
-      "language": "EN",
-      "text": "Infrabel "
-     },
-     {
       "language": "FR",
-      "text": "Infrabel "
+      "text": "Anderlecht"
+     },
+     {
+      "language": "DE",
+      "text": "Anderlecht"
      },
      {
       "language": "NL",
-      "text": "Infrabel "
+      "text": "Anderlecht"
+     },
+     {
+      "language": "EN",
+      "text": "Anderlecht"
      }
     ],
-    "tree": "200002.200014.4784.6624"
+    "tree": "200004.200021.473"
    },
-   "procedureId": "c4f8dd05-b75e-4f88-b7ea-5b27de41c3cf",
-   "publicationDate": "2026-12-08",
+   "procedureId": "fa496f75-0fbb-46df-aa8d-7ea9282e0f96",
+   "publicationDate": "2026-12-09",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "5754126137_pub01"
+    "PPP0QI-1467/6300/26-074 BIS CAAC_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3df2e2e4-b01e-47ff-8211-df36fd1337eb",
+   "publicationWorkspaceId": "57d643e4-70c8-4d33-b14d-668abb4b673b",
    "publishedAt": [
-    "2026-11-02T14:38:45.233576",
-    "2026-12-08T14:02:46.196325",
-    "2026-11-26T10:28:46.014444"
+    "2026-12-09T00:00:46.834277"
    ],
-   "referenceNumber": "5754126137_pub01",
+   "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC_002",
    "sentAt": [
-    "2026-11-02T14:38:45.233576",
-    "2026-12-08T14:02:46.196325",
-    "2026-11-26T10:28:46.014444"
+    "2026-12-09T00:00:46.834277"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-07T11:00:00"
-  }
- ],
- "exemple_attribution": [
+   "tedPublished": false
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -615,40 +405,40 @@
      }
     ]
    },
-   "dispatchDate": "2026-12-08",
+   "dispatchDate": "2026-12-09",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le présent marché est un marché de travaux. Il porte sur la réhabilitation de 11 caveaux au cimetière de Voroux-Goreux.  Les travaux consistent en : - Démontage du monument existant (pierre bleu), avec mise en dépôt ; - Démolition sélective, en vue d’une évacuation, de massif en béton non armé des caveaux d’épaisseurs différentes ; - Démolition sélective, en vue d’une évacuation, de massif de maçonnerie (mise à niveau) ; - Mise en Centre de Traitement Autorisé de déchets valorisables de béton non armé ; - Mise en Centre de Traitement Autorisé de déchets valorisables de maçonnerie ; - Maçonnerie de l’ancienne ouverture par devant, en bloc de béton de 19 cm ; - Fourniture et pose d’une poutre de ceinture en BA ; - Fourniture et pose de hourdis ép. 12cm ; - Pose d’une chape de compression de 4cm ; - Percement d’une nouvelle trémie. "
+      "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "MT/2026-351/Réhabilitation caveaux",
+    "number": "PPP05K-1936/6412/2026/3P/1936",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "MT/2026-351/Réhabilitation caveaux",
+    "referenceNumber": "PPP05K-1936/6412/2026/3P/1936",
     "titles": [
      {
       "language": "FR",
-      "text": "Réhabilitation des caveaux exhumés du cimetière de Voroux"
+      "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
      }
     ]
    },
-   "insertionDate": "2026-12-08",
+   "insertionDate": "2026-12-09",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Le présent marché est un marché de travaux. Il porte sur la réhabilitation de 11 caveaux au cimetière de Voroux-Goreux.  Les travaux consistent en : - Démontage du monument existant (pierre bleu), avec mise en dépôt ; - Démolition sélective, en vue d’une évacuation, de massif en béton non armé des caveaux d’épaisseurs différentes ; - Démolition sélective, en vue d’une évacuation, de massif de maçonnerie (mise à niveau) ; - Mise en Centre de Traitement Autorisé de déchets valorisables de béton non armé ; - Mise en Centre de Traitement Autorisé de déchets valorisables de maçonnerie ; - Maçonnerie de l’ancienne ouverture par devant, en bloc de béton de 19 cm ; - Fourniture et pose d’une poutre de ceinture en BA ; - Fourniture et pose de hourdis ép. 12cm ; - Pose d’une chape de compression de 4cm ; - Percement d’une nouvelle trémie.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges. "
+       "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "MT/2026-351/Réhabilitation caveaux - 1"
+       "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
       }
      ]
     }
@@ -657,51 +447,205 @@
     "WORKS"
    ],
    "noticeIds": [
-    "92ee0513-39a2-45e8-abd8-d82dcebea088"
+    "a85cd262-4237-4d92-b3c0-71fb53d7abdc"
    ],
-   "noticeSubType": "33",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE334"
+    "BE32C"
    ],
    "organisation": {
-    "organisationId": 467,
+    "organisationId": 332,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Fexhe-Le-Haut-Clocher"
-     },
-     {
       "language": "NL",
-      "text": "Fexhe-Le-Haut-Clocher"
-     },
-     {
-      "language": "EN",
-      "text": "Fexhe-Le-Haut-Clocher"
+      "text": "Soignies "
      },
      {
       "language": "FR",
-      "text": "Fexhe-Le-Haut-Clocher"
+      "text": "Soignies "
+     },
+     {
+      "language": "DE",
+      "text": "Soignies "
+     },
+     {
+      "language": "EN",
+      "text": "Soignies "
      }
     ],
-    "tree": "200004.200021.467"
+    "tree": "200004.200021.332"
    },
-   "procedureId": "850969e9-55e8-4e84-931d-746d1dbd4bdc",
-   "publicationDate": "2026-12-08",
+   "procedureId": "af4a1f49-307f-4995-b8c1-8d64b4388869",
+   "publicationDate": "2026-12-09",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "MT/2026-351/Réhabilitation caveaux_pub01"
+    "PPP05K-1936/6412/2026/3P/1936_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "40514c52-471c-4485-9ce4-bc4473494bdd",
+   "publicationWorkspaceId": "dbaf377b-a86d-4590-a89c-93eae6655e08",
    "publishedAt": [
-    "2026-12-08T14:26:46.019512"
+    "2026-12-09T00:00:47.049434"
    ],
-   "referenceNumber": "MT/2026-351/Réhabilitation caveaux_pub01",
+   "referenceNumber": "PPP05K-1936/6412/2026/3P/1936_002",
    "sentAt": [
-    "2026-12-08T14:26:46.019512"
+    "2026-12-09T00:00:47.049434"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "51110000-6",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services d'installation de matériel électrique"
+      },
+      {
+       "language": "EN",
+       "text": "Installation services of electrical equipment"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von elektrischen Einrichtungen"
+      },
+      {
+       "language": "NL",
+       "text": "Installatie van elektrische uitrusting"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "51110000-6",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services d'installation de matériel électrique"
+     },
+     {
+      "language": "EN",
+      "text": "Installation services of electrical equipment"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von elektrischen Einrichtungen"
+     },
+     {
+      "language": "NL",
+      "text": "Installatie van elektrische uitrusting"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-09",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+     },
+     {
+      "language": "FR",
+      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+     },
+     {
+      "language": "FR",
+      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-09",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+      },
+      {
+       "language": "FR",
+       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+      },
+      {
+       "language": "FR",
+       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "dcbb4bdf-6e7d-4931-bd88-7bd5239885b9"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 473,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "DE",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "NL",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "EN",
+      "text": "Anderlecht"
+     }
+    ],
+    "tree": "200004.200021.473"
+   },
+   "procedureId": "fa496f75-0fbb-46df-aa8d-7ea9282e0f96",
+   "publicationDate": "2026-12-09",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0QI-1467/6300/26-074 BIS CAAC_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "57d643e4-70c8-4d33-b14d-668abb4b673b",
+   "publishedAt": [
+    "2026-12-09T00:00:46.834277"
+   ],
+   "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC_002",
+   "sentAt": [
+    "2026-12-09T00:00:46.834277"
    ],
    "tedPublished": false
   }
