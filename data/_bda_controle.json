@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298586
+  "totalCount": 298607
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -35,45 +35,66 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90919200-4",
+     "code": "71330000-0",
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Diverse technische dienstverlening"
+      },
+      {
        "language": "DE",
-       "text": "Büroreinigung"
+       "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
       },
       {
        "language": "EN",
-       "text": "Office cleaning services"
-      },
-      {
-       "language": "NL",
-       "text": "Schoonmaken van kantoren"
+       "text": "Miscellaneous engineering services"
       },
       {
        "language": "FR",
-       "text": "Services de nettoyage de bureaux"
+       "text": "Services divers d'ingénierie"
+      }
+     ]
+    },
+    {
+     "code": "71355000-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Surveying services"
+      },
+      {
+       "language": "DE",
+       "text": "Vermessungsarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Landmeetkundige diensten"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'arpentage"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90919200-4",
+    "code": "71330000-0",
     "descriptions": [
      {
+      "language": "NL",
+      "text": "Diverse technische dienstverlening"
+     },
+     {
       "language": "DE",
-      "text": "Büroreinigung"
+      "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
      },
      {
       "language": "EN",
-      "text": "Office cleaning services"
-     },
-     {
-      "language": "NL",
-      "text": "Schoonmaken van kantoren"
+      "text": "Miscellaneous engineering services"
      },
      {
       "language": "FR",
-      "text": "Services de nettoyage de bureaux"
+      "text": "Services divers d'ingénierie"
      }
     ]
    },
@@ -83,19 +104,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
+      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00T-4179/6808/2026162",
+    "number": "PPP08K-1098/6154/2026-092",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4179/6808/2026162",
+    "referenceNumber": "PPP08K-1098/6154/2026-092",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
+      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
      }
     ]
    },
@@ -105,13 +126,27 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
+       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
+       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
       }
      ]
     }
@@ -120,118 +155,236 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "13246f7b-d138-4770-902c-cf27543516a2"
+    "8175cfee-d644-4beb-b9c3-5bcecf2a4256"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE258"
+    "BE232"
    ],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 198,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Koksijde"
-     },
-     {
-      "language": "NL",
-      "text": "Koksijde"
-     },
-     {
       "language": "FR",
-      "text": "Koksijde"
+      "text": "Buggenhout"
      },
      {
       "language": "DE",
-      "text": "Koksijde"
+      "text": "Buggenhout"
+     },
+     {
+      "language": "NL",
+      "text": "Buggenhout"
+     },
+     {
+      "language": "EN",
+      "text": "Buggenhout"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200004.200021.198"
    },
-   "procedureId": "a1d5e5f3-17b3-4573-819a-eff5a81ead83",
+   "procedureId": "1225b3b3-75b4-4b59-8278-a7bd8dc1e92d",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4179/6808/2026162_002"
+    "PPP08K-1098/6154/2026-092_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "250575ff-402b-44e0-ae8c-6be2f04f6d31",
+   "publicationWorkspaceId": "cdfba358-f769-494a-b777-baa92818088c",
    "publishedAt": [
-    "2026-12-08T00:00:45.369346"
+    "2026-12-08T09:03:45.054202"
    ],
-   "referenceNumber": "PPP00T-4179/6808/2026162_002",
+   "referenceNumber": "PPP08K-1098/6154/2026-092_002",
    "sentAt": [
-    "2026-12-08T00:00:45.369346"
+    "2026-12-08T09:03:45.054202"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90919200-4",
+     "code": "45111220-6",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Büroreinigung"
-      },
-      {
-       "language": "EN",
-       "text": "Office cleaning services"
-      },
-      {
        "language": "NL",
-       "text": "Schoonmaken van kantoren"
+       "text": "Verwijderen van begroeiing op bouwterreinen"
+      },
+      {
+       "language": "DE",
+       "text": "Gestrüppentfernungsarbeiten"
       },
       {
        "language": "FR",
-       "text": "Services de nettoyage de bureaux"
+       "text": "Travaux de débroussaillage"
+      },
+      {
+       "language": "EN",
+       "text": "Scrub-removal work"
+      }
+     ]
+    },
+    {
+     "code": "45112000-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de fouille et de terrassement"
+      },
+      {
+       "language": "EN",
+       "text": "Excavating and earthmoving work"
+      },
+      {
+       "language": "DE",
+       "text": "Aushub- und Erdbewegungsarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Graafwerkzaamheden en grondverzet"
+      }
+     ]
+    },
+    {
+     "code": "77310000-6",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Réalisation et entretien d'espaces verts"
+      },
+      {
+       "language": "EN",
+       "text": "Planting and maintenance services of green areas"
+      },
+      {
+       "language": "DE",
+       "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+      },
+      {
+       "language": "NL",
+       "text": "Beplanten en onderhouden van groengebieden"
+      }
+     ]
+    },
+    {
+     "code": "45112500-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Grondverzet"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de terrassement"
+      },
+      {
+       "language": "EN",
+       "text": "Earthmoving work"
+      },
+      {
+       "language": "DE",
+       "text": "Erdbewegungsarbeiten"
+      }
+     ]
+    },
+    {
+     "code": "77211300-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Rodung"
+      },
+      {
+       "language": "FR",
+       "text": "Services de défrichement"
+      },
+      {
+       "language": "EN",
+       "text": "Tree-clearing services"
+      },
+      {
+       "language": "NL",
+       "text": "Rooien van bomen"
+      }
+     ]
+    },
+    {
+     "code": "45232451-8",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Entwässerungs- und Oberflächenarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Afwaterings- en oppervlaktewerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de drainage et travaux de surface"
+      },
+      {
+       "language": "EN",
+       "text": "Drainage and surface works"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90919200-4",
+    "code": "45112500-0",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Büroreinigung"
-     },
-     {
-      "language": "EN",
-      "text": "Office cleaning services"
-     },
-     {
       "language": "NL",
-      "text": "Schoonmaken van kantoren"
+      "text": "Grondverzet"
      },
      {
       "language": "FR",
-      "text": "Services de nettoyage de bureaux"
+      "text": "Travaux de terrassement"
+     },
+     {
+      "language": "EN",
+      "text": "Earthmoving work"
+     },
+     {
+      "language": "DE",
+      "text": "Erdbewegungsarbeiten"
      }
     ]
    },
    "dispatchDate": "2026-12-08",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "G": 6
+    },
     "descriptions": [
      {
       "language": "NL",
-      "text": "Deze opdracht behelst het schoonmaken van de Buitenschoolse Kinderopvang, gelegen Dorpsstraat 19 te 8670 Koksijde (Oostduinkerke). De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Dagen dat er gepoetst moet worden: - Maandag-dinsdag-woensdag en vrijdag vanaf 8u30 - Donderdag vanaf 11u45 - Tijdens de vakantiedagen voor 8 's morgens  - Bubbel 1 is het hele jaar geopend elke dag uitgezonderd op zon -en feestdagen - Bubbel 2 en de motorische ruimte enkel geopend op woensdagen, schoolvrije dagen en vakantiedagen  "
+      "text": "Het voorwerp van de opdracht is een aanneming van werken met betrekking tot de eindafdekking (cf. voorwaarden categorie 3-stortplaatsen, artikel 5.2.4.5.3 §1 VLAREM) en de landschappelijke inpassing door (her)bebossing van de voormalige monostortplaats Laag-Vlaanderen in Wervik. De site is gelegen langs de Leie en een oude Leie-arm (eiland) op het grondgebied van de stad Wervik."
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "G",
+      "levels": [
+       6,
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP00T-4178/6778/2026161",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4178/6778/2026161",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "ARW-26-021",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "ARW-26-021",
     "titles": [
      {
       "language": "NL",
-      "text": "Schoonmaak Buitenschoolse Kinderopvang - dienstjaar 2027"
+      "text": "Afdekken baggerstort Laag-Vlaanderen Wervik."
      }
     ]
    },
@@ -241,111 +394,139 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Deze opdracht behelst het schoonmaken van de Buitenschoolse Kinderopvang, gelegen Dorpsstraat 19 te 8670 Koksijde (Oostduinkerke). De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Dagen dat er gepoetst moet worden: - Maandag-dinsdag-woensdag en vrijdag vanaf 8u30 - Donderdag vanaf 11u45 - Tijdens de vakantiedagen voor 8 's morgens  - Bubbel 1 is het hele jaar geopend elke dag uitgezonderd op zon -en feestdagen - Bubbel 2 en de motorische ruimte enkel geopend op woensdagen, schoolvrije dagen en vakantiedagen  "
+       "text": "Het voorwerp van de opdracht is een aanneming van werken met betrekking tot de eindafdekking (cf. voorwaarden categorie 3-stortplaatsen, artikel 5.2.4.5.3 §1 VLAREM) en de landschappelijke inpassing door (her)bebossing van de voormalige monostortplaats voor baggerspecie Laag-Vlaanderen in Wervik. De site is gelegen langs de Leie en een oude Leie-arm (eiland) op het grondgebied van de stad Wervik. "
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Schoonmaak Buitenschoolse Kinderopvang - dienstjaar 2027"
+       "text": "ARW-26-021 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "11fc6884-8573-470a-a7da-69b68deae75d"
+    "fe8cb594-7d42-45bb-98a9-6e940b78b93a"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE258"
+    "BE253"
    ],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 5672,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Koksijde"
+      "language": "FR",
+      "text": "De Vlaamse Waterweg nv"
      },
      {
       "language": "NL",
-      "text": "Koksijde"
+      "text": "De Vlaamse Waterweg nv"
      },
      {
-      "language": "FR",
-      "text": "Koksijde"
+      "language": "EN",
+      "text": "De Vlaamse Waterweg nv"
      },
      {
       "language": "DE",
-      "text": "Koksijde"
+      "text": "De Vlaamse Waterweg nv"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200003.200015.73.4638.5672"
    },
-   "procedureId": "a74192d9-df8c-4611-b89c-880eb7b7df86",
+   "procedureId": "368b7d9e-058d-449a-998b-248dc6cfadea",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4178/6778/2026161_002"
+    "ARW-26-021_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "2998f5ad-4f09-46d4-a608-390f5755397c",
+   "publicationWorkspaceId": "aedd2393-47e1-403a-9efb-e3631e5e2eb2",
    "publishedAt": [
-    "2026-12-08T00:00:46.266232"
+    "2026-12-08T09:20:45.02575"
    ],
-   "referenceNumber": "PPP00T-4178/6778/2026161_002",
+   "referenceNumber": "ARW-26-021_pub01",
    "sentAt": [
-    "2026-12-08T00:00:46.266232"
+    "2026-12-08T09:20:45.02575"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-25T09:30:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "51330000-4",
+     "code": "79315000-5",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Services d'installation d'appareils de radiotéléphonie"
-      },
-      {
        "language": "NL",
-       "text": "Installatie van radiotelefonieapparatuur"
+       "text": "Sociaal onderzoek"
       },
       {
        "language": "DE",
-       "text": "Installation von Funktelefongeräten"
+       "text": "Sozialforschung"
       },
       {
        "language": "EN",
-       "text": "Installation services of radiotelephony apparatus"
+       "text": "Social research services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de recherche sociale"
+      }
+     ]
+    },
+    {
+     "code": "79311000-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Uitvoeren van studies"
+      },
+      {
+       "language": "DE",
+       "text": "Umfragen"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'études"
+      },
+      {
+       "language": "EN",
+       "text": "Survey services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "51330000-4",
+    "code": "79315000-5",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services d'installation d'appareils de radiotéléphonie"
-     },
-     {
       "language": "NL",
-      "text": "Installatie van radiotelefonieapparatuur"
+      "text": "Sociaal onderzoek"
      },
      {
       "language": "DE",
-      "text": "Installation von Funktelefongeräten"
+      "text": "Sozialforschung"
      },
      {
       "language": "EN",
-      "text": "Installation services of radiotelephony apparatus"
+      "text": "Social research services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de recherche sociale"
      }
     ]
    },
@@ -354,19 +535,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Realisatie (plaatsing, indienststelling, onderhoud) van een toekomstbestendige indoor mobiele dekking voor spraak en data (4G/5G/...) in parking Blauwe Boulevard d.m.v. installatie van een DAS-systeem (indoorantennesysteem) inclusief het onderhoud van de installatie gedurende 10 jaar, via terbeschikkingstelling/huur van de installatie.  "
+      "language": "FR",
+      "text": "Marché de services portant sur la réalisation d'une enquête sociologique sur le bénévolat nature à l'échelle transfrontalière, dans les trois territoires du programme : Hauts-de-France, Wallonie, Flandre.  L'étude combine une revue de littérature, un volet qualitatif d'entretiens collectifs et d'ateliers participatifs auprès des volontaires, des salariés encadrants, des candidats volontaires et des personnes ayant cessé leur engagement, et une phase de synthèse assortie de recommandations opérationnelles pour renforcer le volontariat. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0D1-6586/6836/2026-6586",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0D1-6586/6836/2026-6586",
+    "number": "Natagora_All4Biodiv2026_1",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "Natagora_All4Biodiv2026_1",
     "titles": [
      {
-      "language": "NL",
-      "text": "Installeren en indienststelling Distributed Antenna System (DAS-systeem) parking Blauwe Boulevard"
+      "language": "FR",
+      "text": "Marché de services relatif à la réalisation d’une enquête sociologique sur le bénévolat dans le domaine de la protection de la nature à l’échelle transfrontalière "
      }
     ]
    },
@@ -375,14 +556,20 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Realisatie (plaatsing, indienststelling, onderhoud) van een toekomstbestendige indoor mobiele dekking voor spraak en data (4G/5G/...) in parking Blauwe Boulevard d.m.v. installatie van een DAS-systeem (indoorantennesysteem) inclusief het onderhoud van de installatie gedurende 10 jaar, via terbeschikkingstelling/huur van de installatie.  "
+       "language": "FR",
+       "text": "Marché de services portant sur la réalisation d'une enquête sociologique sur le bénévolat nature à l'échelle transfrontalière, dans les trois territoires du programme : Hauts-de-France, Wallonie, Flandre.   L'étude combine une revue de littérature, un volet qualitatif d'entretiens collectifs et d'ateliers participatifs auprès des volontaires, des salariés encadrants, des candidats volontaires et des personnes ayant cessé leur engagement, et une phase de synthèse assortie de recommandations opérationnelles"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Installeren en indienststelling Distributed Antenna System (DAS-systeem) parking Blauwe Boulevard"
+       "language": "FR",
+       "text": "Natagora_All4Biodiv2026_1_Lot1"
       }
      ]
     }
@@ -391,51 +578,40 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "e44d481e-5648-46e2-b3d5-51441bcc3974"
+    "319a732d-304e-4669-a56c-9e5f4310fa0f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE224"
+    "BE",
+    "FR"
    ],
    "organisation": {
-    "organisationId": 685,
+    "organisationId": 11601,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Stad Hasselt"
-     },
-     {
-      "language": "DE",
-      "text": "Stad Hasselt"
-     },
-     {
       "language": "FR",
-      "text": "Hasselt"
-     },
-     {
-      "language": "EN",
-      "text": "Hasselt"
+      "text": "NATAGORA"
      }
     ],
-    "tree": "200004.200021.685"
+    "tree": "200004.200032.11601"
    },
-   "procedureId": "e1fe59d9-b785-42d6-a965-cbdc49f98355",
+   "procedureId": "83920ca4-9e65-4361-b5ca-ba324eba9690",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0D1-6586/6836/2026-6586_002"
+    "Natagora_All4Biodiv2026_1_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "741d8e45-43c4-48b1-b6bf-c0074dcca9b0",
+   "publicationWorkspaceId": "8cfa4322-ddbe-4a09-990b-df141c191a7b",
    "publishedAt": [
-    "2026-12-08T00:00:46.066782"
+    "2026-12-08T09:14:46.022357"
    ],
-   "referenceNumber": "PPP0D1-6586/6836/2026-6586_002",
+   "referenceNumber": "Natagora_All4Biodiv2026_1_pub02",
    "sentAt": [
-    "2026-12-08T00:00:46.066782"
+    "2026-12-08T09:14:46.022357"
    ],
    "tedPublished": false
   }
@@ -444,45 +620,66 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90919200-4",
+     "code": "71330000-0",
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Diverse technische dienstverlening"
+      },
+      {
        "language": "DE",
-       "text": "Büroreinigung"
+       "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
       },
       {
        "language": "EN",
-       "text": "Office cleaning services"
-      },
-      {
-       "language": "NL",
-       "text": "Schoonmaken van kantoren"
+       "text": "Miscellaneous engineering services"
       },
       {
        "language": "FR",
-       "text": "Services de nettoyage de bureaux"
+       "text": "Services divers d'ingénierie"
+      }
+     ]
+    },
+    {
+     "code": "71355000-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Surveying services"
+      },
+      {
+       "language": "DE",
+       "text": "Vermessungsarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Landmeetkundige diensten"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'arpentage"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90919200-4",
+    "code": "71330000-0",
     "descriptions": [
      {
+      "language": "NL",
+      "text": "Diverse technische dienstverlening"
+     },
+     {
       "language": "DE",
-      "text": "Büroreinigung"
+      "text": "Verschiedene von Ingenieuren erbrachte Dienstleistungen"
      },
      {
       "language": "EN",
-      "text": "Office cleaning services"
-     },
-     {
-      "language": "NL",
-      "text": "Schoonmaken van kantoren"
+      "text": "Miscellaneous engineering services"
      },
      {
       "language": "FR",
-      "text": "Services de nettoyage de bureaux"
+      "text": "Services divers d'ingénierie"
      }
     ]
    },
@@ -492,19 +689,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
+      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00T-4179/6808/2026162",
+    "number": "PPP08K-1098/6154/2026-092",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4179/6808/2026162",
+    "referenceNumber": "PPP08K-1098/6154/2026-092",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
+      "text": "Raamovereenkomst voor de opmaak van energieprestatiecertificaten en schattingsverslagen 2026-2030"
      }
     ]
    },
@@ -514,13 +711,27 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Deze opdracht behelst het schoonmaken van diverse gebouwen te Koksijde-Oostduinkerke: * Cultureel Centrum Casino Koksijde, Casinoplein 11 te 8670 Koksijde * Site Ten Bogaerde, Ten Bogaerdelaan 10 te 8670 Koksijde  * Station Koksijde, Sint-Idesbaldusstraat 324 te 8630 Veurne * Lokaal tafeltennis, Schoolstraat 6 te 8670 Koksijde (Oostduinkerke)  De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027. "
+       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Schoonmaak diverse gebouwen Koksijde-Oostduinkerke - dienstjaar 2027"
+       "text": "Raamovereenkomst voor de opmaak van schattingsverslagen."
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Raamovereenkomst voor de opmaak van residentiële en niet-residentiële energieprestatiecertificaten voor gemeentelijke en OCMW-gebouwen."
       }
      ]
     }
@@ -529,51 +740,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "13246f7b-d138-4770-902c-cf27543516a2"
+    "8175cfee-d644-4beb-b9c3-5bcecf2a4256"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE258"
+    "BE232"
    ],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 198,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Koksijde"
-     },
-     {
-      "language": "NL",
-      "text": "Koksijde"
-     },
-     {
       "language": "FR",
-      "text": "Koksijde"
+      "text": "Buggenhout"
      },
      {
       "language": "DE",
-      "text": "Koksijde"
+      "text": "Buggenhout"
+     },
+     {
+      "language": "NL",
+      "text": "Buggenhout"
+     },
+     {
+      "language": "EN",
+      "text": "Buggenhout"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200004.200021.198"
    },
-   "procedureId": "a1d5e5f3-17b3-4573-819a-eff5a81ead83",
+   "procedureId": "1225b3b3-75b4-4b59-8278-a7bd8dc1e92d",
    "publicationDate": "2026-12-08",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4179/6808/2026162_002"
+    "PPP08K-1098/6154/2026-092_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "250575ff-402b-44e0-ae8c-6be2f04f6d31",
+   "publicationWorkspaceId": "cdfba358-f769-494a-b777-baa92818088c",
    "publishedAt": [
-    "2026-12-08T00:00:45.369346"
+    "2026-12-08T09:03:45.054202"
    ],
-   "referenceNumber": "PPP00T-4179/6808/2026162_002",
+   "referenceNumber": "PPP08K-1098/6154/2026-092_002",
    "sentAt": [
-    "2026-12-08T00:00:45.369346"
+    "2026-12-08T09:03:45.054202"
    ],
    "tedPublished": false
   }
