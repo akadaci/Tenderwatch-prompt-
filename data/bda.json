@@ -1,26 +1,11 @@
 {
- "updated": "2026-12-09T05:01:33Z",
+ "updated": "2026-12-09T06:09:18Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 484,
  "kept": 232,
  "count": 4444,
- "new_ids": [
-  "bda-7e743805-5649-4a2d-8eb0-b8835bfdeb43",
-  "bda-e6d2ccc7-1f1b-42bb-98c0-9fd71ae3ee8a",
-  "bda-2f414ce8-3d62-4e63-a1fe-e9dfc81a665f",
-  "bda-d2a5be89-e363-4964-9201-8a5a3568f8ba",
-  "bda-6f913804-3d11-442a-8f83-8b94281bc4d1",
-  "bda-b7c3360a-5800-4ab1-bd34-6e535180091c",
-  "bda-584dd588-1abd-43f7-b2f2-b12519f8b949",
-  "bda-db57620d-c625-4b57-b3d6-518c63f63bb1",
-  "bda-9eebc033-c913-45ce-b47a-188f33a9b0a6",
-  "bda-b2a05aed-fdd7-4e0d-9c79-1bac20e9b027",
-  "bda-ac5b03b9-be5f-4f26-822f-e20928cd8d55",
-  "bda-d549a49d-5a52-4c18-9f5e-3027afdb427b",
-  "bda-1bc06d85-b297-4c2c-995c-a4276b2a34b1",
-  "bda-92c9dca0-85ed-4cf9-b1af-3fc9175884b2"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-a372d374-0dbf-4428-8c50-835a86d11b66",
@@ -3963,7 +3948,7 @@
    "verif_date": "2026-12-09",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45216121,45331000,45310000,45210000,45313100,45111000,45233250,45332400",
+   "cpv": "45216121,45331000,45210000,45310000,45313100,45111000,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
