@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-09T11:01:49Z",
+ "updated": "2026-12-09T13:02:10Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 67,
- "kept": 9,
- "count": 307,
- "new_ids": [],
+ "received": 75,
+ "kept": 10,
+ "count": 308,
+ "new_ids": [
+  "nova-16/PU/2055731"
+ ],
  "records": [
+  {
+   "id": "nova-16/PU/2055731",
+   "source_type": "Permis",
+   "nom": "rehausser la toiture, étendre à l'arrière et déblayer la zone de jardin pour créer 3 logements",
+   "lieu": "Rue Lincoln 75, 1180 Uccle",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='16/PU/2055731'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-09",
+   "preuve": "Demande de permis 16/PU/2055731 reçue le 2026-12-09 (urban.brussels, service NOVA), surface projetée 568 m².",
+   "date_publication": "2026-12-09",
+   "notes": "Autorité : Uccle",
+   "first_seen": "2026-12-09T13:02:10Z"
+  },
   {
    "id": "nova-16/PU/2055636",
    "source_type": "Permis",

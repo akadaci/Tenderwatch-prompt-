@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298853
+  "totalCount": 298867
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -24,6 +24,7 @@
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|32|['SERVICES']",
   "ACTIVE|33|['SERVICES']",
+  "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|33|['WORKS']",
   "ACTIVE|34|['SERVICES']",
   "ACTIVE|38|['SERVICES']",
@@ -326,11 +327,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
@@ -615,11 +616,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
