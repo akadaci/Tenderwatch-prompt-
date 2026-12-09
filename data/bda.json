@@ -1,14 +1,11 @@
 {
- "updated": "2026-12-09T21:01:46Z",
+ "updated": "2026-12-09T21:44:01Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 618,
  "kept": 297,
  "count": 4490,
- "new_ids": [
-  "bda-5c6f563a-4728-4c69-b776-c672de06dd92",
-  "bda-fe03f77d-44b5-4435-b8fe-dc4b125864bc"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-a372d374-0dbf-4428-8c50-835a86d11b66",
@@ -6240,7 +6237,7 @@
    "verif_date": "2026-12-09",
    "preuve": "Bulletin des Adjudications, réf. 2026009_ZS_STV-OZ-STE_Facilitair_Stookplaatsen (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45331100,45331220,51100000,45259000,45331000,45331200",
+   "cpv": "45331100,45331220,51100000,45259000,45331200,45331000",
    "ted_ref": "",
    "notes": "De opdracht heeft betrekking op de vervanging en vernieuwing van de warmteopwekking in de stookplaatsen van drie woonzorgcentra van Zorg-Saam Zusters Kindsheid Jesu vzw: WZC Sint-Vincentius, Vrouwstraat 1 te 9970 Kaprijke, WZC Ons Zomerheem, Dreef 47 te 9930 Lievegem en WZC Sint-Elisabeth, Tieltsest",
    "procedure": "57ed3c14-027b-46ed-bbc8-77fb65c99890",
