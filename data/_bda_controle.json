@@ -1,9 +1,8 @@
 {
  "meta": {
-  "totalCount": 298906
+  "totalCount": 298914
  },
  "types": [
-  "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
@@ -44,101 +43,140 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45000000-7",
+     "code": "33700000-7",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
        "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
+       "text": "Produits de soins personnels"
       },
       {
        "language": "DE",
-       "text": "Bauarbeiten"
+       "text": "Körperpflegeprodukte"
+      },
+      {
+       "language": "NL",
+       "text": "Producten voor persoonlijke verzorging"
+      },
+      {
+       "language": "EN",
+       "text": "Personal care products"
+      }
+     ]
+    },
+    {
+     "code": "33600000-6",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Farmaceutische producten"
+      },
+      {
+       "language": "EN",
+       "text": "Pharmaceutical products"
+      },
+      {
+       "language": "DE",
+       "text": "Arzneimittel"
+      },
+      {
+       "language": "FR",
+       "text": "Produits pharmaceutiques"
+      }
+     ]
+    },
+    {
+     "code": "33000000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
+      },
+      {
+       "language": "DE",
+       "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+      },
+      {
+       "language": "EN",
+       "text": "Medical equipments, pharmaceuticals and personal care products"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
+    "code": "33000000-0",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Bouwwerkzaamheden"
+      "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
+      "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
      },
      {
       "language": "DE",
-      "text": "Bauarbeiten"
+      "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+     },
+     {
+      "language": "EN",
+      "text": "Medical equipments, pharmaceuticals and personal care products"
      }
     ]
    },
-   "dispatchDate": "2026-12-09",
+   "dispatchDate": "2026-12-10",
    "dossier": {
-    "accreditations": {
-     "D": 4
-    },
+    "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Het Vlaams Energiebedrijf nv richt een open Kwalificatiesysteem “Totaalrenovatie” in voor ondernemingen die in aanmerking komen voor kwalificatie met het oog op de uitvoering van totaalrenovaties van gebouwen en infrastructuur.  Gekwalificeerde ondernemingen worden opgenomen in het Kwalificatiesysteem en kunnen tijdens de looptijd ervan worden uitgenodigd om deel te nemen aan plaatsingsprocedures voor concrete opdrachten.  Ondernemingen kunnen gedurende de volledige looptijd van het Kwalificatiesysteem een aanvraag tot kwalificatie indienen. De toelating tot het Kwalificatiesysteem is afhankelijk van het voldoen aan de in de Kwalificatieleidraad vastgelegde uitsluitingsgronden en selectiecriteria, waaronder de criteria inzake technische en beroepsbekwaamheid en economische en financiële draagkracht."
-     }
-    ],
-    "enterpriseCategories": [
+      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
+     },
      {
-      "categoryCode": "D",
-      "levels": [
-       4,
-       3,
-       2,
-       1
-      ]
+      "language": "FR",
+      "text": "Achat de produits pharmaceutiques et produits de soins"
      }
     ],
+    "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "EE_2026_0_054",
-    "procurementProcedureType": "NEG_W_CALL_24",
-    "referenceNumber": "EE_2026_0_054",
-    "specialPurchasingTechnique": "QUALIFICATION_SYSTEM",
+    "number": "PPP0QI-1441/6192/26-048 CAAC",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC",
     "titles": [
      {
       "language": "NL",
-      "text": "Kwalificatiesysteem: Totaalrenovatie"
+      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
+     },
+     {
+      "language": "FR",
+      "text": "Achat de produits pharmaceutiques et produits de soins"
      }
     ]
    },
-   "insertionDate": "2026-12-09",
+   "insertionDate": "2026-12-10",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Perceel 1: Uitvoering van Totaalrenovaties met een geraamde investeringswaarde tot en met € 850.000"
+       "text": "Ontsmettingsmiddelen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits désinfectants"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "EE_2026_0_054 - 1"
+       "text": "Ontsmettingsmiddelen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits désinfectants"
       }
      ]
     },
@@ -146,7 +184,283 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Perceel 2: Uitvoering van Totaalrenovaties met een geraamde investeringswaarde hoger dan € 850.000"
+       "text": "verzorgingprodukten voor kinderen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor papier handdoekdispenser"
+      },
+      {
+       "language": "FR",
+       "text": "Fournitures pour distributeur pour essuies-mains papier"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor papier handdoekdispenser"
+      },
+      {
+       "language": "FR",
+       "text": "Fournitures pour distributeur pour essuies-mains papier"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
+      },
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
+      },
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Verbanddoos"
+      },
+      {
+       "language": "FR",
+       "text": "Trousse de secours"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Verbanddoos"
+      },
+      {
+       "language": "FR",
+       "text": "Trousse de secours"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Materialen en accessoires"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels et accessoires"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Materialen en accessoires"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels et accessoires"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Petite fourniture pour soins médicaux"
+      },
+      {
+       "language": "NL",
+       "text": "Kleine benodigdheden voor medische behandelingen"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Petite fourniture pour soins médicaux"
+      },
+      {
+       "language": "NL",
+       "text": "Kleine benodigdheden voor medische behandelingen"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Farmaceutische produkten"
+      },
+      {
+       "language": "FR",
+       "text": "Produits pharmaceutiques"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Farmaceutische produkten"
+      },
+      {
+       "language": "FR",
+       "text": "Produits pharmaceutiques"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "27f95473-0cf0-4c0c-9174-cd5847d9be96"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 473,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "DE",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "NL",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "EN",
+      "text": "Anderlecht"
+     }
+    ],
+    "tree": "200004.200021.473"
+   },
+   "procedureId": "c0fa1437-8dba-40c9-a4fe-fa890b811b62",
+   "publicationDate": "2026-12-10",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0QI-1441/6192/26-048 CAAC_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "d7482d33-5f87-4586-b411-ae6a539fe779",
+   "publishedAt": [
+    "2026-12-10T00:00:46.923636"
+   ],
+   "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC_002",
+   "sentAt": [
+    "2026-12-10T00:00:46.923636"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "92533000-6",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Naturschutzgebieten"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten voor natuurreservaten"
+      },
+      {
+       "language": "EN",
+       "text": "Nature reserve services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réserves naturelles"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "92533000-6",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Dienstleistungen von Naturschutzgebieten"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten voor natuurreservaten"
+     },
+     {
+      "language": "EN",
+      "text": "Nature reserve services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de réserves naturelles"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-10",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Dit bestek betreft verschillende openstellingsprojecten verspreid over West-Vlaanderen. Het gaat telkens over de levering en plaatsing van plankenpaden en/of trappen in de Uitkerkse Polder, Vaarttaluds, Heuvelland en Blankaart.   "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Openstellingsprojecten (plaatsen van plankenpad, trap, ..) in diverse natuurgebieden in West-Vlaanderen"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-10",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Voorwerp van deze werken  Leveren en plaatsen van een plankenpad in de Uitkerkse Polder.   Doel van de werken  De beoogde werken kaderen in het toegankelijk houden van wandelwegen door het leveren en plaatsen van een plankenpad.         Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeente Blankenberge. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken omvatten: Leveren en plaatsen van een plankenpad van 75cm breed."
       }
      ],
      "reservedExecution": [
@@ -158,60 +472,123 @@
      "titles": [
       {
        "language": "NL",
-       "text": "EE_2026_0_054 - 2"
+       "text": "Leveren en plaatsen van een plankenpad in de Uitkerkse Polder"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Voorwerp van deze werken  Vervanging van plankenpaden en trappen.  Doel van de werken  De beoogde werken kaderen in het toegankelijk maken van wandelwegen door de levering en plaatsing van plankenpaden.  Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeentes Heuvelland en Poperinge. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken beslaan verschillende werkzones en omvatten: Leveren en plaatsen van plankenpaden en trappen "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Vervanging paden Bronnen van het Heuvelland"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Voorwerp van deze werken  Leveren en plaatsen van trap.  Doel van de werken  De beoogde werken kaderen in het toegankelijk maken van wandelwegen door het leveren en plaatsen van een trap.  Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeente Zwevegem. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken beslaan verschillende werkzones en omvatten: Leveren en plaatsen van een trap."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Leveren en plaatsen trap Vaarttaluds"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Voorwerp van deze werken  Vervanging plankenpad.  Doel van de werken  De beoogde werken kaderen in het toegankelijk maken van wandelwegen door de plaatsing van een plankenpad.  Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeente Diksmuide. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken beslaan verschillende werkzones en omvatten: Leveren en plaatsen van een plankenpad  "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Leveren en plaatsen van plankenpaden Blankaart"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "67a4b401-4e2f-43ca-8a2b-2a88c600c65f"
+    "ca5bef34-e958-43d2-888e-0dbcc596a62e"
    ],
-   "noticeSubType": "E3",
+   "noticeSubType": "33",
    "nutsCodes": [
-    "BE"
+    "BE254",
+    "BE253",
+    "BE252",
+    "BE251"
    ],
    "organisation": {
-    "organisationId": 5724,
+    "organisationId": 1585,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Vlaams EnergieBedrijf"
-     },
-     {
       "language": "DE",
-      "text": "Vlaams EnergieBedrijf"
+      "text": "Natuurpunt Beheer vzw"
      },
      {
-      "language": "EN",
-      "text": "Vlaams EnergieBedrijf"
+      "language": "FR",
+      "text": "Natuurpunt Beheer vzw"
      },
      {
       "language": "NL",
-      "text": "Vlaams EnergieBedrijf NV"
+      "text": "Natuurpunt Beheer vzw"
+     },
+     {
+      "language": "EN",
+      "text": "Natuurpunt Beheer vzw"
      }
     ],
-    "tree": "200004.200036.5724"
+    "tree": "200004.200032.1585"
    },
-   "procedureId": "e85fd18c-7c65-4ca9-8609-1fb55fec571f",
-   "publicationDate": "2026-12-09",
+   "procedureId": "16eb7512-7b1d-4862-ae9a-f2aeeca170b0",
+   "publicationDate": "2026-12-10",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "EE_2026_0_054_pub01"
+    "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a372d374-0dbf-4428-8c50-835a86d11b66",
+   "publicationWorkspaceId": "2a837bf3-9d6a-4773-94bc-ae6d7b873d9b",
    "publishedAt": [
-    "2026-12-09T00:00:46.015483"
+    "2026-12-10T00:00:47.945707"
    ],
-   "referenceNumber": "EE_2026_0_054_pub01",
+   "referenceNumber": "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH_002",
    "sentAt": [
-    "2026-12-09T00:00:46.015483"
+    "2026-12-10T00:00:47.945707"
    ],
    "tedPublished": false
   },
@@ -260,56 +637,78 @@
      }
     ]
    },
-   "dispatchDate": "2026-12-09",
+   "dispatchDate": "2026-12-10",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting en lichtstructuren"
      },
      {
       "language": "FR",
-      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année et de structures lumineuses"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "number": "PPP0QI-1448/6189/26-074 CAAC",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "referenceNumber": "PPP0QI-1448/6189/26-074 CAAC",
     "titles": [
      {
       "language": "NL",
-      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting en lichtstructuren"
      },
      {
       "language": "FR",
-      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année et de structures lumineuses"
      }
     ]
    },
-   "insertionDate": "2026-12-09",
+   "insertionDate": "2026-12-10",
    "lots": [
     {
      "descriptions": [
       {
+       "language": "FR",
+       "text": "Structure lumineuse décorative type « sapin de Noël »"
+      },
+      {
        "language": "NL",
-       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+       "text": "Decoratieve lichtstructuur type « kerstboom »"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Structure lumineuse décorative type « sapin de Noël »"
+      },
+      {
+       "language": "NL",
+       "text": "Decoratieve lichtstructuur type « kerstboom »"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "De Collegiale Sint-Pieter-en-Sint-Guidokerk, het Erasmushuis en het Begijnhof"
       },
       {
        "language": "FR",
-       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+       "text": "La Collégiale Saints-Pierre-et-Guidon, la Maison d’Erasme et le Béguinage"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+       "text": "De Collegiale Sint-Pieter-en-Sint-Guidokerk, het Erasmushuis en het Begijnhof"
       },
       {
        "language": "FR",
-       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+       "text": "La Collégiale Saints-Pierre-et-Guidon, la Maison d’Erasme et le Béguinage"
       }
      ]
     }
@@ -318,7 +717,7 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "dcbb4bdf-6e7d-4931-bd88-7bd5239885b9"
+    "b55a2e6f-ee79-47ab-ae83-7dc7c8f1dc16"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
@@ -328,11 +727,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -346,159 +745,24 @@
     ],
     "tree": "200004.200021.473"
    },
-   "procedureId": "fa496f75-0fbb-46df-aa8d-7ea9282e0f96",
-   "publicationDate": "2026-12-09",
+   "procedureId": "f8f42a4f-9493-49f2-8fd9-980187e47951",
+   "publicationDate": "2026-12-10",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0QI-1467/6300/26-074 BIS CAAC_002"
+    "PPP0QI-1448/6189/26-074 CAAC_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "57d643e4-70c8-4d33-b14d-668abb4b673b",
+   "publicationWorkspaceId": "50cff66f-6ca0-48de-9f8d-03ffb7a8e5d3",
    "publishedAt": [
-    "2026-12-09T00:00:46.834277"
+    "2026-12-10T00:00:46.568858"
    ],
-   "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC_002",
+   "referenceNumber": "PPP0QI-1448/6189/26-074 CAAC_002",
    "sentAt": [
-    "2026-12-09T00:00:46.834277"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45313100-5",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van liften"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation d'ascenseurs"
-      },
-      {
-       "language": "EN",
-       "text": "Lift installation work"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Aufzügen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45313100-5",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Installeren van liften"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'installation d'ascenseurs"
-     },
-     {
-      "language": "EN",
-      "text": "Lift installation work"
-     },
-     {
-      "language": "DE",
-      "text": "Installation von Aufzügen"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-09",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Het uit te voeren project betreft het afbreken van de bestaande hydraulische liftinstallatie en de levering, plaatsing, indienststelling en het onderhoud tijdens de waarborgperiode van een nieuwe machinekamerloze personenlift. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP07I-3005/6496/134/026 W2606 1316",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07I-3005/6496/134/026 W2606 1316",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Sporthal Schiervelde: nieuwe lift"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-09",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Het uit te voeren project betreft het afbreken van de bestaande hydraulische liftinstallatie en de levering, plaatsing, indienststelling en het onderhoud tijdens de waarborgperiode van een nieuwe machinekamerloze personenlift. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Sporthal Schiervelde: nieuwe lift"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "e154db5f-b975-4946-b81f-4a2aee654d23"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE256"
-   ],
-   "organisation": {
-    "organisationId": 390,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Roeselare"
-     },
-     {
-      "language": "DE",
-      "text": "Roeselare"
-     },
-     {
-      "language": "EN",
-      "text": "Roeselare"
-     },
-     {
-      "language": "NL",
-      "text": "Stad Roeselare"
-     }
-    ],
-    "tree": "200004.200021.390"
-   },
-   "procedureId": "9f00f672-e0b4-445f-b21f-5f896367d637",
-   "publicationDate": "2026-12-09",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP07I-3005/6496/134/026 W2606 1316_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "864f9199-1032-45cd-8f17-f51b6795559a",
-   "publishedAt": [
-    "2026-12-09T00:00:46.553577"
-   ],
-   "referenceNumber": "PPP07I-3005/6496/134/026 W2606 1316_002",
-   "sentAt": [
-    "2026-12-09T00:00:46.553577"
+    "2026-12-10T00:00:46.568858"
    ],
    "tedPublished": false
   }
@@ -507,107 +771,303 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "51110000-6",
+     "code": "33700000-7",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Services d'installation de matériel électrique"
-      },
-      {
-       "language": "EN",
-       "text": "Installation services of electrical equipment"
+       "text": "Produits de soins personnels"
       },
       {
        "language": "DE",
-       "text": "Installation von elektrischen Einrichtungen"
+       "text": "Körperpflegeprodukte"
       },
       {
        "language": "NL",
-       "text": "Installatie van elektrische uitrusting"
+       "text": "Producten voor persoonlijke verzorging"
+      },
+      {
+       "language": "EN",
+       "text": "Personal care products"
+      }
+     ]
+    },
+    {
+     "code": "33600000-6",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Farmaceutische producten"
+      },
+      {
+       "language": "EN",
+       "text": "Pharmaceutical products"
+      },
+      {
+       "language": "DE",
+       "text": "Arzneimittel"
+      },
+      {
+       "language": "FR",
+       "text": "Produits pharmaceutiques"
+      }
+     ]
+    },
+    {
+     "code": "33000000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
+      },
+      {
+       "language": "DE",
+       "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+      },
+      {
+       "language": "EN",
+       "text": "Medical equipments, pharmaceuticals and personal care products"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "51110000-6",
+    "code": "33000000-0",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services d'installation de matériel électrique"
+      "language": "NL",
+      "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
      },
      {
-      "language": "EN",
-      "text": "Installation services of electrical equipment"
+      "language": "FR",
+      "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
      },
      {
       "language": "DE",
-      "text": "Installation von elektrischen Einrichtungen"
+      "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
      },
      {
-      "language": "NL",
-      "text": "Installatie van elektrische uitrusting"
+      "language": "EN",
+      "text": "Medical equipments, pharmaceuticals and personal care products"
      }
     ]
    },
-   "dispatchDate": "2026-12-09",
+   "dispatchDate": "2026-12-10",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
      },
      {
       "language": "FR",
-      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+      "text": "Achat de produits pharmaceutiques et produits de soins"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "number": "PPP0QI-1441/6192/26-048 CAAC",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC",
+    "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC",
     "titles": [
      {
       "language": "NL",
-      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
      },
      {
       "language": "FR",
-      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+      "text": "Achat de produits pharmaceutiques et produits de soins"
      }
     ]
    },
-   "insertionDate": "2026-12-09",
+   "insertionDate": "2026-12-10",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+       "text": "Ontsmettingsmiddelen"
       },
       {
        "language": "FR",
-       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+       "text": "Produits désinfectants"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting"
+       "text": "Ontsmettingsmiddelen"
       },
       {
        "language": "FR",
-       "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année"
+       "text": "Produits désinfectants"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor papier handdoekdispenser"
+      },
+      {
+       "language": "FR",
+       "text": "Fournitures pour distributeur pour essuies-mains papier"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor papier handdoekdispenser"
+      },
+      {
+       "language": "FR",
+       "text": "Fournitures pour distributeur pour essuies-mains papier"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
+      },
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
+      },
+      {
+       "language": "NL",
+       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Verbanddoos"
+      },
+      {
+       "language": "FR",
+       "text": "Trousse de secours"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Verbanddoos"
+      },
+      {
+       "language": "FR",
+       "text": "Trousse de secours"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Materialen en accessoires"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels et accessoires"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Materialen en accessoires"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels et accessoires"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Petite fourniture pour soins médicaux"
+      },
+      {
+       "language": "NL",
+       "text": "Kleine benodigdheden voor medische behandelingen"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Petite fourniture pour soins médicaux"
+      },
+      {
+       "language": "NL",
+       "text": "Kleine benodigdheden voor medische behandelingen"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Farmaceutische produkten"
+      },
+      {
+       "language": "FR",
+       "text": "Produits pharmaceutiques"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Farmaceutische produkten"
+      },
+      {
+       "language": "FR",
+       "text": "Produits pharmaceutiques"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "dcbb4bdf-6e7d-4931-bd88-7bd5239885b9"
+    "27f95473-0cf0-4c0c-9174-cd5847d9be96"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
@@ -635,24 +1095,24 @@
     ],
     "tree": "200004.200021.473"
    },
-   "procedureId": "fa496f75-0fbb-46df-aa8d-7ea9282e0f96",
-   "publicationDate": "2026-12-09",
+   "procedureId": "c0fa1437-8dba-40c9-a4fe-fa890b811b62",
+   "publicationDate": "2026-12-10",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0QI-1467/6300/26-074 BIS CAAC_002"
+    "PPP0QI-1441/6192/26-048 CAAC_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "57d643e4-70c8-4d33-b14d-668abb4b673b",
+   "publicationWorkspaceId": "d7482d33-5f87-4586-b411-ae6a539fe779",
    "publishedAt": [
-    "2026-12-09T00:00:46.834277"
+    "2026-12-10T00:00:46.923636"
    ],
-   "referenceNumber": "PPP0QI-1467/6300/26-074 BIS CAAC_002",
+   "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC_002",
    "sentAt": [
-    "2026-12-09T00:00:46.834277"
+    "2026-12-10T00:00:46.923636"
    ],
    "tedPublished": false
   }
