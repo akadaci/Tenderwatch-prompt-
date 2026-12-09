@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-09T03:01:35Z",
+ "updated": "2026-12-09T05:01:38Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 45,
- "kept": 8,
- "count": 306,
- "new_ids": [],
+ "received": 67,
+ "kept": 9,
+ "count": 307,
+ "new_ids": [
+  "nova-16/PU/2055636"
+ ],
  "records": [
+  {
+   "id": "nova-16/PU/2055636",
+   "source_type": "Permis",
+   "nom": "démolir une remise et une annexe, et construire un immeuble de 8 appartements",
+   "lieu": "Avenue des Hospices, en face du 25, 1180 Uccle",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='16/PU/2055636'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-09",
+   "preuve": "Demande de permis 16/PU/2055636 reçue le 2026-12-08 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-08",
+   "notes": "Autorité : Uccle",
+   "first_seen": "2026-12-09T05:01:38Z"
+  },
   {
    "id": "nova-04/PFD/2055390",
    "source_type": "Permis",
@@ -42,7 +60,7 @@
   {
    "id": "nova-02/PU/2055519",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme privé",
+   "nom": "rénover les terrasses et isoler 3 façades un immeuble à appartements",
    "lieu": "Rue des Pêcheries 105, 1160 Auderghem",
    "type": "Permis d'urbanisme privé",
    "mo": "",
@@ -74,7 +92,7 @@
   {
    "id": "nova-14/PU/2055494",
    "source_type": "Permis",
-   "nom": "Mise en conformité d’un immeuble de bureaux en immeuble de logements (avec rez-de-chaussée commercial), avec aménagement de 3 unités de logement et un bureau à profession libérale.",
+   "nom": "Mettre en conformité la transformation d'un immeuble de bureaux en immeuble de logements (avec rez-de-chaussée commercial), avec aménagement de 3 unités de logement et un bureau à profession libérale.",
    "lieu": "Rue Traversière 65, 1210 Saint-Josse-ten-Noode",
    "type": "Permis d'urbanisme privé",
    "mo": "",

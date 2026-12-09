@@ -1,9 +1,10 @@
 {
  "meta": {
-  "totalCount": 298743
+  "totalCount": 298797
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
@@ -18,11 +19,14 @@
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
+  "ACTIVE|30|['SERVICES']",
   "ACTIVE|30|['SUPPLIES', 'SERVICES']",
   "ACTIVE|30|['SUPPLIES']",
+  "ACTIVE|32|['SERVICES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['WORKS']",
   "ACTIVE|34|['SERVICES']",
+  "ACTIVE|38|['SERVICES']",
   "ACTIVE|5|['SUPPLIES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES']",
@@ -321,11 +325,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -363,45 +367,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45000000-7",
+     "code": "45313100-5",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Bouwwerkzaamheden"
+       "text": "Installeren van liften"
       },
       {
        "language": "FR",
-       "text": "Travaux de construction"
+       "text": "Travaux d'installation d'ascenseurs"
       },
       {
        "language": "EN",
-       "text": "Construction work"
+       "text": "Lift installation work"
       },
       {
        "language": "DE",
-       "text": "Bauarbeiten"
+       "text": "Installation von Aufzügen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
+    "code": "45313100-5",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Bouwwerkzaamheden"
+      "text": "Installeren van liften"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction"
+      "text": "Travaux d'installation d'ascenseurs"
      },
      {
       "language": "EN",
-      "text": "Construction work"
+      "text": "Lift installation work"
      },
      {
       "language": "DE",
-      "text": "Bauarbeiten"
+      "text": "Installation von Aufzügen"
      }
     ]
    },
@@ -410,19 +414,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
+      "language": "NL",
+      "text": "Het uit te voeren project betreft het afbreken van de bestaande hydraulische liftinstallatie en de levering, plaatsing, indienststelling en het onderhoud tijdens de waarborgperiode van een nieuwe machinekamerloze personenlift. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP05K-1936/6412/2026/3P/1936",
+    "number": "PPP07I-3005/6496/134/026 W2606 1316",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP05K-1936/6412/2026/3P/1936",
+    "referenceNumber": "PPP07I-3005/6496/134/026 W2606 1316",
     "titles": [
      {
-      "language": "FR",
-      "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
+      "language": "NL",
+      "text": "Sporthal Schiervelde: nieuwe lift"
      }
     ]
    },
@@ -431,14 +435,14 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
+       "language": "NL",
+       "text": "Het uit te voeren project betreft het afbreken van de bestaande hydraulische liftinstallatie en de levering, plaatsing, indienststelling en het onderhoud tijdens de waarborgperiode van een nieuwe machinekamerloze personenlift. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Travaux de rénovation de l'Agora Space au Parc Pater"
+       "language": "NL",
+       "text": "Sporthal Schiervelde: nieuwe lift"
       }
      ]
     }
@@ -447,51 +451,51 @@
     "WORKS"
    ],
    "noticeIds": [
-    "a85cd262-4237-4d92-b3c0-71fb53d7abdc"
+    "e154db5f-b975-4946-b81f-4a2aee654d23"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32C"
+    "BE256"
    ],
    "organisation": {
-    "organisationId": 332,
+    "organisationId": 390,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Soignies "
-     },
-     {
       "language": "FR",
-      "text": "Soignies "
+      "text": "Roeselare"
      },
      {
       "language": "DE",
-      "text": "Soignies "
+      "text": "Roeselare"
      },
      {
       "language": "EN",
-      "text": "Soignies "
+      "text": "Roeselare"
+     },
+     {
+      "language": "NL",
+      "text": "Stad Roeselare"
      }
     ],
-    "tree": "200004.200021.332"
+    "tree": "200004.200021.390"
    },
-   "procedureId": "af4a1f49-307f-4995-b8c1-8d64b4388869",
+   "procedureId": "9f00f672-e0b4-445f-b21f-5f896367d637",
    "publicationDate": "2026-12-09",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP05K-1936/6412/2026/3P/1936_002"
+    "PPP07I-3005/6496/134/026 W2606 1316_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "dbaf377b-a86d-4590-a89c-93eae6655e08",
+   "publicationWorkspaceId": "864f9199-1032-45cd-8f17-f51b6795559a",
    "publishedAt": [
-    "2026-12-09T00:00:47.049434"
+    "2026-12-09T00:00:46.553577"
    ],
-   "referenceNumber": "PPP05K-1936/6412/2026/3P/1936_002",
+   "referenceNumber": "PPP07I-3005/6496/134/026 W2606 1316_002",
    "sentAt": [
-    "2026-12-09T00:00:47.049434"
+    "2026-12-09T00:00:46.553577"
    ],
    "tedPublished": false
   }
@@ -610,11 +614,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
