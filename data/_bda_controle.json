@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 298797
+  "totalCount": 298801
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -325,11 +325,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
@@ -614,11 +614,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
