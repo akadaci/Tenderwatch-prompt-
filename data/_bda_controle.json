@@ -5,7 +5,6 @@
  "types": [
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
-  "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
   "ACTIVE|17|['SERVICES']",
@@ -183,22 +182,22 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
        "language": "FR",
        "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      },
-      {
        "language": "NL",
        "text": "verzorgingprodukten voor kinderen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
       }
      ]
     },
@@ -349,11 +348,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -554,11 +553,11 @@
     "organisationId": 1585,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Natuurpunt Beheer vzw"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Natuurpunt Beheer vzw"
      },
      {
@@ -727,11 +726,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
@@ -911,22 +910,22 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
        "language": "FR",
        "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      },
-      {
        "language": "NL",
        "text": "verzorgingprodukten voor kinderen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
       }
      ]
     },
@@ -1077,11 +1076,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
