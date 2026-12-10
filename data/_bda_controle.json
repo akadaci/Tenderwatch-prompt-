@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299001
+  "totalCount": 299015
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
@@ -189,12 +189,12 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
        "language": "FR",
        "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
       }
      ],
      "titles": [
@@ -355,11 +355,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -917,12 +917,12 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
        "language": "FR",
        "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
       }
      ],
      "titles": [
@@ -1083,11 +1083,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
