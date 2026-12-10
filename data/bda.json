@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-10T19:01:56Z",
+ "updated": "2026-12-10T21:01:42Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 826,
- "kept": 382,
- "count": 4558,
- "new_ids": [],
+ "received": 828,
+ "kept": 383,
+ "count": 4559,
+ "new_ids": [
+  "bda-56fe607b-1c0a-4aeb-abe8-a4b3bce0785a"
+ ],
  "records": [
   {
    "id": "bda-97f88803-e6d1-4707-9f48-97c1ae0bdb47",
@@ -1896,6 +1898,27 @@
    "procedure": "a2e5e2f7-360d-4427-bab2-d57e82db7354",
    "dossier": "ZW2026",
    "first_seen": "2026-12-10T17:01:52Z"
+  },
+  {
+   "id": "bda-56fe607b-1c0a-4aeb-abe8-a4b3bce0785a",
+   "source_type": "BDA",
+   "nom": "Travaux de ventilation et climatisation bâtiment B06A - zones administratives",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Institut National des radioéléments",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/56fe607b-1c0a-4aeb-abe8-a4b3bce0785a",
+   "verif": "vérifié",
+   "verif_date": "2026-12-10",
+   "preuve": "Bulletin des Adjudications, réf. CT26-247 (avis de marché, sous-type eForms 16), publié le 2026-12-10.",
+   "date_publication": "2026-12-10",
+   "cpv": "45315000",
+   "ted_ref": "",
+   "notes": "Le marché e a pour objet l'étude d'exécution, la fourniture, la pose, le placement, le raccordement et la mise en service des installations de climatisation et de ventilation pour les zones de bureaux de l’étage +1 et +2 du bâtiment B06A de l’IRE.",
+   "procedure": "6772e88f-3b95-474e-873d-938e809c7c23",
+   "dossier": "CT26-247",
+   "first_seen": "2026-12-10T21:01:42Z"
   },
   {
    "id": "bda-a372d374-0dbf-4428-8c50-835a86d11b66",
@@ -7161,7 +7184,7 @@
    "verif_date": "2026-12-10",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45216121,45331000,45111000,45310000,45313100,45210000,45233250,45332400",
+   "cpv": "45216121,45331000,45210000,45310000,45313100,45111000,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
