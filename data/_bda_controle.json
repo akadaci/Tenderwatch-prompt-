@@ -189,22 +189,22 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      },
-      {
        "language": "NL",
        "text": "verzorgingprodukten voor kinderen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
       }
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
        "language": "FR",
        "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
       }
      ]
     },
@@ -355,11 +355,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -733,11 +733,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
@@ -917,22 +917,22 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      },
-      {
        "language": "NL",
        "text": "verzorgingprodukten voor kinderen"
+      },
+      {
+       "language": "FR",
+       "text": "Produits de soins pour enfants"
       }
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
        "language": "FR",
        "text": "Produits de soins pour enfants"
+      },
+      {
+       "language": "NL",
+       "text": "verzorgingprodukten voor kinderen"
       }
      ]
     },
@@ -1083,11 +1083,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {

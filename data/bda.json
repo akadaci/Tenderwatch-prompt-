@@ -1,21 +1,11 @@
 {
- "updated": "2026-12-10T05:01:34Z",
+ "updated": "2026-12-10T07:01:44Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 698,
  "kept": 313,
  "count": 4501,
- "new_ids": [
-  "bda-c1bb045d-4711-4cec-965f-e93d6ddf70bb",
-  "bda-c1e959c5-3659-4dfd-9713-5dd13f5074f8",
-  "bda-9dae58e0-5e5b-4334-9e81-773c03536f61",
-  "bda-6e16dafe-f180-4787-ae76-98296327724e",
-  "bda-b3c43f2d-3320-429f-842e-62fe268908f7",
-  "bda-4a56fc8e-8d9d-47a2-aee2-c7e40750649a",
-  "bda-cfe96290-cdb7-47ff-83e4-3f7109c9acfa",
-  "bda-4fa54a0e-99f3-418e-aa3a-6127705c6415",
-  "bda-0c745e99-bbb1-4017-a53a-484826112f60"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-97f88803-e6d1-4707-9f48-97c1ae0bdb47",
@@ -1564,7 +1554,7 @@
    "verif_date": "2026-12-10",
    "preuve": "Bulletin des Adjudications, réf. CP2021 HT/08 (avis de marché, sous-type eForms 16), publié le 2026-12-09.",
    "date_publication": "2026-12-09",
-   "cpv": "45000000,45400000,45210000,45310000,45260000,45330000,45112700",
+   "cpv": "45000000,45400000,45310000,45210000,45260000,45330000,45112700",
    "ted_ref": "",
    "notes": "Le présent marché de travaux a pour objet l'ensemble des prestations, la fourniture des matériaux, la main-d’œuvre, les transports ainsi que la mise en œuvre de tous les moyens nécessaires à l’exécution des travaux suivants : Construction d'une salle de sport équipée avec aménagement de ses abords, ",
    "procedure": "d43994b5-fe79-4adc-967a-e102b7f124ba",
@@ -5680,7 +5670,7 @@
    "verif_date": "2026-12-10",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-07.",
    "date_publication": "2026-12-07",
-   "cpv": "45216121,45331000,45210000,45310000,45313100,45111000,45233250,45332400",
+   "cpv": "45216121,45331000,45111000,45310000,45313100,45210000,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
