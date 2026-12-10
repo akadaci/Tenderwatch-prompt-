@@ -1,15 +1,20 @@
 {
  "meta": {
-  "totalCount": 298914
+  "totalCount": 298968
  },
  "types": [
+  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
+  "ACTIVE|17|['SERVICES', 'SUPPLIES']",
   "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
+  "ACTIVE|18|['SERVICES']",
+  "ACTIVE|19|['SERVICES', 'WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
@@ -27,6 +32,8 @@
   "ACTIVE|33|['WORKS']",
   "ACTIVE|34|['SERVICES']",
   "ACTIVE|38|['SERVICES']",
+  "ACTIVE|39|['SERVICES']",
+  "ACTIVE|4|['SUPPLIES']",
   "ACTIVE|5|['SUPPLIES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES']",
@@ -348,11 +355,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
@@ -553,11 +560,11 @@
     "organisationId": 1585,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Natuurpunt Beheer vzw"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Natuurpunt Beheer vzw"
      },
      {
@@ -726,11 +733,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
@@ -1076,11 +1083,11 @@
     "organisationId": 473,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Anderlecht"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Anderlecht"
      },
      {

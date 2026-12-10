@@ -1,11 +1,14 @@
 {
- "updated": "2026-12-10T03:04:54Z",
+ "updated": "2026-12-10T05:01:39Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 70,
- "kept": 8,
- "count": 308,
- "new_ids": [],
+ "received": 87,
+ "kept": 10,
+ "count": 310,
+ "new_ids": [
+  "nova-08/PU/2055709",
+  "nova-10/PU/2055568"
+ ],
  "records": [
   {
    "id": "nova-16/PU/2055731",
@@ -38,6 +41,38 @@
    "date_publication": "2026-12-08",
    "notes": "Autorité : Uccle",
    "first_seen": "2026-12-09T05:01:38Z"
+  },
+  {
+   "id": "nova-08/PU/2055709",
+   "source_type": "Permis",
+   "nom": "mêttre en conformité l'isolation de la façade arrière de l'immeuble",
+   "lieu": "Rue de l'Urbanisme 10, 1083 Ganshoren",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='08/PU/2055709'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-10",
+   "preuve": "Demande de permis 08/PU/2055709 reçue le 2026-12-08 (urban.brussels, service NOVA), surface projetée 298 m².",
+   "date_publication": "2026-12-08",
+   "notes": "Autorité : Ganshoren",
+   "first_seen": "2026-12-10T05:01:39Z"
+  },
+  {
+   "id": "nova-10/PU/2055568",
+   "source_type": "Permis",
+   "nom": "Je souhaite changer l'affectation du rez-de-chaussée. Actuellement en bureaux, nous souhaitons qu'il passe en équipements d’intérêt collectif afin d'accueillir deux médecins généralistes.",
+   "lieu": "Avenue Firmin Lecharlier 85, 1090 Jette",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='10/PU/2055568'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-10",
+   "preuve": "Demande de permis 10/PU/2055568 reçue le 2026-12-08 (urban.brussels, service NOVA), surface projetée 130 m².",
+   "date_publication": "2026-12-08",
+   "notes": "Autorité : Jette",
+   "first_seen": "2026-12-10T05:01:39Z"
   },
   {
    "id": "nova-04/PFD/2055390",
