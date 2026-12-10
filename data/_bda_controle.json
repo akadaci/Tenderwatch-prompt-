@@ -1,8 +1,9 @@
 {
  "meta": {
-  "totalCount": 299029
+  "totalCount": 299065
  },
  "types": [
+  "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
@@ -26,6 +27,7 @@
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|30|['SUPPLIES', 'SERVICES']",
   "ACTIVE|30|['SUPPLIES']",
+  "ACTIVE|30|['WORKS']",
   "ACTIVE|32|['SERVICES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
@@ -49,87 +51,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "33700000-7",
+     "code": "90000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Produits de soins personnels"
-      },
-      {
        "language": "DE",
-       "text": "Körperpflegeprodukte"
-      },
-      {
-       "language": "NL",
-       "text": "Producten voor persoonlijke verzorging"
-      },
-      {
-       "language": "EN",
-       "text": "Personal care products"
-      }
-     ]
-    },
-    {
-     "code": "33600000-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Farmaceutische producten"
-      },
-      {
-       "language": "EN",
-       "text": "Pharmaceutical products"
-      },
-      {
-       "language": "DE",
-       "text": "Arzneimittel"
+       "text": "Abwasser- und Abfallbeseitigungs-, Reinigungs- und Umweltschutzdienste"
       },
       {
        "language": "FR",
-       "text": "Produits pharmaceutiques"
-      }
-     ]
-    },
-    {
-     "code": "33000000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
-      },
-      {
-       "language": "DE",
-       "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+       "text": "Services d'évacuation des eaux usées et d'élimination des déchets, services d'hygiénisation et services relatifs à l'environnement"
       },
       {
        "language": "EN",
-       "text": "Medical equipments, pharmaceuticals and personal care products"
+       "text": "Sewage, refuse, cleaning and environmental services"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten inzake afvalwater, afval, reiniging en milieu"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "33000000-0",
+    "code": "90000000-7",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
+      "language": "DE",
+      "text": "Abwasser- und Abfallbeseitigungs-, Reinigungs- und Umweltschutzdienste"
      },
      {
       "language": "FR",
-      "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
-     },
-     {
-      "language": "DE",
-      "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+      "text": "Services d'évacuation des eaux usées et d'élimination des déchets, services d'hygiénisation et services relatifs à l'environnement"
      },
      {
       "language": "EN",
-      "text": "Medical equipments, pharmaceuticals and personal care products"
+      "text": "Sewage, refuse, cleaning and environmental services"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten inzake afvalwater, afval, reiniging en milieu"
      }
     ]
    },
@@ -139,26 +99,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
-     },
-     {
-      "language": "FR",
-      "text": "Achat de produits pharmaceutiques et produits de soins"
+      "text": "Zes ecotronlysimeters moeten worden gevuld met intacte bodemkolommen, die uit een veld worden gehaald, waarbij de natuurlijke bodemstructuur en horizonten behouden blijven. Offerte (Bijlagen A + B) moet worden verstrekt, inclusief transport, laden en lossen van de lysimeters tussen Maasmechelen (BE) Ecotron en een landbouwperceel nabij Gent; de exacte locatie wordt verstrekt door de Universiteit van Hasselt."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0QI-1441/6192/26-048 CAAC",
+    "number": "PPP0FG-1031/6428/2026-046",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC",
+    "referenceNumber": "PPP0FG-1031/6428/2026-046",
     "titles": [
      {
       "language": "NL",
-      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
-     },
-     {
-      "language": "FR",
-      "text": "Achat de produits pharmaceutiques et produits de soins"
+      "text": "Extractie van bodemmonolieten"
      }
     ]
    },
@@ -168,377 +120,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Ontsmettingsmiddelen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits désinfectants"
+       "text": "Zes ecotronlysimeters moeten worden gevuld met intacte bodemkolommen, die uit een veld worden gehaald, waarbij de natuurlijke bodemstructuur en horizonten behouden blijven. Offerte (Bijlagen A + B) moet worden verstrekt, inclusief transport, laden en lossen van de lysimeters tussen Maasmechelen (BE) Ecotron en een landbouwperceel nabij Gent; de exacte locatie wordt verstrekt door de Universiteit van Hasselt."
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Ontsmettingsmiddelen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits désinfectants"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      },
-      {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor papier handdoekdispenser"
-      },
-      {
-       "language": "FR",
-       "text": "Fournitures pour distributeur pour essuies-mains papier"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor papier handdoekdispenser"
-      },
-      {
-       "language": "FR",
-       "text": "Fournitures pour distributeur pour essuies-mains papier"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
-      },
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
-      },
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Verbanddoos"
-      },
-      {
-       "language": "FR",
-       "text": "Trousse de secours"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Verbanddoos"
-      },
-      {
-       "language": "FR",
-       "text": "Trousse de secours"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Materialen en accessoires"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels et accessoires"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Materialen en accessoires"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels et accessoires"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Petite fourniture pour soins médicaux"
-      },
-      {
-       "language": "NL",
-       "text": "Kleine benodigdheden voor medische behandelingen"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Petite fourniture pour soins médicaux"
-      },
-      {
-       "language": "NL",
-       "text": "Kleine benodigdheden voor medische behandelingen"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Farmaceutische produkten"
-      },
-      {
-       "language": "FR",
-       "text": "Produits pharmaceutiques"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Farmaceutische produkten"
-      },
-      {
-       "language": "FR",
-       "text": "Produits pharmaceutiques"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "27f95473-0cf0-4c0c-9174-cd5847d9be96"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 473,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "DE",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "NL",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "EN",
-      "text": "Anderlecht"
-     }
-    ],
-    "tree": "200004.200021.473"
-   },
-   "procedureId": "c0fa1437-8dba-40c9-a4fe-fa890b811b62",
-   "publicationDate": "2026-12-10",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0QI-1441/6192/26-048 CAAC_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d7482d33-5f87-4586-b411-ae6a539fe779",
-   "publishedAt": [
-    "2026-12-10T00:00:46.923636"
-   ],
-   "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC_002",
-   "sentAt": [
-    "2026-12-10T00:00:46.923636"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "92533000-6",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Dienstleistungen von Naturschutzgebieten"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten voor natuurreservaten"
-      },
-      {
-       "language": "EN",
-       "text": "Nature reserve services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de réserves naturelles"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "92533000-6",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Dienstleistungen von Naturschutzgebieten"
-     },
-     {
-      "language": "NL",
-      "text": "Diensten voor natuurreservaten"
-     },
-     {
-      "language": "EN",
-      "text": "Nature reserve services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de réserves naturelles"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-10",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Dit bestek betreft verschillende openstellingsprojecten verspreid over West-Vlaanderen. Het gaat telkens over de levering en plaatsing van plankenpaden en/of trappen in de Uitkerkse Polder, Vaarttaluds, Heuvelland en Blankaart.   "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Openstellingsprojecten (plaatsen van plankenpad, trap, ..) in diverse natuurgebieden in West-Vlaanderen"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-10",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Voorwerp van deze werken  Leveren en plaatsen van een plankenpad in de Uitkerkse Polder.   Doel van de werken  De beoogde werken kaderen in het toegankelijk houden van wandelwegen door het leveren en plaatsen van een plankenpad.         Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeente Blankenberge. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken omvatten: Leveren en plaatsen van een plankenpad van 75cm breed."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Leveren en plaatsen van een plankenpad in de Uitkerkse Polder"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Voorwerp van deze werken  Vervanging van plankenpaden en trappen.  Doel van de werken  De beoogde werken kaderen in het toegankelijk maken van wandelwegen door de levering en plaatsing van plankenpaden.  Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeentes Heuvelland en Poperinge. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken beslaan verschillende werkzones en omvatten: Leveren en plaatsen van plankenpaden en trappen "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Vervanging paden Bronnen van het Heuvelland"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Voorwerp van deze werken  Leveren en plaatsen van trap.  Doel van de werken  De beoogde werken kaderen in het toegankelijk maken van wandelwegen door het leveren en plaatsen van een trap.  Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeente Zwevegem. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken beslaan verschillende werkzones en omvatten: Leveren en plaatsen van een trap."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Leveren en plaatsen trap Vaarttaluds"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Voorwerp van deze werken  Vervanging plankenpad.  Doel van de werken  De beoogde werken kaderen in het toegankelijk maken van wandelwegen door de plaatsing van een plankenpad.  Plaats van uitvoering  De werken vinden plaats in de provincie West-Vlaanderen in de gemeente Diksmuide. De situering van de percelen waarop werken gepland zijn, worden weergegeven op de kaarten in bijlage.  De werken vinden plaats in een speciale beschermingszone (SBZ). Het gebied werd door de Europese Unie aangeduid als Habitatrichtlijngebied en maakt deel uit van het Natura 2000-netwerk. Daardoor zijn een aantal vegetaties en habitats beschermd naast een hele lijst aan zeldzame diersoorten (soorten en habitats van de Habitatrichtlijn). Deze werken zijn gericht op het herstel van deze Natura 2000 habitats.  Aard van de opdracht  De werken beslaan verschillende werkzones en omvatten: Leveren en plaatsen van een plankenpad  "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Leveren en plaatsen van plankenpaden Blankaart"
+       "text": "Extractie van bodemmonolieten"
       }
      ]
     }
@@ -547,99 +135,96 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "ca5bef34-e958-43d2-888e-0dbcc596a62e"
+    "fba3a6eb-88f8-4912-bdb7-032e345f0f67"
    ],
-   "noticeSubType": "33",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE254",
-    "BE253",
-    "BE252",
-    "BE251"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 1585,
+    "organisationId": 144,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Natuurpunt Beheer vzw"
+      "language": "NL",
+      "text": "Universiteit Hasselt"
      },
      {
       "language": "FR",
-      "text": "Natuurpunt Beheer vzw"
+      "text": "Universiteit Hasselt"
      },
      {
-      "language": "NL",
-      "text": "Natuurpunt Beheer vzw"
+      "language": "DE",
+      "text": "Universiteit Hasselt"
      },
      {
       "language": "EN",
-      "text": "Natuurpunt Beheer vzw"
+      "text": "Universiteit Hasselt"
      }
     ],
-    "tree": "200004.200032.1585"
+    "tree": "200004.200026.144"
    },
-   "procedureId": "16eb7512-7b1d-4862-ae9a-f2aeeca170b0",
+   "procedureId": "d5b7f6cc-b04f-48e8-a2d7-564cd3e2e1df",
    "publicationDate": "2026-12-10",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH_002"
+    "PPP0FG-1031/6428/2026-046_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "2a837bf3-9d6a-4773-94bc-ae6d7b873d9b",
+   "publicationWorkspaceId": "c98d7b24-df1b-4b98-ac87-dedbe1c4e79a",
    "publishedAt": [
-    "2026-12-10T00:00:47.945707"
+    "2026-12-10T14:42:46.02031"
    ],
-   "referenceNumber": "PPP23L-236/6529/NPB_OP_IW_Plankenpad etc_W-Vlaanderen_2026_MVH_002",
+   "referenceNumber": "PPP0FG-1031/6428/2026-046_003",
    "sentAt": [
-    "2026-12-10T00:00:47.945707"
+    "2026-12-10T14:42:46.02031"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "51110000-6",
+     "code": "71300000-1",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Services d'installation de matériel électrique"
-      },
-      {
-       "language": "EN",
-       "text": "Installation services of electrical equipment"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von elektrischen Einrichtungen"
+       "text": "Services d'ingénierie"
       },
       {
        "language": "NL",
-       "text": "Installatie van elektrische uitrusting"
+       "text": "Dienstverlening door ingenieurs"
+      },
+      {
+       "language": "EN",
+       "text": "Engineering services"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Ingenieurbüros"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "51110000-6",
+    "code": "71000000-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services d'installation de matériel électrique"
-     },
-     {
       "language": "EN",
-      "text": "Installation services of electrical equipment"
+      "text": "Architectural, construction, engineering and inspection services"
      },
      {
       "language": "DE",
-      "text": "Installation von elektrischen Einrichtungen"
+      "text": "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection"
      },
      {
       "language": "NL",
-      "text": "Installatie van elektrische uitrusting"
+      "text": "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie"
      }
     ]
    },
@@ -648,27 +233,155 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting en lichtstructuren"
-     },
-     {
-      "language": "FR",
-      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année et de structures lumineuses"
+      "language": "DE",
+      "text": "Vergabe eines öffentlichen Dienstleistungsauftrags für den Planungsauftrag für die Sicherungs- und Erhaltungsmaßnahmen an der Burg von Burg Reuland  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0QI-1448/6189/26-074 CAAC",
+    "number": "DGG GZ/Reuland/2026-01 Burg",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1448/6189/26-074 CAAC",
+    "referenceNumber": "DGG GZ/Reuland/2026-01 Burg",
     "titles": [
      {
+      "language": "DE",
+      "text": "Planungsauftrag für die Sicherungs- und Erhaltungsmaßnahmen an der Burg von Burg Reuland "
+     }
+    ]
+   },
+   "insertionDate": "2026-12-10",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "siehe Auftragsunterlagen"
+      }
+     ],
+     "titles": [
+      {
+       "language": "DE",
+       "text": "DGG GZ/Reuland/2026-01 Burg - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "503d223a-e3eb-4c1f-83ce-ea751eecbe59"
+   ],
+   "noticeSubType": "29",
+   "nutsCodes": [
+    "BE336"
+   ],
+   "organisation": {
+    "organisationId": 1176,
+    "organisationNames": [
+     {
       "language": "NL",
-      "text": "Huur, installatie, onderhoud en verwijdering van eindejaarsverlichting en lichtstructuren"
+      "text": "Dienststelle mit getrennter Geschäftsführung Gemeinschaftszentren der Deutschsprachigen Gemeinschaft"
+     },
+     {
+      "language": "DE",
+      "text": "Dienststelle mit getrennter Geschäftsführung Gemeinschaftszentren der Deutschsprachigen Gemeinschaft"
+     },
+     {
+      "language": "EN",
+      "text": "Dienststelle mit getrennter Geschäftsführung Gemeinschaftszentren der Deutschsprachigen Gemeinschaft"
      },
      {
       "language": "FR",
-      "text": "Location, installation, entretien et enlèvement d'illuminations de fin d'année et de structures lumineuses"
+      "text": "Service à gestion séparée - Centres Communautaires de la Communauté Germanophone"
+     }
+    ],
+    "tree": "200004.200036.1176"
+   },
+   "procedureId": "5e786cda-aa0f-4037-a155-18c01c2e31b2",
+   "publicationDate": "2026-12-10",
+   "publicationLanguages": [
+    "DE"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "DGG GZ/Reuland/2026-01 Burg_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "d9f24d01-1e2c-4c04-bbd4-7412c25aca9f",
+   "publishedAt": [
+    "2026-12-10T14:22:46.191083"
+   ],
+   "referenceNumber": "DGG GZ/Reuland/2026-01 Burg_pub01",
+   "sentAt": [
+    "2026-12-10T14:22:46.191083"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "50340000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Reparatie en onderhoud van audiovisuele en optische uitrusting"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien de matériel audiovisuel et d'optique"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services of audio-visual and optical equipment"
+      },
+      {
+       "language": "DE",
+       "text": "Reparatur und Wartung von audiovisuellen und optischen Geräten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "50340000-0",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Reparatie en onderhoud van audiovisuele en optische uitrusting"
+     },
+     {
+      "language": "FR",
+      "text": "Services de réparation et d'entretien de matériel audiovisuel et d'optique"
+     },
+     {
+      "language": "EN",
+      "text": "Repair and maintenance services of audio-visual and optical equipment"
+     },
+     {
+      "language": "DE",
+      "text": "Reparatur und Wartung von audiovisuellen und optischen Geräten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-10",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le présent marché a pour objet la réalisation d’interventions ponctuelles de maintenance corrective, maintenance curative, la programmation et l’assistance technique relatives aux équipements multimédias et au matériel d’éclairage scénographique installés dans différents musées de la Ville de Mons."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0EX-4790/6677/BO/2026/maintenance scéno/BS",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0EX-4790/6677/BO/2026/maintenance scéno/BS",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Maintenance Scénographie"
      }
     ]
    },
@@ -678,43 +391,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Structure lumineuse décorative type « sapin de Noël »"
-      },
-      {
-       "language": "NL",
-       "text": "Decoratieve lichtstructuur type « kerstboom »"
+       "text": "Le présent marché a pour objet la réalisation d’interventions ponctuelles de maintenance corrective, maintenance curative, la programmation et l’assistance technique relatives aux équipements multimédias et au matériel d’éclairage scénographique installés dans différents musées de la Ville de Mons."
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Structure lumineuse décorative type « sapin de Noël »"
-      },
-      {
-       "language": "NL",
-       "text": "Decoratieve lichtstructuur type « kerstboom »"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De Collegiale Sint-Pieter-en-Sint-Guidokerk, het Erasmushuis en het Begijnhof"
-      },
-      {
-       "language": "FR",
-       "text": "La Collégiale Saints-Pierre-et-Guidon, la Maison d’Erasme et le Béguinage"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "De Collegiale Sint-Pieter-en-Sint-Guidokerk, het Erasmushuis en het Begijnhof"
-      },
-      {
-       "language": "FR",
-       "text": "La Collégiale Saints-Pierre-et-Guidon, la Maison d’Erasme et le Béguinage"
+       "text": "Maintenance Scénographie"
       }
      ]
     }
@@ -723,52 +406,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "b55a2e6f-ee79-47ab-ae83-7dc7c8f1dc16"
+    "feae9c31-917b-4ea5-97b8-6f680723464a"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE323"
    ],
    "organisation": {
-    "organisationId": 473,
+    "organisationId": 531,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "FR",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "NL",
-      "text": "Anderlecht"
+      "text": "Mons"
      },
      {
       "language": "EN",
-      "text": "Anderlecht"
+      "text": "Mons"
+     },
+     {
+      "language": "NL",
+      "text": "Mons"
+     },
+     {
+      "language": "FR",
+      "text": "Mons"
      }
     ],
-    "tree": "200004.200021.473"
+    "tree": "200004.200021.531"
    },
-   "procedureId": "f8f42a4f-9493-49f2-8fd9-980187e47951",
+   "procedureId": "f229b215-a351-46fc-ba93-7405f4493b4a",
    "publicationDate": "2026-12-10",
    "publicationLanguages": [
-    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0QI-1448/6189/26-074 CAAC_002"
+    "PPP0EX-4790/6677/BO/2026/maintenance scéno/BS_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "50cff66f-6ca0-48de-9f8d-03ffb7a8e5d3",
+   "publicationWorkspaceId": "7f2eb799-d3f6-4a68-a904-e01c3f0a69fb",
    "publishedAt": [
-    "2026-12-10T00:00:46.568858"
+    "2026-12-10T14:22:46.015835"
    ],
-   "referenceNumber": "PPP0QI-1448/6189/26-074 CAAC_002",
+   "referenceNumber": "PPP0EX-4790/6677/BO/2026/maintenance scéno/BS_002",
    "sentAt": [
-    "2026-12-10T00:00:46.568858"
+    "2026-12-10T14:22:46.015835"
    ],
    "tedPublished": false
   }
@@ -777,87 +459,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "33700000-7",
+     "code": "90000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Produits de soins personnels"
-      },
-      {
        "language": "DE",
-       "text": "Körperpflegeprodukte"
-      },
-      {
-       "language": "NL",
-       "text": "Producten voor persoonlijke verzorging"
-      },
-      {
-       "language": "EN",
-       "text": "Personal care products"
-      }
-     ]
-    },
-    {
-     "code": "33600000-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Farmaceutische producten"
-      },
-      {
-       "language": "EN",
-       "text": "Pharmaceutical products"
-      },
-      {
-       "language": "DE",
-       "text": "Arzneimittel"
+       "text": "Abwasser- und Abfallbeseitigungs-, Reinigungs- und Umweltschutzdienste"
       },
       {
        "language": "FR",
-       "text": "Produits pharmaceutiques"
-      }
-     ]
-    },
-    {
-     "code": "33000000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
-      },
-      {
-       "language": "DE",
-       "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+       "text": "Services d'évacuation des eaux usées et d'élimination des déchets, services d'hygiénisation et services relatifs à l'environnement"
       },
       {
        "language": "EN",
-       "text": "Medical equipments, pharmaceuticals and personal care products"
+       "text": "Sewage, refuse, cleaning and environmental services"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten inzake afvalwater, afval, reiniging en milieu"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "33000000-0",
+    "code": "90000000-7",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
+      "language": "DE",
+      "text": "Abwasser- und Abfallbeseitigungs-, Reinigungs- und Umweltschutzdienste"
      },
      {
       "language": "FR",
-      "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
-     },
-     {
-      "language": "DE",
-      "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+      "text": "Services d'évacuation des eaux usées et d'élimination des déchets, services d'hygiénisation et services relatifs à l'environnement"
      },
      {
       "language": "EN",
-      "text": "Medical equipments, pharmaceuticals and personal care products"
+      "text": "Sewage, refuse, cleaning and environmental services"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten inzake afvalwater, afval, reiniging en milieu"
      }
     ]
    },
@@ -867,26 +507,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
-     },
-     {
-      "language": "FR",
-      "text": "Achat de produits pharmaceutiques et produits de soins"
+      "text": "Zes ecotronlysimeters moeten worden gevuld met intacte bodemkolommen, die uit een veld worden gehaald, waarbij de natuurlijke bodemstructuur en horizonten behouden blijven. Offerte (Bijlagen A + B) moet worden verstrekt, inclusief transport, laden en lossen van de lysimeters tussen Maasmechelen (BE) Ecotron en een landbouwperceel nabij Gent; de exacte locatie wordt verstrekt door de Universiteit van Hasselt."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0QI-1441/6192/26-048 CAAC",
+    "number": "PPP0FG-1031/6428/2026-046",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC",
+    "referenceNumber": "PPP0FG-1031/6428/2026-046",
     "titles": [
      {
       "language": "NL",
-      "text": "Aankoop van farmaceutische producten en verzorgingsproducten"
-     },
-     {
-      "language": "FR",
-      "text": "Achat de produits pharmaceutiques et produits de soins"
+      "text": "Extractie van bodemmonolieten"
      }
     ]
    },
@@ -896,229 +528,66 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Ontsmettingsmiddelen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits désinfectants"
+       "text": "Zes ecotronlysimeters moeten worden gevuld met intacte bodemkolommen, die uit een veld worden gehaald, waarbij de natuurlijke bodemstructuur en horizonten behouden blijven. Offerte (Bijlagen A + B) moet worden verstrekt, inclusief transport, laden en lossen van de lysimeters tussen Maasmechelen (BE) Ecotron en een landbouwperceel nabij Gent; de exacte locatie wordt verstrekt door de Universiteit van Hasselt."
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Ontsmettingsmiddelen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits désinfectants"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      },
-      {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Produits de soins pour enfants"
-      },
-      {
-       "language": "NL",
-       "text": "verzorgingprodukten voor kinderen"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor papier handdoekdispenser"
-      },
-      {
-       "language": "FR",
-       "text": "Fournitures pour distributeur pour essuies-mains papier"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor papier handdoekdispenser"
-      },
-      {
-       "language": "FR",
-       "text": "Fournitures pour distributeur pour essuies-mains papier"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
-      },
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Fourniture pour poubelles à couches 6 à 24 mois"
-      },
-      {
-       "language": "NL",
-       "text": "Benodigdheden voor vuilnisbakken voor luiers van 6 tot 24 maanden"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Verbanddoos"
-      },
-      {
-       "language": "FR",
-       "text": "Trousse de secours"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Verbanddoos"
-      },
-      {
-       "language": "FR",
-       "text": "Trousse de secours"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Materialen en accessoires"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels et accessoires"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Materialen en accessoires"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels et accessoires"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Petite fourniture pour soins médicaux"
-      },
-      {
-       "language": "NL",
-       "text": "Kleine benodigdheden voor medische behandelingen"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Petite fourniture pour soins médicaux"
-      },
-      {
-       "language": "NL",
-       "text": "Kleine benodigdheden voor medische behandelingen"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Farmaceutische produkten"
-      },
-      {
-       "language": "FR",
-       "text": "Produits pharmaceutiques"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Farmaceutische produkten"
-      },
-      {
-       "language": "FR",
-       "text": "Produits pharmaceutiques"
+       "text": "Extractie van bodemmonolieten"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "27f95473-0cf0-4c0c-9174-cd5847d9be96"
+    "fba3a6eb-88f8-4912-bdb7-032e345f0f67"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 473,
+    "organisationId": 144,
     "organisationNames": [
      {
+      "language": "NL",
+      "text": "Universiteit Hasselt"
+     },
+     {
       "language": "FR",
-      "text": "Anderlecht"
+      "text": "Universiteit Hasselt"
      },
      {
       "language": "DE",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "NL",
-      "text": "Anderlecht"
+      "text": "Universiteit Hasselt"
      },
      {
       "language": "EN",
-      "text": "Anderlecht"
+      "text": "Universiteit Hasselt"
      }
     ],
-    "tree": "200004.200021.473"
+    "tree": "200004.200026.144"
    },
-   "procedureId": "c0fa1437-8dba-40c9-a4fe-fa890b811b62",
+   "procedureId": "d5b7f6cc-b04f-48e8-a2d7-564cd3e2e1df",
    "publicationDate": "2026-12-10",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0QI-1441/6192/26-048 CAAC_002"
+    "PPP0FG-1031/6428/2026-046_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d7482d33-5f87-4586-b411-ae6a539fe779",
+   "publicationWorkspaceId": "c98d7b24-df1b-4b98-ac87-dedbe1c4e79a",
    "publishedAt": [
-    "2026-12-10T00:00:46.923636"
+    "2026-12-10T14:42:46.02031"
    ],
-   "referenceNumber": "PPP0QI-1441/6192/26-048 CAAC_002",
+   "referenceNumber": "PPP0FG-1031/6428/2026-046_003",
    "sentAt": [
-    "2026-12-10T00:00:46.923636"
+    "2026-12-10T14:42:46.02031"
    ],
    "tedPublished": false
   }
