@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299249
+  "totalCount": 299250
  },
  "types": [
   "ACTIVE|11|['WORKS']",
@@ -46,6 +46,141 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "NL",
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72000000-5",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "NL",
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-12",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0SR-184/6069/2026-184",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0SR-184/6069/2026-184",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-12",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "PPP0SR-184/6069/2026-184 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "863e4ce8-143c-4b0b-9fef-681faf82ebbc"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 1350,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Intercommunale d’Incendie de Liège et Environs"
+     },
+     {
+      "language": "FR",
+      "text": "Intercommunale d’Incendie de Liège et Environs"
+     },
+     {
+      "language": "DE",
+      "text": "Intercommunale d’Incendie de Liège et Environs"
+     },
+     {
+      "language": "EN",
+      "text": "Intercommunale d’Incendie de Liège et Environs"
+     }
+    ],
+    "tree": "200004.200025.1350"
+   },
+   "procedureId": "b8c9205d-ec85-434f-a54a-ce2d0087a8ca",
+   "publicationDate": "2026-12-12",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0SR-184/6069/2026-184_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "edcad05f-b36b-4e10-b6b4-3c69f3004e46",
+   "publishedAt": [
+    "2026-12-12T00:00:45.027071"
+   ],
+   "referenceNumber": "PPP0SR-184/6069/2026-184_pub01",
+   "sentAt": [
+    "2026-12-12T00:00:45.027071"
+   ],
+   "tedPublished": false
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -327,235 +462,88 @@
     "2026-12-11T00:00:46.743591"
    ],
    "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "71317210-8",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Beratung im Bereich Gesundheit und Sicherheit"
-      },
-      {
-       "language": "EN",
-       "text": "Health and safety consultancy services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de conseil en matière de santé et de sécurité"
-      },
-      {
-       "language": "NL",
-       "text": "Advies inzake gezondheid en veiligheid"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "71317210-8",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Beratung im Bereich Gesundheit und Sicherheit"
-     },
-     {
-      "language": "EN",
-      "text": "Health and safety consultancy services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de conseil en matière de santé et de sécurité"
-     },
-     {
-      "language": "NL",
-      "text": "Advies inzake gezondheid en veiligheid"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-11",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-11",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "2190b74e-cc00-4a0f-81bf-f273842e7f2a"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE310"
-   ],
-   "organisation": {
-    "organisationId": 345,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Waterloo"
-     },
-     {
-      "language": "FR",
-      "text": "Waterloo"
-     },
-     {
-      "language": "DE",
-      "text": "Waterloo"
-     },
-     {
-      "language": "EN",
-      "text": "Waterloo"
-     }
-    ],
-    "tree": "200004.200021.345"
-   },
-   "procedureId": "e4adea01-9e96-4898-86ab-4c9935066fcf",
-   "publicationDate": "2026-12-11",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a1090bad-6e52-4af3-b35f-ff8307e018c1",
-   "publishedAt": [
-    "2026-12-11T00:00:48.138301"
-   ],
-   "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002",
-   "sentAt": [
-    "2026-12-11T00:00:48.138301"
-   ],
-   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71317210-8",
+     "code": "72000000-5",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Beratung im Bereich Gesundheit und Sicherheit"
-      },
-      {
-       "language": "EN",
-       "text": "Health and safety consultancy services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de conseil en matière de santé et de sécurité"
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
       },
       {
        "language": "NL",
-       "text": "Advies inzake gezondheid en veiligheid"
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71317210-8",
+    "code": "72000000-5",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Beratung im Bereich Gesundheit und Sicherheit"
-     },
-     {
-      "language": "EN",
-      "text": "Health and safety consultancy services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de conseil en matière de santé et de sécurité"
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
      },
      {
       "language": "NL",
-      "text": "Advies inzake gezondheid en veiligheid"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      }
     ]
    },
-   "dispatchDate": "2026-12-11",
+   "dispatchDate": "2026-12-12",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
+      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
+    "number": "PPP0SR-184/6069/2026-184",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0SR-184/6069/2026-184",
     "titles": [
      {
       "language": "FR",
-      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
+      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
      }
     ]
    },
-   "insertionDate": "2026-12-11",
+   "insertionDate": "2026-12-12",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
+       "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
+       "text": "PPP0SR-184/6069/2026-184 - 1"
       }
      ]
     }
@@ -564,51 +552,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "2190b74e-cc00-4a0f-81bf-f273842e7f2a"
+    "863e4ce8-143c-4b0b-9fef-681faf82ebbc"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE310"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 345,
+    "organisationId": 1350,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Waterloo"
+      "text": "Intercommunale d’Incendie de Liège et Environs"
      },
      {
       "language": "FR",
-      "text": "Waterloo"
+      "text": "Intercommunale d’Incendie de Liège et Environs"
      },
      {
       "language": "DE",
-      "text": "Waterloo"
+      "text": "Intercommunale d’Incendie de Liège et Environs"
      },
      {
       "language": "EN",
-      "text": "Waterloo"
+      "text": "Intercommunale d’Incendie de Liège et Environs"
      }
     ],
-    "tree": "200004.200021.345"
+    "tree": "200004.200025.1350"
    },
-   "procedureId": "e4adea01-9e96-4898-86ab-4c9935066fcf",
-   "publicationDate": "2026-12-11",
+   "procedureId": "b8c9205d-ec85-434f-a54a-ce2d0087a8ca",
+   "publicationDate": "2026-12-12",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002"
+    "PPP0SR-184/6069/2026-184_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a1090bad-6e52-4af3-b35f-ff8307e018c1",
+   "publicationWorkspaceId": "edcad05f-b36b-4e10-b6b4-3c69f3004e46",
    "publishedAt": [
-    "2026-12-11T00:00:48.138301"
+    "2026-12-12T00:00:45.027071"
    ],
-   "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002",
+   "referenceNumber": "PPP0SR-184/6069/2026-184_pub01",
    "sentAt": [
-    "2026-12-11T00:00:48.138301"
+    "2026-12-12T00:00:45.027071"
    ],
    "tedPublished": false
   }
