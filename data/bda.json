@@ -1,15 +1,12 @@
 {
- "updated": "2026-12-11T17:01:39Z",
+ "updated": "2026-12-11T19:01:54Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 832,
- "kept": 360,
- "count": 4613,
+ "received": 833,
+ "kept": 361,
+ "count": 4614,
  "new_ids": [
-  "bda-b7d55fcd-bfca-4a0c-8199-5a11b2068c17",
-  "bda-18635632-7e5a-4c42-9f08-b79682facea9",
-  "bda-90ecbf7d-e090-4253-998a-bba7bcdf5bd1",
-  "bda-2541465e-265c-422c-b553-7049d42d1c53"
+  "bda-a6f446a2-39ed-480a-9a07-ceb2ebace361"
  ],
  "records": [
   {
@@ -1628,6 +1625,27 @@
    "procedure": "358b1029-c7ce-4aec-92a5-fbb38355b39c",
    "dossier": "SPO22_Verbouwen van 2 panden tot een buurtzorghuis met logeermogelijkheden",
    "first_seen": "2026-12-11T17:01:39Z"
+  },
+  {
+   "id": "bda-a6f446a2-39ed-480a-9a07-ceb2ebace361",
+   "source_type": "BDA",
+   "nom": "Restauratie en geschiktmaken kapel en toneelzaal Flor Van Reeth",
+   "lieu": "Flandre-Orientale",
+   "province": "Flandre-Orientale",
+   "mo": "AITarchitecten",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/a6f446a2-39ed-480a-9a07-ceb2ebace361",
+   "verif": "vérifié",
+   "verif_date": "2026-12-11",
+   "preuve": "Bulletin des Adjudications, réf. AIT-033D rev a (avis de marché, sous-type eForms 16), publié le 2026-12-11.",
+   "date_publication": "2026-12-11",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "Het betreft een beschermd monument (onder toezicht van onroerend erfgoed) waarbij een energetische en technische optimalisatie gebeurd en de aanleiding van de werken vormen. Het betreft een gebouw dat grotendeels in vier compartimenten moet opgedeeld worden: • Feestzaal op het gelijkvloers • Kapel o",
+   "procedure": "f03b60ca-751e-4e68-baef-0061e4f63ab2",
+   "dossier": "AIT-033D rev a",
+   "first_seen": "2026-12-11T19:01:54Z"
   },
   {
    "id": "bda-97f88803-e6d1-4707-9f48-97c1ae0bdb47",
@@ -4688,7 +4706,7 @@
    "verif_date": "2026-12-11",
    "preuve": "Bulletin des Adjudications, réf. CP2021 HT/08 (avis de marché, sous-type eForms 16), publié le 2026-12-09.",
    "date_publication": "2026-12-09",
-   "cpv": "45000000,45400000,45210000,45310000,45260000,45330000,45112700",
+   "cpv": "45000000,45400000,45310000,45210000,45260000,45330000,45112700",
    "ted_ref": "",
    "notes": "Le présent marché de travaux a pour objet l'ensemble des prestations, la fourniture des matériaux, la main-d’œuvre, les transports ainsi que la mise en œuvre de tous les moyens nécessaires à l’exécution des travaux suivants : Construction d'une salle de sport équipée avec aménagement de ses abords, ",
    "procedure": "d43994b5-fe79-4adc-967a-e102b7f124ba",
