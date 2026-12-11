@@ -1,14 +1,16 @@
 {
  "meta": {
-  "totalCount": 299091
+  "totalCount": 299128
  },
  "types": [
+  "ACTIVE|11|['WORKS']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
+  "ACTIVE|17|['SERVICES', 'SUPPLIES', 'WORKS']",
   "ACTIVE|17|['SERVICES', 'SUPPLIES']",
   "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
@@ -47,45 +49,327 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "30200000-1",
+     "code": "45421144-5",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Computeranlagen und Zubehör"
-      },
-      {
-       "language": "FR",
-       "text": "Matériel et fournitures informatiques"
-      },
-      {
-       "language": "NL",
-       "text": "Computeruitrusting en -benodigdheden"
+       "text": "Installation von Markisen"
       },
       {
        "language": "EN",
-       "text": "Computer equipment and supplies"
+       "text": "Installation work of awnings"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de vélums"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van zonweringen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "30200000-1",
+    "code": "45421144-5",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Computeranlagen und Zubehör"
-     },
-     {
-      "language": "FR",
-      "text": "Matériel et fournitures informatiques"
-     },
-     {
-      "language": "NL",
-      "text": "Computeruitrusting en -benodigdheden"
+      "text": "Installation von Markisen"
      },
      {
       "language": "EN",
-      "text": "Computer equipment and supplies"
+      "text": "Installation work of awnings"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installation de vélums"
+     },
+     {
+      "language": "NL",
+      "text": "Installeren van zonweringen"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-11",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Herstellen bediening buitenzonnewering bureel Dagvaarding correctioneel 1ste verdiep"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "RDGB-VRO-2026-210584-LUJA-FA13890",
+    "procurementProcedureType": "LOW_VALUE_T",
+    "referenceNumber": "RDGB-VRO-2026-210584-LUJA-FA13890",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Asse – FOD Justitie – Herstellen bediening buitenzonnewering bureel Dagvaarding correctioneel 1ste verdiep"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-11",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Herstellen bediening buitenzonnewering bureel Dagvaarding correctioneel 1ste verdiep"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "RDGB-VRO-2026-210584-LUJA-FA13890 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "243e5a25-940b-4390-a502-0c76ca240d77"
+   ],
+   "noticeSubType": "E3",
+   "nutsCodes": [
+    "BE241"
+   ],
+   "organisation": {
+    "organisationId": 4894,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Buildingsagency - Vlaanderen Regio Oost"
+     },
+     {
+      "language": "FR",
+      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+     },
+     {
+      "language": "DE",
+      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+     },
+     {
+      "language": "NL",
+      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+     }
+    ],
+    "tree": "200002.200010.5.4894"
+   },
+   "procedureId": "258e972c-0604-4ab6-bccf-1bf871ca3baa",
+   "publicationDate": "2026-12-11",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "RDGB-VRO-2026-210584-LUJA-FA13890_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "1fbfd139-e478-4710-b640-8409469a12d5",
+   "publishedAt": [
+    "2026-12-11T00:00:45.29668"
+   ],
+   "referenceNumber": "RDGB-VRO-2026-210584-LUJA-FA13890_pub01",
+   "sentAt": [
+    "2026-12-11T00:00:45.29668"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "77314000-4",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Grounds maintenance services"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'entretien de terrains"
+      },
+      {
+       "language": "NL",
+       "text": "Onderhoud van terreinen"
+      },
+      {
+       "language": "DE",
+       "text": "Grundstückspflege"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "77314000-4",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Grounds maintenance services"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'entretien de terrains"
+     },
+     {
+      "language": "NL",
+      "text": "Onderhoud van terreinen"
+     },
+     {
+      "language": "DE",
+      "text": "Grundstückspflege"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-11",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Verwijderen van overhangende takken kant geburen"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "RDGB-VRO-2026-212424-LUJA-FA13886",
+    "procurementProcedureType": "LOW_VALUE_T",
+    "referenceNumber": "RDGB-VRO-2026-212424-LUJA-FA13886",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Sint-Genesius-Rode – Regie der Gebouwen – Verwijderen van overhangende takken kant geburen"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-11",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Verwijderen van overhangende takken kant geburen"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "RDGB-VRO-2026-212424-LUJA-FA13886 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "435cab79-5f47-4ef9-868e-8cc86dcebdb5"
+   ],
+   "noticeSubType": "E3",
+   "nutsCodes": [
+    "BE241"
+   ],
+   "organisation": {
+    "organisationId": 4894,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Buildingsagency - Vlaanderen Regio Oost"
+     },
+     {
+      "language": "FR",
+      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+     },
+     {
+      "language": "DE",
+      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+     },
+     {
+      "language": "NL",
+      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+     }
+    ],
+    "tree": "200002.200010.5.4894"
+   },
+   "procedureId": "f196118a-5b47-443b-876f-fdda61f9a1c8",
+   "publicationDate": "2026-12-11",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "RDGB-VRO-2026-212424-LUJA-FA13886_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "53c23309-b3bc-4461-b1ad-63ff89d8bf87",
+   "publishedAt": [
+    "2026-12-11T00:00:46.743591"
+   ],
+   "referenceNumber": "RDGB-VRO-2026-212424-LUJA-FA13886_pub01",
+   "sentAt": [
+    "2026-12-11T00:00:46.743591"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "71317210-8",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Beratung im Bereich Gesundheit und Sicherheit"
+      },
+      {
+       "language": "EN",
+       "text": "Health and safety consultancy services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de conseil en matière de santé et de sécurité"
+      },
+      {
+       "language": "NL",
+       "text": "Advies inzake gezondheid en veiligheid"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "71317210-8",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Beratung im Bereich Gesundheit und Sicherheit"
+     },
+     {
+      "language": "EN",
+      "text": "Health and safety consultancy services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de conseil en matière de santé et de sécurité"
+     },
+     {
+      "language": "NL",
+      "text": "Advies inzake gezondheid en veiligheid"
      }
     ]
    },
@@ -95,18 +379,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Remplacement des serveurs de virtualisation"
+      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP1KU-129/6070/KSJ-CCH-DEM1092",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP1KU-129/6070/KSJ-CCH-DEM1092",
+    "number": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
     "titles": [
      {
       "language": "FR",
-      "text": "Remplacement des serveurs de virtualisation"
+      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
      }
     ]
    },
@@ -116,7 +400,7 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Remplacement des serveurs de virtualisation"
+       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
       }
      ],
      "reservedExecution": [
@@ -128,425 +412,7 @@
      "titles": [
       {
        "language": "FR",
-       "text": "Remplacement des serveurs de virtualisation"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "f4e1dafa-08c9-41b7-9391-187a102b63e2"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE336"
-   ],
-   "organisation": {
-    "organisationId": 3144,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Clinic St-Joseph St-Vith"
-     },
-     {
-      "language": "FR",
-      "text": "Clinique St-Joseph St-Vith"
-     },
-     {
-      "language": "NL",
-      "text": "Kliniek St-Josef St-Vith"
-     },
-     {
-      "language": "DE",
-      "text": "Klinik St-Josef St-Vith"
-     }
-    ],
-    "tree": "200004.200027.3144"
-   },
-   "procedureId": "6faed998-257c-4c9d-8686-3837258d3988",
-   "publicationDate": "2026-12-11",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP1KU-129/6070/KSJ-CCH-DEM1092_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ce048c38-f275-48bb-b56e-4817c3f542e6",
-   "publishedAt": [
-    "2026-12-11T00:00:48.357547"
-   ],
-   "referenceNumber": "PPP1KU-129/6070/KSJ-CCH-DEM1092_001",
-   "sentAt": [
-    "2026-12-11T00:00:48.357547"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-11T14:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45331100-7",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de chauffage central"
-      },
-      {
-       "language": "EN",
-       "text": "Central-heating installation work"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van centrale verwarming"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Zentralheizungen"
-      }
-     ]
-    },
-    {
-     "code": "45332400-7",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installation von Sanitäreinrichtungen"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van sanitair"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation d'appareils sanitaires"
-      },
-      {
-       "language": "EN",
-       "text": "Sanitary fixture installation work"
-      }
-     ]
-    },
-    {
-     "code": "45312100-8",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installation von Brandmeldeanlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de systèmes avertisseurs d'incendie"
-      },
-      {
-       "language": "EN",
-       "text": "Fire-alarm system installation work"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van brandalarmsystemen"
-      }
-     ]
-    },
-    {
-     "code": "45210000-2",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de construction de bâtiments"
-      },
-      {
-       "language": "DE",
-       "text": "Bauleistungen im Hochbau"
-      },
-      {
-       "language": "NL",
-       "text": "Bouwen van gebouwen"
-      },
-      {
-       "language": "EN",
-       "text": "Building construction work"
-      }
-     ]
-    },
-    {
-     "code": "45330000-9",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de plomberie"
-      },
-      {
-       "language": "DE",
-       "text": "Installateurarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Loodgieterswerk"
-      },
-      {
-       "language": "EN",
-       "text": "Plumbing and sanitary works"
-      }
-     ]
-    },
-    {
-     "code": "45331000-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van verwarming, ventilatie en airconditioning"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
-      },
-      {
-       "language": "EN",
-       "text": "Heating, ventilation and air-conditioning installation work"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45210000-2",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Travaux de construction de bâtiments"
-     },
-     {
-      "language": "DE",
-      "text": "Bauleistungen im Hochbau"
-     },
-     {
-      "language": "NL",
-      "text": "Bouwen van gebouwen"
-     },
-     {
-      "language": "EN",
-      "text": "Building construction work"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-11",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Voorwerp van deze werken  Leveren en plaatsen van technieken (verwarming, ventilatie, sanitair en branddetectie) in het Natuur.huis voor de Scheldevallei in Hamme.   Doel van de werken  De werken kaderen in het realiseren van bezoekersonthaal voor Natuurpunt in Hamme.   Plaats van uitvoering  De werken vinden plaats in de provincie Oost-Vlaanderen in de gemeente Hamme.  De werken zijn gepland aan de Grootbroekstraat z.n. in Hamme.  Aard van de opdracht  De werken bestaan uit verschillende percelen:  De opdracht is opgedeeld in 4 percelen. Het is toegestaan om voor alle, voor enkele of slechts voor één perceel een offerte in te dienen. De opgegeven referenties die als selectiecriterium gelden dienen relevant te zijn voor het perceel of de percelen waarvoor een offerte wordt ingediend. De opdrachtgever zal per perceel een aparte vergelijking maken van de offertes en de afzonderlijke percelen toewijzen aan de aannemer die de meest gunstige offerte indiende (wordt beoordeeld aan de hand van de opgegeven gunningscriteria).  Perceel 1: Technieken – CVVS - Verwarming: dit perceel omvat de verwarming  Perceel 2: Technieken – CVVS – Ventilatie: dit perceel omvat de ventilatie Perceel 3: Technieken – CVVS – Sanitair: dit perceel omvat de sanitaire voorzieningen Perceel 4: Technieken – Branddetectie: dit perceel omvat de branddetectie "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Technieken Natuur.huis Hamme"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-11",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de sanitaire voorzieningen"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – CVVS – Sanitair"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de verwarming "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – CVVS - Verwarming"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de branddetectie"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – Branddetectie"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de ventilatie"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – CVVS – Ventilatie"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "d4d24cb0-15c6-4a7d-9b4f-d984fbfdc74f"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE232"
-   ],
-   "organisation": {
-    "organisationId": 1585,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Natuurpunt Beheer vzw"
-     },
-     {
-      "language": "FR",
-      "text": "Natuurpunt Beheer vzw"
-     },
-     {
-      "language": "NL",
-      "text": "Natuurpunt Beheer vzw"
-     },
-     {
-      "language": "EN",
-      "text": "Natuurpunt Beheer vzw"
-     }
-    ],
-    "tree": "200004.200032.1585"
-   },
-   "procedureId": "a35619a0-1411-4b29-9471-f649e9e5f5fb",
-   "publicationDate": "2026-12-11",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "de5888a9-e02f-4d24-bc70-9af26b88478e",
-   "publishedAt": [
-    "2026-12-11T00:00:46.187904"
-   ],
-   "referenceNumber": "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST_002",
-   "sentAt": [
-    "2026-12-11T00:00:46.187904"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "72268000-1",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Software supply services"
-      },
-      {
-       "language": "NL",
-       "text": "Leveren van software"
-      },
-      {
-       "language": "DE",
-       "text": "Bereitstellung von Software"
-      },
-      {
-       "language": "FR",
-       "text": "Services de fourniture de logiciels"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "72268000-1",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Software supply services"
-     },
-     {
-      "language": "NL",
-      "text": "Leveren van software"
-     },
-     {
-      "language": "DE",
-      "text": "Bereitstellung von Software"
-     },
-     {
-      "language": "FR",
-      "text": "Services de fourniture de logiciels"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-11",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "De gemeente en het OCMW van Stekene zijn op zoek naar een geïntegreerd softwaresysteem dat een effectief HRM-beleid mogelijk maakt binnen het wettelijk kader van de lokale overheid. Dit geïntegreerd systeem moet verschillende HR-sleutelprocessen efficiënt en realtime kunnen beheren via een webservice en kunnen koppelen met andere softwarepakketten. De gemeente en het OCMW van Stekene staan open voor ontwikkeling en innovatie en willen dat de aangeboden oplossing snel kan inspelen op veranderende noden en ontwikkelingen in het HR werkveld. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP015-1403/6131/STE/2026/044",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP015-1403/6131/STE/2026/044",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Huren van een geïntegreerd HRM -systeem"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-11",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De gemeente en het OCMW van Stekene zijn op zoek naar een geïntegreerd softwaresysteem dat een effectief HRM-beleid mogelijk maakt binnen het wettelijk kader van de lokale overheid. Dit geïntegreerd systeem moet verschillende HR-sleutelprocessen efficiënt en realtime kunnen beheren via een webservice en kunnen koppelen met andere softwarepakketten. De gemeente en het OCMW van Stekene staan open voor ontwikkeling en innovatie en willen dat de aangeboden oplossing snel kan inspelen op veranderende noden en ontwikkelingen in het HR werkveld. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Huren van een geïntegreerd HRM -systeem"
+       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
       }
      ]
     }
@@ -555,51 +421,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "40daef51-65cc-4a1e-bf69-698551b696a7"
+    "2190b74e-cc00-4a0f-81bf-f273842e7f2a"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE236"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 195,
+    "organisationId": 345,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Gemeentebestuur Stekene"
+      "language": "NL",
+      "text": "Waterloo"
      },
      {
       "language": "FR",
-      "text": "Stekene"
+      "text": "Waterloo"
      },
      {
-      "language": "NL",
-      "text": "Stekene"
+      "language": "DE",
+      "text": "Waterloo"
      },
      {
       "language": "EN",
-      "text": "Stekene"
+      "text": "Waterloo"
      }
     ],
-    "tree": "200004.200021.195"
+    "tree": "200004.200021.345"
    },
-   "procedureId": "44b3a687-ad87-4266-ab0e-f617e44cbdab",
+   "procedureId": "e4adea01-9e96-4898-86ab-4c9935066fcf",
    "publicationDate": "2026-12-11",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP015-1403/6131/STE/2026/044_002"
+    "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ba4e5922-4a9a-4a5a-9bd2-b1f31f381012",
+   "publicationWorkspaceId": "a1090bad-6e52-4af3-b35f-ff8307e018c1",
    "publishedAt": [
-    "2026-12-11T00:00:45.028878"
+    "2026-12-11T00:00:48.138301"
    ],
-   "referenceNumber": "PPP015-1403/6131/STE/2026/044_002",
+   "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002",
    "sentAt": [
-    "2026-12-11T00:00:45.028878"
+    "2026-12-11T00:00:48.138301"
    ],
    "tedPublished": false
   }
@@ -608,150 +474,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45331100-7",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de chauffage central"
-      },
-      {
-       "language": "EN",
-       "text": "Central-heating installation work"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van centrale verwarming"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Zentralheizungen"
-      }
-     ]
-    },
-    {
-     "code": "45332400-7",
+     "code": "71317210-8",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Installation von Sanitäreinrichtungen"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van sanitair"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation d'appareils sanitaires"
+       "text": "Beratung im Bereich Gesundheit und Sicherheit"
       },
       {
        "language": "EN",
-       "text": "Sanitary fixture installation work"
-      }
-     ]
-    },
-    {
-     "code": "45312100-8",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installation von Brandmeldeanlagen"
+       "text": "Health and safety consultancy services"
       },
       {
        "language": "FR",
-       "text": "Travaux d'installation de systèmes avertisseurs d'incendie"
-      },
-      {
-       "language": "EN",
-       "text": "Fire-alarm system installation work"
+       "text": "Services de conseil en matière de santé et de sécurité"
       },
       {
        "language": "NL",
-       "text": "Installeren van brandalarmsystemen"
-      }
-     ]
-    },
-    {
-     "code": "45210000-2",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de construction de bâtiments"
-      },
-      {
-       "language": "DE",
-       "text": "Bauleistungen im Hochbau"
-      },
-      {
-       "language": "NL",
-       "text": "Bouwen van gebouwen"
-      },
-      {
-       "language": "EN",
-       "text": "Building construction work"
-      }
-     ]
-    },
-    {
-     "code": "45330000-9",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de plomberie"
-      },
-      {
-       "language": "DE",
-       "text": "Installateurarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Loodgieterswerk"
-      },
-      {
-       "language": "EN",
-       "text": "Plumbing and sanitary works"
-      }
-     ]
-    },
-    {
-     "code": "45331000-6",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van verwarming, ventilatie en airconditioning"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
-      },
-      {
-       "language": "EN",
-       "text": "Heating, ventilation and air-conditioning installation work"
+       "text": "Advies inzake gezondheid en veiligheid"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45210000-2",
+    "code": "71317210-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux de construction de bâtiments"
-     },
-     {
       "language": "DE",
-      "text": "Bauleistungen im Hochbau"
-     },
-     {
-      "language": "NL",
-      "text": "Bouwen van gebouwen"
+      "text": "Beratung im Bereich Gesundheit und Sicherheit"
      },
      {
       "language": "EN",
-      "text": "Building construction work"
+      "text": "Health and safety consultancy services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de conseil en matière de santé et de sécurité"
+     },
+     {
+      "language": "NL",
+      "text": "Advies inzake gezondheid en veiligheid"
      }
     ]
    },
@@ -760,19 +521,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Voorwerp van deze werken  Leveren en plaatsen van technieken (verwarming, ventilatie, sanitair en branddetectie) in het Natuur.huis voor de Scheldevallei in Hamme.   Doel van de werken  De werken kaderen in het realiseren van bezoekersonthaal voor Natuurpunt in Hamme.   Plaats van uitvoering  De werken vinden plaats in de provincie Oost-Vlaanderen in de gemeente Hamme.  De werken zijn gepland aan de Grootbroekstraat z.n. in Hamme.  Aard van de opdracht  De werken bestaan uit verschillende percelen:  De opdracht is opgedeeld in 4 percelen. Het is toegestaan om voor alle, voor enkele of slechts voor één perceel een offerte in te dienen. De opgegeven referenties die als selectiecriterium gelden dienen relevant te zijn voor het perceel of de percelen waarvoor een offerte wordt ingediend. De opdrachtgever zal per perceel een aparte vergelijking maken van de offertes en de afzonderlijke percelen toewijzen aan de aannemer die de meest gunstige offerte indiende (wordt beoordeeld aan de hand van de opgegeven gunningscriteria).  Perceel 1: Technieken – CVVS - Verwarming: dit perceel omvat de verwarming  Perceel 2: Technieken – CVVS – Ventilatie: dit perceel omvat de ventilatie Perceel 3: Technieken – CVVS – Sanitair: dit perceel omvat de sanitaire voorzieningen Perceel 4: Technieken – Branddetectie: dit perceel omvat de branddetectie "
+      "language": "FR",
+      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST",
+    "number": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP",
     "titles": [
      {
-      "language": "NL",
-      "text": "Technieken Natuur.huis Hamme"
+      "language": "FR",
+      "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
      }
     ]
    },
@@ -781,109 +542,73 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "dit perceel omvat de sanitaire voorzieningen"
+       "language": "FR",
+       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Technieken – CVVS – Sanitair"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de verwarming "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – CVVS - Verwarming"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de branddetectie"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – Branddetectie"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "dit perceel omvat de ventilatie"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Technieken – CVVS – Ventilatie"
+       "language": "FR",
+       "text": "Désignation d’un service externe pour la prévention et la protection au travail (S.E.P.P.T.) pour le personnel de la Commune de Waterloo - Années 2027 à 2028"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "d4d24cb0-15c6-4a7d-9b4f-d984fbfdc74f"
+    "2190b74e-cc00-4a0f-81bf-f273842e7f2a"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE232"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 1585,
+    "organisationId": 345,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Natuurpunt Beheer vzw"
+      "language": "NL",
+      "text": "Waterloo"
      },
      {
       "language": "FR",
-      "text": "Natuurpunt Beheer vzw"
+      "text": "Waterloo"
      },
      {
-      "language": "NL",
-      "text": "Natuurpunt Beheer vzw"
+      "language": "DE",
+      "text": "Waterloo"
      },
      {
       "language": "EN",
-      "text": "Natuurpunt Beheer vzw"
+      "text": "Waterloo"
      }
     ],
-    "tree": "200004.200032.1585"
+    "tree": "200004.200021.345"
    },
-   "procedureId": "a35619a0-1411-4b29-9471-f649e9e5f5fb",
+   "procedureId": "e4adea01-9e96-4898-86ab-4c9935066fcf",
    "publicationDate": "2026-12-11",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST_002"
+    "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "de5888a9-e02f-4d24-bc70-9af26b88478e",
+   "publicationWorkspaceId": "a1090bad-6e52-4af3-b35f-ff8307e018c1",
    "publishedAt": [
-    "2026-12-11T00:00:46.187904"
+    "2026-12-11T00:00:48.138301"
    ],
-   "referenceNumber": "PPP23L-247/6544/NPB_OP_Technieken_Natuur.huis_Hamme_2026_ST_002",
+   "referenceNumber": "PPP0EC-2254/6295/251.2/3P-2254/SIPP_002",
    "sentAt": [
-    "2026-12-11T00:00:46.187904"
+    "2026-12-11T00:00:48.138301"
    ],
    "tedPublished": false
   }
