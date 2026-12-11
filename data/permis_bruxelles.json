@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-11T11:01:45Z",
+ "updated": "2026-12-11T13:02:12Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 85,
+ "received": 91,
  "kept": 4,
- "count": 311,
- "new_ids": [],
+ "count": 312,
+ "new_ids": [
+  "nova-15/PFU/2056084"
+ ],
  "records": [
+  {
+   "id": "nova-15/PFU/2056084",
+   "source_type": "Permis",
+   "nom": "Diviser un immeuble de logement en 4 unités",
+   "lieu": "Rue Vogler 17, 1030 Schaerbeek",
+   "type": "Permis d'urbanisme unique délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='15/PFU/2056084'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-11",
+   "preuve": "Demande de permis 15/PFU/2056084 reçue le 2026-12-11 (urban.brussels, service NOVA), surface projetée 561 m².",
+   "date_publication": "2026-12-11",
+   "notes": "Autorité : BUP",
+   "first_seen": "2026-12-11T13:02:12Z"
+  },
   {
    "id": "nova-09/PU/2055999",
    "source_type": "Permis",
