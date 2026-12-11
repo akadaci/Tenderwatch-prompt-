@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-11T03:52:08Z",
+ "updated": "2026-12-11T05:01:37Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 679,
  "kept": 306,
  "count": 4575,
- "new_ids": [
-  "bda-12b2bad8-70ee-41c3-8268-8e6e08700d1a",
-  "bda-63d65aec-362f-4c4d-b311-a71d952588f3",
-  "bda-cf595dcf-c218-4fdf-99a8-dd9139ff04be",
-  "bda-11fc5c23-966a-4f90-9d3b-a6fca9f6a69a",
-  "bda-de52362a-07e5-4b8e-94f7-cbce6f8b571a",
-  "bda-0b9b802c-6a2b-4703-845d-ec9f047cc5c8",
-  "bda-167138c7-2413-471c-aee5-d2315da70fa9",
-  "bda-b346e561-e0cf-4a46-9a93-033ae95c411d"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-de5888a9-e02f-4d24-bc70-9af26b88478e",
@@ -3579,7 +3570,7 @@
    "verif_date": "2026-12-11",
    "preuve": "Bulletin des Adjudications, réf. CP2021 HT/08 (avis de marché, sous-type eForms 16), publié le 2026-12-09.",
    "date_publication": "2026-12-09",
-   "cpv": "45000000,45400000,45210000,45310000,45260000,45330000,45112700",
+   "cpv": "45000000,45400000,45310000,45210000,45260000,45330000,45112700",
    "ted_ref": "",
    "notes": "Le présent marché de travaux a pour objet l'ensemble des prestations, la fourniture des matériaux, la main-d’œuvre, les transports ainsi que la mise en œuvre de tous les moyens nécessaires à l’exécution des travaux suivants : Construction d'une salle de sport équipée avec aménagement de ses abords, ",
    "procedure": "d43994b5-fe79-4adc-967a-e102b7f124ba",
