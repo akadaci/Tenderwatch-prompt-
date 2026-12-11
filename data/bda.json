@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-11T19:01:54Z",
+ "updated": "2026-12-11T21:02:08Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 833,
+ "received": 834,
  "kept": 361,
  "count": 4614,
- "new_ids": [
-  "bda-a6f446a2-39ed-480a-9a07-ceb2ebace361"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-de5888a9-e02f-4d24-bc70-9af26b88478e",
