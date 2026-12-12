@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-12T15:01:51Z",
+ "updated": "2026-12-12T17:01:38Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 574,
- "kept": 229,
- "count": 4614,
- "new_ids": [],
+ "kept": 230,
+ "count": 4615,
+ "new_ids": [
+  "bda-e24be7bd-5f58-4cc7-ba2e-056d0ee45952"
+ ],
  "records": [
   {
    "id": "bda-18635632-7e5a-4c42-9f08-b79682facea9",
@@ -27,6 +29,27 @@
    "procedure": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
    "dossier": "POLE-2026/001",
    "first_seen": "2026-12-11T17:01:39Z"
+  },
+  {
+   "id": "bda-e24be7bd-5f58-4cc7-ba2e-056d0ee45952",
+   "source_type": "BDA",
+   "nom": "Restauratie Interieur Kerk Sint-Aldegonde te Mespalre",
+   "lieu": "Flandre-Orientale",
+   "province": "Flandre-Orientale",
+   "mo": "Kerkfabriek St. Aldegonde Mespelare",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/e24be7bd-5f58-4cc7-ba2e-056d0ee45952",
+   "verif": "vérifié",
+   "verif_date": "2026-12-12",
+   "preuve": "Bulletin des Adjudications, réf. Mesp.Int.01 (attribution, sous-type eForms 29), publié le 2026-12-12.",
+   "date_publication": "2026-12-12",
+   "cpv": "45400000",
+   "ted_ref": "",
+   "notes": "Restauratie beschilderingen en houten meubilair",
+   "procedure": "8ccff059-ac6f-4fbd-9891-6ff26568fac0",
+   "dossier": "Mesp.Int.01",
+   "first_seen": "2026-12-12T17:01:38Z"
   },
   {
    "id": "bda-de5888a9-e02f-4d24-bc70-9af26b88478e",

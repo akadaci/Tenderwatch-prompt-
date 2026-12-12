@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299250
+  "totalCount": 299251
  },
  "types": [
   "ACTIVE|11|['WORKS']",
@@ -427,76 +427,89 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45421144-5",
+     "code": "45400000-1",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Installation von Markisen"
-      },
-      {
-       "language": "EN",
-       "text": "Installation work of awnings"
+       "text": "Baufertigstellung"
       },
       {
        "language": "FR",
-       "text": "Travaux d'installation de vélums"
+       "text": "Travaux de parachèvement de bâtiment"
+      },
+      {
+       "language": "EN",
+       "text": "Building completion work"
       },
       {
        "language": "NL",
-       "text": "Installeren van zonweringen"
+       "text": "Afwerking van gebouwen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45421144-5",
+    "code": "45400000-1",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Installation von Markisen"
-     },
-     {
-      "language": "EN",
-      "text": "Installation work of awnings"
+      "text": "Baufertigstellung"
      },
      {
       "language": "FR",
-      "text": "Travaux d'installation de vélums"
+      "text": "Travaux de parachèvement de bâtiment"
+     },
+     {
+      "language": "EN",
+      "text": "Building completion work"
      },
      {
       "language": "NL",
-      "text": "Installeren van zonweringen"
+      "text": "Afwerking van gebouwen"
      }
     ]
    },
-   "dispatchDate": "2026-12-11",
+   "dispatchDate": "2026-12-12",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D23": 5
+    },
     "descriptions": [
      {
       "language": "NL",
-      "text": "Herstellen bediening buitenzonnewering bureel Dagvaarding correctioneel 1ste verdiep"
+      "text": "Restauratie beschilderingen en houten meubilair"
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D23",
+      "levels": [
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "RDGB-VRO-2026-210584-LUJA-FA13890",
-    "procurementProcedureType": "LOW_VALUE_T",
-    "referenceNumber": "RDGB-VRO-2026-210584-LUJA-FA13890",
+    "number": "Mesp.Int.01",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "Mesp.Int.01",
     "titles": [
      {
       "language": "NL",
-      "text": "Asse – FOD Justitie – Herstellen bediening buitenzonnewering bureel Dagvaarding correctioneel 1ste verdiep"
+      "text": "Restauratie Interieur Kerk Sint-Aldegonde te Mespalre"
      }
     ]
    },
-   "insertionDate": "2026-12-11",
+   "insertionDate": "2026-12-12",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Herstellen bediening buitenzonnewering bureel Dagvaarding correctioneel 1ste verdiep"
+       "text": "Restauratie beschilderingen en kerkmeubilair"
       }
      ],
      "reservedExecution": [
@@ -508,7 +521,7 @@
      "titles": [
       {
        "language": "NL",
-       "text": "RDGB-VRO-2026-210584-LUJA-FA13890 - 1"
+       "text": "Mesp.Int.01 - 1"
       }
      ]
     }
@@ -517,51 +530,39 @@
     "WORKS"
    ],
    "noticeIds": [
-    "243e5a25-940b-4390-a502-0c76ca240d77"
+    "b6087d10-ef27-4841-beb6-19e3c0a4926a"
    ],
-   "noticeSubType": "E3",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE241"
+    "BE232"
    ],
    "organisation": {
-    "organisationId": 4894,
+    "organisationId": 57689,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Buildingsagency - Vlaanderen Regio Oost"
-     },
-     {
-      "language": "FR",
-      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
-     },
-     {
-      "language": "DE",
-      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
-     },
-     {
       "language": "NL",
-      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
+      "text": "Kerkfabriek St. Aldegonde Mespelare"
      }
     ],
-    "tree": "200002.200010.5.4894"
+    "tree": "200004.200033.57689"
    },
-   "procedureId": "258e972c-0604-4ab6-bccf-1bf871ca3baa",
-   "publicationDate": "2026-12-11",
+   "procedureId": "8ccff059-ac6f-4fbd-9891-6ff26568fac0",
+   "publicationDate": "2026-12-12",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "RDGB-VRO-2026-210584-LUJA-FA13890_pub01"
+    "Mesp.Int.01_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "1fbfd139-e478-4710-b640-8409469a12d5",
+   "publicationWorkspaceId": "e24be7bd-5f58-4cc7-ba2e-056d0ee45952",
    "publishedAt": [
-    "2026-12-11T00:00:45.29668"
+    "2026-12-12T17:56:45.018325"
    ],
-   "referenceNumber": "RDGB-VRO-2026-210584-LUJA-FA13890_pub01",
+   "referenceNumber": "Mesp.Int.01_pub02",
    "sentAt": [
-    "2026-12-11T00:00:45.29668"
+    "2026-12-12T17:56:45.018325"
    ],
    "tedPublished": false
   }
