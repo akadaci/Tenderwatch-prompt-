@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299251
+  "totalCount": 299253
  },
  "types": [
   "ACTIVE|11|['WORKS']",
@@ -47,6 +47,305 @@
   {
    "cpvAdditionalCodes": [
     {
+     "code": "64200000-8",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Telecommunicatiediensten"
+      },
+      {
+       "language": "EN",
+       "text": "Telecommunications services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de télécommunications"
+      },
+      {
+       "language": "DE",
+       "text": "Fernmeldedienste"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "64200000-8",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Telecommunicatiediensten"
+     },
+     {
+      "language": "EN",
+      "text": "Telecommunications services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de télécommunications"
+     },
+     {
+      "language": "DE",
+      "text": "Fernmeldedienste"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-13",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "La présente demande fait suite à un premier marché portant sur le transport des données de l'ETNIC au moyen de services de télécommunications (2021/3323), attribué en date du 27 octobre 2022. Ce marché portait sur la mise à disposition de tous les utilisateurs de la FWB d’un accès de qualité à l'Internet avec les services divers qui en font partie (courrier électronique, hébergement de sites Web, accès sécurisés aux applications, transferts de données, filtrage, …). Il a été  proposé de regrouper les connectivités dans un seul marché du type Connectivités AS-A-SERVICE regroupant plusieurs types de connectivité et de bande passante. Les documents applicables à ce marché (CSC) prévoyaient, au point 1.7, la possibilité pour le PA d’entamer des négociations avec le titulaire du marché pour des services nouveaux consistant dans la répétition de services similaires, et ce conformément à l’article 42 §1, 2° de la loi du 17 juin 2016. Cette possibilité devant être mise en œuvre et conclue avant l’expiration d’une période de trois ans à compter de la conclusion du contrat (intervenue en date du 28 octobre 2022), il est donc proposé de répéter dès à présent ce marché pour services similaires pour une durée de trois années supplémentaires (prenant cours le 29 octobre 2025, jusqu’au 28 octobre 2028) à l’expiration des trois premières années du marché, en recourant à la procédure prévue dans le marché initial.  Les services prestés par la société Proximus SA (BE 0202.239.951), dont le siège social est sis Koning Albert II laan 27 à 1030 Bruxelles) rencontrent entièrement les besoins et exigences tels qu’ils étaient définis dans ce marché.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "2025/4107",
+    "procurementProcedureType": "NEG_W_CALL_24",
+    "referenceNumber": "2025/4107",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Marché public de services en procédure négociée sans publication préalable (répétition de services similaires) en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications (2025/4107)"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-13",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Marché public de fournitures en procédure ouverte en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "2025/4107 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "500190f6-9f55-4f0c-ac07-a9c664f776e0"
+   ],
+   "noticeSubType": "29",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 4879,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+     },
+     {
+      "language": "NL",
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+     },
+     {
+      "language": "DE",
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+     },
+     {
+      "language": "EN",
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+     }
+    ],
+    "tree": "200004.200036.1.2572.4879"
+   },
+   "procedureId": "5dd380ac-a0dd-4fd0-be7e-84ae7ee54d81",
+   "publicationDate": "2026-12-13",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "2025/4107_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "753a73fe-3cbc-43ef-98e9-364a99940445",
+   "publishedAt": [
+    "2026-12-13T00:00:45.028373"
+   ],
+   "referenceNumber": "2025/4107_pub01",
+   "sentAt": [
+    "2026-12-13T00:00:45.028373"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "33000000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
+      },
+      {
+       "language": "FR",
+       "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
+      },
+      {
+       "language": "DE",
+       "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+      },
+      {
+       "language": "EN",
+       "text": "Medical equipments, pharmaceuticals and personal care products"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "33000000-0",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
+     },
+     {
+      "language": "FR",
+      "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
+     },
+     {
+      "language": "DE",
+      "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
+     },
+     {
+      "language": "EN",
+      "text": "Medical equipments, pharmaceuticals and personal care products"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-13",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le présent marché public de fourniture porte sur l'achat durant une période de 1 an, reconductibe 3 fois de la même durée (total = 4 ans)  de matériel et de produits de soins.    Des tests seront réalisés pour les Lots 1 (matériel lié à l'incontinence) et 2 (produits liés à l'incontinence).   Les soumissionnaires s'engagent, s'il remettent offre pour un de ces lots (ou les deux), à envoyer simultanément à leur offre un échantillon de chaque produit proposé."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0GF-447/5018/2025/004",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0GF-447/5018/2025/004",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "matériel et produits de soins pour la maison de repos"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-13",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "LOT3 - petit matériel de soins"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "PPP0GF-447/5018/2025/004 - 3"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "LOT1-matériel incontinence"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "PPP0GF-447/5018/2025/004 - 1"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "LOT2-produits d'incontinence"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "PPP0GF-447/5018/2025/004 - 2"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "f7a73e29-6eed-4038-99c9-ee3555e71a89"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE310"
+   ],
+   "organisation": {
+    "organisationId": 325,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "CPAS de Rebecq"
+     },
+     {
+      "language": "FR",
+      "text": "CPAS de Rebecq"
+     },
+     {
+      "language": "NL",
+      "text": "CPAS de Rebecq"
+     },
+     {
+      "language": "EN",
+      "text": "CPAS de Rebecq"
+     }
+    ],
+    "tree": "200004.200022.325"
+   },
+   "procedureId": "5b1f88a4-eb39-4599-890f-4df93f918d7f",
+   "publicationDate": "2026-12-13",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0GF-447/5018/2025/004_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "7c850302-f93b-4914-b73b-0a18833a1bf4",
+   "publishedAt": [
+    "2026-12-13T00:00:45.428591"
+   ],
+   "referenceNumber": "PPP0GF-447/5018/2025/004_pub01",
+   "sentAt": [
+    "2026-12-13T00:00:45.428591"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
      "code": "72000000-5",
      "descriptions": [
       {
@@ -176,393 +475,6 @@
    "referenceNumber": "PPP0SR-184/6069/2026-184_pub01",
    "sentAt": [
     "2026-12-12T00:00:45.027071"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-12",
-   "dossier": {
-    "accreditations": {
-     "D": 3,
-     "D8": 1,
-     "P1": 1,
-     "D10": 1,
-     "D11": 1,
-     "D13": 1,
-     "D17": 1,
-     "D18": 1
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Extension et rénovation d'un bâtiment scolaire"
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "P1",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D8",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D10",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D11",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D13",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D17",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D18",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D",
-      "levels": [
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "POLE-2026/001",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "POLE-2026/001",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Extension et rénovation d'un bâtiment scolaire"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-11",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Techniques spéciales"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "POLE-2026/001 - 2"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Parachèvements intérieurs"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "POLE-2026/001 - 3"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Démolitions et gros-oeuvre fermé"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "POLE-2026/001 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "0898b49d-0ef5-4f32-b8dc-d900c9d6e55d",
-    "fbbec893-2931-4cf9-965a-28f853ed4d49"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE32C"
-   ],
-   "organisation": {
-    "organisationId": 3388,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "ASBL La Source"
-     },
-     {
-      "language": "DE",
-      "text": "ASBL La Source"
-     },
-     {
-      "language": "NL",
-      "text": "ASBL La Source"
-     },
-     {
-      "language": "EN",
-      "text": "ASBL La Source"
-     }
-    ],
-    "tree": "200004.200032.3388"
-   },
-   "procedureId": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
-   "publicationDate": "2026-12-12",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "POLE-2026/001_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "18635632-7e5a-4c42-9f08-b79682facea9",
-   "publishedAt": [
-    "2026-12-11T16:24:45.012953",
-    "2026-12-12T09:30:45.018971"
-   ],
-   "referenceNumber": "POLE-2026/001_pub01",
-   "sentAt": [
-    "2026-12-11T16:24:45.012953",
-    "2026-12-12T09:30:45.018971"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-05T12:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45400000-1",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Baufertigstellung"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de parachèvement de bâtiment"
-      },
-      {
-       "language": "EN",
-       "text": "Building completion work"
-      },
-      {
-       "language": "NL",
-       "text": "Afwerking van gebouwen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45400000-1",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Baufertigstellung"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de parachèvement de bâtiment"
-     },
-     {
-      "language": "EN",
-      "text": "Building completion work"
-     },
-     {
-      "language": "NL",
-      "text": "Afwerking van gebouwen"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-12",
-   "dossier": {
-    "accreditations": {
-     "D23": 5
-    },
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Restauratie beschilderingen en houten meubilair"
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D23",
-      "levels": [
-       5,
-       4,
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "Mesp.Int.01",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "Mesp.Int.01",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Restauratie Interieur Kerk Sint-Aldegonde te Mespalre"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-12",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Restauratie beschilderingen en kerkmeubilair"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Mesp.Int.01 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "b6087d10-ef27-4841-beb6-19e3c0a4926a"
-   ],
-   "noticeSubType": "29",
-   "nutsCodes": [
-    "BE232"
-   ],
-   "organisation": {
-    "organisationId": 57689,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Kerkfabriek St. Aldegonde Mespelare"
-     }
-    ],
-    "tree": "200004.200033.57689"
-   },
-   "procedureId": "8ccff059-ac6f-4fbd-9891-6ff26568fac0",
-   "publicationDate": "2026-12-12",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "Mesp.Int.01_pub02"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "e24be7bd-5f58-4cc7-ba2e-056d0ee45952",
-   "publishedAt": [
-    "2026-12-12T17:56:45.018325"
-   ],
-   "referenceNumber": "Mesp.Int.01_pub02",
-   "sentAt": [
-    "2026-12-12T17:56:45.018325"
    ],
    "tedPublished": false
   }
@@ -571,82 +483,82 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "72000000-5",
+     "code": "64200000-8",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
        "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+       "text": "Telecommunicatiediensten"
       },
       {
        "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
+       "text": "Telecommunications services"
       },
       {
        "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+       "text": "Services de télécommunications"
+      },
+      {
+       "language": "DE",
+       "text": "Fernmeldedienste"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "72000000-5",
+    "code": "64200000-8",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
       "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      "text": "Telecommunicatiediensten"
      },
      {
       "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
+      "text": "Telecommunications services"
      },
      {
       "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      "text": "Services de télécommunications"
+     },
+     {
+      "language": "DE",
+      "text": "Fernmeldedienste"
      }
     ]
    },
-   "dispatchDate": "2026-12-12",
+   "dispatchDate": "2026-12-13",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+      "text": "La présente demande fait suite à un premier marché portant sur le transport des données de l'ETNIC au moyen de services de télécommunications (2021/3323), attribué en date du 27 octobre 2022. Ce marché portait sur la mise à disposition de tous les utilisateurs de la FWB d’un accès de qualité à l'Internet avec les services divers qui en font partie (courrier électronique, hébergement de sites Web, accès sécurisés aux applications, transferts de données, filtrage, …). Il a été  proposé de regrouper les connectivités dans un seul marché du type Connectivités AS-A-SERVICE regroupant plusieurs types de connectivité et de bande passante. Les documents applicables à ce marché (CSC) prévoyaient, au point 1.7, la possibilité pour le PA d’entamer des négociations avec le titulaire du marché pour des services nouveaux consistant dans la répétition de services similaires, et ce conformément à l’article 42 §1, 2° de la loi du 17 juin 2016. Cette possibilité devant être mise en œuvre et conclue avant l’expiration d’une période de trois ans à compter de la conclusion du contrat (intervenue en date du 28 octobre 2022), il est donc proposé de répéter dès à présent ce marché pour services similaires pour une durée de trois années supplémentaires (prenant cours le 29 octobre 2025, jusqu’au 28 octobre 2028) à l’expiration des trois premières années du marché, en recourant à la procédure prévue dans le marché initial.  Les services prestés par la société Proximus SA (BE 0202.239.951), dont le siège social est sis Koning Albert II laan 27 à 1030 Bruxelles) rencontrent entièrement les besoins et exigences tels qu’ils étaient définis dans ce marché.  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0SR-184/6069/2026-184",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0SR-184/6069/2026-184",
+    "number": "2025/4107",
+    "procurementProcedureType": "NEG_W_CALL_24",
+    "referenceNumber": "2025/4107",
     "titles": [
      {
       "language": "FR",
-      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+      "text": "Marché public de services en procédure négociée sans publication préalable (répétition de services similaires) en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications (2025/4107)"
      }
     ]
    },
-   "insertionDate": "2026-12-12",
+   "insertionDate": "2026-12-13",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+       "text": "Marché public de fournitures en procédure ouverte en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "PPP0SR-184/6069/2026-184 - 1"
+       "text": "2025/4107 - 1"
       }
      ]
     }
@@ -655,51 +567,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "863e4ce8-143c-4b0b-9fef-681faf82ebbc"
+    "500190f6-9f55-4f0c-ac07-a9c664f776e0"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE332"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 1350,
+    "organisationId": 4879,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
+      "language": "FR",
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
      },
      {
-      "language": "FR",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
+      "language": "NL",
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
      },
      {
       "language": "DE",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
      },
      {
       "language": "EN",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
+      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
      }
     ],
-    "tree": "200004.200025.1350"
+    "tree": "200004.200036.1.2572.4879"
    },
-   "procedureId": "b8c9205d-ec85-434f-a54a-ce2d0087a8ca",
-   "publicationDate": "2026-12-12",
+   "procedureId": "5dd380ac-a0dd-4fd0-be7e-84ae7ee54d81",
+   "publicationDate": "2026-12-13",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0SR-184/6069/2026-184_pub01"
+    "2025/4107_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "edcad05f-b36b-4e10-b6b4-3c69f3004e46",
+   "publicationWorkspaceId": "753a73fe-3cbc-43ef-98e9-364a99940445",
    "publishedAt": [
-    "2026-12-12T00:00:45.027071"
+    "2026-12-13T00:00:45.028373"
    ],
-   "referenceNumber": "PPP0SR-184/6069/2026-184_pub01",
+   "referenceNumber": "2025/4107_pub01",
    "sentAt": [
-    "2026-12-12T00:00:45.027071"
+    "2026-12-13T00:00:45.028373"
    ],
    "tedPublished": false
   }
