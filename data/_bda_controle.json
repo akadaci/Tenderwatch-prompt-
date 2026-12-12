@@ -182,6 +182,251 @@
   {
    "cpvAdditionalCodes": [
     {
+     "code": "45000000-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45000000-7",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-12",
+   "dossier": {
+    "accreditations": {
+     "D": 3,
+     "D8": 1,
+     "P1": 1,
+     "D10": 1,
+     "D11": 1,
+     "D13": 1,
+     "D17": 1,
+     "D18": 1
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Extension et rénovation d'un bâtiment scolaire"
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "P1",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D8",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D10",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D11",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D13",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D17",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D18",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D",
+      "levels": [
+       3,
+       2,
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "POLE-2026/001",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "POLE-2026/001",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Extension et rénovation d'un bâtiment scolaire"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-11",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Techniques spéciales"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "POLE-2026/001 - 2"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Parachèvements intérieurs"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "POLE-2026/001 - 3"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Démolitions et gros-oeuvre fermé"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "POLE-2026/001 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "0898b49d-0ef5-4f32-b8dc-d900c9d6e55d",
+    "fbbec893-2931-4cf9-965a-28f853ed4d49"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE32C"
+   ],
+   "organisation": {
+    "organisationId": 3388,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "ASBL La Source"
+     },
+     {
+      "language": "DE",
+      "text": "ASBL La Source"
+     },
+     {
+      "language": "NL",
+      "text": "ASBL La Source"
+     },
+     {
+      "language": "EN",
+      "text": "ASBL La Source"
+     }
+    ],
+    "tree": "200004.200032.3388"
+   },
+   "procedureId": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
+   "publicationDate": "2026-12-12",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "POLE-2026/001_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "18635632-7e5a-4c42-9f08-b79682facea9",
+   "publishedAt": [
+    "2026-12-11T16:24:45.012953",
+    "2026-12-12T09:30:45.018971"
+   ],
+   "referenceNumber": "POLE-2026/001_pub01",
+   "sentAt": [
+    "2026-12-11T16:24:45.012953",
+    "2026-12-12T09:30:45.018971"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-05T12:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
      "code": "45421144-5",
      "descriptions": [
       {
@@ -317,147 +562,6 @@
    "referenceNumber": "RDGB-VRO-2026-210584-LUJA-FA13890_pub01",
    "sentAt": [
     "2026-12-11T00:00:45.29668"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "77314000-4",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Grounds maintenance services"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'entretien de terrains"
-      },
-      {
-       "language": "NL",
-       "text": "Onderhoud van terreinen"
-      },
-      {
-       "language": "DE",
-       "text": "Grundstückspflege"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "77314000-4",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Grounds maintenance services"
-     },
-     {
-      "language": "FR",
-      "text": "Services d'entretien de terrains"
-     },
-     {
-      "language": "NL",
-      "text": "Onderhoud van terreinen"
-     },
-     {
-      "language": "DE",
-      "text": "Grundstückspflege"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-11",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Verwijderen van overhangende takken kant geburen"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "RDGB-VRO-2026-212424-LUJA-FA13886",
-    "procurementProcedureType": "LOW_VALUE_T",
-    "referenceNumber": "RDGB-VRO-2026-212424-LUJA-FA13886",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Sint-Genesius-Rode – Regie der Gebouwen – Verwijderen van overhangende takken kant geburen"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-11",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Verwijderen van overhangende takken kant geburen"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "RDGB-VRO-2026-212424-LUJA-FA13886 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "435cab79-5f47-4ef9-868e-8cc86dcebdb5"
-   ],
-   "noticeSubType": "E3",
-   "nutsCodes": [
-    "BE241"
-   ],
-   "organisation": {
-    "organisationId": 4894,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Buildingsagency - Vlaanderen Regio Oost"
-     },
-     {
-      "language": "FR",
-      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
-     },
-     {
-      "language": "DE",
-      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
-     },
-     {
-      "language": "NL",
-      "text": "Regie der Gebouwen - Vlaanderen Regio Oost"
-     }
-    ],
-    "tree": "200002.200010.5.4894"
-   },
-   "procedureId": "f196118a-5b47-443b-876f-fdda61f9a1c8",
-   "publicationDate": "2026-12-11",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "RDGB-VRO-2026-212424-LUJA-FA13886_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "53c23309-b3bc-4461-b1ad-63ff89d8bf87",
-   "publishedAt": [
-    "2026-12-11T00:00:46.743591"
-   ],
-   "referenceNumber": "RDGB-VRO-2026-212424-LUJA-FA13886_pub01",
-   "sentAt": [
-    "2026-12-11T00:00:46.743591"
    ],
    "tedPublished": false
   }

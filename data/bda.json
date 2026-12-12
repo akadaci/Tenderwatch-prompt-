@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:44Z",
+ "updated": "2026-12-12T09:01:58Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 574,
@@ -7,6 +7,27 @@
  "count": 4614,
  "new_ids": [],
  "records": [
+  {
+   "id": "bda-18635632-7e5a-4c42-9f08-b79682facea9",
+   "source_type": "BDA",
+   "nom": "Extension et rénovation d'un bâtiment scolaire",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "ASBL La Source",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/18635632-7e5a-4c42-9f08-b79682facea9",
+   "verif": "vérifié",
+   "verif_date": "2026-12-12",
+   "preuve": "Bulletin des Adjudications, réf. POLE-2026/001 (avis de marché, sous-type eForms 16), publié le 2026-12-12.",
+   "date_publication": "2026-12-12",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "Extension et rénovation d'un bâtiment scolaire",
+   "procedure": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
+   "dossier": "POLE-2026/001",
+   "first_seen": "2026-12-11T17:01:39Z"
+  },
   {
    "id": "bda-de5888a9-e02f-4d24-bc70-9af26b88478e",
    "source_type": "BDA",
@@ -1559,27 +1580,6 @@
    "notes": "Raamovereenkomst voor allerlei onderhoudswerken Seininrichting op het grondgebied van Regio 2 Region 2 (Gent-Denderleeuw)",
    "procedure": "91dc934c-1b5c-41cb-a266-bbe87c7e4277",
    "dossier": "5733325039",
-   "first_seen": "2026-12-11T17:01:39Z"
-  },
-  {
-   "id": "bda-18635632-7e5a-4c42-9f08-b79682facea9",
-   "source_type": "BDA",
-   "nom": "Extension et rénovation d'un bâtiment scolaire",
-   "lieu": "Hainaut",
-   "province": "Hainaut",
-   "mo": "ASBL La Source",
-   "etape": 4,
-   "sur_ted": false,
-   "source": "https://www.publicprocurement.be/publication-workspaces/18635632-7e5a-4c42-9f08-b79682facea9",
-   "verif": "vérifié",
-   "verif_date": "2026-12-12",
-   "preuve": "Bulletin des Adjudications, réf. POLE-2026/001 (avis de marché, sous-type eForms 16), publié le 2026-12-11.",
-   "date_publication": "2026-12-11",
-   "cpv": "45000000",
-   "ted_ref": "",
-   "notes": "Extension et rénovation d'un bâtiment scolaire",
-   "procedure": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
-   "dossier": "POLE-2026/001",
    "first_seen": "2026-12-11T17:01:39Z"
   },
   {
