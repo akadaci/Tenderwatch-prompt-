@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299253
+  "totalCount": 299256
  },
  "types": [
   "ACTIVE|11|['WORKS']",
@@ -386,40 +386,40 @@
      }
     ]
    },
-   "dispatchDate": "2026-12-12",
+   "dispatchDate": "2026-12-13",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+      "language": "NL",
+      "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0SR-184/6069/2026-184",
+    "number": "PPP0VN-196/6437/2026/058",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0SR-184/6069/2026-184",
+    "referenceNumber": "PPP0VN-196/6437/2026/058",
     "titles": [
      {
-      "language": "FR",
-      "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+      "language": "NL",
+      "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
      }
     ]
    },
-   "insertionDate": "2026-12-12",
+   "insertionDate": "2026-12-13",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Implémentation du XML 2.0 dans la solution d’alerte du dispatching"
+       "language": "NL",
+       "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "PPP0SR-184/6069/2026-184 - 1"
+       "language": "NL",
+       "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
       }
      ]
     }
@@ -428,51 +428,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "863e4ce8-143c-4b0b-9fef-681faf82ebbc"
+    "4e4b2dcf-082e-4c7e-bdaa-d6362b058dcf"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE234"
    ],
    "organisation": {
-    "organisationId": 1350,
+    "organisationId": 5743,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
-     },
-     {
-      "language": "FR",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
-     },
-     {
-      "language": "DE",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
      },
      {
       "language": "EN",
-      "text": "Intercommunale d’Incendie de Liège et Environs"
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "DE",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "FR",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
      }
     ],
-    "tree": "200004.200025.1350"
+    "tree": "200003.200015.73.4648.5743"
    },
-   "procedureId": "b8c9205d-ec85-434f-a54a-ce2d0087a8ca",
-   "publicationDate": "2026-12-12",
+   "procedureId": "5f65c196-845d-4878-8e25-43772aa917ed",
+   "publicationDate": "2026-12-13",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0SR-184/6069/2026-184_pub01"
+    "PPP0VN-196/6437/2026/058_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "edcad05f-b36b-4e10-b6b4-3c69f3004e46",
+   "publicationWorkspaceId": "2dcc5dcf-8f2b-4fa3-b71b-a9a8d1f39fbc",
    "publishedAt": [
-    "2026-12-12T00:00:45.027071"
+    "2026-12-13T10:34:45.031412"
    ],
-   "referenceNumber": "PPP0SR-184/6069/2026-184_pub01",
+   "referenceNumber": "PPP0VN-196/6437/2026/058_002",
    "sentAt": [
-    "2026-12-12T00:00:45.027071"
+    "2026-12-13T10:34:45.031412"
    ],
    "tedPublished": false
   }
