@@ -1,10 +1,9 @@
 {
  "meta": {
-  "totalCount": 299257
+  "totalCount": 299266
  },
  "types": [
   "ACTIVE|11|['WORKS']",
-  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
@@ -28,7 +27,6 @@
   "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|33|['WORKS']",
   "ACTIVE|38|['SERVICES']",
-  "ACTIVE|4|['SUPPLIES']",
   "ACTIVE|4|['WORKS']",
   "ACTIVE|E1|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
@@ -45,82 +43,239 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "72000000-5",
+     "code": "45112700-2",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      },
-      {
        "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
+       "text": "Landscaping work"
       },
       {
        "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+       "text": "Travaux d'aménagement paysager"
+      },
+      {
+       "language": "DE",
+       "text": "Landschaftsgärtnerische Arbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Werkzaamheden voor landschapsarchitectuur"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "72000000-5",
+    "code": "45112700-2",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
-      "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-     },
-     {
       "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
+      "text": "Landscaping work"
      },
      {
       "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      "text": "Travaux d'aménagement paysager"
+     },
+     {
+      "language": "DE",
+      "text": "Landschaftsgärtnerische Arbeiten"
+     },
+     {
+      "language": "NL",
+      "text": "Werkzaamheden voor landschapsarchitectuur"
      }
     ]
    },
-   "dispatchDate": "2026-12-13",
+   "dispatchDate": "2026-12-14",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0DT-419/5214/2025/29",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0DT-419/5214/2025/29",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Réaménagement de la place communale de Chastre"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-14",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Réaménagement de la place communale de Chastre"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "c37d34dd-92ef-47ad-b9b1-8977c14109d9"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE310"
+   ],
+   "organisation": {
+    "organisationId": 843,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Chastre"
+     },
+     {
+      "language": "DE",
+      "text": "Chastre"
+     },
+     {
+      "language": "EN",
+      "text": "Chastre"
+     },
+     {
+      "language": "NL",
+      "text": "Chastre"
+     }
+    ],
+    "tree": "200004.200021.843"
+   },
+   "procedureId": "6236b4f0-64a1-4de5-8881-e1cb89ecd81c",
+   "publicationDate": "2026-12-14",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0DT-419/5214/2025/29_004"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "4313fd82-2605-40ac-86be-f1d8058e19c3",
+   "publishedAt": [
+    "2026-12-14T00:00:47.904621"
+   ],
+   "referenceNumber": "PPP0DT-419/5214/2025/29_004",
+   "sentAt": [
+    "2026-12-14T00:00:47.904621"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "98351000-8",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Beheersdiensten van parkeerruimte"
+      },
+      {
+       "language": "EN",
+       "text": "Car park management services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de gestion de parkings"
+      },
+      {
+       "language": "DE",
+       "text": "Verwaltung von Parkplätzen/-häusern"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "98351000-8",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Beheersdiensten van parkeerruimte"
+     },
+     {
+      "language": "EN",
+      "text": "Car park management services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de gestion de parkings"
+     },
+     {
+      "language": "DE",
+      "text": "Verwaltung von Parkplätzen/-häusern"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-14",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
+      "text": "Huur tijdelijk parkeergeleidingssysteem"
+     },
+     {
+      "language": "FR",
+      "text": "Huur tijdelijk parkeergeleidingssysteem"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0VN-196/6437/2026/058",
+    "number": "PPP07M-3102/6713/2026/3102/CON/EV",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0VN-196/6437/2026/058",
+    "referenceNumber": "PPP07M-3102/6713/2026/3102/CON/EV",
     "titles": [
      {
       "language": "NL",
-      "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
+      "text": "Huur tijdelijk parkeergeleidingssysteem"
+     },
+     {
+      "language": "FR",
+      "text": "Huur tijdelijk parkeergeleidingssysteem"
      }
     ]
    },
-   "insertionDate": "2026-12-13",
+   "insertionDate": "2026-12-14",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
+       "text": "Huur tijdelijk parkeergeleidingssysteem"
+      },
+      {
+       "language": "FR",
+       "text": "Huur tijdelijk parkeergeleidingssysteem"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
+       "text": "Huur tijdelijk parkeergeleidingssysteem"
+      },
+      {
+       "language": "FR",
+       "text": "Huur tijdelijk parkeergeleidingssysteem"
       }
      ]
     }
@@ -129,134 +284,160 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "4e4b2dcf-082e-4c7e-bdaa-d6362b058dcf"
+    "a37c7f2d-ae88-4078-9e52-c07af441b58f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE234"
+    "BE251"
    ],
    "organisation": {
-    "organisationId": 5743,
+    "organisationId": 1275,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
-     },
-     {
-      "language": "EN",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
+      "language": "FR",
+      "text": "Knokke-Heist"
      },
      {
       "language": "DE",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
+      "text": "Knokke-Heist"
      },
      {
-      "language": "FR",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
+      "language": "NL",
+      "text": "Knokke-Heist"
+     },
+     {
+      "language": "EN",
+      "text": "Knokke-Heist"
      }
     ],
-    "tree": "200003.200015.73.4648.5743"
+    "tree": "200004.200021.1275"
    },
-   "procedureId": "5f65c196-845d-4878-8e25-43772aa917ed",
-   "publicationDate": "2026-12-13",
+   "procedureId": "332d9f09-ff9e-44dd-9f47-308488236710",
+   "publicationDate": "2026-12-14",
    "publicationLanguages": [
-    "NL"
+    "NL",
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0VN-196/6437/2026/058_002"
+    "PPP07M-3102/6713/2026/3102/CON/EV_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "2dcc5dcf-8f2b-4fa3-b71b-a9a8d1f39fbc",
+   "publicationWorkspaceId": "5890d81c-3dde-4c94-acb4-c13026bbc686",
    "publishedAt": [
-    "2026-12-13T10:34:45.031412"
+    "2026-12-14T00:00:47.530976"
    ],
-   "referenceNumber": "PPP0VN-196/6437/2026/058_002",
+   "referenceNumber": "PPP07M-3102/6713/2026/3102/CON/EV_001",
    "sentAt": [
-    "2026-12-13T10:34:45.031412"
+    "2026-12-14T00:00:47.530976"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "32321200-1",
+     "code": "48490000-9",
      "descriptions": [
       {
+       "language": "DE",
+       "text": "Softwarepaket für das Beschaffungswesen"
+      },
+      {
        "language": "FR",
-       "text": "Équipement audiovisuel"
+       "text": "Logiciels de passation de marchés"
       },
       {
        "language": "NL",
-       "text": "Audiovisuele uitrusting"
-      },
-      {
-       "language": "DE",
-       "text": "Audiovisuelle Geräte"
+       "text": "Aankoopsoftware"
       },
       {
        "language": "EN",
-       "text": "Audio-visual equipment"
+       "text": "Procurement software package"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "32321200-1",
+    "code": "48490000-9",
     "descriptions": [
      {
+      "language": "DE",
+      "text": "Softwarepaket für das Beschaffungswesen"
+     },
+     {
       "language": "FR",
-      "text": "Équipement audiovisuel"
+      "text": "Logiciels de passation de marchés"
      },
      {
       "language": "NL",
-      "text": "Audiovisuele uitrusting"
-     },
-     {
-      "language": "DE",
-      "text": "Audiovisuelle Geräte"
+      "text": "Aankoopsoftware"
      },
      {
       "language": "EN",
-      "text": "Audio-visual equipment"
+      "text": "Procurement software package"
      }
     ]
    },
-   "dispatchDate": "2026-12-13",
+   "dispatchDate": "2026-12-14",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "VIB wenst een raamovereenkomst af te sluiten met één professionele partner voor de levering, installatie, configuratie, ondersteuning en het lifecycle management van audiovisuele, videoconferencing-, digital signage- en collaboratieoplossingen. De raamovereenkomst heeft als doel VIB gedurende de looptijd van de overeenkomst te ondersteunen bij zowel standaardleveringen als projectmatige implementaties van audiovisuele oplossingen op verschillende VIB-locaties."
+      "language": "FR",
+      "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics- conjoint avec la RCA d'Aywaille (2026-037)"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0VN-198/6413/2026/060",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0VN-198/6413/2026/060",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "PPP0BA-2784/6133/2026-037",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0BA-2784/6133/2026-037",
     "titles": [
      {
-      "language": "NL",
-      "text": "Raamovereenkomst voor de levering, installatie, configuratie, ondersteuning en lifecycle management van audiovisuele en videoconferencingoplossingen voor VIB"
+      "language": "FR",
+      "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics- conjoint avec la RCA d'Aywaille (2026-037)"
      }
     ]
    },
-   "insertionDate": "2026-12-13",
+   "insertionDate": "2026-12-14",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "VIB wenst een raamovereenkomst af te sluiten met één professionele partner voor de levering, installatie, configuratie, ondersteuning en het lifecycle management van audiovisuele, videoconferencing-, digital signage- en collaboratieoplossingen. De raamovereenkomst heeft als doel VIB gedurende de looptijd van de overeenkomst te ondersteunen bij zowel standaardleveringen als projectmatige implementaties van audiovisuele oplossingen op verschillende VIB-locaties."
+       "language": "FR",
+       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour la RCA d'Aywaille"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Raamovereenkomst voor de levering, installatie, configuratie, ondersteuning en lifecycle management van audiovisuele en videoconferencingoplossingen voor VIB"
+       "language": "FR",
+       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour la RCA d'Aywaille"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour l'Administration communale"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour l'Administration communale"
       }
      ]
     }
@@ -265,323 +446,195 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "c65de53d-37b4-446c-b065-4f65e4f18ce5"
+    "cd08cf25-a238-4e23-b50f-7c02ff6ffc60"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE234"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 5743,
+    "organisationId": 248,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
-     },
-     {
       "language": "EN",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
-     },
-     {
-      "language": "DE",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
-     },
-     {
-      "language": "FR",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
-     }
-    ],
-    "tree": "200003.200015.73.4648.5743"
-   },
-   "procedureId": "51e9a25d-78f8-42d7-9065-bb7f583c1b24",
-   "publicationDate": "2026-12-13",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0VN-198/6413/2026/060_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b77c4532-010d-452b-becd-42f4ba6518ca",
-   "publishedAt": [
-    "2026-12-13T10:39:45.017063"
-   ],
-   "referenceNumber": "PPP0VN-198/6413/2026/060_002",
-   "sentAt": [
-    "2026-12-13T10:39:45.017063"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "64200000-8",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Telecommunicatiediensten"
-      },
-      {
-       "language": "EN",
-       "text": "Telecommunications services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de télécommunications"
-      },
-      {
-       "language": "DE",
-       "text": "Fernmeldedienste"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "64200000-8",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Telecommunicatiediensten"
-     },
-     {
-      "language": "EN",
-      "text": "Telecommunications services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de télécommunications"
-     },
-     {
-      "language": "DE",
-      "text": "Fernmeldedienste"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-13",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "La présente demande fait suite à un premier marché portant sur le transport des données de l'ETNIC au moyen de services de télécommunications (2021/3323), attribué en date du 27 octobre 2022. Ce marché portait sur la mise à disposition de tous les utilisateurs de la FWB d’un accès de qualité à l'Internet avec les services divers qui en font partie (courrier électronique, hébergement de sites Web, accès sécurisés aux applications, transferts de données, filtrage, …). Il a été  proposé de regrouper les connectivités dans un seul marché du type Connectivités AS-A-SERVICE regroupant plusieurs types de connectivité et de bande passante. Les documents applicables à ce marché (CSC) prévoyaient, au point 1.7, la possibilité pour le PA d’entamer des négociations avec le titulaire du marché pour des services nouveaux consistant dans la répétition de services similaires, et ce conformément à l’article 42 §1, 2° de la loi du 17 juin 2016. Cette possibilité devant être mise en œuvre et conclue avant l’expiration d’une période de trois ans à compter de la conclusion du contrat (intervenue en date du 28 octobre 2022), il est donc proposé de répéter dès à présent ce marché pour services similaires pour une durée de trois années supplémentaires (prenant cours le 29 octobre 2025, jusqu’au 28 octobre 2028) à l’expiration des trois premières années du marché, en recourant à la procédure prévue dans le marché initial.  Les services prestés par la société Proximus SA (BE 0202.239.951), dont le siège social est sis Koning Albert II laan 27 à 1030 Bruxelles) rencontrent entièrement les besoins et exigences tels qu’ils étaient définis dans ce marché.  "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "2025/4107",
-    "procurementProcedureType": "NEG_W_CALL_24",
-    "referenceNumber": "2025/4107",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Marché public de services en procédure négociée sans publication préalable (répétition de services similaires) en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications (2025/4107)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-13",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Marché public de fournitures en procédure ouverte en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "2025/4107 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "500190f6-9f55-4f0c-ac07-a9c664f776e0"
-   ],
-   "noticeSubType": "29",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 4879,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+      "text": "Aywaille"
      },
      {
       "language": "NL",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+      "text": "Aywaille"
+     },
+     {
+      "language": "FR",
+      "text": "Aywaille"
      },
      {
       "language": "DE",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
-     },
-     {
-      "language": "EN",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
+      "text": "Aywaille"
      }
     ],
-    "tree": "200004.200036.1.2572.4879"
+    "tree": "200004.200021.248"
    },
-   "procedureId": "5dd380ac-a0dd-4fd0-be7e-84ae7ee54d81",
-   "publicationDate": "2026-12-13",
+   "procedureId": "41721311-c49b-48e2-9ab2-b2d511bbd77c",
+   "publicationDate": "2026-12-14",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "2025/4107_pub01"
+    "PPP0BA-2784/6133/2026-037_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "753a73fe-3cbc-43ef-98e9-364a99940445",
+   "publicationWorkspaceId": "430f9e37-3e8d-40cb-90fe-13dac22c1032",
    "publishedAt": [
-    "2026-12-13T00:00:45.028373"
+    "2026-12-14T00:00:45.605507"
    ],
-   "referenceNumber": "2025/4107_pub01",
+   "referenceNumber": "PPP0BA-2784/6133/2026-037_001",
    "sentAt": [
-    "2026-12-13T00:00:45.028373"
+    "2026-12-14T00:00:45.605507"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-14T11:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "72000000-5",
+     "code": "45112700-2",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      },
-      {
        "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
+       "text": "Landscaping work"
       },
       {
        "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+       "text": "Travaux d'aménagement paysager"
+      },
+      {
+       "language": "DE",
+       "text": "Landschaftsgärtnerische Arbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Werkzaamheden voor landschapsarchitectuur"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "72000000-5",
+    "code": "45112700-2",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
-      "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-     },
-     {
       "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
+      "text": "Landscaping work"
      },
      {
       "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      "text": "Travaux d'aménagement paysager"
+     },
+     {
+      "language": "DE",
+      "text": "Landschaftsgärtnerische Arbeiten"
+     },
+     {
+      "language": "NL",
+      "text": "Werkzaamheden voor landschapsarchitectuur"
      }
     ]
    },
-   "dispatchDate": "2026-12-13",
+   "dispatchDate": "2026-12-14",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
+      "language": "FR",
+      "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0VN-196/6437/2026/058",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0VN-196/6437/2026/058",
+    "number": "PPP0DT-419/5214/2025/29",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0DT-419/5214/2025/29",
     "titles": [
      {
-      "language": "NL",
-      "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
+      "language": "FR",
+      "text": "Réaménagement de la place communale de Chastre"
      }
     ]
    },
-   "insertionDate": "2026-12-13",
+   "insertionDate": "2026-12-14",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
+       "language": "FR",
+       "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
+       "language": "FR",
+       "text": "Réaménagement de la place communale de Chastre"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "4e4b2dcf-082e-4c7e-bdaa-d6362b058dcf"
+    "c37d34dd-92ef-47ad-b9b1-8977c14109d9"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE234"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 5743,
+    "organisationId": 843,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
-     },
-     {
-      "language": "EN",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
+      "language": "FR",
+      "text": "Chastre"
      },
      {
       "language": "DE",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
+      "text": "Chastre"
      },
      {
-      "language": "FR",
-      "text": "Vlaams Instituut voor Biotechnologie vzw"
+      "language": "EN",
+      "text": "Chastre"
+     },
+     {
+      "language": "NL",
+      "text": "Chastre"
      }
     ],
-    "tree": "200003.200015.73.4648.5743"
+    "tree": "200004.200021.843"
    },
-   "procedureId": "5f65c196-845d-4878-8e25-43772aa917ed",
-   "publicationDate": "2026-12-13",
+   "procedureId": "6236b4f0-64a1-4de5-8881-e1cb89ecd81c",
+   "publicationDate": "2026-12-14",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0VN-196/6437/2026/058_002"
+    "PPP0DT-419/5214/2025/29_004"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "2dcc5dcf-8f2b-4fa3-b71b-a9a8d1f39fbc",
+   "publicationWorkspaceId": "4313fd82-2605-40ac-86be-f1d8058e19c3",
    "publishedAt": [
-    "2026-12-13T10:34:45.031412"
+    "2026-12-14T00:00:47.904621"
    ],
-   "referenceNumber": "PPP0VN-196/6437/2026/058_002",
+   "referenceNumber": "PPP0DT-419/5214/2025/29_004",
    "sentAt": [
-    "2026-12-13T10:34:45.031412"
+    "2026-12-14T00:00:47.904621"
    ],
    "tedPublished": false
   }
