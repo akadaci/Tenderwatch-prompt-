@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299256
+  "totalCount": 299257
  },
  "types": [
   "ACTIVE|11|['WORKS']",
@@ -42,305 +42,6 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "64200000-8",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Telecommunicatiediensten"
-      },
-      {
-       "language": "EN",
-       "text": "Telecommunications services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de télécommunications"
-      },
-      {
-       "language": "DE",
-       "text": "Fernmeldedienste"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "64200000-8",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Telecommunicatiediensten"
-     },
-     {
-      "language": "EN",
-      "text": "Telecommunications services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de télécommunications"
-     },
-     {
-      "language": "DE",
-      "text": "Fernmeldedienste"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-13",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "La présente demande fait suite à un premier marché portant sur le transport des données de l'ETNIC au moyen de services de télécommunications (2021/3323), attribué en date du 27 octobre 2022. Ce marché portait sur la mise à disposition de tous les utilisateurs de la FWB d’un accès de qualité à l'Internet avec les services divers qui en font partie (courrier électronique, hébergement de sites Web, accès sécurisés aux applications, transferts de données, filtrage, …). Il a été  proposé de regrouper les connectivités dans un seul marché du type Connectivités AS-A-SERVICE regroupant plusieurs types de connectivité et de bande passante. Les documents applicables à ce marché (CSC) prévoyaient, au point 1.7, la possibilité pour le PA d’entamer des négociations avec le titulaire du marché pour des services nouveaux consistant dans la répétition de services similaires, et ce conformément à l’article 42 §1, 2° de la loi du 17 juin 2016. Cette possibilité devant être mise en œuvre et conclue avant l’expiration d’une période de trois ans à compter de la conclusion du contrat (intervenue en date du 28 octobre 2022), il est donc proposé de répéter dès à présent ce marché pour services similaires pour une durée de trois années supplémentaires (prenant cours le 29 octobre 2025, jusqu’au 28 octobre 2028) à l’expiration des trois premières années du marché, en recourant à la procédure prévue dans le marché initial.  Les services prestés par la société Proximus SA (BE 0202.239.951), dont le siège social est sis Koning Albert II laan 27 à 1030 Bruxelles) rencontrent entièrement les besoins et exigences tels qu’ils étaient définis dans ce marché.  "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "2025/4107",
-    "procurementProcedureType": "NEG_W_CALL_24",
-    "referenceNumber": "2025/4107",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Marché public de services en procédure négociée sans publication préalable (répétition de services similaires) en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications (2025/4107)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-13",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Marché public de fournitures en procédure ouverte en vue de fournir le transport des données de l'ETNIC au moyen de services de télécommunications"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "2025/4107 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "500190f6-9f55-4f0c-ac07-a9c664f776e0"
-   ],
-   "noticeSubType": "29",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 4879,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
-     },
-     {
-      "language": "NL",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
-     },
-     {
-      "language": "DE",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
-     },
-     {
-      "language": "EN",
-      "text": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française"
-     }
-    ],
-    "tree": "200004.200036.1.2572.4879"
-   },
-   "procedureId": "5dd380ac-a0dd-4fd0-be7e-84ae7ee54d81",
-   "publicationDate": "2026-12-13",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "2025/4107_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "753a73fe-3cbc-43ef-98e9-364a99940445",
-   "publishedAt": [
-    "2026-12-13T00:00:45.028373"
-   ],
-   "referenceNumber": "2025/4107_pub01",
-   "sentAt": [
-    "2026-12-13T00:00:45.028373"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "33000000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
-      },
-      {
-       "language": "FR",
-       "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
-      },
-      {
-       "language": "DE",
-       "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
-      },
-      {
-       "language": "EN",
-       "text": "Medical equipments, pharmaceuticals and personal care products"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "33000000-0",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Medische apparatuur, farmaceutische artikelen en artikelen voor lichaamsverzorging"
-     },
-     {
-      "language": "FR",
-      "text": "Matériels médicaux, pharmaceutiques et produits de soins personnnels"
-     },
-     {
-      "language": "DE",
-      "text": "Medizinische Ausrüstungen, Arzneimittel und Körperpflegeprodukte"
-     },
-     {
-      "language": "EN",
-      "text": "Medical equipments, pharmaceuticals and personal care products"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-13",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché public de fourniture porte sur l'achat durant une période de 1 an, reconductibe 3 fois de la même durée (total = 4 ans)  de matériel et de produits de soins.    Des tests seront réalisés pour les Lots 1 (matériel lié à l'incontinence) et 2 (produits liés à l'incontinence).   Les soumissionnaires s'engagent, s'il remettent offre pour un de ces lots (ou les deux), à envoyer simultanément à leur offre un échantillon de chaque produit proposé."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0GF-447/5018/2025/004",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0GF-447/5018/2025/004",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "matériel et produits de soins pour la maison de repos"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-13",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "LOT3 - petit matériel de soins"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "PPP0GF-447/5018/2025/004 - 3"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "LOT1-matériel incontinence"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "PPP0GF-447/5018/2025/004 - 1"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "LOT2-produits d'incontinence"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "PPP0GF-447/5018/2025/004 - 2"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "f7a73e29-6eed-4038-99c9-ee3555e71a89"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE310"
-   ],
-   "organisation": {
-    "organisationId": 325,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "CPAS de Rebecq"
-     },
-     {
-      "language": "FR",
-      "text": "CPAS de Rebecq"
-     },
-     {
-      "language": "NL",
-      "text": "CPAS de Rebecq"
-     },
-     {
-      "language": "EN",
-      "text": "CPAS de Rebecq"
-     }
-    ],
-    "tree": "200004.200022.325"
-   },
-   "procedureId": "5b1f88a4-eb39-4599-890f-4df93f918d7f",
-   "publicationDate": "2026-12-13",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0GF-447/5018/2025/004_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "7c850302-f93b-4914-b73b-0a18833a1bf4",
-   "publishedAt": [
-    "2026-12-13T00:00:45.428591"
-   ],
-   "referenceNumber": "PPP0GF-447/5018/2025/004_pub01",
-   "sentAt": [
-    "2026-12-13T00:00:45.428591"
-   ],
-   "tedPublished": false
-  },
   {
    "cpvAdditionalCodes": [
     {
@@ -475,9 +176,143 @@
     "2026-12-13T10:34:45.031412"
    ],
    "tedPublished": false
-  }
- ],
- "exemple_attribution": [
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "32321200-1",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Équipement audiovisuel"
+      },
+      {
+       "language": "NL",
+       "text": "Audiovisuele uitrusting"
+      },
+      {
+       "language": "DE",
+       "text": "Audiovisuelle Geräte"
+      },
+      {
+       "language": "EN",
+       "text": "Audio-visual equipment"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "32321200-1",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Équipement audiovisuel"
+     },
+     {
+      "language": "NL",
+      "text": "Audiovisuele uitrusting"
+     },
+     {
+      "language": "DE",
+      "text": "Audiovisuelle Geräte"
+     },
+     {
+      "language": "EN",
+      "text": "Audio-visual equipment"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-13",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "VIB wenst een raamovereenkomst af te sluiten met één professionele partner voor de levering, installatie, configuratie, ondersteuning en het lifecycle management van audiovisuele, videoconferencing-, digital signage- en collaboratieoplossingen. De raamovereenkomst heeft als doel VIB gedurende de looptijd van de overeenkomst te ondersteunen bij zowel standaardleveringen als projectmatige implementaties van audiovisuele oplossingen op verschillende VIB-locaties."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0VN-198/6413/2026/060",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0VN-198/6413/2026/060",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Raamovereenkomst voor de levering, installatie, configuratie, ondersteuning en lifecycle management van audiovisuele en videoconferencingoplossingen voor VIB"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-13",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "VIB wenst een raamovereenkomst af te sluiten met één professionele partner voor de levering, installatie, configuratie, ondersteuning en het lifecycle management van audiovisuele, videoconferencing-, digital signage- en collaboratieoplossingen. De raamovereenkomst heeft als doel VIB gedurende de looptijd van de overeenkomst te ondersteunen bij zowel standaardleveringen als projectmatige implementaties van audiovisuele oplossingen op verschillende VIB-locaties."
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Raamovereenkomst voor de levering, installatie, configuratie, ondersteuning en lifecycle management van audiovisuele en videoconferencingoplossingen voor VIB"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "c65de53d-37b4-446c-b065-4f65e4f18ce5"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE234"
+   ],
+   "organisation": {
+    "organisationId": 5743,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "EN",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "DE",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "FR",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     }
+    ],
+    "tree": "200003.200015.73.4648.5743"
+   },
+   "procedureId": "51e9a25d-78f8-42d7-9065-bb7f583c1b24",
+   "publicationDate": "2026-12-13",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0VN-198/6413/2026/060_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "b77c4532-010d-452b-becd-42f4ba6518ca",
+   "publishedAt": [
+    "2026-12-13T10:39:45.017063"
+   ],
+   "referenceNumber": "PPP0VN-198/6413/2026/060_002",
+   "sentAt": [
+    "2026-12-13T10:39:45.017063"
+   ],
+   "tedPublished": false
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -610,6 +445,143 @@
    "referenceNumber": "2025/4107_pub01",
    "sentAt": [
     "2026-12-13T00:00:45.028373"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "NL",
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72000000-5",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "NL",
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-13",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0VN-196/6437/2026/058",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0VN-196/6437/2026/058",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-13",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Ontwikkeling en operationele uitrol van de VDS-Dexter Nextflow-workflow en een zelfstandige toolkitapplicatie gebaseerd op Streamlit en RDKit. De opdracht omvat de optimalisatie van de softwarearchitectuur, containerisatie, geautomatiseerde kwaliteitscontroles, CI/CD-processen en implementatie in een cloudomgeving via Seqera."
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Ontwikkeling en implementatie van een digitale workflow- en softwareoplossing ter ondersteuning van onderzoeksprocessen"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "4e4b2dcf-082e-4c7e-bdaa-d6362b058dcf"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE234"
+   ],
+   "organisation": {
+    "organisationId": 5743,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "EN",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "DE",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     },
+     {
+      "language": "FR",
+      "text": "Vlaams Instituut voor Biotechnologie vzw"
+     }
+    ],
+    "tree": "200003.200015.73.4648.5743"
+   },
+   "procedureId": "5f65c196-845d-4878-8e25-43772aa917ed",
+   "publicationDate": "2026-12-13",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0VN-196/6437/2026/058_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "2dcc5dcf-8f2b-4fa3-b71b-a9a8d1f39fbc",
+   "publishedAt": [
+    "2026-12-13T10:34:45.031412"
+   ],
+   "referenceNumber": "PPP0VN-196/6437/2026/058_002",
+   "sentAt": [
+    "2026-12-13T10:34:45.031412"
    ],
    "tedPublished": false
   }
