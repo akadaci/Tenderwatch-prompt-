@@ -1,21 +1,28 @@
 {
  "meta": {
-  "totalCount": 299266
+  "totalCount": 299322
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
+  "ACTIVE|17|['SERVICES', 'SUPPLIES']",
+  "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
   "ACTIVE|29|['SERVICES']",
+  "ACTIVE|29|['SUPPLIES', 'SERVICES']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
+  "ACTIVE|30|['SERVICES']",
+  "ACTIVE|30|['WORKS']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['WORKS']",
+  "ACTIVE|4|['SERVICES']",
+  "ACTIVE|7|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES', 'WORKS']",
   "ACTIVE|E3|['SERVICES']",
@@ -25,6 +32,253 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45214000-0",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Construction work for buildings relating to education and research"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten für Schulen oder Forschungsanstalten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction d'établissements d'enseignement et de centres de recherche"
+      },
+      {
+       "language": "NL",
+       "text": "Gebouwen voor onderwijs en onderzoek"
+      }
+     ]
+    },
+    {
+     "code": "45110000-1",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de démolition de bâtiments et travaux de terrassement"
+      },
+      {
+       "language": "EN",
+       "text": "Building demolition and wrecking work and earthmoving work"
+      },
+      {
+       "language": "NL",
+       "text": "Slopen en ontmantelen van gebouwen, en grondverzet"
+      },
+      {
+       "language": "DE",
+       "text": "Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten"
+      }
+     ]
+    },
+    {
+     "code": "45261215-4",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Solarzellendachdeckarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Solar panel roof-covering work"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de couverture de panneaux solaires"
+      },
+      {
+       "language": "NL",
+       "text": "Aanbrengen van dakbedekking met zonnepanelen"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45214000-0",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Construction work for buildings relating to education and research"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten für Schulen oder Forschungsanstalten"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction d'établissements d'enseignement et de centres de recherche"
+     },
+     {
+      "language": "NL",
+      "text": "Gebouwen voor onderwijs en onderzoek"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-14",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le présent marché de travaux, a pour objet tous fournitures, transports, main d’œuvre et tous moyens nécessaires à l’exécution des travaux suivants : démolition et reconstruction d’un bâtiment scolaire Les travaux envisagés comprennent notamment : Pour le lot 1 – démolition : - Démolition du bâtiment existant Pour le lot 2 – construction : - Gros-œuvre - Toiture - Façade - Menuiserie extérieure - Revêtements de sol - Revêtements de murs et plafond - Menuiserie intérieure - Electricité - HVAC - Ascenseurs - Abords Pour le lot 3 – installation photovoltaïque : - Installation photovoltaïque complète avec onduleur 10kWc Pour le lot 4 – abords : - Abords proches du nouveau bâtiment "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP27K-20/6015/MT-PO/26-020",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP27K-20/6015/MT-PO/26-020",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "ISMA Bâtiment A : Démolition et reconstruction d'un bâtiment destiné à l'enseignement fondamental"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-25",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Les travaux comprennent : le gros œuvre fermé (murs extérieurs, toitures et menuiseries extérieures), les finitions intérieures  (sols, murs, plafond, menuiseries intérieures) , les techniques spéciales (stabilité, chauffage,  égouttage, électricité, ventilations).  "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Construction du bâtiment"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Ce lot comprend la démolition du bâtiment existant"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Démolition du bâtiment scolaire"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Ce lot concerne la fourniture et l'installation complète de panneaux solaires photovoltaïques pour toitures inclinées avec onduleur 10kWc, y compris les supports, câblages, tous  accessoires de fixation.  "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Installation photovoltaïque"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Ce lot comprend l'aménagement des abords proches du nouveau bâtiment"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Abords"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "718d1c68-19f0-4de5-9bf7-1d9e3e8f69c3",
+    "c6d52723-7f88-4bb3-a45c-dee63033eb22"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE341"
+   ],
+   "organisation": {
+    "organisationId": 2864,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Institut Sainte Marie d'Arlon"
+     },
+     {
+      "language": "FR",
+      "text": "Institut Sainte Marie d'Arlon"
+     },
+     {
+      "language": "DE",
+      "text": "Institut Sainte Marie d'Arlon"
+     },
+     {
+      "language": "EN",
+      "text": "Institut Sainte Marie d'Arlon"
+     }
+    ],
+    "tree": "200004.200026.2864"
+   },
+   "procedureId": "6124cd20-5798-4b9e-883d-c40616c092e4",
+   "publicationDate": "2026-12-14",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP27K-20/6015/MT-PO/26-020_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "55333ded-dbab-4ac2-9410-cd50ff1c5b2e",
+   "publishedAt": [
+    "2026-11-25T14:19:46.015422",
+    "2026-12-14T00:00:47.278008"
+   ],
+   "referenceNumber": "PPP27K-20/6015/MT-PO/26-020_001",
+   "sentAt": [
+    "2026-11-25T14:19:46.015422",
+    "2026-12-14T00:00:47.278008"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-18T10:00:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -317,168 +571,6 @@
     "2026-12-14T00:00:47.530976"
    ],
    "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "48490000-9",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Softwarepaket für das Beschaffungswesen"
-      },
-      {
-       "language": "FR",
-       "text": "Logiciels de passation de marchés"
-      },
-      {
-       "language": "NL",
-       "text": "Aankoopsoftware"
-      },
-      {
-       "language": "EN",
-       "text": "Procurement software package"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "48490000-9",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Softwarepaket für das Beschaffungswesen"
-     },
-     {
-      "language": "FR",
-      "text": "Logiciels de passation de marchés"
-     },
-     {
-      "language": "NL",
-      "text": "Aankoopsoftware"
-     },
-     {
-      "language": "EN",
-      "text": "Procurement software package"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-14",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics- conjoint avec la RCA d'Aywaille (2026-037)"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0BA-2784/6133/2026-037",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0BA-2784/6133/2026-037",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics- conjoint avec la RCA d'Aywaille (2026-037)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-14",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour la RCA d'Aywaille"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour la RCA d'Aywaille"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour l'Administration communale"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Mise à disposition d'un logiciel informatique de gestion et de suivi des marchés publics pour l'Administration communale"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "cd08cf25-a238-4e23-b50f-7c02ff6ffc60"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE332"
-   ],
-   "organisation": {
-    "organisationId": 248,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Aywaille"
-     },
-     {
-      "language": "NL",
-      "text": "Aywaille"
-     },
-     {
-      "language": "FR",
-      "text": "Aywaille"
-     },
-     {
-      "language": "DE",
-      "text": "Aywaille"
-     }
-    ],
-    "tree": "200004.200021.248"
-   },
-   "procedureId": "41721311-c49b-48e2-9ab2-b2d511bbd77c",
-   "publicationDate": "2026-12-14",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0BA-2784/6133/2026-037_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "430f9e37-3e8d-40cb-90fe-13dac22c1032",
-   "publishedAt": [
-    "2026-12-14T00:00:45.605507"
-   ],
-   "referenceNumber": "PPP0BA-2784/6133/2026-037_001",
-   "sentAt": [
-    "2026-12-14T00:00:45.605507"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-14T11:00:00"
   }
  ],
  "exemple_attribution": [
