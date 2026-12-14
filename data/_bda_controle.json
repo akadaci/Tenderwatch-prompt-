@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299468
+  "totalCount": 299480
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'WORKS']",
@@ -44,501 +44,369 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44113000-5",
+     "code": "50850000-8",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Matériaux de construction routière"
+       "language": "NL",
+       "text": "Reparatie en onderhoud van meubilair"
       },
       {
        "language": "EN",
-       "text": "Road-construction materials"
+       "text": "Repair and maintenance services of furniture"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien de meubles"
       },
       {
        "language": "DE",
-       "text": "Straßenbaumaterialien"
-      },
-      {
-       "language": "NL",
-       "text": "Materiaal voor wegenbouw"
+       "text": "Reparatur und Wartung von Möbeln"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "44113000-5",
+    "code": "50850000-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Matériaux de construction routière"
+      "language": "NL",
+      "text": "Reparatie en onderhoud van meubilair"
      },
      {
       "language": "EN",
-      "text": "Road-construction materials"
+      "text": "Repair and maintenance services of furniture"
+     },
+     {
+      "language": "FR",
+      "text": "Services de réparation et d'entretien de meubles"
      },
      {
       "language": "DE",
-      "text": "Straßenbaumaterialien"
-     },
-     {
-      "language": "NL",
-      "text": "Materiaal voor wegenbouw"
+      "text": "Reparatur und Wartung von Möbeln"
      }
     ]
    },
-   "dispatchDate": "2026-12-14",
+   "dispatchDate": "2026-12-15",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
+      "language": "NL",
+      "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van het bestek. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0F0-1146/6115/2026125",
+    "number": "AP_OPZVB_2026_032",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0F0-1146/6115/2026125",
+    "referenceNumber": "AP_OPZVB_2026_032",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
+      "language": "NL",
+      "text": "Raamovereenkomst met één deelnemer voor het herstofferen van stoelen en poefen ten behoeve van AP Hogeschool"
      }
     ]
    },
-   "insertionDate": "2026-12-14",
+   "insertionDate": "2026-12-15",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Fourniture de matériel d'enrobage - sable de rivière"
+       "language": "NL",
+       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 1: stoelen De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Het herstofferen wordt gefaseerd besteld in batches van minimaal 10 items per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Fourniture de matériel d'enrobage - sable de rivière"
+       "language": "NL",
+       "text": "AP_OPZVB_2026_032 - stoelen"
       }
      ]
     },
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Fourniture de tuyaux d'égout"
+       "language": "NL",
+       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 2: herstofferen van poefen  De inschrijver dient prijs in voor de inventarisposten zoals beschreven in “BIJLAGE 10 Inventarisposten perceel 2”.  De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Voor de vermelde afmetingen van de poefen geldt een foutmarge van circa 2 cm.  - Sommige types zijn aanwezig in een gespiegelde uitvoering; de afmetingen hiervan zijn identiek. - Het herstofferen wordt gefaseerd besteld volgens onderstaande minimale bestelgrootte: o Type A t/m H: Minimaal 3 items per bestelling. o Type I t/m K: Minimaal 1 item per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd.  "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Fourniture de tuyaux d'égout"
+       "language": "NL",
+       "text": "AP_OPZVB_2026_032 - poefen"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "53966059-b038-4ab8-8e5b-5aa3d0b826da"
+    "0cf7a4fd-7879-4384-9786-60331091dc44"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE342"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 5164,
+    "organisationId": 1169,
     "organisationNames": [
      {
       "language": "EN",
-      "text": "Commune de Sainte-Ode"
-     },
-     {
-      "language": "NL",
-      "text": "Commune de Sainte-Ode"
-     },
-     {
-      "language": "FR",
-      "text": "Commune de Sainte-Ode"
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
      },
      {
       "language": "DE",
-      "text": "Commune de sainte-Ode"
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
+     },
+     {
+      "language": "FR",
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
+     },
+     {
+      "language": "NL",
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
      }
     ],
-    "tree": "200004.200021.468.5164"
+    "tree": "200004.200026.1169"
    },
-   "procedureId": "2ec9fbdb-c439-44f8-9d8e-db7a0e089764",
-   "publicationDate": "2026-12-14",
+   "procedureId": "5526638f-3d6d-4472-b557-896121824f91",
+   "publicationDate": "2026-12-15",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0F0-1146/6115/2026125_002"
+    "AP_OPZVB_2026_032_publicatie gunning"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "958f2ad6-3117-420a-b684-d1c6c6c75c45",
+   "publicationWorkspaceId": "c6f559e5-212b-42e1-8671-cd95d210da1d",
    "publishedAt": [
-    "2026-12-14T07:56:45.017401"
+    "2026-12-15T00:00:46.25857"
    ],
-   "referenceNumber": "PPP0F0-1146/6115/2026125_002",
+   "referenceNumber": "AP_OPZVB_2026_032_publicatie gunning",
    "sentAt": [
-    "2026-12-14T07:56:45.017401"
+    "2026-12-15T00:00:46.25857"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45000000-7",
+     "code": "90919200-4",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
+       "language": "DE",
+       "text": "Büroreinigung"
       },
       {
        "language": "EN",
-       "text": "Construction work"
+       "text": "Office cleaning services"
       },
       {
-       "language": "DE",
-       "text": "Bauarbeiten"
+       "language": "NL",
+       "text": "Schoonmaken van kantoren"
+      },
+      {
+       "language": "FR",
+       "text": "Services de nettoyage de bureaux"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-14",
-   "dossier": {
-    "accreditations": {
-     "D": 3,
-     "D8": 1,
-     "P1": 1,
-     "D10": 1,
-     "D11": 1,
-     "D13": 1,
-     "D17": 1,
-     "D18": 1
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Extension et rénovation d'un bâtiment scolaire"
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "P1",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D8",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D10",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D11",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D13",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D17",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D18",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D",
-      "levels": [
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "POLE-2026/001",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "POLE-2026/001",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Extension et rénovation d'un bâtiment scolaire"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-11",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Techniques spéciales"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "POLE-2026/001 - 2"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Parachèvements intérieurs"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "POLE-2026/001 - 3"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Démolitions et gros-oeuvre fermé"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "POLE-2026/001 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "0898b49d-0ef5-4f32-b8dc-d900c9d6e55d",
-    "958b3c00-7f8e-4f00-a7fc-c6f4d046aa2f",
-    "fbbec893-2931-4cf9-965a-28f853ed4d49"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE32C"
-   ],
-   "organisation": {
-    "organisationId": 3388,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "ASBL La Source"
-     },
-     {
-      "language": "DE",
-      "text": "ASBL La Source"
-     },
-     {
-      "language": "NL",
-      "text": "ASBL La Source"
-     },
-     {
-      "language": "EN",
-      "text": "ASBL La Source"
-     }
-    ],
-    "tree": "200004.200032.3388"
-   },
-   "procedureId": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
-   "publicationDate": "2026-12-14",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "POLE-2026/001_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "18635632-7e5a-4c42-9f08-b79682facea9",
-   "publishedAt": [
-    "2026-12-11T16:24:45.012953",
-    "2026-12-14T07:08:45.010435",
-    "2026-12-12T09:30:45.018971"
-   ],
-   "referenceNumber": "POLE-2026/001_pub01",
-   "sentAt": [
-    "2026-12-11T16:24:45.012953",
-    "2026-12-14T07:08:45.010435",
-    "2026-12-12T09:30:45.018971"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-05T12:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "34921000-9",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Uitrusting voor wegenonderhoud"
-      },
-      {
-       "language": "DE",
-       "text": "Ausrüstung für die Instandhaltung von Straßen"
-      },
-      {
-       "language": "FR",
-       "text": "Équipement d'entretien routier"
-      },
-      {
-       "language": "EN",
-       "text": "Road-maintenance equipment"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "34921000-9",
+    "code": "90919200-4",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Ausrüstung für die Instandhaltung von Straßen"
-     },
-     {
-      "language": "NL",
-      "text": "Uitrusting voor wegenonderhoud"
-     },
-     {
-      "language": "FR",
-      "text": "Équipement d'entretien routier"
+      "text": "Büroreinigung"
      },
      {
       "language": "EN",
-      "text": "Road-maintenance equipment"
+      "text": "Office cleaning services"
+     },
+     {
+      "language": "NL",
+      "text": "Schoonmaken van kantoren"
+     },
+     {
+      "language": "FR",
+      "text": "Services de nettoyage de bureaux"
      }
     ]
    },
-   "dispatchDate": "2026-12-14",
+   "dispatchDate": "2026-12-15",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "De onderhavige opdracht van leveringen is voor de levering van 1 (één) combistrooier voor chemische smeltmiddelen aangedreven via het hydraulisch systeem van het dragende voertuig, met een capaciteit van ongeveer 4 m³ voor het droge zout en uitgerust met pekelreservoirs met een capaciteit van minimaal 4 000 liters te gebruiken op de wegen van het Brussels Hoofdstedelijk Gewest tijdens de Winterdienst, in overeenstemming met de voorwaarden beschreven van dit bestek. Dit opdracht bestaat uit 2 (twee) fasen:  - De eerste fase bestaat in de levering van 1 (één) combistrooier voor chemische smeltmiddelen en eindigt bij de voorlopige oplevering van de combistrooier. - De tweede fase begint na de eerste fase en bestaat in het onderhoud en herstellingen van de geleverd strooier volgens de richtlijnen van de constructeur tijdens hun levensduur met een periode van maximaal 12 (twaalf) kalenderjaren. Alle onderhoud- en herstelling-interventies gedurende dit periode vallen ten laste van de opdrachtnemer. Tijdens de tweede fase van de opdracht garandeert de opdrachtnemer vanaf de 3de maandag van oktober tot en met de 3de maandag van april 24 uur per dag, 7 dagen per week een telefonisch en e-mail permanentie voor het melden van storingen en het uitvoeren van noodzakelijke herstellingen binnen 48 uur als de aanbestedende overheid dit vraagt. De opleiding in het Frans en in het Nederlands voor het gebruik van combinatie-strooier voor 5 gebruikers is ook inbegrepen in deze opdracht en is inbegrepen in het bedrag van de offerte."
-     },
-     {
-      "language": "FR",
-      "text": "Le présent marché de fournitures a pour objet la fourniture de 1 (une) épandeuse combinée de fondants chimiques à entraînement par le système hydraulique du véhicule porteur, d’une capacité de chargement d'environ 4 m³ de sel sec et équipées de réservoirs à saumure d’une capacité de minimum 4 000 litres destinées au traitement hivernal des voiries de la Région de Bruxelles-Capitale, conformément aux conditions reprises dans le présent cahier des charges. Le marché comporte 2 (deux) phases :  - La première phase consiste en la fourniture de l’épandeuse combinée de fondants chimiques et se termine à la réception provisoire de l’épandeuse combinée. - La seconde phase débute à l’issue de la première phase et consiste en l’entretien et les réparations de l’épandeuse fournie, selon les prescriptions du constructeur pendant leur durée de vie avec une période de 12 (douze) ans calendrier maximum. Toutes les interventions d'entretien et de réparation au cours de cette période sont à charge de l’adjudicataire. Pendant la seconde phase du marché, l’adjudicataire assure du 3e lundi d'octobre au 3e lundi d'avril une permanence téléphonique et par e-mail 24 heures sur 24, 7 jours sur 7, pour recevoir le signalement de pannes et afin d’exécuter les réparations nécessaires dans les 48 heures qui suivent la demande du pouvoir adjudicateur. La formation en français et en néerlandais à l’utilisation de l’épandeuse-combiné pour 5 utilisateurs fait également partie du présent marché et sera comprise dans le montant de l’offre."
+      "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  In de schoolvakanties dient er NIET gepoetst te worden. Ook de eerste week van het schooljaar wordt er niet gepoetst.  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "R26.072",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "R26.072",
+    "number": "PPP00T-4188/6827/2026171",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP00T-4188/6827/2026171",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Levering en onderhoud van 1 combistrooier voor chemische smeltmiddelen voor het Brussels Hoofdstedelijk Gewest"
-     },
-     {
-      "language": "FR",
-      "text": "Fourniture et entretien d'une épandeuse combinée de fondants chimiques pour la Région de Bruxelles-Capitale"
+      "text": "Schoonmaken gemeentelijke basisschool Oostduinkerke  - dienstjaar 2027"
      }
     ]
    },
-   "insertionDate": "2026-12-14",
+   "insertionDate": "2026-12-15",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Levering en onderhoud van 1 combistrooier voor chemische smeltmiddelen voor het Brussels Hoofdstedelijk Gewest"
-      },
-      {
-       "language": "FR",
-       "text": "Fourniture et entretien d'une épandeuse combinée de fondants chimiques pour la Région de Bruxelles-Capitale"
+       "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  In de schoolvakanties dient er NIET gepoetst te worden. Ook de eerste week van het schooljaar wordt er niet gepoetst.  "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "R26.072 - Levering en onderhoud van 1 combistrooier voor chemische smeltmiddelen voor het Brussels Hoofdstedelijk Gewest"
+       "text": "Schoonmaken gemeentelijke basisschool Oostduinkerke  - dienstjaar 2027"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "da4adc76-e672-4aca-a2a9-0dce6be5a784"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE258"
+   ],
+   "organisation": {
+    "organisationId": 260,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Koksijde"
+     },
+     {
+      "language": "NL",
+      "text": "Koksijde"
+     },
+     {
+      "language": "FR",
+      "text": "Koksijde"
+     },
+     {
+      "language": "DE",
+      "text": "Koksijde"
+     }
+    ],
+    "tree": "200004.200021.260"
+   },
+   "procedureId": "5fe59520-b942-4be2-874c-b8218fa87dc2",
+   "publicationDate": "2026-12-15",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP00T-4188/6827/2026171_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "3ec7a124-19f9-4e6d-ba8c-8574b0034267",
+   "publishedAt": [
+    "2026-12-15T00:00:48.546011"
+   ],
+   "referenceNumber": "PPP00T-4188/6827/2026171_002",
+   "sentAt": [
+    "2026-12-15T00:00:48.546011"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "44115200-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Plumbing and heating materials"
       },
       {
        "language": "FR",
-       "text": "R26.072 - Fourniture et entretien d'une épandeuse combinée de fondants chimiques pour la Région de Bruxelles-Capitale"
+       "text": "Matériel de plomberie et de chauffage"
+      },
+      {
+       "language": "NL",
+       "text": "Loodgieters- en verwarmingsmateriaal"
+      },
+      {
+       "language": "DE",
+       "text": "Klempner- und Heizungsinstallationsbedarf"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "44115200-1",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Plumbing and heating materials"
+     },
+     {
+      "language": "FR",
+      "text": "Matériel de plomberie et de chauffage"
+     },
+     {
+      "language": "NL",
+      "text": "Loodgieters- en verwarmingsmateriaal"
+     },
+     {
+      "language": "DE",
+      "text": "Klempner- und Heizungsinstallationsbedarf"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-15",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le marché envisagé consiste en la fourniture de matériel de plomberie-sanitaire pour une année pour la Commune de Dison, pour la RCA et pour le CPAS.  Il est considéré comme un marché stock qui consiste à demander une offre pour différents types de fournitures. "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP04Z-2327/6185/2026-2327",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP04Z-2327/6185/2026-2327",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Marché stock conjoint - Fourniture de matériel de plomberie-sanitaire 2027"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-15",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le marché envisagé consiste en la fourniture de matériel de plomberie-sanitaire pour une année pour la Commune de Dison, pour la RCA et pour le CPAS.  Il est considéré comme un marché stock qui consiste à demander une offre pour différents types de fournitures. "
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Marché stock conjoint - Fourniture de matériel de plomberie-sanitaire 2027"
       }
      ]
     }
@@ -547,199 +415,203 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "7804134d-109c-41fa-a3f1-549a40089d32",
-    "b0e81e59-93cf-4c45-88c7-42f822d53971"
+    "a50a2640-25e3-4dee-8a8a-d1745702e1d0"
    ],
-   "noticeSubType": "E3",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE335"
    ],
    "organisation": {
-    "organisationId": 7602,
+    "organisationId": 206,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Entretien"
+      "text": "Dison"
+     },
+     {
+      "language": "DE",
+      "text": "Dison"
      },
      {
       "language": "NL",
-      "text": "Onderhoud"
+      "text": "Dison"
+     },
+     {
+      "language": "EN",
+      "text": "Dison"
      }
     ],
-    "tree": "200003.200017.61.4632.7577.7624.7602"
+    "tree": "200004.200021.206"
    },
-   "procedureId": "95771f02-eb29-4178-9e3d-c3bb02a64ecb",
-   "publicationDate": "2026-12-14",
+   "procedureId": "5c32af2e-cf09-4370-bcc9-643d9d4fbece",
+   "publicationDate": "2026-12-15",
    "publicationLanguages": [
-    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "R26.072_pub01"
+    "PPP04Z-2327/6185/2026-2327_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "beff6188-fc17-41e5-af29-bde954945d01",
+   "publicationWorkspaceId": "460b97b1-e500-4d68-8cc0-24a049a46a63",
    "publishedAt": [
-    "2026-12-14T08:43:45.021038",
-    "2026-12-14T08:13:45.020239"
+    "2026-12-15T00:00:47.242048"
    ],
-   "referenceNumber": "R26.072_pub01",
+   "referenceNumber": "PPP04Z-2327/6185/2026-2327_002",
    "sentAt": [
-    "2026-12-14T08:43:45.021038",
-    "2026-12-14T08:13:45.020239"
+    "2026-12-15T00:00:47.242048"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-03-04T11:00:00"
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44113000-5",
+     "code": "50850000-8",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Matériaux de construction routière"
+       "language": "NL",
+       "text": "Reparatie en onderhoud van meubilair"
       },
       {
        "language": "EN",
-       "text": "Road-construction materials"
+       "text": "Repair and maintenance services of furniture"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien de meubles"
       },
       {
        "language": "DE",
-       "text": "Straßenbaumaterialien"
-      },
-      {
-       "language": "NL",
-       "text": "Materiaal voor wegenbouw"
+       "text": "Reparatur und Wartung von Möbeln"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "44113000-5",
+    "code": "50850000-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Matériaux de construction routière"
+      "language": "NL",
+      "text": "Reparatie en onderhoud van meubilair"
      },
      {
       "language": "EN",
-      "text": "Road-construction materials"
+      "text": "Repair and maintenance services of furniture"
+     },
+     {
+      "language": "FR",
+      "text": "Services de réparation et d'entretien de meubles"
      },
      {
       "language": "DE",
-      "text": "Straßenbaumaterialien"
-     },
-     {
-      "language": "NL",
-      "text": "Materiaal voor wegenbouw"
+      "text": "Reparatur und Wartung von Möbeln"
      }
     ]
    },
-   "dispatchDate": "2026-12-14",
+   "dispatchDate": "2026-12-15",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
+      "language": "NL",
+      "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van het bestek. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0F0-1146/6115/2026125",
+    "number": "AP_OPZVB_2026_032",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0F0-1146/6115/2026125",
+    "referenceNumber": "AP_OPZVB_2026_032",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
+      "language": "NL",
+      "text": "Raamovereenkomst met één deelnemer voor het herstofferen van stoelen en poefen ten behoeve van AP Hogeschool"
      }
     ]
    },
-   "insertionDate": "2026-12-14",
+   "insertionDate": "2026-12-15",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Fourniture de matériel d'enrobage - sable de rivière"
+       "language": "NL",
+       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 1: stoelen De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Het herstofferen wordt gefaseerd besteld in batches van minimaal 10 items per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Fourniture de matériel d'enrobage - sable de rivière"
+       "language": "NL",
+       "text": "AP_OPZVB_2026_032 - stoelen"
       }
      ]
     },
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Fourniture de tuyaux d'égout"
+       "language": "NL",
+       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 2: herstofferen van poefen  De inschrijver dient prijs in voor de inventarisposten zoals beschreven in “BIJLAGE 10 Inventarisposten perceel 2”.  De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Voor de vermelde afmetingen van de poefen geldt een foutmarge van circa 2 cm.  - Sommige types zijn aanwezig in een gespiegelde uitvoering; de afmetingen hiervan zijn identiek. - Het herstofferen wordt gefaseerd besteld volgens onderstaande minimale bestelgrootte: o Type A t/m H: Minimaal 3 items per bestelling. o Type I t/m K: Minimaal 1 item per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd.  "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Fourniture de tuyaux d'égout"
+       "language": "NL",
+       "text": "AP_OPZVB_2026_032 - poefen"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "53966059-b038-4ab8-8e5b-5aa3d0b826da"
+    "0cf7a4fd-7879-4384-9786-60331091dc44"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE342"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 5164,
+    "organisationId": 1169,
     "organisationNames": [
      {
       "language": "EN",
-      "text": "Commune de Sainte-Ode"
-     },
-     {
-      "language": "NL",
-      "text": "Commune de Sainte-Ode"
-     },
-     {
-      "language": "FR",
-      "text": "Commune de Sainte-Ode"
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
      },
      {
       "language": "DE",
-      "text": "Commune de sainte-Ode"
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
+     },
+     {
+      "language": "FR",
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
+     },
+     {
+      "language": "NL",
+      "text": "Artesis Plantijn Hogeschool Antwerpen"
      }
     ],
-    "tree": "200004.200021.468.5164"
+    "tree": "200004.200026.1169"
    },
-   "procedureId": "2ec9fbdb-c439-44f8-9d8e-db7a0e089764",
-   "publicationDate": "2026-12-14",
+   "procedureId": "5526638f-3d6d-4472-b557-896121824f91",
+   "publicationDate": "2026-12-15",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0F0-1146/6115/2026125_002"
+    "AP_OPZVB_2026_032_publicatie gunning"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "958f2ad6-3117-420a-b684-d1c6c6c75c45",
+   "publicationWorkspaceId": "c6f559e5-212b-42e1-8671-cd95d210da1d",
    "publishedAt": [
-    "2026-12-14T07:56:45.017401"
+    "2026-12-15T00:00:46.25857"
    ],
-   "referenceNumber": "PPP0F0-1146/6115/2026125_002",
+   "referenceNumber": "AP_OPZVB_2026_032_publicatie gunning",
    "sentAt": [
-    "2026-12-14T07:56:45.017401"
+    "2026-12-15T00:00:46.25857"
    ],
    "tedPublished": false
   }
