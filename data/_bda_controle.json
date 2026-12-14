@@ -1,8 +1,9 @@
 {
  "meta": {
-  "totalCount": 299340
+  "totalCount": 299379
  },
  "types": [
+  "ACTIVE|16|['SERVICES', 'WORKS']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES']",
@@ -11,6 +12,7 @@
   "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
+  "ACTIVE|18|['WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
@@ -23,6 +25,7 @@
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|30|['WORKS']",
   "ACTIVE|33|['SERVICES']",
+  "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|33|['WORKS']",
   "ACTIVE|4|['SERVICES']",
   "ACTIVE|7|['SERVICES']",
@@ -39,87 +42,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45214000-0",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Construction work for buildings relating to education and research"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten für Schulen oder Forschungsanstalten"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction d'établissements d'enseignement et de centres de recherche"
-      },
-      {
-       "language": "NL",
-       "text": "Gebouwen voor onderwijs en onderzoek"
-      }
-     ]
-    },
-    {
-     "code": "45110000-1",
+     "code": "44113000-5",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Travaux de démolition de bâtiments et travaux de terrassement"
+       "text": "Matériaux de construction routière"
       },
       {
        "language": "EN",
-       "text": "Building demolition and wrecking work and earthmoving work"
-      },
-      {
-       "language": "NL",
-       "text": "Slopen en ontmantelen van gebouwen, en grondverzet"
+       "text": "Road-construction materials"
       },
       {
        "language": "DE",
-       "text": "Abbruch von Gebäuden sowie allgemeine Abbruch- und Erdbewegungsarbeiten"
-      }
-     ]
-    },
-    {
-     "code": "45261215-4",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Solarzellendachdeckarbeiten"
-      },
-      {
-       "language": "EN",
-       "text": "Solar panel roof-covering work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de couverture de panneaux solaires"
+       "text": "Straßenbaumaterialien"
       },
       {
        "language": "NL",
-       "text": "Aanbrengen van dakbedekking met zonnepanelen"
+       "text": "Materiaal voor wegenbouw"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45214000-0",
+    "code": "44113000-5",
     "descriptions": [
      {
+      "language": "FR",
+      "text": "Matériaux de construction routière"
+     },
+     {
       "language": "EN",
-      "text": "Construction work for buildings relating to education and research"
+      "text": "Road-construction materials"
      },
      {
       "language": "DE",
-      "text": "Bauarbeiten für Schulen oder Forschungsanstalten"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction d'établissements d'enseignement et de centres de recherche"
+      "text": "Straßenbaumaterialien"
      },
      {
       "language": "NL",
-      "text": "Gebouwen voor onderwijs en onderzoek"
+      "text": "Materiaal voor wegenbouw"
      }
     ]
    },
@@ -129,223 +90,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le présent marché de travaux, a pour objet tous fournitures, transports, main d’œuvre et tous moyens nécessaires à l’exécution des travaux suivants : démolition et reconstruction d’un bâtiment scolaire Les travaux envisagés comprennent notamment : Pour le lot 1 – démolition : - Démolition du bâtiment existant Pour le lot 2 – construction : - Gros-œuvre - Toiture - Façade - Menuiserie extérieure - Revêtements de sol - Revêtements de murs et plafond - Menuiserie intérieure - Electricité - HVAC - Ascenseurs - Abords Pour le lot 3 – installation photovoltaïque : - Installation photovoltaïque complète avec onduleur 10kWc Pour le lot 4 – abords : - Abords proches du nouveau bâtiment "
+      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP27K-20/6015/MT-PO/26-020",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP27K-20/6015/MT-PO/26-020",
+    "number": "PPP0F0-1146/6115/2026125",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0F0-1146/6115/2026125",
     "titles": [
      {
       "language": "FR",
-      "text": "ISMA Bâtiment A : Démolition et reconstruction d'un bâtiment destiné à l'enseignement fondamental"
-     }
-    ]
-   },
-   "insertionDate": "2026-11-25",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Les travaux comprennent : le gros œuvre fermé (murs extérieurs, toitures et menuiseries extérieures), les finitions intérieures  (sols, murs, plafond, menuiseries intérieures) , les techniques spéciales (stabilité, chauffage,  égouttage, électricité, ventilations).  "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Construction du bâtiment"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Ce lot comprend la démolition du bâtiment existant"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Démolition du bâtiment scolaire"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Ce lot concerne la fourniture et l'installation complète de panneaux solaires photovoltaïques pour toitures inclinées avec onduleur 10kWc, y compris les supports, câblages, tous  accessoires de fixation.  "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Installation photovoltaïque"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Ce lot comprend l'aménagement des abords proches du nouveau bâtiment"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Abords"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "718d1c68-19f0-4de5-9bf7-1d9e3e8f69c3",
-    "c6d52723-7f88-4bb3-a45c-dee63033eb22"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE341"
-   ],
-   "organisation": {
-    "organisationId": 2864,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Institut Sainte Marie d'Arlon"
-     },
-     {
-      "language": "FR",
-      "text": "Institut Sainte Marie d'Arlon"
-     },
-     {
-      "language": "DE",
-      "text": "Institut Sainte Marie d'Arlon"
-     },
-     {
-      "language": "EN",
-      "text": "Institut Sainte Marie d'Arlon"
-     }
-    ],
-    "tree": "200004.200026.2864"
-   },
-   "procedureId": "6124cd20-5798-4b9e-883d-c40616c092e4",
-   "publicationDate": "2026-12-14",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP27K-20/6015/MT-PO/26-020_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "55333ded-dbab-4ac2-9410-cd50ff1c5b2e",
-   "publishedAt": [
-    "2026-11-25T14:19:46.015422",
-    "2026-12-14T00:00:47.278008"
-   ],
-   "referenceNumber": "PPP27K-20/6015/MT-PO/26-020_001",
-   "sentAt": [
-    "2026-11-25T14:19:46.015422",
-    "2026-12-14T00:00:47.278008"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-18T10:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45112700-2",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Landscaping work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'aménagement paysager"
-      },
-      {
-       "language": "DE",
-       "text": "Landschaftsgärtnerische Arbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Werkzaamheden voor landschapsarchitectuur"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45112700-2",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Landscaping work"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'aménagement paysager"
-     },
-     {
-      "language": "DE",
-      "text": "Landschaftsgärtnerische Arbeiten"
-     },
-     {
-      "language": "NL",
-      "text": "Werkzaamheden voor landschapsarchitectuur"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-14",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0DT-419/5214/2025/29",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0DT-419/5214/2025/29",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Réaménagement de la place communale de Chastre"
+      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
      }
     ]
    },
@@ -355,117 +111,373 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
+       "text": "Fourniture de matériel d'enrobage - sable de rivière"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Réaménagement de la place communale de Chastre"
+       "text": "Fourniture de matériel d'enrobage - sable de rivière"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Fourniture de tuyaux d'égout"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Fourniture de tuyaux d'égout"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "c37d34dd-92ef-47ad-b9b1-8977c14109d9"
+    "53966059-b038-4ab8-8e5b-5aa3d0b826da"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE310"
+    "BE342"
    ],
    "organisation": {
-    "organisationId": 843,
+    "organisationId": 5164,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Chastre"
+      "language": "EN",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "DE",
-      "text": "Chastre"
+      "text": "Commune de sainte-Ode"
      },
      {
-      "language": "EN",
-      "text": "Chastre"
+      "language": "FR",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "NL",
-      "text": "Chastre"
+      "text": "Commune de Sainte-Ode"
      }
     ],
-    "tree": "200004.200021.843"
+    "tree": "200004.200021.468.5164"
    },
-   "procedureId": "6236b4f0-64a1-4de5-8881-e1cb89ecd81c",
+   "procedureId": "2ec9fbdb-c439-44f8-9d8e-db7a0e089764",
    "publicationDate": "2026-12-14",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0DT-419/5214/2025/29_004"
+    "PPP0F0-1146/6115/2026125_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4313fd82-2605-40ac-86be-f1d8058e19c3",
+   "publicationWorkspaceId": "958f2ad6-3117-420a-b684-d1c6c6c75c45",
    "publishedAt": [
-    "2026-12-14T00:00:47.904621"
+    "2026-12-14T07:56:45.017401"
    ],
-   "referenceNumber": "PPP0DT-419/5214/2025/29_004",
+   "referenceNumber": "PPP0F0-1146/6115/2026125_002",
    "sentAt": [
-    "2026-12-14T00:00:47.904621"
+    "2026-12-14T07:56:45.017401"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "98351000-8",
+     "code": "45000000-7",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Beheersdiensten van parkeerruimte"
-      },
-      {
-       "language": "EN",
-       "text": "Car park management services"
+       "text": "Bouwwerkzaamheden"
       },
       {
        "language": "FR",
-       "text": "Services de gestion de parkings"
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
       },
       {
        "language": "DE",
-       "text": "Verwaltung von Parkplätzen/-häusern"
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "98351000-8",
+    "code": "45000000-7",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Beheersdiensten van parkeerruimte"
-     },
-     {
-      "language": "EN",
-      "text": "Car park management services"
+      "text": "Bouwwerkzaamheden"
      },
      {
       "language": "FR",
-      "text": "Services de gestion de parkings"
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
      },
      {
       "language": "DE",
-      "text": "Verwaltung von Parkplätzen/-häusern"
+      "text": "Bauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-14",
+   "dossier": {
+    "accreditations": {
+     "D": 3,
+     "D8": 1,
+     "P1": 1,
+     "D10": 1,
+     "D11": 1,
+     "D13": 1,
+     "D17": 1,
+     "D18": 1
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Extension et rénovation d'un bâtiment scolaire"
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "P1",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D8",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D10",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D11",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D13",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D17",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D18",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D",
+      "levels": [
+       3,
+       2,
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "POLE-2026/001",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "POLE-2026/001",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Extension et rénovation d'un bâtiment scolaire"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-11",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Techniques spéciales"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "POLE-2026/001 - 2"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Parachèvements intérieurs"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "POLE-2026/001 - 3"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Démolitions et gros-oeuvre fermé"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "POLE-2026/001 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "0898b49d-0ef5-4f32-b8dc-d900c9d6e55d",
+    "958b3c00-7f8e-4f00-a7fc-c6f4d046aa2f",
+    "fbbec893-2931-4cf9-965a-28f853ed4d49"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE32C"
+   ],
+   "organisation": {
+    "organisationId": 3388,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "ASBL La Source"
+     },
+     {
+      "language": "DE",
+      "text": "ASBL La Source"
+     },
+     {
+      "language": "NL",
+      "text": "ASBL La Source"
+     },
+     {
+      "language": "EN",
+      "text": "ASBL La Source"
+     }
+    ],
+    "tree": "200004.200032.3388"
+   },
+   "procedureId": "b3b25b03-7ba4-4919-af0e-a7b6e1498464",
+   "publicationDate": "2026-12-14",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "POLE-2026/001_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "18635632-7e5a-4c42-9f08-b79682facea9",
+   "publishedAt": [
+    "2026-12-11T16:24:45.012953",
+    "2026-12-14T07:08:45.010435",
+    "2026-12-12T09:30:45.018971"
+   ],
+   "referenceNumber": "POLE-2026/001_pub01",
+   "sentAt": [
+    "2026-12-11T16:24:45.012953",
+    "2026-12-14T07:08:45.010435",
+    "2026-12-12T09:30:45.018971"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-05T12:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "34921000-9",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Ausrüstung für die Instandhaltung von Straßen"
+      },
+      {
+       "language": "NL",
+       "text": "Uitrusting voor wegenonderhoud"
+      },
+      {
+       "language": "FR",
+       "text": "Équipement d'entretien routier"
+      },
+      {
+       "language": "EN",
+       "text": "Road-maintenance equipment"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "34921000-9",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Ausrüstung für die Instandhaltung von Straßen"
+     },
+     {
+      "language": "NL",
+      "text": "Uitrusting voor wegenonderhoud"
+     },
+     {
+      "language": "FR",
+      "text": "Équipement d'entretien routier"
+     },
+     {
+      "language": "EN",
+      "text": "Road-maintenance equipment"
      }
     ]
    },
@@ -475,26 +487,26 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Huur tijdelijk parkeergeleidingssysteem"
+      "text": "De onderhavige opdracht van leveringen is voor de levering van 1 (één) combistrooier voor chemische smeltmiddelen aangedreven via het hydraulisch systeem van het dragende voertuig, met een capaciteit van ongeveer 4 m³ voor het droge zout en uitgerust met pekelreservoirs met een capaciteit van minimaal 4 000 liters te gebruiken op de wegen van het Brussels Hoofdstedelijk Gewest tijdens de Winterdienst, in overeenstemming met de voorwaarden beschreven van dit bestek. Dit opdracht bestaat uit 2 (twee) fasen:  - De eerste fase bestaat in de levering van 1 (één) combistrooier voor chemische smeltmiddelen en eindigt bij de voorlopige oplevering van de combistrooier. - De tweede fase begint na de eerste fase en bestaat in het onderhoud en herstellingen van de geleverd strooier volgens de richtlijnen van de constructeur tijdens hun levensduur met een periode van maximaal 12 (twaalf) kalenderjaren. Alle onderhoud- en herstelling-interventies gedurende dit periode vallen ten laste van de opdrachtnemer. Tijdens de tweede fase van de opdracht garandeert de opdrachtnemer vanaf de 3de maandag van oktober tot en met de 3de maandag van april 24 uur per dag, 7 dagen per week een telefonisch en e-mail permanentie voor het melden van storingen en het uitvoeren van noodzakelijke herstellingen binnen 48 uur als de aanbestedende overheid dit vraagt. De opleiding in het Frans en in het Nederlands voor het gebruik van combinatie-strooier voor 5 gebruikers is ook inbegrepen in deze opdracht en is inbegrepen in het bedrag van de offerte."
      },
      {
       "language": "FR",
-      "text": "Huur tijdelijk parkeergeleidingssysteem"
+      "text": "Le présent marché de fournitures a pour objet la fourniture de 1 (une) épandeuse combinée de fondants chimiques à entraînement par le système hydraulique du véhicule porteur, d’une capacité de chargement d'environ 4 m³ de sel sec et équipées de réservoirs à saumure d’une capacité de minimum 4 000 litres destinées au traitement hivernal des voiries de la Région de Bruxelles-Capitale, conformément aux conditions reprises dans le présent cahier des charges. Le marché comporte 2 (deux) phases :  - La première phase consiste en la fourniture de l’épandeuse combinée de fondants chimiques et se termine à la réception provisoire de l’épandeuse combinée. - La seconde phase débute à l’issue de la première phase et consiste en l’entretien et les réparations de l’épandeuse fournie, selon les prescriptions du constructeur pendant leur durée de vie avec une période de 12 (douze) ans calendrier maximum. Toutes les interventions d'entretien et de réparation au cours de cette période sont à charge de l’adjudicataire. Pendant la seconde phase du marché, l’adjudicataire assure du 3e lundi d'octobre au 3e lundi d'avril une permanence téléphonique et par e-mail 24 heures sur 24, 7 jours sur 7, pour recevoir le signalement de pannes et afin d’exécuter les réparations nécessaires dans les 48 heures qui suivent la demande du pouvoir adjudicateur. La formation en français et en néerlandais à l’utilisation de l’épandeuse-combiné pour 5 utilisateurs fait également partie du présent marché et sera comprise dans le montant de l’offre."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07M-3102/6713/2026/3102/CON/EV",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07M-3102/6713/2026/3102/CON/EV",
+    "number": "R26.072",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "R26.072",
     "titles": [
      {
       "language": "NL",
-      "text": "Huur tijdelijk parkeergeleidingssysteem"
+      "text": "Levering en onderhoud van 1 combistrooier voor chemische smeltmiddelen voor het Brussels Hoofdstedelijk Gewest"
      },
      {
       "language": "FR",
-      "text": "Huur tijdelijk parkeergeleidingssysteem"
+      "text": "Fourniture et entretien d'une épandeuse combinée de fondants chimiques pour la Région de Bruxelles-Capitale"
      }
     ]
    },
@@ -504,122 +516,124 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Huur tijdelijk parkeergeleidingssysteem"
+       "text": "Levering en onderhoud van 1 combistrooier voor chemische smeltmiddelen voor het Brussels Hoofdstedelijk Gewest"
       },
       {
        "language": "FR",
-       "text": "Huur tijdelijk parkeergeleidingssysteem"
+       "text": "Fourniture et entretien d'une épandeuse combinée de fondants chimiques pour la Région de Bruxelles-Capitale"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Huur tijdelijk parkeergeleidingssysteem"
+       "text": "R26.072 - Levering en onderhoud van 1 combistrooier voor chemische smeltmiddelen voor het Brussels Hoofdstedelijk Gewest"
       },
       {
        "language": "FR",
-       "text": "Huur tijdelijk parkeergeleidingssysteem"
+       "text": "R26.072 - Fourniture et entretien d'une épandeuse combinée de fondants chimiques pour la Région de Bruxelles-Capitale"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "a37c7f2d-ae88-4078-9e52-c07af441b58f"
+    "7804134d-109c-41fa-a3f1-549a40089d32",
+    "b0e81e59-93cf-4c45-88c7-42f822d53971"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "E3",
    "nutsCodes": [
-    "BE251"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 1275,
+    "organisationId": 7602,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Knokke-Heist"
-     },
-     {
-      "language": "DE",
-      "text": "Knokke-Heist"
+      "text": "Entretien"
      },
      {
       "language": "NL",
-      "text": "Knokke-Heist"
-     },
-     {
-      "language": "EN",
-      "text": "Knokke-Heist"
+      "text": "Onderhoud"
      }
     ],
-    "tree": "200004.200021.1275"
+    "tree": "200003.200017.61.4632.7577.7624.7602"
    },
-   "procedureId": "332d9f09-ff9e-44dd-9f47-308488236710",
+   "procedureId": "95771f02-eb29-4178-9e3d-c3bb02a64ecb",
    "publicationDate": "2026-12-14",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07M-3102/6713/2026/3102/CON/EV_001"
+    "R26.072_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5890d81c-3dde-4c94-acb4-c13026bbc686",
+   "publicationWorkspaceId": "beff6188-fc17-41e5-af29-bde954945d01",
    "publishedAt": [
-    "2026-12-14T00:00:47.530976"
+    "2026-12-14T08:43:45.021038",
+    "2026-12-14T08:13:45.020239"
    ],
-   "referenceNumber": "PPP07M-3102/6713/2026/3102/CON/EV_001",
+   "referenceNumber": "R26.072_pub01",
    "sentAt": [
-    "2026-12-14T00:00:47.530976"
+    "2026-12-14T08:43:45.021038",
+    "2026-12-14T08:13:45.020239"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-03-04T11:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45112700-2",
+     "code": "44113000-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Landscaping work"
+       "language": "FR",
+       "text": "Matériaux de construction routière"
       },
       {
-       "language": "FR",
-       "text": "Travaux d'aménagement paysager"
+       "language": "EN",
+       "text": "Road-construction materials"
       },
       {
        "language": "DE",
-       "text": "Landschaftsgärtnerische Arbeiten"
+       "text": "Straßenbaumaterialien"
       },
       {
        "language": "NL",
-       "text": "Werkzaamheden voor landschapsarchitectuur"
+       "text": "Materiaal voor wegenbouw"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45112700-2",
+    "code": "44113000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Landscaping work"
+      "language": "FR",
+      "text": "Matériaux de construction routière"
      },
      {
-      "language": "FR",
-      "text": "Travaux d'aménagement paysager"
+      "language": "EN",
+      "text": "Road-construction materials"
      },
      {
       "language": "DE",
-      "text": "Landschaftsgärtnerische Arbeiten"
+      "text": "Straßenbaumaterialien"
      },
      {
       "language": "NL",
-      "text": "Werkzaamheden voor landschapsarchitectuur"
+      "text": "Materiaal voor wegenbouw"
      }
     ]
    },
@@ -629,18 +643,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
+      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0DT-419/5214/2025/29",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0DT-419/5214/2025/29",
+    "number": "PPP0F0-1146/6115/2026125",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0F0-1146/6115/2026125",
     "titles": [
      {
       "language": "FR",
-      "text": "Réaménagement de la place communale de Chastre"
+      "text": "Fourniture de tuyaux d'égout et de sable de rivière pour la traversée de Houmont"
      }
     ]
    },
@@ -650,72 +664,80 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Le projet concerne le réaménagement de la place Communale de Chastre, s’étendant sur une superficie totale de 3 184 m², dont 2 670 m² consacrés à l’espace de rencontre et 514 m² relatifs aux travaux d’égouttage complémentaires.  L’intervention englobe la place communale, ainsi que l’amorce de la ruelle Fanfan, de l’avenue du Castillon et de la rue des Tombes Romaines.  Le dossier comprend à la fois les travaux de surface et les travaux d’égouttage, répartis en deux divisions : • Division 1 : Aménagement • Division 2 : SPGE  L’ensemble du réseau d’égouttage sera entièrement reconstruit à neuf, avec la création de nouvelles chambres de visite (CV).  Le réseau sera géré de manière partiellement séparative.  Une attention particulière est portée à la gestion des eaux pluviales, grâce à une approche intégrée comprenant : • l’orientation des eaux vers des noues végétalisées drainantes et/ou de temporisation, • l’alimentation des plantations par fosses de Stockholm, • ainsi que la création d’un bassin de rétention enterré avec sortie à débit régulé.  L’aménagement sera valorisé par la plantation d’arbres, de massifs, de haies et la végétalisation des noues, renforçant ainsi la qualité paysagère et écologique du site.  Par ailleurs, le projet nécessitera la démolition de deux annexes situées en façade avant du bâtiment de la cure, ainsi que l’adaptation du système de chauffage, avec un passage du mazout au gaz de ville.  Le projet comprendra notamment : • Un espace de rencontre de plain-pied, intégrant des zones polyvalentes et l’aménagement du parvis de l’église, agrémenté d’une fontaine d’eau potable ; • Un espace de dégagement aménagé contre l’église, comprenant la création d’un nouveau soutènement ; • Une zone ludique équipée de jeux pour enfants ; • Une zone de stationnement pour véhicules, incluant une borne de recharge électrique ; • Une zone de stationnement pour quatre vélos ; • La mise en souterrain de l’ensemble des réseaux électriques et de l’éclairage public (hors marché, reprise dans un marché parallèle géré par ORES).  Le type de réseau sur lequel s’effectuent les travaux, conformément au B. 1. du CCT QUALIROUTES est de type IIIa."
+       "text": "Fourniture de matériel d'enrobage - sable de rivière"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Réaménagement de la place communale de Chastre"
+       "text": "Fourniture de matériel d'enrobage - sable de rivière"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Fourniture de tuyaux d'égout"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Fourniture de tuyaux d'égout"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "c37d34dd-92ef-47ad-b9b1-8977c14109d9"
+    "53966059-b038-4ab8-8e5b-5aa3d0b826da"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE310"
+    "BE342"
    ],
    "organisation": {
-    "organisationId": 843,
+    "organisationId": 5164,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Chastre"
+      "language": "EN",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "DE",
-      "text": "Chastre"
+      "text": "Commune de sainte-Ode"
      },
      {
-      "language": "EN",
-      "text": "Chastre"
+      "language": "FR",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "NL",
-      "text": "Chastre"
+      "text": "Commune de Sainte-Ode"
      }
     ],
-    "tree": "200004.200021.843"
+    "tree": "200004.200021.468.5164"
    },
-   "procedureId": "6236b4f0-64a1-4de5-8881-e1cb89ecd81c",
+   "procedureId": "2ec9fbdb-c439-44f8-9d8e-db7a0e089764",
    "publicationDate": "2026-12-14",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0DT-419/5214/2025/29_004"
+    "PPP0F0-1146/6115/2026125_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4313fd82-2605-40ac-86be-f1d8058e19c3",
+   "publicationWorkspaceId": "958f2ad6-3117-420a-b684-d1c6c6c75c45",
    "publishedAt": [
-    "2026-12-14T00:00:47.904621"
+    "2026-12-14T07:56:45.017401"
    ],
-   "referenceNumber": "PPP0DT-419/5214/2025/29_004",
+   "referenceNumber": "PPP0F0-1146/6115/2026125_002",
    "sentAt": [
-    "2026-12-14T00:00:47.904621"
+    "2026-12-14T07:56:45.017401"
    ],
    "tedPublished": false
   }
