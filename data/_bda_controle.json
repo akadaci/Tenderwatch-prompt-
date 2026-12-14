@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299379
+  "totalCount": 299397
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'WORKS']",
@@ -154,16 +154,16 @@
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "DE",
-      "text": "Commune de sainte-Ode"
+      "language": "NL",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "FR",
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "NL",
-      "text": "Commune de Sainte-Ode"
+      "language": "DE",
+      "text": "Commune de sainte-Ode"
      }
     ],
     "tree": "200004.200021.468.5164"
@@ -707,16 +707,16 @@
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "DE",
-      "text": "Commune de sainte-Ode"
+      "language": "NL",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "FR",
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "NL",
-      "text": "Commune de Sainte-Ode"
+      "language": "DE",
+      "text": "Commune de sainte-Ode"
      }
     ],
     "tree": "200004.200021.468.5164"

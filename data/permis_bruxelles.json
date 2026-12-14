@@ -1,12 +1,47 @@
 {
- "updated": "2026-12-14T11:01:36Z",
+ "updated": "2026-12-14T13:01:43Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
  "received": 29,
- "kept": 3,
- "count": 319,
- "new_ids": [],
+ "kept": 4,
+ "count": 321,
+ "new_ids": [
+  "nova-05/PFU/2056211",
+  "nova-05/PU/2056241"
+ ],
  "records": [
+  {
+   "id": "nova-05/PFU/2056211",
+   "source_type": "Permis",
+   "nom": "De aanvraag betreft de wijziging van de stedenbouwkundige vergunning van 15 april 2025 REF PU 1833254 15, waarbij de drie vergunde appartementen worden samengevoegd tot één collectieve woning voor coh",
+   "lieu": "Rue Fétis 42, 1040 Etterbeek",
+   "type": "Permis d'urbanisme unique délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='05/PFU/2056211'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-14",
+   "preuve": "Demande de permis 05/PFU/2056211 reçue le 2026-12-13 (urban.brussels, service NOVA), surface projetée 705 m².",
+   "date_publication": "2026-12-13",
+   "notes": "Autorité : BUP · statut : Annulé",
+   "first_seen": "2026-12-14T13:01:43Z"
+  },
+  {
+   "id": "nova-05/PU/2056241",
+   "source_type": "Permis",
+   "nom": "De aanvraag betreft de wijziging van de stedenbouwkundige vergunning van 15 april 2025 REF PU 1833254 15, waarbij de drie vergunde appartementen worden samengevoegd tot één collectieve woning voor coh",
+   "lieu": "Rue Fétis 42, 1040 Etterbeek",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='05/PU/2056241'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-14",
+   "preuve": "Demande de permis 05/PU/2056241 reçue le 2026-12-13 (urban.brussels, service NOVA), surface projetée 705 m².",
+   "date_publication": "2026-12-13",
+   "notes": "Autorité : Etterbeek",
+   "first_seen": "2026-12-14T13:01:43Z"
+  },
   {
    "id": "nova-15/PFU/2056084",
    "source_type": "Permis",
