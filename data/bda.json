@@ -1,15 +1,11 @@
 {
- "updated": "2026-12-14T19:01:41Z",
+ "updated": "2026-12-14T21:01:34Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 428,
  "kept": 167,
  "count": 4692,
- "new_ids": [
-  "bda-8b80ce31-982e-441f-a5f0-e617d9a721d8",
-  "bda-a288c812-e21a-4f96-8f92-6ea88cd4b5a7",
-  "bda-3e13c8ce-07a9-46ec-b9aa-e56816296df3"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-55333ded-dbab-4ac2-9410-cd50ff1c5b2e",
@@ -1327,7 +1323,7 @@
    "verif_date": "2026-12-14",
    "preuve": "Bulletin des Adjudications, réf. TO/INV/2026/2_ (avis de marché, sous-type eForms 16), publié le 2026-12-14.",
    "date_publication": "2026-12-14",
-   "cpv": "45312000,35125300,45210000,79714000,42961100,50700000,45300000,45310000,35120000",
+   "cpv": "45312000,35125300,45210000,79714000,42961100,50700000,45300000,35120000,45310000",
    "ted_ref": "TO/INV/2026/2__pub01",
    "notes": "Het voorwerp van de opdracht is de installatie en het onderhoud van beveiligingscentrales voor branddetectie, inbraakdetectie, toegangscontrole, camerabewaking, de verledding en andere technische aanpassingen in de dienstgebouwen en dienstkokers, vluchtkokers van de tunnels en vijzelpompstations.",
    "procedure": "c5c08cf3-e559-464b-8f9e-f8eb58896829",

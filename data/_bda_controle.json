@@ -444,12 +444,12 @@
      "code": "34921000-9",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Ausrüstung für die Instandhaltung von Straßen"
-      },
-      {
        "language": "NL",
        "text": "Uitrusting voor wegenonderhoud"
+      },
+      {
+       "language": "DE",
+       "text": "Ausrüstung für die Instandhaltung von Straßen"
       },
       {
        "language": "FR",
