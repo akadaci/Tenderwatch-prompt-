@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299445
+  "totalCount": 299464
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'WORKS']",
@@ -16,6 +16,7 @@
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
+  "ACTIVE|20|['WORKS']",
   "ACTIVE|21|['WORKS']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES', 'SERVICES']",
@@ -155,16 +156,16 @@
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "DE",
-      "text": "Commune de sainte-Ode"
+      "language": "NL",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "FR",
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "NL",
-      "text": "Commune de Sainte-Ode"
+      "language": "DE",
+      "text": "Commune de sainte-Ode"
      }
     ],
     "tree": "200004.200021.468.5164"
@@ -443,12 +444,12 @@
      "code": "34921000-9",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Uitrusting voor wegenonderhoud"
-      },
-      {
        "language": "DE",
        "text": "Ausrüstung für die Instandhaltung von Straßen"
+      },
+      {
+       "language": "NL",
+       "text": "Uitrusting voor wegenonderhoud"
       },
       {
        "language": "FR",
@@ -708,16 +709,16 @@
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "DE",
-      "text": "Commune de sainte-Ode"
+      "language": "NL",
+      "text": "Commune de Sainte-Ode"
      },
      {
       "language": "FR",
       "text": "Commune de Sainte-Ode"
      },
      {
-      "language": "NL",
-      "text": "Commune de Sainte-Ode"
+      "language": "DE",
+      "text": "Commune de sainte-Ode"
      }
     ],
     "tree": "200004.200021.468.5164"
