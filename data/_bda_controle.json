@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299600
+  "totalCount": 299637
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'WORKS']",
@@ -8,7 +8,6 @@
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
-  "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['WORKS']",
   "ACTIVE|18|['WORKS']",
   "ACTIVE|19|['SERVICES']",
@@ -24,12 +23,12 @@
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|34|['WORKS']",
-  "ACTIVE|7|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES', 'WORKS']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
+  "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
@@ -38,195 +37,108 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50850000-8",
+     "code": "64210000-1",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Reparatie en onderhoud van meubilair"
+       "language": "DE",
+       "text": "Fernsprech- und Datenübertragungsdienste"
       },
       {
        "language": "EN",
-       "text": "Repair and maintenance services of furniture"
+       "text": "Telephone and data transmission services"
+      },
+      {
+       "language": "NL",
+       "text": "Telefoon- en datatransmissiediensten"
       },
       {
        "language": "FR",
-       "text": "Services de réparation et d'entretien de meubles"
-      },
-      {
-       "language": "DE",
-       "text": "Reparatur und Wartung von Möbeln"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "50850000-8",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Reparatie en onderhoud van meubilair"
-     },
-     {
-      "language": "EN",
-      "text": "Repair and maintenance services of furniture"
-     },
-     {
-      "language": "FR",
-      "text": "Services de réparation et d'entretien de meubles"
-     },
-     {
-      "language": "DE",
-      "text": "Reparatur und Wartung von Möbeln"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-15",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van het bestek. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "AP_OPZVB_2026_032",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "AP_OPZVB_2026_032",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Raamovereenkomst met één deelnemer voor het herstofferen van stoelen en poefen ten behoeve van AP Hogeschool"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-15",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 1: stoelen De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Het herstofferen wordt gefaseerd besteld in batches van minimaal 10 items per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "AP_OPZVB_2026_032 - stoelen"
+       "text": "Services de téléphonie et de transmission de données"
       }
      ]
     },
     {
+     "code": "79512000-6",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 2: herstofferen van poefen  De inschrijver dient prijs in voor de inventarisposten zoals beschreven in “BIJLAGE 10 Inventarisposten perceel 2”.  De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Voor de vermelde afmetingen van de poefen geldt een foutmarge van circa 2 cm.  - Sommige types zijn aanwezig in een gespiegelde uitvoering; de afmetingen hiervan zijn identiek. - Het herstofferen wordt gefaseerd besteld volgens onderstaande minimale bestelgrootte: o Type A t/m H: Minimaal 3 items per bestelling. o Type I t/m K: Minimaal 1 item per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd.  "
-      }
-     ],
-     "titles": [
+       "language": "FR",
+       "text": "Centre d'appels"
+      },
       {
        "language": "NL",
-       "text": "AP_OPZVB_2026_032 - poefen"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "0cf7a4fd-7879-4384-9786-60331091dc44"
-   ],
-   "noticeSubType": "29",
-   "nutsCodes": [
-    "BE211"
-   ],
-   "organisation": {
-    "organisationId": 1169,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
-     },
-     {
-      "language": "DE",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
-     },
-     {
-      "language": "FR",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
-     },
-     {
-      "language": "NL",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
-     }
-    ],
-    "tree": "200004.200026.1169"
-   },
-   "procedureId": "5526638f-3d6d-4472-b557-896121824f91",
-   "publicationDate": "2026-12-15",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "AP_OPZVB_2026_032_publicatie gunning"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "c6f559e5-212b-42e1-8671-cd95d210da1d",
-   "publishedAt": [
-    "2026-12-15T00:00:46.25857"
-   ],
-   "referenceNumber": "AP_OPZVB_2026_032_publicatie gunning",
-   "sentAt": [
-    "2026-12-15T00:00:46.25857"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "90919200-4",
-     "descriptions": [
+       "text": "Telefonisch informatiecentrum"
+      },
       {
        "language": "DE",
-       "text": "Büroreinigung"
+       "text": "Call-Center"
       },
       {
        "language": "EN",
-       "text": "Office cleaning services"
-      },
+       "text": "Call centre"
+      }
+     ]
+    },
+    {
+     "code": "64200000-8",
+     "descriptions": [
       {
        "language": "NL",
-       "text": "Schoonmaken van kantoren"
+       "text": "Telecommunicatiediensten"
+      },
+      {
+       "language": "EN",
+       "text": "Telecommunications services"
       },
       {
        "language": "FR",
-       "text": "Services de nettoyage de bureaux"
+       "text": "Services de télécommunications"
+      },
+      {
+       "language": "DE",
+       "text": "Fernmeldedienste"
+      }
+     ]
+    },
+    {
+     "code": "72000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "NL",
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90919200-4",
+    "code": "72000000-5",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Büroreinigung"
-     },
-     {
-      "language": "EN",
-      "text": "Office cleaning services"
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
      },
      {
       "language": "NL",
-      "text": "Schoonmaken van kantoren"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
      },
      {
       "language": "FR",
-      "text": "Services de nettoyage de bureaux"
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      }
     ]
    },
@@ -236,19 +148,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  In de schoolvakanties dient er NIET gepoetst te worden. Ook de eerste week van het schooljaar wordt er niet gepoetst.  "
+      "text": "Ticket- en CRM-toepassing"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00T-4188/6827/2026171",
+    "number": "PPP04F-503/6083/D-2026-019",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4188/6827/2026171",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "PPP04F-503/6083/D-2026-019",
     "titles": [
      {
       "language": "NL",
-      "text": "Schoonmaken gemeentelijke basisschool Oostduinkerke  - dienstjaar 2027"
+      "text": "Ticket- en CRM-toepassing"
      }
     ]
    },
@@ -258,13 +169,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  In de schoolvakanties dient er NIET gepoetst te worden. Ook de eerste week van het schooljaar wordt er niet gepoetst.  "
+       "text": "Ticket- en CRM-toepassing"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Schoonmaken gemeentelijke basisschool Oostduinkerke  - dienstjaar 2027"
+       "text": "Ticket- en CRM-toepassing"
       }
      ]
     }
@@ -273,96 +184,238 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "da4adc76-e672-4aca-a2a9-0dce6be5a784"
+    "d4691838-323c-46d5-90cf-3a0a411acef4"
    ],
    "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE241"
+   ],
+   "organisation": {
+    "organisationId": 657,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Wemmel"
+     },
+     {
+      "language": "FR",
+      "text": "Wemmel"
+     },
+     {
+      "language": "DE",
+      "text": "Wemmel"
+     },
+     {
+      "language": "EN",
+      "text": "Wemmel"
+     }
+    ],
+    "tree": "200004.200021.657"
+   },
+   "procedureId": "c6d6709c-9489-45f9-adee-706ca8a00d71",
+   "publicationDate": "2026-12-15",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP04F-503/6083/D-2026-019_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "3991ed1b-d8b8-4f11-b0de-978235ba4fc5",
+   "publishedAt": [
+    "2026-12-15T11:25:46.019474"
+   ],
+   "referenceNumber": "PPP04F-503/6083/D-2026-019_002",
+   "sentAt": [
+    "2026-12-15T11:25:46.019474"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45233120-6",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de construction de routes"
+      },
+      {
+       "language": "NL",
+       "text": "Wegenbouwwerken"
+      },
+      {
+       "language": "EN",
+       "text": "Road construction works"
+      },
+      {
+       "language": "DE",
+       "text": "Straßenbauarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45233120-6",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Travaux de construction de routes"
+     },
+     {
+      "language": "NL",
+      "text": "Wegenbouwwerken"
+     },
+     {
+      "language": "EN",
+      "text": "Road construction works"
+     },
+     {
+      "language": "DE",
+      "text": "Straßenbauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-15",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "De opdracht behelst de aanleg van een nieuwe toegangsweg naar Lime vanuit de Lindendreef, de herinrichting van de bushaltes in de Lindendreef en de Daniël De Haenelaan tot toegankelijke haltes en aanpassingswerken aan de kop van de Kaaiplaats. De werken omvatten onder meer opbraak- en grondwerken, de aanleg en aanpassing van verhardingen en boordstenen, afwateringsvoorzieningen, signalisatie en groenaanleg, evenals het onderhoud tijdens de waarborgperiode."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP017-5019/6213/VE0150",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP017-5019/6213/VE0150",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Wegenis Lime – Bushaltes Lindendreef en Daniel De Haenelaan – Aanpassingen Kop Kaaiplaats"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-15",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "De opdracht behelst de aanleg van een nieuwe toegangsweg naar Lime vanuit de Lindendreef, de herinrichting van de bushaltes in de Lindendreef en de Daniël De Haenelaan tot toegankelijke haltes en aanpassingswerken aan de kop van de Kaaiplaats. De werken omvatten onder meer opbraak- en grondwerken, de aanleg en aanpassing van verhardingen en boordstenen, afwateringsvoorzieningen, signalisatie en groenaanleg, evenals het onderhoud tijdens de waarborgperiode."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Wegenis Lime – Bushaltes Lindendreef en Daniel De Haenelaan – Aanpassingen Kop Kaaiplaats"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "4fd2076c-02eb-411f-979e-e869742a63ea"
+   ],
+   "noticeSubType": "16",
    "nutsCodes": [
     "BE258"
    ],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 197,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Koksijde"
-     },
-     {
       "language": "NL",
-      "text": "Koksijde"
+      "text": "Stad Veurne"
      },
      {
       "language": "FR",
-      "text": "Koksijde"
+      "text": "Veurne"
      },
      {
       "language": "DE",
-      "text": "Koksijde"
+      "text": "Veurne"
+     },
+     {
+      "language": "EN",
+      "text": "Veurne"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200004.200021.197"
    },
-   "procedureId": "5fe59520-b942-4be2-874c-b8218fa87dc2",
+   "procedureId": "f97a5773-0ee5-4d9f-91a3-0dcb76c3afa2",
    "publicationDate": "2026-12-15",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4188/6827/2026171_002"
+    "PPP017-5019/6213/VE0150_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3ec7a124-19f9-4e6d-ba8c-8574b0034267",
+   "publicationWorkspaceId": "24fea18f-6c83-40bc-bdb9-c50981543242",
    "publishedAt": [
-    "2026-12-15T00:00:48.546011"
+    "2026-12-15T11:21:46.025887"
    ],
-   "referenceNumber": "PPP00T-4188/6827/2026171_002",
+   "referenceNumber": "PPP017-5019/6213/VE0150_001",
    "sentAt": [
-    "2026-12-15T00:00:48.546011"
+    "2026-12-15T11:21:46.025887"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-17T10:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44115200-1",
+     "code": "72500000-0",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Plumbing and heating materials"
-      },
-      {
-       "language": "FR",
-       "text": "Matériel de plomberie et de chauffage"
+       "language": "DE",
+       "text": "Datenverarbeitungsdienste"
       },
       {
        "language": "NL",
-       "text": "Loodgieters- en verwarmingsmateriaal"
+       "text": "Informaticadiensten"
       },
       {
-       "language": "DE",
-       "text": "Klempner- und Heizungsinstallationsbedarf"
+       "language": "FR",
+       "text": "Services informatiques"
+      },
+      {
+       "language": "EN",
+       "text": "Computer-related services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "44115200-1",
+    "code": "72500000-0",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Plumbing and heating materials"
-     },
-     {
-      "language": "FR",
-      "text": "Matériel de plomberie et de chauffage"
+      "language": "DE",
+      "text": "Datenverarbeitungsdienste"
      },
      {
       "language": "NL",
-      "text": "Loodgieters- en verwarmingsmateriaal"
+      "text": "Informaticadiensten"
      },
      {
-      "language": "DE",
-      "text": "Klempner- und Heizungsinstallationsbedarf"
+      "language": "FR",
+      "text": "Services informatiques"
+     },
+     {
+      "language": "EN",
+      "text": "Computer-related services"
      }
     ]
    },
@@ -371,20 +424,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le marché envisagé consiste en la fourniture de matériel de plomberie-sanitaire pour une année pour la Commune de Dison, pour la RCA et pour le CPAS.  Il est considéré comme un marché stock qui consiste à demander une offre pour différents types de fournitures. "
+      "language": "NL",
+      "text": "De opdracht betreft de ondersteuning van VLAIO bij de verdere implementatie en aantoonbare werking van het NIS2-traject. De dienstverlening bouwt voort op het bestaande strategische beleid, de risicoanalyse, het actieplan en de reeds aanwezige procedures. Zij omvat een gerichte actualisatie van de uitgangspositie en geen nieuwe brede inzichtsessie of volledige herschrijving van het strategische kader. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP04Z-2327/6185/2026-2327",
+    "number": "VLAIO-2026-20",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP04Z-2327/6185/2026-2327",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "VLAIO-2026-20",
     "titles": [
      {
-      "language": "FR",
-      "text": "Marché stock conjoint - Fourniture de matériel de plomberie-sanitaire 2027"
+      "language": "NL",
+      "text": "Ondersteuning NIS2-traject"
      }
     ]
    },
@@ -393,67 +445,67 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Le marché envisagé consiste en la fourniture de matériel de plomberie-sanitaire pour une année pour la Commune de Dison, pour la RCA et pour le CPAS.  Il est considéré comme un marché stock qui consiste à demander une offre pour différents types de fournitures. "
+       "language": "NL",
+       "text": "De opdrachtnemer ondersteunt een cyclische aanpak van plannen, uitvoeren, controleren en verbeteren. De opdracht omvat de prioritering van ontbrekend of onvoldoende toegepast operationeel beleid, de uitwerking en ingebruikname van operationeel beleid en procedures, de implementatie in werkprocessen, gerichte awareness, toetsing van de werking en ondersteuning van de verbetercyclus en managementreview. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Marché stock conjoint - Fourniture de matériel de plomberie-sanitaire 2027"
+       "language": "NL",
+       "text": "VLAIO-2026-20 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "a50a2640-25e3-4dee-8a8a-d1745702e1d0"
+    "85b51f04-9896-4b3e-b45a-02f03d40657c"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "33",
    "nutsCodes": [
-    "BE335"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 206,
+    "organisationId": 5693,
     "organisationNames": [
      {
+      "language": "NL",
+      "text": "Agentschap voor Innoveren en Ondernemen"
+     },
+     {
       "language": "FR",
-      "text": "Dison"
+      "text": "Agentschap voor Innoveren en Ondernemen"
      },
      {
       "language": "DE",
-      "text": "Dison"
-     },
-     {
-      "language": "NL",
-      "text": "Dison"
+      "text": "Agentschap voor Innoveren en Ondernemen"
      },
      {
       "language": "EN",
-      "text": "Dison"
+      "text": "Agentschap voor Innoveren en Ondernemen"
      }
     ],
-    "tree": "200004.200021.206"
+    "tree": "200003.200015.73.4641.5693"
    },
-   "procedureId": "5c32af2e-cf09-4370-bcc9-643d9d4fbece",
+   "procedureId": "0ab1899a-62a7-4987-8efb-9c58ea0422c4",
    "publicationDate": "2026-12-15",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP04Z-2327/6185/2026-2327_002"
+    "VLAIO-2026-20_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "460b97b1-e500-4d68-8cc0-24a049a46a63",
+   "publicationWorkspaceId": "6aa33fbd-d936-4f19-95ae-f43b6d9fb555",
    "publishedAt": [
-    "2026-12-15T00:00:47.242048"
+    "2026-12-15T11:19:46.025872"
    ],
-   "referenceNumber": "PPP04Z-2327/6185/2026-2327_002",
+   "referenceNumber": "VLAIO-2026-20_pub01",
    "sentAt": [
-    "2026-12-15T00:00:47.242048"
+    "2026-12-15T11:19:46.025872"
    ],
    "tedPublished": false
   }
@@ -462,45 +514,108 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50850000-8",
+     "code": "64210000-1",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Reparatie en onderhoud van meubilair"
+       "language": "DE",
+       "text": "Fernsprech- und Datenübertragungsdienste"
       },
       {
        "language": "EN",
-       "text": "Repair and maintenance services of furniture"
+       "text": "Telephone and data transmission services"
+      },
+      {
+       "language": "NL",
+       "text": "Telefoon- en datatransmissiediensten"
       },
       {
        "language": "FR",
-       "text": "Services de réparation et d'entretien de meubles"
+       "text": "Services de téléphonie et de transmission de données"
+      }
+     ]
+    },
+    {
+     "code": "79512000-6",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Centre d'appels"
+      },
+      {
+       "language": "NL",
+       "text": "Telefonisch informatiecentrum"
       },
       {
        "language": "DE",
-       "text": "Reparatur und Wartung von Möbeln"
+       "text": "Call-Center"
+      },
+      {
+       "language": "EN",
+       "text": "Call centre"
+      }
+     ]
+    },
+    {
+     "code": "64200000-8",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Telecommunicatiediensten"
+      },
+      {
+       "language": "EN",
+       "text": "Telecommunications services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de télécommunications"
+      },
+      {
+       "language": "DE",
+       "text": "Fernmeldedienste"
+      }
+     ]
+    },
+    {
+     "code": "72000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "NL",
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "50850000-8",
+    "code": "72000000-5",
     "descriptions": [
      {
+      "language": "DE",
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
       "language": "NL",
-      "text": "Reparatie en onderhoud van meubilair"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
      },
      {
       "language": "EN",
-      "text": "Repair and maintenance services of furniture"
+      "text": "IT services: consulting, software development, Internet and support"
      },
      {
       "language": "FR",
-      "text": "Services de réparation et d'entretien de meubles"
-     },
-     {
-      "language": "DE",
-      "text": "Reparatur und Wartung von Möbeln"
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      }
     ]
    },
@@ -510,19 +625,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van het bestek. "
+      "text": "Ticket- en CRM-toepassing"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "AP_OPZVB_2026_032",
+    "number": "PPP04F-503/6083/D-2026-019",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "AP_OPZVB_2026_032",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "PPP04F-503/6083/D-2026-019",
     "titles": [
      {
       "language": "NL",
-      "text": "Raamovereenkomst met één deelnemer voor het herstofferen van stoelen en poefen ten behoeve van AP Hogeschool"
+      "text": "Ticket- en CRM-toepassing"
      }
     ]
    },
@@ -532,27 +646,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 1: stoelen De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Het herstofferen wordt gefaseerd besteld in batches van minimaal 10 items per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd. "
+       "text": "Ticket- en CRM-toepassing"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "AP_OPZVB_2026_032 - stoelen"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Deze raamovereenkomst met één deelnemer heeft betrekking op het gefaseerd herstofferen van diverse soorten en afmetingen stoelen en poefen ten behoeve van AP Hogeschool, zoals nader gespecificeerd in de opdrachtdocumenten. De gezochte leverancier staat in voor de volledige ontzorging van de hogeschool, wat betekent dat de dienstverlening inclusief het ophalen en na afwerking weer terugbrengen van het zitmeubilair is.   De opdracht is onderverdeeld in twee percelen: - Perceel 1: het herstofferen van stoelen - Perceel 2: het herstofferen van poefen  Voor een gedetailleerd overzicht van alle minimale eisen en kwalitatieve wensen met betrekking tot deze opdracht, wordt uitdrukkelijk verwezen naar de technische Bepalingen van dit bestek.  Perceel 2: herstofferen van poefen  De inschrijver dient prijs in voor de inventarisposten zoals beschreven in “BIJLAGE 10 Inventarisposten perceel 2”.  De eenheidsprijzen zijn all-in; - Inclusief het herstellen of vervangen van kleine opvullingen, wattering en/of nodige verstevigingen aan het schuim. - Voor de vermelde afmetingen van de poefen geldt een foutmarge van circa 2 cm.  - Sommige types zijn aanwezig in een gespiegelde uitvoering; de afmetingen hiervan zijn identiek. - Het herstofferen wordt gefaseerd besteld volgens onderstaande minimale bestelgrootte: o Type A t/m H: Minimaal 3 items per bestelling. o Type I t/m K: Minimaal 1 item per bestelling. - De ingediende prijzen zijn inclusief ophalen, transport en retourneren naar de door AP Hogeschool aangeduide locaties, mits de minimale bestelgrootte wordt gerespecteerd.  "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "AP_OPZVB_2026_032 - poefen"
+       "text": "Ticket- en CRM-toepassing"
       }
      ]
     }
@@ -561,51 +661,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "0cf7a4fd-7879-4384-9786-60331091dc44"
+    "d4691838-323c-46d5-90cf-3a0a411acef4"
    ],
-   "noticeSubType": "29",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE211"
+    "BE241"
    ],
    "organisation": {
-    "organisationId": 1169,
+    "organisationId": 657,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
-     },
-     {
-      "language": "DE",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
+      "language": "NL",
+      "text": "Wemmel"
      },
      {
       "language": "FR",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
+      "text": "Wemmel"
      },
      {
-      "language": "NL",
-      "text": "Artesis Plantijn Hogeschool Antwerpen"
+      "language": "DE",
+      "text": "Wemmel"
+     },
+     {
+      "language": "EN",
+      "text": "Wemmel"
      }
     ],
-    "tree": "200004.200026.1169"
+    "tree": "200004.200021.657"
    },
-   "procedureId": "5526638f-3d6d-4472-b557-896121824f91",
+   "procedureId": "c6d6709c-9489-45f9-adee-706ca8a00d71",
    "publicationDate": "2026-12-15",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "AP_OPZVB_2026_032_publicatie gunning"
+    "PPP04F-503/6083/D-2026-019_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "c6f559e5-212b-42e1-8671-cd95d210da1d",
+   "publicationWorkspaceId": "3991ed1b-d8b8-4f11-b0de-978235ba4fc5",
    "publishedAt": [
-    "2026-12-15T00:00:46.25857"
+    "2026-12-15T11:25:46.019474"
    ],
-   "referenceNumber": "AP_OPZVB_2026_032_publicatie gunning",
+   "referenceNumber": "PPP04F-503/6083/D-2026-019_002",
    "sentAt": [
-    "2026-12-15T00:00:46.25857"
+    "2026-12-15T11:25:46.019474"
    ],
    "tedPublished": false
   }
