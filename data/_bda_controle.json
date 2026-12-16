@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299928
+  "totalCount": 299937
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -36,6 +36,7 @@
   "ACTIVE|E3|['WORKS']",
   "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
+  "ACTIVE|E4|['SUPPLIES', 'WORKS']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
  ],
@@ -43,371 +44,76 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45234170-8",
+     "code": "90911200-8",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Bouwen van baanverdeelstations"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction de sous-stations électriques à usage ferroviaire"
-      },
-      {
-       "language": "EN",
-       "text": "Locomotive-substations construction works"
+       "text": "Reiniging van gebouwen"
       },
       {
        "language": "DE",
-       "text": "Bau von Unterwerken für Lokomotiven-Fahrstrom"
+       "text": "Gebäudereinigung"
+      },
+      {
+       "language": "EN",
+       "text": "Building-cleaning services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de nettoyage de bâtiments"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45234170-8",
+    "code": "90911200-8",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Bouwen van baanverdeelstations"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction de sous-stations électriques à usage ferroviaire"
+      "text": "Reiniging van gebouwen"
      },
      {
       "language": "DE",
-      "text": "Bau von Unterwerken für Lokomotiven-Fahrstrom"
+      "text": "Gebäudereinigung"
      },
      {
       "language": "EN",
-      "text": "Locomotive-substations construction works"
+      "text": "Building-cleaning services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de nettoyage de bâtiments"
      }
     ]
    },
-   "dispatchDate": "2026-12-16",
-   "dossier": {
-    "accreditations": {
-     "P2": 4
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Les travaux compris dans ce marché comprennent : - les études, l'élaboration des plans et des documents conformément à l'article 36 du présent cahier spécial des charges ; - la fourniture de tout le matériel nécessaire conformément aux plans déposés et suivant les conditions techniques du présent cahier spécial des charges ; - le raccordement et le câblage externe (MT, 3kV, BT, contrôle-commande,…) de matériel électrique fourni par Infrabel dans le cadre d'un marché de fourniture séparé (transformateurs, redresseurs, poste MT, poste 3 kV, …) ; - la fourniture et la pose d'armoires BT ; - la fourniture et la pose de batteries 110Vdc ; - la fourniture et pose d'une installation photovoltaïque ; - la réalisation des installations d'éclairage, prises de courant, détection incendie et intrusion ; - le raccordement électrique BT de différents appareils livrés avec les bâtiments (chauffage, pompe, …) ; - les essais, la parfaite mise en état et la mise en service de la sous-station en collaboration avec l'entreprise chargée de la fourniture du matériel livré par Infrabel."
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "P2",
-      "levels": [
-       4,
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D25",
-    "number": "5743426106",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "5743426106",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Cahier Spécial des Charges n°57/43/4/26/106 - Equipement électrique de la sous-station de traction de Welkenraedt"
-     }
-    ]
-   },
-   "insertionDate": "2026-11-13",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Les travaux compris dans ce marché comprennent : - les études, l'élaboration des plans et des documents conformément à l'article 36 du présent cahier spécial des charges ; - la fourniture de tout le matériel nécessaire conformément aux plans déposés et suivant les conditions techniques du présent cahier spécial des charges ; - le raccordement et le câblage externe (MT, 3kV, BT, contrôle-commande,…) de matériel électrique fourni par Infrabel dans le cadre d'un marché de fourniture séparé (transformateurs, redresseurs, poste MT, poste 3 kV, …) ; - la fourniture et la pose d'armoires BT ; - la fourniture et la pose de batteries 110Vdc ; - la fourniture et pose d'une installation photovoltaïque ; - la réalisation des installations d'éclairage, prises de courant, détection incendie et intrusion ; - le raccordement électrique BT de différents appareils livrés avec les bâtiments (chauffage, pompe, …) ; - les essais, la parfaite mise en état et la mise en service de la sous-station en collaboration avec l'entreprise chargée de la fourniture du matériel livré par Infrabel."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Cahier Spécial des Charges n°57/43/4/26/106 - Equipement électrique de la sous-station de traction de Welkenraedt"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "05381d6c-cae7-49ea-bc01-b813fa2a640f",
-    "1dfe7675-5b10-4f99-a7f0-54abd4428a4e",
-    "d7beee56-74ea-45b1-b10b-d29bfbcc53b3"
-   ],
-   "noticeSubType": "17",
-   "nutsCodes": [
-    "BE335"
-   ],
-   "organisation": {
-    "organisationId": 17122,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "NL",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "FR",
-      "text": "Infrabel Projects South"
-     },
-     {
-      "language": "DE",
-      "text": "Infrabel Projects South"
-     }
-    ],
-    "tree": "200002.200014.4784.17122"
-   },
-   "procedureId": "5b55224c-aa5c-427c-b02c-631c3aabe8e5",
-   "publicationDate": "2026-12-16",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "5743426106_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a98d0011-5965-4996-92b0-ac621827ade9",
-   "publishedAt": [
-    "2026-12-16T08:37:46.060324",
-    "2026-11-13T00:00:46.017159",
-    "2026-11-16T10:42:45.848292"
-   ],
-   "referenceNumber": "5743426106_pub01",
-   "sentAt": [
-    "2026-12-16T08:37:46.060324",
-    "2026-11-13T00:00:46.017159",
-    "2026-11-16T10:42:45.848292"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-22T14:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "38000000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
-      },
-      {
-       "language": "NL",
-       "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
-      },
-      {
-       "language": "EN",
-       "text": "Laboratory, optical and precision equipments (excl. glasses)"
-      },
-      {
-       "language": "DE",
-       "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "38000000-5",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
-     },
-     {
-      "language": "NL",
-      "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
-     },
-     {
-      "language": "EN",
-      "text": "Laboratory, optical and precision equipments (excl. glasses)"
-     },
-     {
-      "language": "DE",
-      "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-16",
+   "dispatchDate": "2026-12-17",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
+      "text": "Het betreft de dagelijkse en periodieke reiniging van: het gemeentelijk zwembad met uitzondering van de zwembadkuip"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "AOZB26-7194",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "AOZB26-7194",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-16",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "AOZB26-7194 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "e1c1110b-3e9d-4a66-9813-a0bcde2fd19e"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE242"
-   ],
-   "organisation": {
-    "organisationId": 5132,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Katholieke Universiteit Leuven"
-     },
-     {
-      "language": "FR",
-      "text": "KU Leuven (universiteit)"
-     },
-     {
-      "language": "DE",
-      "text": "KU Leuven (universiteit)"
-     },
-     {
-      "language": "EN",
-      "text": "KU Leuven (universiteit)"
-     }
-    ],
-    "tree": "200004.200026.542.5132"
-   },
-   "procedureId": "7490fb81-53cd-40eb-92f1-0977edbf367d",
-   "publicationDate": "2026-12-16",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "AOZB26-7194_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "7f55bab0-6b9d-482b-bfbe-9c04ffe1f9d4",
-   "publishedAt": [
-    "2026-12-16T08:33:45.015102"
-   ],
-   "referenceNumber": "AOZB26-7194_pub01",
-   "sentAt": [
-    "2026-12-16T08:33:45.015102"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "72000000-5",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      },
-      {
-       "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
-      },
-      {
-       "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "72000000-5",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
-      "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-     },
-     {
-      "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
-     },
-     {
-      "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-16",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026",
+    "number": "PPP03N-1082/6210/CAD-2026-038",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026",
+    "referenceNumber": "PPP03N-1082/6210/CAD-2026-038",
     "titles": [
      {
-      "language": "FR",
-      "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+      "language": "NL",
+      "text": "Professionele reiniging Sint-Anna zwembad"
      }
     ]
    },
-   "insertionDate": "2026-11-18",
+   "insertionDate": "2026-12-17",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+       "language": "NL",
+       "text": "Het betreft de dagelijkse en periodieke reiniging van: het gemeentelijk zwembad met uitzondering van de zwembadkuip"
       }
      ],
      "reservedExecution": [
@@ -418,8 +124,8 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+       "language": "NL",
+       "text": "Professionele reiniging Sint-Anna zwembad"
       }
      ]
     }
@@ -428,142 +134,140 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "6e4a8f23-a138-4d32-8837-df722e8f55f1",
-    "23140b20-f73a-458f-97e5-fb5968dd14b3",
-    "050495c2-6dde-405d-ba36-bc6db148adbc"
+    "df5f6f35-482d-44b0-8fe5-4a68c2dff390"
    ],
    "noticeSubType": "16",
    "nutsCodes": [
-    "BE100"
+    "BE233"
    ],
    "organisation": {
-    "organisationId": 585,
+    "organisationId": 181,
     "organisationNames": [
      {
+      "language": "EN",
+      "text": "Maldegem"
+     },
+     {
       "language": "NL",
-      "text": "Université Libre de Bruxelles"
+      "text": "Maldegem"
      },
      {
       "language": "FR",
-      "text": "Université Libre de Bruxelles"
+      "text": "Maldegem"
      },
      {
       "language": "DE",
-      "text": "Université Libre de Bruxelles"
-     },
-     {
-      "language": "EN",
-      "text": "Université Libre de Bruxelles"
+      "text": "Maldegem"
      }
     ],
-    "tree": "200004.200026.585"
+    "tree": "200004.200021.181"
    },
-   "procedureId": "2c670b63-c3b3-4316-982c-f82036e2427c",
-   "publicationDate": "2026-12-16",
+   "procedureId": "750cea58-298c-4ad0-96a8-164addb59095",
+   "publicationDate": "2026-12-17",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026_001"
+    "PPP03N-1082/6210/CAD-2026-038_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8abc3739-22ff-4770-8233-20ec6dc987fb",
+   "publicationWorkspaceId": "4d04964a-c33f-4760-86fd-7f18c1621c45",
    "publishedAt": [
-    "2026-12-10T09:26:46.017045",
-    "2026-11-18T08:40:45.024043",
-    "2026-12-16T08:38:46.020811"
+    "2026-12-17T00:00:46.611548"
    ],
-   "referenceNumber": "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026_001",
+   "referenceNumber": "PPP03N-1082/6210/CAD-2026-038_001",
    "sentAt": [
-    "2026-12-10T09:26:46.017045",
-    "2026-11-18T08:40:45.024043",
-    "2026-12-16T08:38:46.020811"
+    "2026-12-17T00:00:46.611548"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-18T14:00:00"
-  }
- ],
- "exemple_attribution": [
+   "vaultSubmissionDeadline": "2027-01-19T10:00:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "38000000-5",
+     "code": "34221000-2",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
-      },
-      {
        "language": "NL",
-       "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
+       "text": "Mobiele containers voor bijzondere doeleinden"
       },
       {
        "language": "EN",
-       "text": "Laboratory, optical and precision equipments (excl. glasses)"
+       "text": "Special-purpose mobile containers"
+      },
+      {
+       "language": "FR",
+       "text": "Conteneurs mobiles à usage spécifique"
       },
       {
        "language": "DE",
-       "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
+       "text": "Fahrbare Großbehälter für besondere Zwecke"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "38000000-5",
+    "code": "34221000-2",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
-     },
-     {
       "language": "NL",
-      "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
+      "text": "Mobiele containers voor bijzondere doeleinden"
      },
      {
       "language": "EN",
-      "text": "Laboratory, optical and precision equipments (excl. glasses)"
+      "text": "Special-purpose mobile containers"
+     },
+     {
+      "language": "FR",
+      "text": "Conteneurs mobiles à usage spécifique"
      },
      {
       "language": "DE",
-      "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
+      "text": "Fahrbare Großbehälter für besondere Zwecke"
      }
     ]
    },
-   "dispatchDate": "2026-12-16",
+   "dispatchDate": "2026-12-17",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
+      "language": "FR",
+      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "AOZB26-7194",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "AOZB26-7194",
+    "number": "PPP13G-570/6186/2026-065",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP13G-570/6186/2026-065",
     "titles": [
      {
-      "language": "NL",
-      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
+      "language": "FR",
+      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
      }
     ]
    },
-   "insertionDate": "2026-12-16",
+   "insertionDate": "2026-12-17",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
+       "language": "FR",
+       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "AOZB26-7194 - 1"
+       "language": "FR",
+       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
       }
      ]
     }
@@ -572,51 +276,347 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "e1c1110b-3e9d-4a66-9813-a0bcde2fd19e"
+    "2bfc6f96-c471-4b7e-b88d-9922fb66422c"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE242"
+    "BE351"
    ],
    "organisation": {
-    "organisationId": 5132,
+    "organisationId": 2071,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Katholieke Universiteit Leuven"
-     },
-     {
-      "language": "FR",
-      "text": "KU Leuven (universiteit)"
-     },
-     {
-      "language": "DE",
-      "text": "KU Leuven (universiteit)"
+      "text": "Zone de Secours Namur Sud  DINAPHI"
      },
      {
       "language": "EN",
-      "text": "KU Leuven (universiteit)"
+      "text": "Zone de Secours namur Sud  DINAPHI"
+     },
+     {
+      "language": "FR",
+      "text": "Zone de Secours DINAPHI"
+     },
+     {
+      "language": "DE",
+      "text": "Zone de Secours DINAPHI"
      }
     ],
-    "tree": "200004.200026.542.5132"
+    "tree": "200004.200025.2071"
    },
-   "procedureId": "7490fb81-53cd-40eb-92f1-0977edbf367d",
-   "publicationDate": "2026-12-16",
+   "procedureId": "85ca29d0-7ec6-4783-a03a-3daaa4337b45",
+   "publicationDate": "2026-12-17",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "AOZB26-7194_pub01"
+    "PPP13G-570/6186/2026-065_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "7f55bab0-6b9d-482b-bfbe-9c04ffe1f9d4",
+   "publicationWorkspaceId": "511591a5-4eb2-4942-a944-e5873a02270e",
    "publishedAt": [
-    "2026-12-16T08:33:45.015102"
+    "2026-12-17T00:00:47.38825"
    ],
-   "referenceNumber": "AOZB26-7194_pub01",
+   "referenceNumber": "PPP13G-570/6186/2026-065_002",
    "sentAt": [
-    "2026-12-16T08:33:45.015102"
+    "2026-12-17T00:00:47.38825"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "34946231-8",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Klemplaten"
+      },
+      {
+       "language": "DE",
+       "text": "Klemmplatten"
+      },
+      {
+       "language": "FR",
+       "text": "Crapauds ferroviaires"
+      },
+      {
+       "language": "EN",
+       "text": "Rail clips"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "34946231-8",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Klemplaten"
+     },
+     {
+      "language": "DE",
+      "text": "Klemmplatten"
+     },
+     {
+      "language": "FR",
+      "text": "Crapauds ferroviaires"
+     },
+     {
+      "language": "EN",
+      "text": "Rail clips"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-17",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Crapauds SKL 12 - Raamovereenkomst van 1+1 jaar - Kwalificatie Y15 N°30"
+     },
+     {
+      "language": "FR",
+      "text": "Crapauds SKL 12 - Accord-cadre de 1+1 an - Qualification Y15 N°30"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D25",
+    "number": "0000826584",
+    "procurementProcedureType": "NEG_W_CALL_25",
+    "referenceNumber": "0000826584",
+    "specialPurchasingTechnique": "QUALIFICATION_SYSTEM",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Crapauds SKL 12"
+     },
+     {
+      "language": "FR",
+      "text": "Crapauds SKL 12"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-17",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Crapauds SKL 12"
+      },
+      {
+       "language": "FR",
+       "text": "Crapauds SKL 12"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "0000826584 - 1"
+      },
+      {
+       "language": "NL",
+       "text": "0000826584 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "26848f89-5ae7-41b2-a717-bb8b68ca0666"
+   ],
+   "noticeSubType": "30",
+   "nutsCodes": [
+    "BEZZZ"
+   ],
+   "organisation": {
+    "organisationId": 5863,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Infrabel - Goods & Services"
+     },
+     {
+      "language": "FR",
+      "text": "Infrabel - Goods & Services"
+     },
+     {
+      "language": "DE",
+      "text": "Infrabel - Goods & Services"
+     },
+     {
+      "language": "EN",
+      "text": "Infrabel - Goods & Services"
+     }
+    ],
+    "tree": "200002.200014.4784.5863"
+   },
+   "procedureId": "35c15008-bc9e-4967-99e5-1d312fc1b4f9",
+   "publicationDate": "2026-12-17",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "0000826584_Publicatie gunning"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "b77bc858-053b-43dd-bb21-021493ddf0aa",
+   "publishedAt": [
+    "2026-12-17T00:00:46.189736"
+   ],
+   "referenceNumber": "0000826584_Publicatie gunning",
+   "sentAt": [
+    "2026-12-17T00:00:46.189736"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "34221000-2",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Mobiele containers voor bijzondere doeleinden"
+      },
+      {
+       "language": "EN",
+       "text": "Special-purpose mobile containers"
+      },
+      {
+       "language": "FR",
+       "text": "Conteneurs mobiles à usage spécifique"
+      },
+      {
+       "language": "DE",
+       "text": "Fahrbare Großbehälter für besondere Zwecke"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "34221000-2",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Mobiele containers voor bijzondere doeleinden"
+     },
+     {
+      "language": "EN",
+      "text": "Special-purpose mobile containers"
+     },
+     {
+      "language": "FR",
+      "text": "Conteneurs mobiles à usage spécifique"
+     },
+     {
+      "language": "DE",
+      "text": "Fahrbare Großbehälter für besondere Zwecke"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-17",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP13G-570/6186/2026-065",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP13G-570/6186/2026-065",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-17",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "2bfc6f96-c471-4b7e-b88d-9922fb66422c"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE351"
+   ],
+   "organisation": {
+    "organisationId": 2071,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Zone de Secours Namur Sud  DINAPHI"
+     },
+     {
+      "language": "EN",
+      "text": "Zone de Secours namur Sud  DINAPHI"
+     },
+     {
+      "language": "FR",
+      "text": "Zone de Secours DINAPHI"
+     },
+     {
+      "language": "DE",
+      "text": "Zone de Secours DINAPHI"
+     }
+    ],
+    "tree": "200004.200025.2071"
+   },
+   "procedureId": "85ca29d0-7ec6-4783-a03a-3daaa4337b45",
+   "publicationDate": "2026-12-17",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP13G-570/6186/2026-065_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "511591a5-4eb2-4942-a944-e5873a02270e",
+   "publishedAt": [
+    "2026-12-17T00:00:47.38825"
+   ],
+   "referenceNumber": "PPP13G-570/6186/2026-065_002",
+   "sentAt": [
+    "2026-12-17T00:00:47.38825"
    ],
    "tedPublished": false
   }
