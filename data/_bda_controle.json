@@ -1,8 +1,9 @@
 {
  "meta": {
-  "totalCount": 299702
+  "totalCount": 299773
  },
  "types": [
+  "ACTIVE|10|['WORKS']",
   "ACTIVE|16|['SERVICES', 'WORKS']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
@@ -41,45 +42,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45212000-6",
+     "code": "45233222-1",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Gebouwen voor vrijetijdsbesteding, sport, cultuur, logies en restaurant"
-      },
-      {
        "language": "EN",
-       "text": "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants"
+       "text": "Paving and asphalting works"
       },
       {
        "language": "FR",
-       "text": "Travaux de construction de bâtiments destinés aux loisirs, aux sports, à la culture, à l'hébergement et de restaurants"
+       "text": "Travaux de pavage et de resurfaçage de chaussées"
+      },
+      {
+       "language": "NL",
+       "text": "Bestratings- en asfalteerwerkzaamheden"
       },
       {
        "language": "DE",
-       "text": "Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen"
+       "text": "Straßenpflaster- und Asphaltarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45212000-6",
+    "code": "45233222-1",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Gebouwen voor vrijetijdsbesteding, sport, cultuur, logies en restaurant"
-     },
-     {
       "language": "EN",
-      "text": "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants"
+      "text": "Paving and asphalting works"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction de bâtiments destinés aux loisirs, aux sports, à la culture, à l'hébergement et de restaurants"
+      "text": "Travaux de pavage et de resurfaçage de chaussées"
+     },
+     {
+      "language": "NL",
+      "text": "Bestratings- en asfalteerwerkzaamheden"
      },
      {
       "language": "DE",
-      "text": "Bauarbeiten für Gebäude, die der Freizeitgestaltung, dem Sport, der Kultur, der Unterbringung und Verpflegung dienen"
+      "text": "Straßenpflaster- und Asphaltarbeiten"
      }
     ]
    },
@@ -89,18 +90,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "AGB Bornem wenst het gemeenschapshuis, gelegen in de oude jongensschool te Jan Hammeneckerstraat 72 in Bornem, te verbouwen tot een locatie met polyvalente zalen en een kinderopvang. Hiertoe wordt het bijgebouw achteraan het perceel afgebroken en wordt er een nieuw gedeelte aan de straatkant gebouwd, dewelke d.m.v. een glazen passerelle verbonden wordt met het bestaande gedeelte. De site is kadastraal gekend als Bornem, 4e afdeling Mariekerke, sectie A, perceel 246/S3 en werd opgenomen in het inventaris onroerend erfgoed. Hiertoe werd een studie opgemaakt (historische kwaliteit), dewelke geraadpleegd kan worden in het stedenbouwkundig luik. Het nieuwe gebouw zal volgende functies omvatten: • 1 polyvalente zaal met keuken en toog (150 personen) in het gerenoveerd gedeelte • 1 buitenschoolse kinderopvang voor 25 kinderen op de benedenverdieping van het nieuwe gedeelte • 1 polyvalente zaal voor de tekenacademie/fotoclub/vergaderzaal voor 20 personen op de bovenverdieping van het nieuwe gedeelte Beide gebouwen zullen verwarmd en gekoeld worden d.m.v. een warmtepomp (1 per gebouw). Er zijn geen stookinstallaties aanwezig op de site. "
+      "text": "Beverstraat toeleggen van plantvakken Rioleringswerken: - Herstel dekplaat koker (1500x1000) Wegeniswerken: - Grondverzet - Parkeervakken in poreuze betonstraatstenen op waterdoorlatende steenslagfundering - Herplaatsen van betonstraatstenen Groenaanleg: - Teelaarde - Aanplantingen Groenbeheer"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP042-1106/6143/2026/021",
+    "number": "PPP01J-1354/6339/25053",
     "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP042-1106/6143/2026/021",
+    "referenceNumber": "PPP01J-1354/6339/25053",
     "titles": [
      {
       "language": "NL",
-      "text": "Aanstellen aannemer voor het verbouwen en uitbreiden van het gemeenschapshuis van Mariekerke"
+      "text": "Beverstraat toeleggen van plantvakken"
      }
     ]
    },
@@ -110,7 +111,7 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "AGB Bornem wenst het gemeenschapshuis, gelegen in de oude jongensschool te Jan Hammeneckerstraat 72 in Bornem, te verbouwen tot een locatie met polyvalente zalen en een kinderopvang. Hiertoe wordt het bijgebouw achteraan het perceel afgebroken en wordt er een nieuw gedeelte aan de straatkant gebouwd, dewelke d.m.v. een glazen passerelle verbonden wordt met het bestaande gedeelte. De site is kadastraal gekend als Bornem, 4e afdeling Mariekerke, sectie A, perceel 246/S3 en werd opgenomen in het inventaris onroerend erfgoed. Hiertoe werd een studie opgemaakt (historische kwaliteit), dewelke geraadpleegd kan worden in het stedenbouwkundig luik. Het nieuwe gebouw zal volgende functies omvatten: • 1 polyvalente zaal met keuken en toog (150 personen) in het gerenoveerd gedeelte • 1 buitenschoolse kinderopvang voor 25 kinderen op de benedenverdieping van het nieuwe gedeelte • 1 polyvalente zaal voor de tekenacademie/fotoclub/vergaderzaal voor 20 personen op de bovenverdieping van het nieuwe gedeelte Beide gebouwen zullen verwarmd en gekoeld worden d.m.v. een warmtepomp (1 per gebouw). Er zijn geen stookinstallaties aanwezig op de site. "
+       "text": "Beverstraat toeleggen van plantvakken  Rioleringswerken: - Herstel dekplaat koker (1500x1000) Wegeniswerken: - Grondverzet - Parkeervakken in poreuze betonstraatstenen op waterdoorlatende steenslagfundering - Herplaatsen van betonstraatstenen Groenaanleg: - Teelaarde - Aanplantingen Groenbeheer"
       }
      ],
      "reservedExecution": [
@@ -122,7 +123,7 @@
      "titles": [
       {
        "language": "NL",
-       "text": "Aanstellen aannemer voor het verbouwen en uitbreiden van het gemeenschapshuis van Mariekerke"
+       "text": "Beverstraat toeleggen van plantvakken"
       }
      ]
     }
@@ -131,274 +132,131 @@
     "WORKS"
    ],
    "noticeIds": [
-    "8db7333f-3691-4d15-b05b-ae71ebcbf21b"
+    "60b48244-e446-4d46-ac55-72338de5e1ca"
    ],
    "noticeSubType": "16",
    "nutsCodes": [
-    "BE212"
+    "BE231"
    ],
    "organisation": {
-    "organisationId": 695,
+    "organisationId": 570,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Bornem "
-     },
-     {
-      "language": "EN",
-      "text": "Bornem "
-     },
-     {
       "language": "NL",
-      "text": "Bornem "
+      "text": "Ninove"
      },
      {
       "language": "FR",
-      "text": "Bornem "
+      "text": "Ninove"
+     },
+     {
+      "language": "DE",
+      "text": "Ninove"
+     },
+     {
+      "language": "EN",
+      "text": "Ninove"
      }
     ],
-    "tree": "200004.200021.695"
+    "tree": "200004.200021.570"
    },
-   "procedureId": "c866da03-2c4e-4a3d-b1d4-198952910d60",
+   "procedureId": "47020a58-3541-4e6b-8187-07a387c7ec38",
    "publicationDate": "2026-12-16",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP042-1106/6143/2026/021_001"
+    "PPP01J-1354/6339/25053_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5668d4f4-77ae-43b5-acbe-963bb95bd847",
+   "publicationWorkspaceId": "d98f7d82-35f7-4b54-9664-214c2b3093bf",
    "publishedAt": [
-    "2026-12-16T00:00:46.766815"
+    "2026-12-16T00:00:49.207427"
    ],
-   "referenceNumber": "PPP042-1106/6143/2026/021_001",
+   "referenceNumber": "PPP01J-1354/6339/25053_001",
    "sentAt": [
-    "2026-12-16T00:00:46.766815"
+    "2026-12-16T00:00:49.207427"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-05T14:00:00"
+   "vaultSubmissionDeadline": "2027-01-18T09:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233120-6",
+     "code": "45000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de construction de routes"
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
       },
       {
-       "language": "NL",
-       "text": "Wegenbouwwerken"
+       "language": "FR",
+       "text": "Travaux de construction"
       },
       {
        "language": "EN",
-       "text": "Road construction works"
+       "text": "Construction work"
       },
       {
        "language": "DE",
-       "text": "Straßenbauarbeiten"
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45233120-6",
+    "code": "45000000-7",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux de construction de routes"
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
      },
      {
-      "language": "NL",
-      "text": "Wegenbouwwerken"
+      "language": "FR",
+      "text": "Travaux de construction"
      },
      {
       "language": "EN",
-      "text": "Road construction works"
+      "text": "Construction work"
      },
      {
       "language": "DE",
-      "text": "Straßenbauarbeiten"
+      "text": "Bauarbeiten"
      }
     ]
    },
    "dispatchDate": "2026-12-16",
    "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Deze opdracht omvat in hoofdzaak volgende werken: - plaatselijke opbraak steenslagverharding - aanleggen van nieuwe trage weg in beton (twee-sporen-pad) - verbeteren van toegang aanliggende percelen (opritten) - Inzaaien onverharde wegbermen  Inlichtingen in verband met de bescheiden die in het bijzonder op de aanneming van toepassing zijn kunnen genomen worden in de burelen van het studiebureau BV landmeterkantoor Carlier, Handelsstraat 4 te 8770 Ingelmunster; gedurende de diensturen van 08u.30 tot 12u.00 en steeds na afspraak (Ruben Carlier - tel.0472 05 61 27). "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP04X-797/6084/W/2025/428/2",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP04X-797/6084/W/2025/428/2",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Herinrichting fietsverbinding Nijverheidstraat"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-16",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Deze opdracht omvat in hoofdzaak volgende werken: - plaatselijke opbraak steenslagverharding - aanleggen van nieuwe trage weg in beton (twee-sporen-pad) - verbeteren van toegang aanliggende percelen (opritten) - Inzaaien onverharde wegbermen  Inlichtingen in verband met de bescheiden die in het bijzonder op de aanneming van toepassing zijn kunnen genomen worden in de burelen van het studiebureau BV landmeterkantoor Carlier, Handelsstraat 4 te 8770 Ingelmunster; gedurende de diensturen van 08u.30 tot 12u.00 en steeds na afspraak (Ruben Carlier - tel.0472 05 61 27). "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Herinrichting fietsverbinding Nijverheidstraat"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "faf4ba7a-862e-4630-8269-71bb6c5e7ca0"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE256"
-   ],
-   "organisation": {
-    "organisationId": 237,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Ingelmunster"
-     },
-     {
-      "language": "DE",
-      "text": "Ingelmunster"
-     },
-     {
-      "language": "NL",
-      "text": "Gemeente Ingelmunster"
-     },
-     {
-      "language": "EN",
-      "text": "Ingelmunster"
-     }
-    ],
-    "tree": "200004.200021.237"
-   },
-   "procedureId": "dfab3b48-6607-4747-a2c0-7be46bd474ef",
-   "publicationDate": "2026-12-16",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP04X-797/6084/W/2025/428/2_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "793b1b18-1e75-48b4-965c-7419c56c085b",
-   "publishedAt": [
-    "2026-12-16T00:00:46.20797"
-   ],
-   "referenceNumber": "PPP04X-797/6084/W/2025/428/2_002",
-   "sentAt": [
-    "2026-12-16T00:00:46.20797"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "71400000-2",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services d'urbanisme et d'architecture paysagère"
-      },
-      {
-       "language": "NL",
-       "text": "Dienstverlening op het gebied van stedenbouw en landschapsarchitectuur"
-      },
-      {
-       "language": "DE",
-       "text": "Stadtplanung und Landschaftsgestaltung"
-      },
-      {
-       "language": "EN",
-       "text": "Urban planning and landscape architectural services"
-      }
-     ]
+    "accreditations": {
+     "C": 5
     },
-    {
-     "code": "79311000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Uitvoeren van studies"
-      },
-      {
-       "language": "DE",
-       "text": "Umfragen"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'études"
-      },
-      {
-       "language": "EN",
-       "text": "Survey services"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "71400000-2",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Services d'urbanisme et d'architecture paysagère"
-     },
-     {
-      "language": "NL",
-      "text": "Dienstverlening op het gebied van stedenbouw en landschapsarchitectuur"
-     },
-     {
-      "language": "DE",
-      "text": "Stadtplanung und Landschaftsgestaltung"
-     },
-     {
-      "language": "EN",
-      "text": "Urban planning and landscape architectural services"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-16",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Opmaak RUP baseball Basvelden"
+      "text": "Aménagement et sécurisation de la rue Albert 1er et son Square à Péruwelz"
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "C",
+      "levels": [
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP0B9-698/6101/2026_DIE_RUPBASEBALL",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0B9-698/6101/2026_DIE_RUPBASEBALL",
+    "number": "SOF-MI-O8.06.01-25-5603",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "SOF-MI-O8.06.01-25-5603",
     "titles": [
      {
-      "language": "NL",
-      "text": "Opmaak RUP baseball Basvelden"
+      "language": "FR",
+      "text": "N60 – Aménagement et sécurisation de la rue Albert 1er et son Square"
      }
     ]
    },
@@ -407,8 +265,8 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Opmaak RUP baseball Basvelden"
+       "language": "FR",
+       "text": "Aménagement et sécurisation de la rue Albert 1er et son Square à Péruwelz"
       }
      ],
      "reservedExecution": [
@@ -419,61 +277,198 @@
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Opmaak RUP baseball Basvelden"
+       "language": "FR",
+       "text": "SOF-MI-O8.06.01-25-5603 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "9d845e7a-846a-4eda-93b1-45cbeaaf8660"
+    "3eeb09cf-3291-4efe-a758-1e031f974cd5"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE224"
+    "BE328"
    ],
    "organisation": {
-    "organisationId": 479,
+    "organisationId": 6347,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Zonhoven"
+      "language": "NL",
+      "text": "Direction des Routes de Mons"
      },
      {
       "language": "EN",
-      "text": "Zonhoven"
-     },
-     {
-      "language": "NL",
-      "text": "Gemeente Zonhoven"
+      "text": "Direction des Routes de Mons"
      },
      {
       "language": "FR",
-      "text": "Zonhoven"
+      "text": "SPW-O8.06.01 - Direction des Routes de Mons"
+     },
+     {
+      "language": "DE",
+      "text": "Direction des Routes de Mons"
      }
     ],
-    "tree": "200004.200021.479"
+    "tree": "200003.200016.123.5442.6347"
    },
-   "procedureId": "f76a4938-82f4-4dfd-bdca-7de7e6b0f5ac",
+   "procedureId": "1aab9ce5-a17f-4219-8f55-a5064c4fcbcc",
+   "publicationDate": "2026-12-16",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "SOF-MI-O8.06.01-25-5603_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "60f4db98-bb81-4def-aef3-7414e3ae5861",
+   "publishedAt": [
+    "2026-12-16T00:00:48.556727"
+   ],
+   "referenceNumber": "SOF-MI-O8.06.01-25-5603_pub01",
+   "sentAt": [
+    "2026-12-16T00:00:48.556727"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-26T11:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "15882000-4",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Dietetic products"
+      },
+      {
+       "language": "FR",
+       "text": "Produits diététiques"
+      },
+      {
+       "language": "NL",
+       "text": "Dieetproducten"
+      },
+      {
+       "language": "DE",
+       "text": "Diätetische Erzeugnisse"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "15882000-4",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Dietetic products"
+     },
+     {
+      "language": "FR",
+      "text": "Produits diététiques"
+     },
+     {
+      "language": "NL",
+      "text": "Dieetproducten"
+     },
+     {
+      "language": "DE",
+      "text": "Diätetische Erzeugnisse"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-16",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Levering dieetvoeding"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP099-454/6165/2026200",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP099-454/6165/2026200",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Levering dieetvoeding"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-16",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Levering dieetvoeding"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Levering dieetvoeding"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "cc37f96f-c1c6-485a-a490-fea44cdcdfac"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE232"
+   ],
+   "organisation": {
+    "organisationId": 502,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Lebbeke"
+     },
+     {
+      "language": "DE",
+      "text": "Lebbeke"
+     },
+     {
+      "language": "FR",
+      "text": "Lebbeke"
+     },
+     {
+      "language": "NL",
+      "text": "Lebbeke"
+     }
+    ],
+    "tree": "200004.200021.502"
+   },
+   "procedureId": "95799669-6e58-46f7-8441-8349a63e4b6d",
    "publicationDate": "2026-12-16",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0B9-698/6101/2026_DIE_RUPBASEBALL_002"
+    "PPP099-454/6165/2026200_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "60dc7824-8393-4b6e-a519-0144452099e2",
+   "publicationWorkspaceId": "3d34a05b-2ea2-4633-9330-bde3173c0877",
    "publishedAt": [
-    "2026-12-16T00:00:45.049317"
+    "2026-12-16T00:00:45.432566"
    ],
-   "referenceNumber": "PPP0B9-698/6101/2026_DIE_RUPBASEBALL_002",
+   "referenceNumber": "PPP099-454/6165/2026200_002",
    "sentAt": [
-    "2026-12-16T00:00:45.049317"
+    "2026-12-16T00:00:45.432566"
    ],
    "tedPublished": false
   }
@@ -482,45 +477,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233120-6",
+     "code": "15882000-4",
      "descriptions": [
       {
+       "language": "EN",
+       "text": "Dietetic products"
+      },
+      {
        "language": "FR",
-       "text": "Travaux de construction de routes"
+       "text": "Produits diététiques"
       },
       {
        "language": "NL",
-       "text": "Wegenbouwwerken"
-      },
-      {
-       "language": "EN",
-       "text": "Road construction works"
+       "text": "Dieetproducten"
       },
       {
        "language": "DE",
-       "text": "Straßenbauarbeiten"
+       "text": "Diätetische Erzeugnisse"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45233120-6",
+    "code": "15882000-4",
     "descriptions": [
      {
+      "language": "EN",
+      "text": "Dietetic products"
+     },
+     {
       "language": "FR",
-      "text": "Travaux de construction de routes"
+      "text": "Produits diététiques"
      },
      {
       "language": "NL",
-      "text": "Wegenbouwwerken"
-     },
-     {
-      "language": "EN",
-      "text": "Road construction works"
+      "text": "Dieetproducten"
      },
      {
       "language": "DE",
-      "text": "Straßenbauarbeiten"
+      "text": "Diätetische Erzeugnisse"
      }
     ]
    },
@@ -530,18 +525,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Deze opdracht omvat in hoofdzaak volgende werken: - plaatselijke opbraak steenslagverharding - aanleggen van nieuwe trage weg in beton (twee-sporen-pad) - verbeteren van toegang aanliggende percelen (opritten) - Inzaaien onverharde wegbermen  Inlichtingen in verband met de bescheiden die in het bijzonder op de aanneming van toepassing zijn kunnen genomen worden in de burelen van het studiebureau BV landmeterkantoor Carlier, Handelsstraat 4 te 8770 Ingelmunster; gedurende de diensturen van 08u.30 tot 12u.00 en steeds na afspraak (Ruben Carlier - tel.0472 05 61 27). "
+      "text": "Levering dieetvoeding"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP04X-797/6084/W/2025/428/2",
+    "number": "PPP099-454/6165/2026200",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP04X-797/6084/W/2025/428/2",
+    "referenceNumber": "PPP099-454/6165/2026200",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Herinrichting fietsverbinding Nijverheidstraat"
+      "text": "Levering dieetvoeding"
      }
     ]
    },
@@ -551,66 +547,66 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Deze opdracht omvat in hoofdzaak volgende werken: - plaatselijke opbraak steenslagverharding - aanleggen van nieuwe trage weg in beton (twee-sporen-pad) - verbeteren van toegang aanliggende percelen (opritten) - Inzaaien onverharde wegbermen  Inlichtingen in verband met de bescheiden die in het bijzonder op de aanneming van toepassing zijn kunnen genomen worden in de burelen van het studiebureau BV landmeterkantoor Carlier, Handelsstraat 4 te 8770 Ingelmunster; gedurende de diensturen van 08u.30 tot 12u.00 en steeds na afspraak (Ruben Carlier - tel.0472 05 61 27). "
+       "text": "Levering dieetvoeding"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Herinrichting fietsverbinding Nijverheidstraat"
+       "text": "Levering dieetvoeding"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "faf4ba7a-862e-4630-8269-71bb6c5e7ca0"
+    "cc37f96f-c1c6-485a-a490-fea44cdcdfac"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE256"
+    "BE232"
    ],
    "organisation": {
-    "organisationId": 237,
+    "organisationId": 502,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Ingelmunster"
+      "language": "EN",
+      "text": "Lebbeke"
      },
      {
       "language": "DE",
-      "text": "Ingelmunster"
+      "text": "Lebbeke"
+     },
+     {
+      "language": "FR",
+      "text": "Lebbeke"
      },
      {
       "language": "NL",
-      "text": "Gemeente Ingelmunster"
-     },
-     {
-      "language": "EN",
-      "text": "Ingelmunster"
+      "text": "Lebbeke"
      }
     ],
-    "tree": "200004.200021.237"
+    "tree": "200004.200021.502"
    },
-   "procedureId": "dfab3b48-6607-4747-a2c0-7be46bd474ef",
+   "procedureId": "95799669-6e58-46f7-8441-8349a63e4b6d",
    "publicationDate": "2026-12-16",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP04X-797/6084/W/2025/428/2_002"
+    "PPP099-454/6165/2026200_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "793b1b18-1e75-48b4-965c-7419c56c085b",
+   "publicationWorkspaceId": "3d34a05b-2ea2-4633-9330-bde3173c0877",
    "publishedAt": [
-    "2026-12-16T00:00:46.20797"
+    "2026-12-16T00:00:45.432566"
    ],
-   "referenceNumber": "PPP04X-797/6084/W/2025/428/2_002",
+   "referenceNumber": "PPP099-454/6165/2026200_002",
    "sentAt": [
-    "2026-12-16T00:00:46.20797"
+    "2026-12-16T00:00:45.432566"
    ],
    "tedPublished": false
   }
