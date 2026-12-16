@@ -1,21 +1,12 @@
 {
- "updated": "2026-12-16T17:01:53Z",
+ "updated": "2026-12-16T19:01:35Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 762,
- "kept": 311,
- "count": 4867,
+ "received": 738,
+ "kept": 303,
+ "count": 4868,
  "new_ids": [
-  "bda-2a56ae23-445c-4759-934e-bf6e4832f3cb",
-  "bda-b85c5199-99cd-439c-8a35-3d7675bf8153",
-  "bda-2223c61d-fe15-4abc-a9bd-e98369056b95",
-  "bda-7e6942f7-796f-4c80-8bcf-99fa33ed3964",
-  "bda-ca32b237-0d62-405d-b4f8-916afd697cb1",
-  "bda-2e8c6011-e302-4db4-ab7b-d729ddf827c2",
-  "bda-98afe9c0-d9e1-4868-bd5b-908f18f185dc",
-  "bda-4d405082-1fcb-4e2b-bf26-1a33774bef0d",
-  "bda-35835cef-b850-46f9-a21c-4aff6a1da30a",
-  "bda-3f69e3dd-0be4-4348-b910-2bd896908bc2"
+  "bda-e1afa145-8530-4c85-baab-cfe99f13107c"
  ],
  "records": [
   {
@@ -2516,6 +2507,27 @@
    "procedure": "2e20e0f5-993e-4248-bdda-3e1d09dd9fa3",
    "dossier": "26004",
    "first_seen": "2026-12-16T17:01:53Z"
+  },
+  {
+   "id": "bda-e1afa145-8530-4c85-baab-cfe99f13107c",
+   "source_type": "BDA",
+   "nom": "Project V0111011 - RWZI Bree - Vervangen pomp gecentrifugeerd slib",
+   "lieu": "Limbourg",
+   "province": "Limbourg",
+   "mo": "Aquafin NV - Directie Projectmanagement",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/e1afa145-8530-4c85-baab-cfe99f13107c",
+   "verif": "vérifié",
+   "verif_date": "2026-12-16",
+   "preuve": "Bulletin des Adjudications, réf. V0111011 (avis de marché, sous-type eForms 16), publié le 2026-12-16.",
+   "date_publication": "2026-12-16",
+   "cpv": "45252130",
+   "ted_ref": "",
+   "notes": "Project V0111011 - RWZI Bree - Vervangen pomp gecentrifugeerd slib. Voorwerp van de opdracht en uit te voeren werken: • Verwijderen van huidige toestellen slibtransport onder centrifuge naar slibsilo. • Verwijderen van PE-aanmaakunit 1 • Ongebruikte elektrische componenten verwijderen uit het ALSB e",
+   "procedure": "d7587029-9241-4d11-b929-66a5d70ee370",
+   "dossier": "V0111011",
+   "first_seen": "2026-12-16T19:01:35Z"
   },
   {
    "id": "bda-460b97b1-e500-4d68-8cc0-24a049a46a63",
@@ -6752,7 +6764,7 @@
    "verif_date": "2026-12-16",
    "preuve": "Bulletin des Adjudications, réf. RDGB-BRU-2024-232318-162 (attribution, sous-type eForms E4), publié le 2026-12-14.",
    "date_publication": "2026-12-14",
-   "cpv": "45000000,45111000,45300000,45400000,45331210,45420000,45440000,45343100,45310000,45210000,45214710,45324000,45430000",
+   "cpv": "45000000,45111000,45300000,45400000,45331210,45420000,45440000,45343100,45210000,45310000,45214710,45324000,45430000",
    "ted_ref": "",
    "notes": "Aménagement de l'entrée et construction de salles de réunion",
    "procedure": "49907358-07a3-43e4-9aa1-5dc807388786",

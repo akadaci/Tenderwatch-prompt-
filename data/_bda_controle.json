@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299925
+  "totalCount": 299926
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -29,7 +29,6 @@
   "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|34|['SUPPLIES']",
   "ACTIVE|34|['WORKS']",
-  "ACTIVE|7|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES', 'WORKS']",
   "ACTIVE|E3|['SERVICES']",
@@ -44,206 +43,63 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233222-1",
+     "code": "45234170-8",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Paving and asphalting works"
+       "language": "NL",
+       "text": "Bouwen van baanverdeelstations"
       },
       {
        "language": "FR",
-       "text": "Travaux de pavage et de resurfaçage de chaussées"
-      },
-      {
-       "language": "NL",
-       "text": "Bestratings- en asfalteerwerkzaamheden"
+       "text": "Travaux de construction de sous-stations électriques à usage ferroviaire"
       },
       {
        "language": "DE",
-       "text": "Straßenpflaster- und Asphaltarbeiten"
+       "text": "Bau von Unterwerken für Lokomotiven-Fahrstrom"
+      },
+      {
+       "language": "EN",
+       "text": "Locomotive-substations construction works"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45233222-1",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Paving and asphalting works"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de pavage et de resurfaçage de chaussées"
-     },
-     {
-      "language": "NL",
-      "text": "Bestratings- en asfalteerwerkzaamheden"
-     },
-     {
-      "language": "DE",
-      "text": "Straßenpflaster- und Asphaltarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-16",
-   "dossier": {
-    "accreditations": {},
+    "code": "45234170-8",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Beverstraat toeleggen van plantvakken Rioleringswerken: - Herstel dekplaat koker (1500x1000) Wegeniswerken: - Grondverzet - Parkeervakken in poreuze betonstraatstenen op waterdoorlatende steenslagfundering - Herplaatsen van betonstraatstenen Groenaanleg: - Teelaarde - Aanplantingen Groenbeheer"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP01J-1354/6339/25053",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP01J-1354/6339/25053",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Beverstraat toeleggen van plantvakken"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-16",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Beverstraat toeleggen van plantvakken  Rioleringswerken: - Herstel dekplaat koker (1500x1000) Wegeniswerken: - Grondverzet - Parkeervakken in poreuze betonstraatstenen op waterdoorlatende steenslagfundering - Herplaatsen van betonstraatstenen Groenaanleg: - Teelaarde - Aanplantingen Groenbeheer"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Beverstraat toeleggen van plantvakken"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "60b48244-e446-4d46-ac55-72338de5e1ca"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE231"
-   ],
-   "organisation": {
-    "organisationId": 570,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Ninove"
+      "text": "Bouwen van baanverdeelstations"
      },
      {
       "language": "FR",
-      "text": "Ninove"
+      "text": "Travaux de construction de sous-stations électriques à usage ferroviaire"
      },
      {
       "language": "DE",
-      "text": "Ninove"
+      "text": "Bau von Unterwerken für Lokomotiven-Fahrstrom"
      },
      {
       "language": "EN",
-      "text": "Ninove"
-     }
-    ],
-    "tree": "200004.200021.570"
-   },
-   "procedureId": "47020a58-3541-4e6b-8187-07a387c7ec38",
-   "publicationDate": "2026-12-16",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP01J-1354/6339/25053_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d98f7d82-35f7-4b54-9664-214c2b3093bf",
-   "publishedAt": [
-    "2026-12-16T00:00:49.207427"
-   ],
-   "referenceNumber": "PPP01J-1354/6339/25053_001",
-   "sentAt": [
-    "2026-12-16T00:00:49.207427"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-18T09:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
+      "text": "Locomotive-substations construction works"
      }
     ]
    },
    "dispatchDate": "2026-12-16",
    "dossier": {
     "accreditations": {
-     "C": 5
+     "P2": 4
     },
     "descriptions": [
      {
       "language": "FR",
-      "text": "Aménagement et sécurisation de la rue Albert 1er et son Square à Péruwelz"
+      "text": "Les travaux compris dans ce marché comprennent : - les études, l'élaboration des plans et des documents conformément à l'article 36 du présent cahier spécial des charges ; - la fourniture de tout le matériel nécessaire conformément aux plans déposés et suivant les conditions techniques du présent cahier spécial des charges ; - le raccordement et le câblage externe (MT, 3kV, BT, contrôle-commande,…) de matériel électrique fourni par Infrabel dans le cadre d'un marché de fourniture séparé (transformateurs, redresseurs, poste MT, poste 3 kV, …) ; - la fourniture et la pose d'armoires BT ; - la fourniture et la pose de batteries 110Vdc ; - la fourniture et pose d'une installation photovoltaïque ; - la réalisation des installations d'éclairage, prises de courant, détection incendie et intrusion ; - le raccordement électrique BT de différents appareils livrés avec les bâtiments (chauffage, pompe, …) ; - les essais, la parfaite mise en état et la mise en service de la sous-station en collaboration avec l'entreprise chargée de la fourniture du matériel livré par Infrabel."
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "C",
+      "categoryCode": "P2",
       "levels": [
-       5,
        4,
        3,
        2,
@@ -251,24 +107,24 @@
       ]
      }
     ],
-    "legalBasis": "D24",
-    "number": "SOF-MI-O8.06.01-25-5603",
+    "legalBasis": "D25",
+    "number": "5743426106",
     "procurementProcedureType": "OPEN",
-    "referenceNumber": "SOF-MI-O8.06.01-25-5603",
+    "referenceNumber": "5743426106",
     "titles": [
      {
       "language": "FR",
-      "text": "N60 – Aménagement et sécurisation de la rue Albert 1er et son Square"
+      "text": "Cahier Spécial des Charges n°57/43/4/26/106 - Equipement électrique de la sous-station de traction de Welkenraedt"
      }
     ]
    },
-   "insertionDate": "2026-12-16",
+   "insertionDate": "2026-11-13",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Aménagement et sécurisation de la rue Albert 1er et son Square à Péruwelz"
+       "text": "Les travaux compris dans ce marché comprennent : - les études, l'élaboration des plans et des documents conformément à l'article 36 du présent cahier spécial des charges ; - la fourniture de tout le matériel nécessaire conformément aux plans déposés et suivant les conditions techniques du présent cahier spécial des charges ; - le raccordement et le câblage externe (MT, 3kV, BT, contrôle-commande,…) de matériel électrique fourni par Infrabel dans le cadre d'un marché de fourniture séparé (transformateurs, redresseurs, poste MT, poste 3 kV, …) ; - la fourniture et la pose d'armoires BT ; - la fourniture et la pose de batteries 110Vdc ; - la fourniture et pose d'une installation photovoltaïque ; - la réalisation des installations d'éclairage, prises de courant, détection incendie et intrusion ; - le raccordement électrique BT de différents appareils livrés avec les bâtiments (chauffage, pompe, …) ; - les essais, la parfaite mise en état et la mise en service de la sous-station en collaboration avec l'entreprise chargée de la fourniture du matériel livré par Infrabel."
       }
      ],
      "reservedExecution": [
@@ -280,7 +136,7 @@
      "titles": [
       {
        "language": "FR",
-       "text": "SOF-MI-O8.06.01-25-5603 - 1"
+       "text": "Cahier Spécial des Charges n°57/43/4/26/106 - Equipement électrique de la sous-station de traction de Welkenraedt"
       }
      ]
     }
@@ -289,97 +145,103 @@
     "WORKS"
    ],
    "noticeIds": [
-    "3eeb09cf-3291-4efe-a758-1e031f974cd5"
+    "05381d6c-cae7-49ea-bc01-b813fa2a640f",
+    "1dfe7675-5b10-4f99-a7f0-54abd4428a4e",
+    "d7beee56-74ea-45b1-b10b-d29bfbcc53b3"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "17",
    "nutsCodes": [
-    "BE328"
+    "BE335"
    ],
    "organisation": {
-    "organisationId": 6347,
+    "organisationId": 17122,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Direction des Routes de Mons"
+      "language": "EN",
+      "text": "Infrabel Projects South"
      },
      {
-      "language": "EN",
-      "text": "Direction des Routes de Mons"
+      "language": "NL",
+      "text": "Infrabel Projects South"
      },
      {
       "language": "FR",
-      "text": "SPW-O8.06.01 - Direction des Routes de Mons"
+      "text": "Infrabel Projects South"
      },
      {
       "language": "DE",
-      "text": "Direction des Routes de Mons"
+      "text": "Infrabel Projects South"
      }
     ],
-    "tree": "200003.200016.123.5442.6347"
+    "tree": "200002.200014.4784.17122"
    },
-   "procedureId": "1aab9ce5-a17f-4219-8f55-a5064c4fcbcc",
+   "procedureId": "5b55224c-aa5c-427c-b02c-631c3aabe8e5",
    "publicationDate": "2026-12-16",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "SOF-MI-O8.06.01-25-5603_pub01"
+    "5743426106_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "60f4db98-bb81-4def-aef3-7414e3ae5861",
+   "publicationWorkspaceId": "a98d0011-5965-4996-92b0-ac621827ade9",
    "publishedAt": [
-    "2026-12-16T00:00:48.556727"
+    "2026-12-16T08:37:46.060324",
+    "2026-11-13T00:00:46.017159",
+    "2026-11-16T10:42:45.848292"
    ],
-   "referenceNumber": "SOF-MI-O8.06.01-25-5603_pub01",
+   "referenceNumber": "5743426106_pub01",
    "sentAt": [
-    "2026-12-16T00:00:48.556727"
+    "2026-12-16T08:37:46.060324",
+    "2026-11-13T00:00:46.017159",
+    "2026-11-16T10:42:45.848292"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-26T11:00:00"
+   "vaultSubmissionDeadline": "2026-12-22T14:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "15882000-4",
+     "code": "38000000-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Dietetic products"
-      },
-      {
        "language": "FR",
-       "text": "Produits diététiques"
+       "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
       },
       {
        "language": "NL",
-       "text": "Dieetproducten"
+       "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
+      },
+      {
+       "language": "EN",
+       "text": "Laboratory, optical and precision equipments (excl. glasses)"
       },
       {
        "language": "DE",
-       "text": "Diätetische Erzeugnisse"
+       "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "15882000-4",
+    "code": "38000000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Dietetic products"
-     },
-     {
       "language": "FR",
-      "text": "Produits diététiques"
+      "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
      },
      {
       "language": "NL",
-      "text": "Dieetproducten"
+      "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
+     },
+     {
+      "language": "EN",
+      "text": "Laboratory, optical and precision equipments (excl. glasses)"
      },
      {
       "language": "DE",
-      "text": "Diätetische Erzeugnisse"
+      "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
      }
     ]
    },
@@ -389,19 +251,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Levering dieetvoeding"
+      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP099-454/6165/2026200",
+    "number": "AOZB26-7194",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP099-454/6165/2026200",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "AOZB26-7194",
     "titles": [
      {
       "language": "NL",
-      "text": "Levering dieetvoeding"
+      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
      }
     ]
    },
@@ -411,13 +272,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Levering dieetvoeding"
+       "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Levering dieetvoeding"
+       "text": "AOZB26-7194 - 1"
       }
      ]
     }
@@ -426,98 +287,246 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "cc37f96f-c1c6-485a-a490-fea44cdcdfac"
+    "e1c1110b-3e9d-4a66-9813-a0bcde2fd19e"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE232"
+    "BE242"
    ],
    "organisation": {
-    "organisationId": 502,
+    "organisationId": 5132,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Lebbeke"
-     },
-     {
-      "language": "DE",
-      "text": "Lebbeke"
+      "language": "NL",
+      "text": "Katholieke Universiteit Leuven"
      },
      {
       "language": "FR",
-      "text": "Lebbeke"
+      "text": "KU Leuven (universiteit)"
      },
      {
-      "language": "NL",
-      "text": "Lebbeke"
+      "language": "DE",
+      "text": "KU Leuven (universiteit)"
+     },
+     {
+      "language": "EN",
+      "text": "KU Leuven (universiteit)"
      }
     ],
-    "tree": "200004.200021.502"
+    "tree": "200004.200026.542.5132"
    },
-   "procedureId": "95799669-6e58-46f7-8441-8349a63e4b6d",
+   "procedureId": "7490fb81-53cd-40eb-92f1-0977edbf367d",
    "publicationDate": "2026-12-16",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP099-454/6165/2026200_002"
+    "AOZB26-7194_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3d34a05b-2ea2-4633-9330-bde3173c0877",
+   "publicationWorkspaceId": "7f55bab0-6b9d-482b-bfbe-9c04ffe1f9d4",
    "publishedAt": [
-    "2026-12-16T00:00:45.432566"
+    "2026-12-16T08:33:45.015102"
    ],
-   "referenceNumber": "PPP099-454/6165/2026200_002",
+   "referenceNumber": "AOZB26-7194_pub01",
    "sentAt": [
-    "2026-12-16T00:00:45.432566"
+    "2026-12-16T08:33:45.015102"
    ],
    "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "NL",
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72000000-5",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "NL",
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-16",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+     }
+    ]
+   },
+   "insertionDate": "2026-11-18",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Désignation d’une plateforme en ligne spécialisée dans la diffusion d'offres d'emploi"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "6e4a8f23-a138-4d32-8837-df722e8f55f1",
+    "23140b20-f73a-458f-97e5-fb5968dd14b3",
+    "050495c2-6dde-405d-ba36-bc6db148adbc"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 585,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Université Libre de Bruxelles"
+     },
+     {
+      "language": "FR",
+      "text": "Université Libre de Bruxelles"
+     },
+     {
+      "language": "DE",
+      "text": "Université Libre de Bruxelles"
+     },
+     {
+      "language": "EN",
+      "text": "Université Libre de Bruxelles"
+     }
+    ],
+    "tree": "200004.200026.585"
+   },
+   "procedureId": "2c670b63-c3b3-4316-982c-f82036e2427c",
+   "publicationDate": "2026-12-16",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "8abc3739-22ff-4770-8233-20ec6dc987fb",
+   "publishedAt": [
+    "2026-12-10T09:26:46.017045",
+    "2026-11-18T08:40:45.024043",
+    "2026-12-16T08:38:46.020811"
+   ],
+   "referenceNumber": "PPP0LF-6041/6234/Plateforme_recrutement_SSRM.ULB_xd_2026_001",
+   "sentAt": [
+    "2026-12-10T09:26:46.017045",
+    "2026-11-18T08:40:45.024043",
+    "2026-12-16T08:38:46.020811"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-18T14:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "15882000-4",
+     "code": "38000000-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Dietetic products"
-      },
-      {
        "language": "FR",
-       "text": "Produits diététiques"
+       "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
       },
       {
        "language": "NL",
-       "text": "Dieetproducten"
+       "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
+      },
+      {
+       "language": "EN",
+       "text": "Laboratory, optical and precision equipments (excl. glasses)"
       },
       {
        "language": "DE",
-       "text": "Diätetische Erzeugnisse"
+       "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "15882000-4",
+    "code": "38000000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Dietetic products"
-     },
-     {
       "language": "FR",
-      "text": "Produits diététiques"
+      "text": "Équipements de laboratoire, d'optique et de précision (excepté les lunettes)"
      },
      {
       "language": "NL",
-      "text": "Dieetproducten"
+      "text": "Laboratoriuminstrumenten, optische en precisie-instrumenten (uitgezonderd brillen)"
+     },
+     {
+      "language": "EN",
+      "text": "Laboratory, optical and precision equipments (excl. glasses)"
      },
      {
       "language": "DE",
-      "text": "Diätetische Erzeugnisse"
+      "text": "Laborgeräte, optische Geräte und Präzisionsgeräte (außer Gläser)"
      }
     ]
    },
@@ -527,19 +536,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Levering dieetvoeding"
+      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP099-454/6165/2026200",
+    "number": "AOZB26-7194",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP099-454/6165/2026200",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "AOZB26-7194",
     "titles": [
      {
       "language": "NL",
-      "text": "Levering dieetvoeding"
+      "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
      }
     ]
    },
@@ -549,13 +557,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Levering dieetvoeding"
+       "text": "AOZB26-7194 - De levering en installatie van een plasma-optische-emissiespectroscopie (ICP-OES)"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Levering dieetvoeding"
+       "text": "AOZB26-7194 - 1"
       }
      ]
     }
@@ -564,51 +572,51 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "cc37f96f-c1c6-485a-a490-fea44cdcdfac"
+    "e1c1110b-3e9d-4a66-9813-a0bcde2fd19e"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE232"
+    "BE242"
    ],
    "organisation": {
-    "organisationId": 502,
+    "organisationId": 5132,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Lebbeke"
-     },
-     {
-      "language": "DE",
-      "text": "Lebbeke"
+      "language": "NL",
+      "text": "Katholieke Universiteit Leuven"
      },
      {
       "language": "FR",
-      "text": "Lebbeke"
+      "text": "KU Leuven (universiteit)"
      },
      {
-      "language": "NL",
-      "text": "Lebbeke"
+      "language": "DE",
+      "text": "KU Leuven (universiteit)"
+     },
+     {
+      "language": "EN",
+      "text": "KU Leuven (universiteit)"
      }
     ],
-    "tree": "200004.200021.502"
+    "tree": "200004.200026.542.5132"
    },
-   "procedureId": "95799669-6e58-46f7-8441-8349a63e4b6d",
+   "procedureId": "7490fb81-53cd-40eb-92f1-0977edbf367d",
    "publicationDate": "2026-12-16",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP099-454/6165/2026200_002"
+    "AOZB26-7194_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3d34a05b-2ea2-4633-9330-bde3173c0877",
+   "publicationWorkspaceId": "7f55bab0-6b9d-482b-bfbe-9c04ffe1f9d4",
    "publishedAt": [
-    "2026-12-16T00:00:45.432566"
+    "2026-12-16T08:33:45.015102"
    ],
-   "referenceNumber": "PPP099-454/6165/2026200_002",
+   "referenceNumber": "AOZB26-7194_pub01",
    "sentAt": [
-    "2026-12-16T00:00:45.432566"
+    "2026-12-16T08:33:45.015102"
    ],
    "tedPublished": false
   }
