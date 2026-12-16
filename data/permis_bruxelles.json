@@ -1,11 +1,15 @@
 {
- "updated": "2026-12-16T11:02:00Z",
+ "updated": "2026-12-16T12:53:52Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 65,
- "kept": 9,
- "count": 330,
- "new_ids": [],
+ "received": 74,
+ "kept": 12,
+ "count": 333,
+ "new_ids": [
+  "nova-02/PU/2056536",
+  "nova-07/PU/2056446",
+  "nova-18/PU/2056406"
+ ],
  "records": [
   {
    "id": "nova-13/PU/2056389",
@@ -26,7 +30,7 @@
   {
    "id": "nova-04/PFD/2056529",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "Transformer des étages de bureaux désaffectés d'un bâtiment existant en une résidence pour étudiants avec 100 unités de logement. Le projet exclut l'activité commerciale sportive (Fitness) occupant ac",
    "lieu": "Avenue Louise 225, 1050 Bruxelles",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -58,7 +62,7 @@
   {
    "id": "nova-04/PFD/2056502",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "Travaux au sein du poste haute tension 36/11 kV de Buda, incluant notamment la démolition d'un bâtiment désaffecté, la modification de façades de bâtiments existants, le remplacement du portail d'accè",
    "lieu": "Chaussée de Buda 83, 1130 Bruxelles",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -86,6 +90,54 @@
    "date_publication": "2026-12-15",
    "notes": "Autorité : BUP",
    "first_seen": "2026-12-16T05:01:38Z"
+  },
+  {
+   "id": "nova-02/PU/2056536",
+   "source_type": "Permis",
+   "nom": "mettre en conformité le nombre de logements ainsi que modifier les lucarnes et l'annexe du rez-de-chaussée",
+   "lieu": "Avenue Roger Hainaut 10, 1160 Auderghem",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='02/PU/2056536'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-16",
+   "preuve": "Demande de permis 02/PU/2056536 reçue le 2026-12-15 (urban.brussels, service NOVA), surface projetée 546 m².",
+   "date_publication": "2026-12-15",
+   "notes": "Autorité : Auderghem",
+   "first_seen": "2026-12-16T12:53:52Z"
+  },
+  {
+   "id": "nova-07/PU/2056446",
+   "source_type": "Permis",
+   "nom": "Changement d’affectation d’un bureau en un logement (appartement 1 chambre) au rez-de-chaussée de l’immeuble situé avenue Van Volxem 302-304 (bâtiment A) à 1190 Forest",
+   "lieu": "Avenue Van Volxem 304, 1190 Forest",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='07/PU/2056446'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-16",
+   "preuve": "Demande de permis 07/PU/2056446 reçue le 2026-12-15 (urban.brussels, service NOVA), surface projetée 76 m².",
+   "date_publication": "2026-12-15",
+   "notes": "Autorité : Forest",
+   "first_seen": "2026-12-16T12:53:52Z"
+  },
+  {
+   "id": "nova-18/PU/2056406",
+   "source_type": "Permis",
+   "nom": "Transformation d'un immeuble de logement et d'une maison unifamiliale en équipement d'intérêt collectif (centre d'accueil pluridisciplinaire avec habitat inclusif solidaire)",
+   "lieu": "Rue Saint-Lambert 90, 1200 Woluwe-Saint-Lambert",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='18/PU/2056406'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-16",
+   "preuve": "Demande de permis 18/PU/2056406 reçue le 2026-12-15 (urban.brussels, service NOVA), surface projetée 741 m².",
+   "date_publication": "2026-12-15",
+   "notes": "Autorité : Woluwe-Saint-Lambert",
+   "first_seen": "2026-12-16T12:53:52Z"
   },
   {
    "id": "nova-12/PFD/2056374",
