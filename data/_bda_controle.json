@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 299926
+  "totalCount": 299927
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -54,12 +54,12 @@
        "text": "Travaux de construction de sous-stations électriques à usage ferroviaire"
       },
       {
-       "language": "DE",
-       "text": "Bau von Unterwerken für Lokomotiven-Fahrstrom"
-      },
-      {
        "language": "EN",
        "text": "Locomotive-substations construction works"
+      },
+      {
+       "language": "DE",
+       "text": "Bau von Unterwerken für Lokomotiven-Fahrstrom"
       }
      ]
     }
