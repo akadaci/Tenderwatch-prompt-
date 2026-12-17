@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300101
+  "totalCount": 300159
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -21,6 +21,7 @@
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|1|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
+  "ACTIVE|20|['SUPPLIES']",
   "ACTIVE|20|['WORKS']",
   "ACTIVE|21|['WORKS']",
   "ACTIVE|23|['WORKS']",
@@ -54,45 +55,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90911200-8",
+     "code": "72610000-9",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Reiniging van gebouwen"
+       "text": "Computerondersteuningsdiensten"
       },
       {
        "language": "DE",
-       "text": "Gebäudereinigung"
+       "text": "Computerunterstützung"
       },
       {
        "language": "EN",
-       "text": "Building-cleaning services"
+       "text": "Computer support services"
       },
       {
        "language": "FR",
-       "text": "Services de nettoyage de bâtiments"
+       "text": "Services d'assistance informatique"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "90911200-8",
+    "code": "72610000-9",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Reiniging van gebouwen"
+      "text": "Computerondersteuningsdiensten"
      },
      {
       "language": "DE",
-      "text": "Gebäudereinigung"
+      "text": "Computerunterstützung"
      },
      {
       "language": "EN",
-      "text": "Building-cleaning services"
+      "text": "Computer support services"
      },
      {
       "language": "FR",
-      "text": "Services de nettoyage de bâtiments"
+      "text": "Services d'assistance informatique"
      }
     ]
    },
@@ -101,19 +102,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Het betreft de dagelijkse en periodieke reiniging van: het gemeentelijk zwembad met uitzondering van de zwembadkuip"
+      "language": "FR",
+      "text": "Objet du marché de services : fourniture d’un contrat de support et de maintenance hardware & software pour le téléphérique de Huy ainsi que de paquets (renouvelables en cours de contrat) de jours de consultance assortis d’un SLA      • de 3 types :      i. support et maintenance hardware et software d’automates de ventes de tickets, incluant le hardware associé : écrans tactiles, imprimantes à ticket, terminaux de paiement, portillons commandés par relais, lecteurs de QRCode et Rfid, graveur de badges Rfid, etc.      ii. support, maintenance et évolution du code logiciel du backoffice et du pilotage des appareils ainsi que de la synchronisation avec la plateforme de vente en ligne de notre partenaire Elloha      iii. support et maintenance de PC Windows et du réseau local       • selon 2 modes :       a) durant la saison touristique : horaires élargis (de 9 heure à 17 heure), incluant aussi les samedi, dimanche et jours fériés. La saison touristique à Huy s’étend du premier week-end d’avril au dernier week-end d’octobre, et parfois les 1er et 2 novembre si ceux-ci tombent un week-end      b) hors période touristique : horaires de bureau   Commentaire : Externalisation du support et de la maintenance de l’équipement logiciel et matériel de gestion des tickets et de gestion bureautique au Téléphérique.  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP03N-1082/6210/CAD-2026-038",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP03N-1082/6210/CAD-2026-038",
+    "number": "PPP05X-4527/6231/2026-107",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP05X-4527/6231/2026-107",
     "titles": [
      {
-      "language": "NL",
-      "text": "Professionele reiniging Sint-Anna zwembad"
+      "language": "FR",
+      "text": "Externalisation du système informatique et du programme de gestion de la billetterie du téléphérique"
      }
     ]
    },
@@ -122,8 +123,8 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Het betreft de dagelijkse en periodieke reiniging van: het gemeentelijk zwembad met uitzondering van de zwembadkuip"
+       "language": "FR",
+       "text": "Objet du marché de services : fourniture d’un contrat de support et de maintenance hardware & software pour le téléphérique de Huy ainsi que de paquets (renouvelables en cours de contrat) de jours de consultance assortis d’un SLA      • de 3 types :      i. support et maintenance hardware et software d’automates de ventes de tickets, incluant le hardware associé : écrans tactiles, imprimantes à ticket, terminaux de paiement, portillons commandés par relais, lecteurs de QRCode et Rfid, graveur de badges Rfid, etc.      ii. support, maintenance et évolution du code logiciel du backoffice et du pilotage des appareils ainsi que de la synchronisation avec la plateforme de vente en ligne de notre partenaire Elloha      iii. support et maintenance de PC Windows et du réseau local       • selon 2 modes :       a) durant la saison touristique : horaires élargis (de 9 heure à 17 heure), incluant aussi les samedi, dimanche et jours fériés. La saison touristique à Huy s’étend du premier week-end d’avril au dernier week-end d’octobre, et parfois les 1er et 2 novembre si ceux-ci tombent un week-end      b) hors période touristique : horaires de bureau   Commentaire : Externalisation du support et de la maintenance de l’équipement logiciel et matériel de gestion des tickets et de gestion bureautique au Téléphérique.  "
       }
      ],
      "reservedExecution": [
@@ -134,8 +135,8 @@
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Professionele reiniging Sint-Anna zwembad"
+       "language": "FR",
+       "text": "Externalisation du système informatique et du programme de gestion de la billetterie du téléphérique"
       }
      ]
     }
@@ -144,97 +145,118 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "df5f6f35-482d-44b0-8fe5-4a68c2dff390"
+    "11b811e0-feef-4736-bb50-84f478b63f3e"
    ],
    "noticeSubType": "16",
    "nutsCodes": [
-    "BE233"
+    "BE331"
    ],
    "organisation": {
-    "organisationId": 181,
+    "organisationId": 400,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Maldegem"
+      "language": "FR",
+      "text": "Ville de Huy"
      },
      {
       "language": "NL",
-      "text": "Maldegem"
-     },
-     {
-      "language": "FR",
-      "text": "Maldegem"
+      "text": "Huy"
      },
      {
       "language": "DE",
-      "text": "Maldegem"
+      "text": "Huy"
+     },
+     {
+      "language": "EN",
+      "text": "Huy"
      }
     ],
-    "tree": "200004.200021.181"
+    "tree": "200004.200021.400"
    },
-   "procedureId": "750cea58-298c-4ad0-96a8-164addb59095",
+   "procedureId": "fb34f7bd-9f2b-49af-be15-38f6e4d5e638",
    "publicationDate": "2026-12-17",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP03N-1082/6210/CAD-2026-038_001"
+    "PPP05X-4527/6231/2026-107_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4d04964a-c33f-4760-86fd-7f18c1621c45",
+   "publicationWorkspaceId": "c415a5b2-8dcf-4c11-a58f-914b40e5b02c",
    "publishedAt": [
-    "2026-12-17T00:00:46.611548"
+    "2026-12-17T11:32:45.033355"
    ],
-   "referenceNumber": "PPP03N-1082/6210/CAD-2026-038_001",
+   "referenceNumber": "PPP05X-4527/6231/2026-107_001",
    "sentAt": [
-    "2026-12-17T00:00:46.611548"
+    "2026-12-17T11:32:45.033355"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-19T10:00:00"
+   "vaultSubmissionDeadline": "2027-01-19T12:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "34221000-2",
+     "code": "98371111-5",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Mobiele containers voor bijzondere doeleinden"
+       "language": "FR",
+       "text": "Services d'entretien de cimetières"
       },
       {
        "language": "EN",
-       "text": "Special-purpose mobile containers"
+       "text": "Cemetery maintenance services"
       },
       {
-       "language": "FR",
-       "text": "Conteneurs mobiles à usage spécifique"
+       "language": "NL",
+       "text": "Diensten voor het onderhouden van begraafplaatsen"
       },
       {
        "language": "DE",
-       "text": "Fahrbare Großbehälter für besondere Zwecke"
+       "text": "Pflege von Friedhofsanlagen"
+      }
+     ]
+    },
+    {
+     "code": "77312100-1",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services de désherbage"
+      },
+      {
+       "language": "EN",
+       "text": "Weed-killing services"
+      },
+      {
+       "language": "DE",
+       "text": "Unkrautvernichtung"
+      },
+      {
+       "language": "NL",
+       "text": "Onkruidverdelging"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "34221000-2",
+    "code": "77312100-1",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Mobiele containers voor bijzondere doeleinden"
+      "language": "FR",
+      "text": "Services de désherbage"
      },
      {
       "language": "EN",
-      "text": "Special-purpose mobile containers"
-     },
-     {
-      "language": "FR",
-      "text": "Conteneurs mobiles à usage spécifique"
+      "text": "Weed-killing services"
      },
      {
       "language": "DE",
-      "text": "Fahrbare Großbehälter für besondere Zwecke"
+      "text": "Unkrautvernichtung"
+     },
+     {
+      "language": "NL",
+      "text": "Onkruidverdelging"
      }
     ]
    },
@@ -244,18 +266,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+      "text": "Le présent marché a pour objet l’entretien des allées et des entre-tombes des cimetières de la Ville de Namur ainsi que des sépultures (désherbage, débroussaillage, taille et arrachage de la végétation présente) d’entretien communal.   Les cimetières concernés sont ceux de Bricgniot** (2 ha), Flawinne-Comognes** (1,6 ha), Flawinne-Centre* (63 a), Malonne* (1,2 ha), Saint-Marc* (72 a), Suarlée* (26 a), Temploux* (63 a), Vedrin-Centre* (81 a) et Vedrin Comognes* (35 a).   Selon les besoins, des interventions sont possibles dans les autres cimetières communaux dans la limite des crédits budgétaires disponibles. *cimetière végétalisé **cimetière mixte  Bricgniot – Rue de Gembloux à 5002 SAINT-SERVAIS Flawinne-Comognes – Rue Château des 4 Seigneurs à 5020 FLAWINNE Flawinne-Centre – Rue Vandy à 5020 FLAWINNE Malonne – Rue du Tombois, 11 à 5020 MALONNE Saint-Marc – Rue du Centre, 235 à 5003 SAINT-MARC Suarlée – Rue Maria de Dorlodot, 2 à 5020 SUARLEE Temploux – Route de Spy à 5020 TEMPLOUX Vedrin-Centre – Rue Gustave Guidet, 4 à 5020 VEDRIN Vedrin Comognes – Rue Alfred Brasseur, 66 à 5020 VEDRIN "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP13G-570/6186/2026-065",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP13G-570/6186/2026-065",
+    "number": "PPP0CH-5832/6168/MPFS 3110",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0CH-5832/6168/MPFS 3110",
     "titles": [
      {
       "language": "FR",
-      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+      "text": "Entretien des cimetières communaux sans produits phytosanitaires (2027-2028)"
      }
     ]
    },
@@ -265,7 +287,7 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+       "text": "Le présent marché a pour objet l’entretien des allées et des entre-tombes des cimetières de la Ville de Namur ainsi que des sépultures (désherbage, débroussaillage, taille et arrachage de la végétation présente) d’entretien communal.   Les cimetières concernés sont ceux de Bricgniot** (2 ha), Flawinne-Comognes** (1,6 ha), Flawinne-Centre* (63 a), Malonne* (1,2 ha), Saint-Marc* (72 a), Suarlée* (26 a), Temploux* (63 a), Vedrin-Centre* (81 a) et Vedrin Comognes* (35 a).   Selon les besoins, des interventions sont possibles dans les autres cimetières communaux dans la limite des crédits budgétaires disponibles. *cimetière végétalisé **cimetière mixte  Bricgniot – Rue de Gembloux à 5002 SAINT-SERVAIS Flawinne-Comognes – Rue Château des 4 Seigneurs à 5020 FLAWINNE Flawinne-Centre – Rue Vandy à 5020 FLAWINNE Malonne – Rue du Tombois, 11 à 5020 MALONNE Saint-Marc – Rue du Centre, 235 à 5003 SAINT-MARC Suarlée – Rue Maria de Dorlodot, 2 à 5020 SUARLEE Temploux – Route de Spy à 5020 TEMPLOUX Vedrin-Centre – Rue Gustave Guidet, 4 à 5020 VEDRIN Vedrin Comognes – Rue Alfred Brasseur, 66 à 5020 VEDRIN "
       }
      ],
      "reservedExecution": [
@@ -277,105 +299,106 @@
      "titles": [
       {
        "language": "FR",
-       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+       "text": "Entretien des cimetières communaux sans produits phytosanitaires (2027-2028)"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "2bfc6f96-c471-4b7e-b88d-9922fb66422c"
+    "12790622-a1eb-4de4-b59b-cb5a5824b7de"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE351"
+    "BE352"
    ],
    "organisation": {
-    "organisationId": 2071,
+    "organisationId": 381,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Zone de Secours Namur Sud  DINAPHI"
+      "text": "Namur"
      },
      {
       "language": "EN",
-      "text": "Zone de Secours namur Sud  DINAPHI"
+      "text": "Namur"
      },
      {
       "language": "FR",
-      "text": "Zone de Secours DINAPHI"
+      "text": "Namur"
      },
      {
       "language": "DE",
-      "text": "Zone de Secours DINAPHI"
+      "text": "Ville de Namur"
      }
     ],
-    "tree": "200004.200025.2071"
+    "tree": "200004.200021.381"
    },
-   "procedureId": "85ca29d0-7ec6-4783-a03a-3daaa4337b45",
+   "procedureId": "fc2eeb81-9dbe-447e-89a2-7b9d9f5432be",
    "publicationDate": "2026-12-17",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP13G-570/6186/2026-065_002"
+    "PPP0CH-5832/6168/MPFS 3110_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "511591a5-4eb2-4942-a944-e5873a02270e",
+   "publicationWorkspaceId": "dba2eb5a-8518-4c4a-ac13-b75d659c51c9",
    "publishedAt": [
-    "2026-12-17T00:00:47.38825"
+    "2026-12-17T11:33:45.014762"
    ],
-   "referenceNumber": "PPP13G-570/6186/2026-065_002",
+   "referenceNumber": "PPP0CH-5832/6168/MPFS 3110_001",
    "sentAt": [
-    "2026-12-17T00:00:47.38825"
+    "2026-12-17T11:33:45.014762"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-19T09:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "34946231-8",
+     "code": "85312310-5",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Klemplaten"
+       "language": "EN",
+       "text": "Guidance services"
       },
       {
        "language": "DE",
-       "text": "Klemmplatten"
+       "text": "Orientierungsdienste"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten voor begeleiding"
       },
       {
        "language": "FR",
-       "text": "Crapauds ferroviaires"
-      },
-      {
-       "language": "EN",
-       "text": "Rail clips"
+       "text": "Services d'orientation"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "34946231-8",
+    "code": "85312310-5",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Klemplaten"
+      "language": "EN",
+      "text": "Guidance services"
      },
      {
       "language": "DE",
-      "text": "Klemmplatten"
+      "text": "Orientierungsdienste"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten voor begeleiding"
      },
      {
       "language": "FR",
-      "text": "Crapauds ferroviaires"
-     },
-     {
-      "language": "EN",
-      "text": "Rail clips"
+      "text": "Services d'orientation"
      }
     ]
    },
@@ -385,27 +408,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Crapauds SKL 12 - Raamovereenkomst van 1+1 jaar - Kwalificatie Y15 N°30"
-     },
-     {
-      "language": "FR",
-      "text": "Crapauds SKL 12 - Accord-cadre de 1+1 an - Qualification Y15 N°30"
+      "text": "de opdracht betreft de ondersteuning van de stad Dendermonde en de Vlaamse investeringsmaatschappij PMV bij de uitwerking van een strategische communicatie- en participatieaanpak voor het project Kazerne.  "
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D25",
-    "number": "0000826584",
-    "procurementProcedureType": "NEG_W_CALL_25",
-    "referenceNumber": "0000826584",
-    "specialPurchasingTechnique": "QUALIFICATION_SYSTEM",
+    "legalBasis": "D24",
+    "number": "PPP005-2635/6185/2026/2635/dt",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP005-2635/6185/2026/2635/dt",
     "titles": [
      {
       "language": "NL",
-      "text": "Crapauds SKL 12"
-     },
-     {
-      "language": "FR",
-      "text": "Crapauds SKL 12"
+      "text": "Communicatieopdracht project Kazerne"
      }
     ]
    },
@@ -415,75 +429,66 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Crapauds SKL 12"
-      },
-      {
-       "language": "FR",
-       "text": "Crapauds SKL 12"
+       "text": "de opdracht betreft de ondersteuning van de stad Dendermonde en de Vlaamse investeringsmaatschappij PMV bij de uitwerking van een strategische communicatie- en participatieaanpak voor het project Kazerne.  "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "0000826584 - 1"
-      },
-      {
        "language": "NL",
-       "text": "0000826584 - 1"
+       "text": "Communicatieopdracht project Kazerne"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "26848f89-5ae7-41b2-a717-bb8b68ca0666"
+    "88b046e0-c16e-437a-b05c-6cfc96e54447"
    ],
-   "noticeSubType": "30",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BEZZZ"
+    "BE232"
    ],
    "organisation": {
-    "organisationId": 5863,
+    "organisationId": 219,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Infrabel - Goods & Services"
+      "text": "Dendermonde"
      },
      {
       "language": "FR",
-      "text": "Infrabel - Goods & Services"
+      "text": "Dendermonde"
      },
      {
       "language": "DE",
-      "text": "Infrabel - Goods & Services"
+      "text": "Dendermonde"
      },
      {
       "language": "EN",
-      "text": "Infrabel - Goods & Services"
+      "text": "Dendermonde"
      }
     ],
-    "tree": "200002.200014.4784.5863"
+    "tree": "200004.200021.219"
    },
-   "procedureId": "35c15008-bc9e-4967-99e5-1d312fc1b4f9",
+   "procedureId": "3bd44c51-706d-4bf1-aeb5-3035c752614c",
    "publicationDate": "2026-12-17",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "0000826584_Publicatie gunning"
+    "PPP005-2635/6185/2026/2635/dt_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b77bc858-053b-43dd-bb21-021493ddf0aa",
+   "publicationWorkspaceId": "5f4e2eb4-b7af-4e1b-9407-c39cc37eee32",
    "publishedAt": [
-    "2026-12-17T00:00:46.189736"
+    "2026-12-17T11:32:45.844449"
    ],
-   "referenceNumber": "0000826584_Publicatie gunning",
+   "referenceNumber": "PPP005-2635/6185/2026/2635/dt_003",
    "sentAt": [
-    "2026-12-17T00:00:46.189736"
+    "2026-12-17T11:32:45.844449"
    ],
    "tedPublished": false
   }
@@ -492,45 +497,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "34221000-2",
+     "code": "85312310-5",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Mobiele containers voor bijzondere doeleinden"
-      },
-      {
        "language": "EN",
-       "text": "Special-purpose mobile containers"
-      },
-      {
-       "language": "FR",
-       "text": "Conteneurs mobiles à usage spécifique"
+       "text": "Guidance services"
       },
       {
        "language": "DE",
-       "text": "Fahrbare Großbehälter für besondere Zwecke"
+       "text": "Orientierungsdienste"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten voor begeleiding"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'orientation"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "34221000-2",
+    "code": "85312310-5",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Mobiele containers voor bijzondere doeleinden"
-     },
-     {
       "language": "EN",
-      "text": "Special-purpose mobile containers"
-     },
-     {
-      "language": "FR",
-      "text": "Conteneurs mobiles à usage spécifique"
+      "text": "Guidance services"
      },
      {
       "language": "DE",
-      "text": "Fahrbare Großbehälter für besondere Zwecke"
+      "text": "Orientierungsdienste"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten voor begeleiding"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'orientation"
      }
     ]
    },
@@ -539,19 +544,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+      "language": "NL",
+      "text": "de opdracht betreft de ondersteuning van de stad Dendermonde en de Vlaamse investeringsmaatschappij PMV bij de uitwerking van een strategische communicatie- en participatieaanpak voor het project Kazerne.  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP13G-570/6186/2026-065",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP13G-570/6186/2026-065",
+    "number": "PPP005-2635/6185/2026/2635/dt",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP005-2635/6185/2026/2635/dt",
     "titles": [
      {
-      "language": "FR",
-      "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+      "language": "NL",
+      "text": "Communicatieopdracht project Kazerne"
      }
     ]
    },
@@ -560,73 +565,67 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+       "language": "NL",
+       "text": "de opdracht betreft de ondersteuning van de stad Dendermonde en de Vlaamse investeringsmaatschappij PMV bij de uitwerking van een strategische communicatie- en participatieaanpak voor het project Kazerne.  "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Achat, montage et raccordement d'un module de conteneurs aménagés"
+       "language": "NL",
+       "text": "Communicatieopdracht project Kazerne"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "2bfc6f96-c471-4b7e-b88d-9922fb66422c"
+    "88b046e0-c16e-437a-b05c-6cfc96e54447"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE351"
+    "BE232"
    ],
    "organisation": {
-    "organisationId": 2071,
+    "organisationId": 219,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Zone de Secours Namur Sud  DINAPHI"
-     },
-     {
-      "language": "EN",
-      "text": "Zone de Secours namur Sud  DINAPHI"
+      "text": "Dendermonde"
      },
      {
       "language": "FR",
-      "text": "Zone de Secours DINAPHI"
+      "text": "Dendermonde"
      },
      {
       "language": "DE",
-      "text": "Zone de Secours DINAPHI"
+      "text": "Dendermonde"
+     },
+     {
+      "language": "EN",
+      "text": "Dendermonde"
      }
     ],
-    "tree": "200004.200025.2071"
+    "tree": "200004.200021.219"
    },
-   "procedureId": "85ca29d0-7ec6-4783-a03a-3daaa4337b45",
+   "procedureId": "3bd44c51-706d-4bf1-aeb5-3035c752614c",
    "publicationDate": "2026-12-17",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP13G-570/6186/2026-065_002"
+    "PPP005-2635/6185/2026/2635/dt_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "511591a5-4eb2-4942-a944-e5873a02270e",
+   "publicationWorkspaceId": "5f4e2eb4-b7af-4e1b-9407-c39cc37eee32",
    "publishedAt": [
-    "2026-12-17T00:00:47.38825"
+    "2026-12-17T11:32:45.844449"
    ],
-   "referenceNumber": "PPP13G-570/6186/2026-065_002",
+   "referenceNumber": "PPP005-2635/6185/2026/2635/dt_003",
    "sentAt": [
-    "2026-12-17T00:00:47.38825"
+    "2026-12-17T11:32:45.844449"
    ],
    "tedPublished": false
   }
