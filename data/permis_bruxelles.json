@@ -1,16 +1,35 @@
 {
- "updated": "2026-12-17T11:01:51Z",
+ "updated": "2026-12-17T13:02:23Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 84,
- "kept": 16,
- "count": 338,
- "new_ids": [],
+ "received": 90,
+ "kept": 17,
+ "count": 340,
+ "new_ids": [
+  "nova-13/PU/2056703",
+  "nova-15/PFD/2056689"
+ ],
  "records": [
+  {
+   "id": "nova-13/PU/2056703",
+   "source_type": "Permis",
+   "nom": "Demande de permis pour la mise en conformité du commerce ainsi que de la façade avant de l’immeuble situé rue de la victoire n°223 à 1060 Saint-Gilles.",
+   "lieu": "Rue de la Victoire 223, 1060 Saint-Gilles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='13/PU/2056703'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-17",
+   "preuve": "Demande de permis 13/PU/2056703 reçue le 2026-12-17 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-17",
+   "notes": "Autorité : Saint-Gilles",
+   "first_seen": "2026-12-17T13:02:23Z"
+  },
   {
    "id": "nova-19/PFD/2056695",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "Changer la destination d’un couvent en équipement d’intérêt collectif pour y établir des espaces d’hébergement de personnes en situation de déficience intellectuelle, avec espaces communautaires, pôle",
    "lieu": "Avenue du Chant d'Oiseau 2, 1150 Woluwe-Saint-Pierre",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -26,7 +45,7 @@
   {
    "id": "nova-04/PFD/2056687",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "La présente demande concerne uniquement la modification de l'immeuble 01, repris dans le permis existant n°04/GOU-PU/1755400, et n'affecte ni les autres immeubles du projet, ni les habitations unifami",
    "lieu": "Rue Bessie Coleman 22, 1130 Bruxelles",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -42,7 +61,7 @@
   {
    "id": "nova-19/PFD/2056686",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "Transformer avec extension une partie de l’ancien couvent du Chant d’Oiseau avec changement partiel de destination afin de créer 24 logements et un équipement médical de 233m2, mettre en conformité 34",
    "lieu": "Avenue des Franciscains 3a, 1150 Woluwe-Saint-Pierre",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -58,7 +77,7 @@
   {
    "id": "nova-14/PFD/2056625",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme délivré par le FD",
+   "nom": "Démolir 2 commerces (R+2+Toiture) et construire deux immeubles mixtes (R+6) comprenant 39 unités de logements et 2 commerces.",
    "lieu": "Chaussée de Louvain 37, 1210 Saint-Josse-ten-Noode",
    "type": "Permis d'urbanisme délivré par le FD",
    "mo": "",
@@ -70,6 +89,22 @@
    "date_publication": "2026-12-16",
    "notes": "Autorité : BUP",
    "first_seen": "2026-12-17T05:01:59Z"
+  },
+  {
+   "id": "nova-15/PFD/2056689",
+   "source_type": "Permis",
+   "nom": "Modifier le permis référencé 15/PFD/1956494, délivré le 7 décembre 2024 (Rénovation et extension d’un immeuble de bureau existant en un complexe de logements)",
+   "lieu": "Rue Colonel Bourg 105, 1030 Schaerbeek",
+   "type": "Permis d'urbanisme délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='15/PFD/2056689'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-17",
+   "preuve": "Demande de permis 15/PFD/2056689 reçue le 2026-12-16 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-16",
+   "notes": "Autorité : BUP",
+   "first_seen": "2026-12-17T13:02:23Z"
   },
   {
    "id": "nova-13/PU/2056389",
