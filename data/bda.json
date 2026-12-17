@@ -1,14 +1,11 @@
 {
- "updated": "2026-12-17T21:02:02Z",
+ "updated": "2026-12-17T21:32:13Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 1032,
  "kept": 427,
  "count": 4975,
- "new_ids": [
-  "bda-cb5d0337-3f82-4409-9657-52be89c12ec5",
-  "bda-e0998452-2279-4300-8726-381d6377a141"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-ce1f5e74-5584-4c54-894f-821d875c0169",
@@ -696,7 +693,7 @@
    "verif_date": "2026-12-17",
    "preuve": "Bulletin des Adjudications, réf. BRUGGE-2026-030-LD (avis de marché, sous-type eForms 16), publié le 2026-12-17.",
    "date_publication": "2026-12-17",
-   "cpv": "71410000,90711400,90711000",
+   "cpv": "71410000,90711000,90711400",
    "ted_ref": "",
    "notes": "Brugge wenst met deze opdracht 1 studiebureau aan te stellen voor het voldoen aan de plan-MER-procedure (het opmaken van de plan-MER-screening en de plan-MER) bij gemeentelijke stedenbouwkundige verordeningen en gemeentelijke Ruimtelijke Uitvoeringsplannen. Brugge beschikt vandaag over 3 gemeentelij",
    "procedure": "fbc9fc18-de80-462a-85e0-d92ae47b70ae",
@@ -1515,7 +1512,7 @@
    "verif_date": "2026-12-17",
    "preuve": "Bulletin des Adjudications, réf. PPP0KV-560/6136/2026_AH_USI (avis de marché, sous-type eForms 16), publié le 2026-12-17.",
    "date_publication": "2026-12-17",
-   "cpv": "45000000,45311200,45331000,45400000,45300000",
+   "cpv": "45000000,45311200,45400000,45331000,45300000",
    "ted_ref": "",
    "notes": "Le présent marché a pour objet la rénovation du service de soins intensifs du site d’Ath. Cette rénovation aura lieu au sein du service préalablement déménagé de son activité dans des locaux provisoirement aménagés à cet effet. Cependant, le lieu où se dérouleront les travaux est adjacent au bloc op",
    "procedure": "00a40c12-664a-450b-a688-ae6f2ef5c899",
@@ -9369,7 +9366,7 @@
    "verif_date": "2026-12-17",
    "preuve": "Bulletin des Adjudications, réf. RDGB-BRU-2024-232318-162 (attribution, sous-type eForms E4), publié le 2026-12-14.",
    "date_publication": "2026-12-14",
-   "cpv": "45000000,45111000,45300000,45400000,45331210,45420000,45440000,45343100,45210000,45310000,45214710,45324000,45430000",
+   "cpv": "45000000,45111000,45300000,45400000,45331210,45420000,45440000,45343100,45310000,45210000,45214710,45324000,45430000",
    "ted_ref": "",
    "notes": "Aménagement de l'entrée et construction de salles de réunion",
    "procedure": "49907358-07a3-43e4-9aa1-5dc807388786",
