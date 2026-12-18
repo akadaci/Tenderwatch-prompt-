@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300377
+  "totalCount": 300387
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -55,100 +55,8 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44131000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Rioolkolken"
-      },
-      {
-       "language": "EN",
-       "text": "Sewage chambers"
-      },
-      {
-       "language": "FR",
-       "text": "Chambres à eaux d'égouts"
-      },
-      {
-       "language": "DE",
-       "text": "Sinkkästen"
-      }
-     ]
-    },
-    {
-     "code": "44163130-0",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Sewer pipes"
-      },
-      {
-       "language": "FR",
-       "text": "Canalisations d'égouts"
-      },
-      {
-       "language": "NL",
-       "text": "Rioolbuizen"
-      },
-      {
-       "language": "DE",
-       "text": "Abzugsrohre"
-      }
-     ]
-    },
-    {
-     "code": "45432112-2",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Pose de pavage"
-      },
-      {
-       "language": "DE",
-       "text": "Verlegen von Bodenplatten"
-      },
-      {
-       "language": "NL",
-       "text": "Aanbrengen van bestrating"
-      },
-      {
-       "language": "EN",
-       "text": "Laying of paving"
-      }
-     ]
-    },
-    {
-     "code": "45454100-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de réfection"
-      },
-      {
-       "language": "EN",
-       "text": "Restoration work"
-      },
-      {
-       "language": "NL",
-       "text": "Restauratiewerkzaamheden"
-      },
-      {
-       "language": "DE",
-       "text": "Mit Instandsetzungsarbeiten verbundene Arbeiten"
-      }
-     ]
-    },
-    {
      "code": "44162000-3",
      "descriptions": [
-      {
-       "language": "NL",
-       "text": "Pijpleidingstelsels"
-      },
-      {
-       "language": "FR",
-       "text": "Tuyauterie"
-      },
       {
        "language": "EN",
        "text": "Piping"
@@ -156,6 +64,14 @@
       {
        "language": "DE",
        "text": "Rohrleitungssysteme"
+      },
+      {
+       "language": "FR",
+       "text": "Tuyauterie"
+      },
+      {
+       "language": "NL",
+       "text": "Pijpleidingstelsels"
       }
      ]
     },
@@ -163,20 +79,104 @@
      "code": "44163000-0",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Rohrleitungen und Formstücke"
-      },
-      {
-       "language": "EN",
-       "text": "Pipes and fittings"
-      },
-      {
        "language": "NL",
        "text": "Pijpen en fittings"
       },
       {
+       "language": "DE",
+       "text": "Rohrleitungen und Formstücke"
+      },
+      {
        "language": "FR",
        "text": "Tuyaux et raccords"
+      },
+      {
+       "language": "EN",
+       "text": "Pipes and fittings"
+      }
+     ]
+    },
+    {
+     "code": "44131000-7",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Sewage chambers"
+      },
+      {
+       "language": "DE",
+       "text": "Sinkkästen"
+      },
+      {
+       "language": "FR",
+       "text": "Chambres à eaux d'égouts"
+      },
+      {
+       "language": "NL",
+       "text": "Rioolkolken"
+      }
+     ]
+    },
+    {
+     "code": "45432112-2",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Verlegen von Bodenplatten"
+      },
+      {
+       "language": "EN",
+       "text": "Laying of paving"
+      },
+      {
+       "language": "NL",
+       "text": "Aanbrengen van bestrating"
+      },
+      {
+       "language": "FR",
+       "text": "Pose de pavage"
+      }
+     ]
+    },
+    {
+     "code": "44163130-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Rioolbuizen"
+      },
+      {
+       "language": "DE",
+       "text": "Abzugsrohre"
+      },
+      {
+       "language": "EN",
+       "text": "Sewer pipes"
+      },
+      {
+       "language": "FR",
+       "text": "Canalisations d'égouts"
+      }
+     ]
+    },
+    {
+     "code": "45454100-5",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Restoration work"
+      },
+      {
+       "language": "DE",
+       "text": "Mit Instandsetzungsarbeiten verbundene Arbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Restauratiewerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de réfection"
       }
      ]
     },
@@ -184,20 +184,20 @@
      "code": "45432100-5",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Aanbrengen en afwerken van vloeren"
-      },
-      {
        "language": "EN",
        "text": "Floor laying and covering work"
       },
       {
-       "language": "DE",
-       "text": "Bodenverlege- und Bodenbelagsarbeiten"
-      },
-      {
        "language": "FR",
        "text": "Travaux de pose de revêtements de sols"
+      },
+      {
+       "language": "NL",
+       "text": "Aanbrengen en afwerken van vloeren"
+      },
+      {
+       "language": "DE",
+       "text": "Bodenverlege- und Bodenbelagsarbeiten"
       }
      ]
     }
@@ -206,20 +206,20 @@
     "code": "45432100-5",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Aanbrengen en afwerken van vloeren"
-     },
-     {
       "language": "EN",
       "text": "Floor laying and covering work"
      },
      {
-      "language": "DE",
-      "text": "Bodenverlege- und Bodenbelagsarbeiten"
-     },
-     {
       "language": "FR",
       "text": "Travaux de pose de revêtements de sols"
+     },
+     {
+      "language": "NL",
+      "text": "Aanbrengen en afwerken van vloeren"
+     },
+     {
+      "language": "DE",
+      "text": "Bodenverlege- und Bodenbelagsarbeiten"
      }
     ]
    },
@@ -297,12 +297,12 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
-      },
-      {
        "language": "NL",
        "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
+      },
+      {
+       "language": "FR",
+       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
       }
      ]
     }
@@ -322,10 +322,6 @@
     "organisationId": 3,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Office Central d'Action Sociale et Culturelle"
-     },
-     {
       "language": "NL",
       "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
      },
@@ -336,6 +332,10 @@
      {
       "language": "EN",
       "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
+     },
+     {
+      "language": "DE",
+      "text": "Office Central d'Action Sociale et Culturelle"
      }
     ],
     "tree": "200002.200010.3"
@@ -370,20 +370,62 @@
      "code": "45421131-1",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Plaatsen van deuren"
-      },
-      {
        "language": "EN",
        "text": "Installation of doors"
       },
       {
+       "language": "FR",
+       "text": "Pose de portes"
+      },
+      {
+       "language": "NL",
+       "text": "Plaatsen van deuren"
+      },
+      {
        "language": "DE",
        "text": "Einbau von Türen"
+      }
+     ]
+    },
+    {
+     "code": "45332400-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Installeren van sanitair"
+      },
+      {
+       "language": "EN",
+       "text": "Sanitary fixture installation work"
       },
       {
        "language": "FR",
-       "text": "Pose de portes"
+       "text": "Travaux d'installation d'appareils sanitaires"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Sanitäreinrichtungen"
+      }
+     ]
+    },
+    {
+     "code": "45330000-9",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Installateurarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Plumbing and sanitary works"
+      },
+      {
+       "language": "NL",
+       "text": "Loodgieterswerk"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de plomberie"
       }
      ]
     },
@@ -391,26 +433,30 @@
      "code": "45422000-1",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Timmer- en schrijnwerk"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de charpenterie"
+       "language": "EN",
+       "text": "Carpentry installation work"
       },
       {
        "language": "DE",
        "text": "Zimmer- und Tischlerarbeiten"
       },
       {
-       "language": "EN",
-       "text": "Carpentry installation work"
+       "language": "NL",
+       "text": "Timmer- en schrijnwerk"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de charpenterie"
       }
      ]
     },
     {
      "code": "45332000-3",
      "descriptions": [
+      {
+       "language": "DE",
+       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
+      },
       {
        "language": "FR",
        "text": "Travaux de plomberie et de pose de conduits d'évacuation"
@@ -420,54 +466,8 @@
        "text": "Loodgieterswerk en leggen van afvoerbuizen"
       },
       {
-       "language": "DE",
-       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
-      },
-      {
        "language": "EN",
        "text": "Plumbing and drain-laying work"
-      }
-     ]
-    },
-    {
-     "code": "45332400-7",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installation von Sanitäreinrichtungen"
-      },
-      {
-       "language": "NL",
-       "text": "Installeren van sanitair"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation d'appareils sanitaires"
-      },
-      {
-       "language": "EN",
-       "text": "Sanitary fixture installation work"
-      }
-     ]
-    },
-    {
-     "code": "45330000-9",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de plomberie"
-      },
-      {
-       "language": "DE",
-       "text": "Installateurarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Loodgieterswerk"
-      },
-      {
-       "language": "EN",
-       "text": "Plumbing and sanitary works"
       }
      ]
     }
@@ -476,20 +476,20 @@
     "code": "45332400-7",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Installation von Sanitäreinrichtungen"
-     },
-     {
       "language": "NL",
       "text": "Installeren van sanitair"
+     },
+     {
+      "language": "EN",
+      "text": "Sanitary fixture installation work"
      },
      {
       "language": "FR",
       "text": "Travaux d'installation d'appareils sanitaires"
      },
      {
-      "language": "EN",
-      "text": "Sanitary fixture installation work"
+      "language": "DE",
+      "text": "Installation von Sanitäreinrichtungen"
      }
     ]
    },
@@ -523,12 +523,12 @@
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
-     },
-     {
       "language": "NL",
       "text": "Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
      }
     ]
    },
@@ -553,12 +553,12 @@
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "21042 - Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
-      },
-      {
        "language": "FR",
        "text": "21042 - Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
+      },
+      {
+       "language": "NL",
+       "text": "21042 - Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
       }
      ]
     }
@@ -578,10 +578,6 @@
     "organisationId": 3,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Office Central d'Action Sociale et Culturelle"
-     },
-     {
       "language": "NL",
       "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
      },
@@ -592,6 +588,10 @@
      {
       "language": "EN",
       "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
+     },
+     {
+      "language": "DE",
+      "text": "Office Central d'Action Sociale et Culturelle"
      }
     ],
     "tree": "200002.200010.3"
@@ -624,10 +624,6 @@
      "code": "45233222-1",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Paving and asphalting works"
-      },
-      {
        "language": "FR",
        "text": "Travaux de pavage et de resurfaçage de chaussées"
       },
@@ -638,6 +634,10 @@
       {
        "language": "DE",
        "text": "Straßenpflaster- und Asphaltarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Paving and asphalting works"
       }
      ]
     }
@@ -645,10 +645,6 @@
    "cpvMainCode": {
     "code": "45233222-1",
     "descriptions": [
-     {
-      "language": "EN",
-      "text": "Paving and asphalting works"
-     },
      {
       "language": "FR",
       "text": "Travaux de pavage et de resurfaçage de chaussées"
@@ -660,6 +656,10 @@
      {
       "language": "DE",
       "text": "Straßenpflaster- und Asphaltarbeiten"
+     },
+     {
+      "language": "EN",
+      "text": "Paving and asphalting works"
      }
     ]
    },
@@ -729,11 +729,11 @@
       "text": "Kampenhout"
      },
      {
-      "language": "EN",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
-      "language": "NL",
+      "language": "EN",
       "text": "Kampenhout"
      }
     ],
@@ -767,10 +767,6 @@
      "code": "45233222-1",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Paving and asphalting works"
-      },
-      {
        "language": "FR",
        "text": "Travaux de pavage et de resurfaçage de chaussées"
       },
@@ -781,6 +777,10 @@
       {
        "language": "DE",
        "text": "Straßenpflaster- und Asphaltarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Paving and asphalting works"
       }
      ]
     }
@@ -788,10 +788,6 @@
    "cpvMainCode": {
     "code": "45233222-1",
     "descriptions": [
-     {
-      "language": "EN",
-      "text": "Paving and asphalting works"
-     },
      {
       "language": "FR",
       "text": "Travaux de pavage et de resurfaçage de chaussées"
@@ -803,6 +799,10 @@
      {
       "language": "DE",
       "text": "Straßenpflaster- und Asphaltarbeiten"
+     },
+     {
+      "language": "EN",
+      "text": "Paving and asphalting works"
      }
     ]
    },
@@ -872,11 +872,11 @@
       "text": "Kampenhout"
      },
      {
-      "language": "EN",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
-      "language": "NL",
+      "language": "EN",
       "text": "Kampenhout"
      }
     ],
