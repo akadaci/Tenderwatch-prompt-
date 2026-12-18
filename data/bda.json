@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-18T21:01:52Z",
+ "updated": "2026-12-18T23:01:58Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 1056,
  "kept": 463,
  "count": 5059,
- "new_ids": [
-  "bda-fba2f541-b3fe-4504-8693-6e83beb86f5f"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-cdc264a9-a34f-4db7-84b3-96df01371890",
@@ -5903,7 +5901,7 @@
    "verif_date": "2026-12-18",
    "preuve": "Bulletin des Adjudications, réf. ARW-26-006 (attribution, sous-type eForms 29), publié le 2026-12-16.",
    "date_publication": "2026-12-16",
-   "cpv": "77310000,77312000,45233229,77314100,77341000,77211400,77211300,77315000,77211500,77312100",
+   "cpv": "77310000,77312100,45233229,77314100,77341000,77211400,77211300,77315000,77211500,77312000",
    "ted_ref": "ARW-26-006_pub02",
    "notes": "Het voorwerp van de opdracht is het uitvoeren van het groen- en netheidsonderhoud in district 4: Dender & Moervaart.",
    "procedure": "9308fb8f-e2c3-4b6d-8bae-f4df1de53845",
