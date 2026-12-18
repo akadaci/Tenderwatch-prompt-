@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-18T19:01:51Z",
+ "updated": "2026-12-18T19:16:44Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 1054,
- "kept": 461,
- "count": 5057,
+ "received": 1055,
+ "kept": 462,
+ "count": 5058,
  "new_ids": [
-  "bda-5f025967-27e2-4c08-bb5b-775b8fe5da73",
-  "bda-70509d7e-491d-4afb-923a-02a37cd694a7"
+  "bda-e0d09275-dd50-4323-b7d4-b87ba4b9384b"
  ],
  "records": [
   {
@@ -2720,6 +2719,27 @@
    "first_seen": "2026-12-18T19:01:51Z"
   },
   {
+   "id": "bda-e0d09275-dd50-4323-b7d4-b87ba4b9384b",
+   "source_type": "BDA",
+   "nom": "Réfection de l’étanchéité de la toiture du bâtiment B14",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Institut National des radioéléments",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/e0d09275-dd50-4323-b7d4-b87ba4b9384b",
+   "verif": "vérifié",
+   "verif_date": "2026-12-18",
+   "preuve": "Bulletin des Adjudications, réf. CT26-228 (attribution, sous-type eForms E4), publié le 2026-12-18.",
+   "date_publication": "2026-12-18",
+   "cpv": "45261214",
+   "ted_ref": "",
+   "notes": "Le présent marché a pour objet la réfection de l’étanchéité de la toiture du bâtiment B14. Les travaux ont pour objectif de garantir le maintien hors d’eau du bâtiment et la protection des bureaux et installations qui y sont hébergés pendant la période d’exploitation restante du bâtiment. Compte ten",
+   "procedure": "41547f66-5775-4c22-814b-2489c339bcf2",
+   "dossier": "CT26-228",
+   "first_seen": "2026-12-18T19:16:44Z"
+  },
+  {
    "id": "bda-ce1f5e74-5584-4c54-894f-821d875c0169",
    "source_type": "BDA",
    "nom": "Travaux de réparation de la toiture en zinc du bâtiment de la Mégisserie",
@@ -3384,7 +3404,7 @@
    "verif_date": "2026-12-18",
    "preuve": "Bulletin des Adjudications, réf. BRUGGE-2026-030-LD (avis de marché, sous-type eForms 16), publié le 2026-12-17.",
    "date_publication": "2026-12-17",
-   "cpv": "71410000,90711000,90711400",
+   "cpv": "71410000,90711400,90711000",
    "ted_ref": "",
    "notes": "Brugge wenst met deze opdracht 1 studiebureau aan te stellen voor het voldoen aan de plan-MER-procedure (het opmaken van de plan-MER-screening en de plan-MER) bij gemeentelijke stedenbouwkundige verordeningen en gemeentelijke Ruimtelijke Uitvoeringsplannen. Brugge beschikt vandaag over 3 gemeentelij",
    "procedure": "fbc9fc18-de80-462a-85e0-d92ae47b70ae",
