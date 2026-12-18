@@ -1,11 +1,12 @@
 {
  "meta": {
-  "totalCount": 300387
+  "totalCount": 300389
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
   "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|13|['SERVICES']",
+  "ACTIVE|16|['SERVICES', 'SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES', 'WORKS']",
   "ACTIVE|16|['SERVICES']",
@@ -297,12 +298,12 @@
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
-      },
-      {
        "language": "FR",
        "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
+      },
+      {
+       "language": "NL",
+       "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
       }
      ]
     }
@@ -454,12 +455,12 @@
      "code": "45332000-3",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
-      },
-      {
        "language": "FR",
        "text": "Travaux de plomberie et de pose de conduits d'évacuation"
+      },
+      {
+       "language": "DE",
+       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
       },
       {
        "language": "NL",
@@ -721,7 +722,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
@@ -729,7 +730,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
@@ -864,7 +865,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
@@ -872,7 +873,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
