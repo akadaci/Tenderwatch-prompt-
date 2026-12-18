@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T07:02:28Z",
+ "updated": "2026-12-18T07:14:02Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 921,
- "kept": 373,
+ "received": 922,
+ "kept": 374,
  "count": 5004,
  "new_ids": [],
  "records": [
@@ -783,6 +783,27 @@
    "procedure": "dc17ff20-5eb1-4593-a8e6-ce5b1ba78c86",
    "dossier": "PPP1MU-217/6169/2026/182",
    "first_seen": "2026-12-14T11:01:32Z"
+  },
+  {
+   "id": "bda-30c12fe2-56bd-4370-9f2c-f124df84cbd3",
+   "source_type": "BDA",
+   "nom": "Aanpassingen HVAC in het kantoorgebouw Jacob van Maerlantgebouw - VAC Brugge (2026/HFB/OP/172505)",
+   "lieu": "Flandre-Occidentale",
+   "province": "Flandre-Occidentale",
+   "mo": "Agentschap Facilitair Bedrijf",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/30c12fe2-56bd-4370-9f2c-f124df84cbd3",
+   "verif": "vérifié",
+   "verif_date": "2026-12-18",
+   "preuve": "Bulletin des Adjudications, réf. 2026/HFB/OP/172505 (avis de marché, sous-type eForms 16), publié le 2026-12-18.",
+   "date_publication": "2026-12-18",
+   "cpv": "45331000",
+   "ted_ref": "",
+   "notes": "Er zijn aanpassingen nodig aan de HVAC om voldoende ventilatiedebieten te behalen in nieuwe lokalen en om het comfort te verhogen. Er zijn verlaagde plafonds. De werken betreffen voornamelijk het plaatsen van luchtkanalen, roosters en kleppen – aanpassen elektrische borden – plaatsen van conditioner",
+   "procedure": "c988fa9a-801e-4753-8985-6f8d1312b538",
+   "dossier": "2026/HFB/OP/172505",
+   "first_seen": "2026-11-03T13:01:52Z"
   },
   {
    "id": "bda-ce1f5e74-5584-4c54-894f-821d875c0169",
@@ -40242,27 +40263,6 @@
    "procedure": "10c0cabe-7d16-458d-8dab-1f3b04e5bb40",
    "dossier": "PPP0BW-1225/6160/2026-895",
    "first_seen": "2026-10-14T10:01:41Z"
-  },
-  {
-   "id": "bda-30c12fe2-56bd-4370-9f2c-f124df84cbd3",
-   "source_type": "BDA",
-   "nom": "Aanpassingen HVAC in het kantoorgebouw Jacob van Maerlantgebouw - VAC Brugge (2026/HFB/OP/172505)",
-   "lieu": "Flandre-Occidentale",
-   "province": "Flandre-Occidentale",
-   "mo": "Agentschap Facilitair Bedrijf",
-   "etape": 4,
-   "sur_ted": false,
-   "source": "https://www.publicprocurement.be/publication-workspaces/30c12fe2-56bd-4370-9f2c-f124df84cbd3",
-   "verif": "vérifié",
-   "verif_date": "2026-11-21",
-   "preuve": "Bulletin des Adjudications, réf. 2026/HFB/OP/172505 (avis de marché, sous-type eForms 16), publié le 2026-11-18.",
-   "date_publication": "2026-11-18",
-   "cpv": "45331000",
-   "ted_ref": "",
-   "notes": "Er zijn aanpassingen nodig aan de HVAC om voldoende ventilatiedebieten te behalen in nieuwe lokalen en om het comfort te verhogen. Er zijn verlaagde plafonds. De werken betreffen voornamelijk het plaatsen van luchtkanalen, roosters en kleppen – aanpassen elektrische borden – plaatsen van conditioner",
-   "procedure": "c988fa9a-801e-4753-8985-6f8d1312b538",
-   "dossier": "2026/HFB/OP/172505",
-   "first_seen": "2026-11-03T13:01:52Z"
   },
   {
    "id": "bda-25fac7d8-7c07-4f02-9fd7-ae57c314291c",
