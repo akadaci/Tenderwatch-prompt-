@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300340
+  "totalCount": 300356
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -55,295 +55,238 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "66172000-6",
+     "code": "44131000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Services de traitement des transactions financières et services de chambre de compensation"
-      },
-      {
-       "language": "DE",
-       "text": "Bearbeitung und Clearing von Finanzgeschäften"
+       "language": "NL",
+       "text": "Rioolkolken"
       },
       {
        "language": "EN",
-       "text": "Financial transaction processing and clearing-house services"
+       "text": "Sewage chambers"
       },
       {
-       "language": "NL",
-       "text": "Afhandelen van financiële transacties en clearingsdiensten"
+       "language": "FR",
+       "text": "Chambres à eaux d'égouts"
+      },
+      {
+       "language": "DE",
+       "text": "Sinkkästen"
       }
      ]
     },
     {
-     "code": "50000000-5",
+     "code": "44163130-0",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Reparatur- und Wartungsdienste"
-      },
-      {
        "language": "EN",
-       "text": "Repair and maintenance services"
-      },
-      {
-       "language": "NL",
-       "text": "Reparatie- en onderhoudsdiensten"
+       "text": "Sewer pipes"
       },
       {
        "language": "FR",
-       "text": "Services de réparation et d'entretien"
+       "text": "Canalisations d'égouts"
+      },
+      {
+       "language": "NL",
+       "text": "Rioolbuizen"
+      },
+      {
+       "language": "DE",
+       "text": "Abzugsrohre"
       }
      ]
     },
     {
-     "code": "30000000-9",
+     "code": "45432112-2",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
-      },
-      {
-       "language": "NL",
-       "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
+       "language": "FR",
+       "text": "Pose de pavage"
       },
       {
        "language": "DE",
-       "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
+       "text": "Verlegen von Bodenplatten"
+      },
+      {
+       "language": "NL",
+       "text": "Aanbrengen van bestrating"
+      },
+      {
+       "language": "EN",
+       "text": "Laying of paving"
+      }
+     ]
+    },
+    {
+     "code": "45454100-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de réfection"
+      },
+      {
+       "language": "EN",
+       "text": "Restoration work"
+      },
+      {
+       "language": "NL",
+       "text": "Restauratiewerkzaamheden"
+      },
+      {
+       "language": "DE",
+       "text": "Mit Instandsetzungsarbeiten verbundene Arbeiten"
+      }
+     ]
+    },
+    {
+     "code": "44162000-3",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Pijpleidingstelsels"
       },
       {
        "language": "FR",
-       "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
+       "text": "Tuyauterie"
+      },
+      {
+       "language": "EN",
+       "text": "Piping"
+      },
+      {
+       "language": "DE",
+       "text": "Rohrleitungssysteme"
+      }
+     ]
+    },
+    {
+     "code": "44163000-0",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Rohrleitungen und Formstücke"
+      },
+      {
+       "language": "EN",
+       "text": "Pipes and fittings"
+      },
+      {
+       "language": "NL",
+       "text": "Pijpen en fittings"
+      },
+      {
+       "language": "FR",
+       "text": "Tuyaux et raccords"
+      }
+     ]
+    },
+    {
+     "code": "45432100-5",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Aanbrengen en afwerken van vloeren"
+      },
+      {
+       "language": "EN",
+       "text": "Floor laying and covering work"
+      },
+      {
+       "language": "DE",
+       "text": "Bodenverlege- und Bodenbelagsarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de pose de revêtements de sols"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "30000000-9",
+    "code": "45432100-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
-     },
-     {
       "language": "NL",
-      "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
-     },
-     {
-      "language": "DE",
-      "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
-     },
-     {
-      "language": "FR",
-      "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Achat de terminaux de paiement pour les guichets en gare SNCB, associé à un contrat de maintenance de 8 ans pour le support technique de ceux-ci."
-     },
-     {
-      "language": "NL",
-      "text": "Aankoop van betaalterminals voor de loketten van NMBS-stations, gecombineerd met een onderhoudscontract van 8 jaar voor technische ondersteuning. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D25",
-    "number": "WS3367357282",
-    "procurementProcedureType": "NEG_WO_CALL_25",
-    "referenceNumber": "WS3367357282",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Achat de terminaux de paiement pour les guichets en gare SNCB, associé à un contrat de maintenance de 8 ans pour le support technique de ceux-ci."
-     },
-     {
-      "language": "NL",
-      "text": "Aankoop van betaalterminals voor de loketten van NMBS-stations, gecombineerd met een onderhoudscontract van 8 jaar voor technische ondersteuning."
-     }
-    ]
-   },
-   "insertionDate": "2026-11-16",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Achat de terminaux de paiement pour les guichets en gare SNCB, associé à un contrat de maintenance de 8 ans pour le support technique de ceux-ci."
-      },
-      {
-       "language": "NL",
-       "text": "Aankoop van betaalterminals voor de loketten van NMBS-stations, gecombineerd met een onderhoudscontract van 8 jaar voor technische ondersteuning. "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "WS3367357282 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "WS3367357282 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES",
-    "SUPPLIES",
-    "WORKS"
-   ],
-   "noticeIds": [
-    "263eab18-4eb0-492d-bc9f-309a0b3a6511",
-    "184c4c08-1231-47a8-b865-a61b028f55f8"
-   ],
-   "noticeSubType": "E3",
-   "nutsCodes": [
-    "BE"
-   ],
-   "organisation": {
-    "organisationId": 5631,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "NMBS-Procurement"
-     },
-     {
-      "language": "FR",
-      "text": "SNCB-Procurement"
-     },
-     {
-      "language": "DE",
-      "text": "SNCB-Procurement"
+      "text": "Aanbrengen en afwerken van vloeren"
      },
      {
       "language": "EN",
-      "text": "SNCB-Procurement"
-     }
-    ],
-    "tree": "200002.200014.4613.5631"
-   },
-   "procedureId": "994ec7ad-8ea9-4de5-91fb-5a2d14fbb588",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "WS3367357282_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "957d43a3-ac88-43ed-bc91-9e046b3d4675",
-   "publishedAt": [
-    "2026-12-18T09:38:45.034658",
-    "2026-11-16T15:10:45.22475"
-   ],
-   "referenceNumber": "WS3367357282_pub01",
-   "sentAt": [
-    "2026-12-18T09:38:45.034658",
-    "2026-11-16T15:10:45.22475"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-05T13:30:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45232400-6",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Bauarbeiten für Abwasserkanäle"
-      },
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden voor riool"
-      },
-      {
-       "language": "EN",
-       "text": "Sewer construction work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction d'égouts"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45232400-6",
-    "descriptions": [
+      "text": "Floor laying and covering work"
+     },
      {
       "language": "DE",
-      "text": "Bauarbeiten für Abwasserkanäle"
-     },
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden voor riool"
-     },
-     {
-      "language": "EN",
-      "text": "Sewer construction work"
+      "text": "Bodenverlege- und Bodenbelagsarbeiten"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction d'égouts"
+      "text": "Travaux de pose de revêtements de sols"
      }
     ]
    },
    "dispatchDate": "2026-12-18",
    "dossier": {
     "accreditations": {
-     "C1": 4
+     "D1": 1,
+     "D10": 1,
+     "D25": 1
     },
     "descriptions": [
      {
+      "language": "NL",
+      "text": "Deze huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor de werken van vervanging van buitenvloeren en afvoerleidingen werken in logementen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) voor in totaal 40 woningen in Beauvechain, 24 woningen in Hamme-Mille, 20 woningen in Piétrebais, 2 woningen in Grez-Doiceau en 15 woningen en 10 appartementen in Nijvel. Het betreft een contract van 1 jaar met jaarlijks de mogelijkheid om de opdracht onder exact dezelfde voorwaarden te verlengen en dit maximaal 3 keer (zie punt 2.5 van het bestek). De maximale waarde van de opdracht is €100.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of wanneer de laatst mogelijke verlenging eindigt."
+     },
+     {
       "language": "FR",
-      "text": "Le présent marché a pour objet  la « construction et mise en service d’égouttage prioritaires dans les rues Deplasse, Gérard Cossement, Prisonniers Politiques, boulevard des Alliés et drève des Préaches à Dottignies»"
+      "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de réfection de revêtements de sol extérieur et de tuyaux d’égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) pour un total de 40 maisons à Beauvechain, 24 maisons à Hamme-Mille, 20 maisons à Piétrebais, 2 maisons à Grez-Doiceau et 15 maisons ainsi que 10 appartements à Nivelles. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 100.000 €. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment où ce montant serait atteint soit à l'expiration de la dernière prolongation possible."
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "C1",
+      "categoryCode": "D1",
       "levels": [
-       4,
-       3,
-       2,
+       1
+      ]
+     },
+     {
+      "categoryCode": "D10",
+      "levels": [
+       1
+      ]
+     },
+     {
+      "categoryCode": "D25",
+      "levels": [
        1
       ]
      }
     ],
     "legalBasis": "D24",
-    "number": "IPALLE/BET/TL/P27206/2026/Deplasse",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "IPALLE/BET/TL/P27206/2026/Deplasse",
+    "number": "21041",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "21041",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "FR",
-      "text": "Travaux d'égouttage rues Deplasse, Cossement, des Prisonniers Politiques, bd des Alliés et Drève des Préaches à Mouscron"
+      "text": "Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
+     },
+     {
+      "language": "NL",
+      "text": "Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles "
      }
     ]
    },
-   "insertionDate": "2026-11-12",
+   "insertionDate": "2026-12-01",
    "lots": [
     {
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Deze huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor de werken van vervanging van buitenvloeren en afvoerleidingen werken in logementen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) voor in totaal 40 woningen in Beauvechain, 24 woningen in Hamme-Mille, 20 woningen in Piétrebais, 2 woningen in Grez-Doiceau en 15 woningen en 10 appartementen in Nijvel. Het betreft een contract van 1 jaar met jaarlijks de mogelijkheid om de opdracht onder exact dezelfde voorwaarden te verlengen en dit maximaal 3 keer (zie punt 2.5 van het bestek). De maximale waarde van de opdracht is €100.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of wanneer de laatst mogelijke verlenging eindigt."
+      },
+      {
        "language": "FR",
-       "text": "Le présent marché a pour objet la construction et mise en service d’égouttage prioritaires dans les rues Deplasse, Gérard Cossement, Prisonniers Politiques, boulevard des Alliés et drève des Préaches à Dottignies."
+       "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de réfection de revêtements de sol extérieur et de tuyaux d’égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) pour un total de 40 maisons à Beauvechain, 24 maisons à Hamme-Mille, 20 maisons à Piétrebais, 2 maisons à Grez-Doiceau et 15 maisons ainsi que 10 appartements à Nivelles. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 100.000 €. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment où ce montant serait atteint soit à l'expiration de la dernière prolongation possible."
       }
      ],
      "reservedExecution": [
@@ -355,7 +298,11 @@
      "titles": [
       {
        "language": "FR",
-       "text": "IPALLE/BET/TL/P27206/2026/Deplasse - 1"
+       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
+      },
+      {
+       "language": "NL",
+       "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
       }
      ]
     }
@@ -364,351 +311,594 @@
     "WORKS"
    ],
    "noticeIds": [
-    "c6673f85-e3cb-49cd-9e5a-8e1d55f77dd5",
-    "18f95eaf-e583-4912-93b3-869443b5d73f"
+    "def64f1c-4017-42be-a0bf-3798d999a4e6",
+    "84fb5477-fa56-47f4-815f-80040790d724"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E3",
    "nutsCodes": [
-    "BE328"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 550,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Ipalle"
-     },
-     {
-      "language": "DE",
-      "text": "Ipalle"
-     },
-     {
-      "language": "EN",
-      "text": "Ipalle"
-     },
-     {
-      "language": "FR",
-      "text": "Intercommunale de Gestion de l'Environnement"
-     }
-    ],
-    "tree": "200004.200023.550"
-   },
-   "procedureId": "8fe137e9-172e-4d5d-b033-bdbac045ec56",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "IPALLE/BET/TL/P27206/2026/Deplasse_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "49201d9d-bfef-4565-aa99-77e34b22e445",
-   "publishedAt": [
-    "2026-11-12T11:03:46.014964",
-    "2026-12-18T09:23:46.014662"
-   ],
-   "referenceNumber": "IPALLE/BET/TL/P27206/2026/Deplasse_pub01",
-   "sentAt": [
-    "2026-11-12T11:03:46.014964",
-    "2026-12-18T09:23:46.014662"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-07T09:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Les travaux consistent en :  Rue Béverée (Marche-en-Famenne) : - Création d’un trottoir (coté maison paire) en béton. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue Jean Jadot et Rue de l’Yser (On) - Création d’un trottoir en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux - Réaménagement du carrefour avec la rue Albert1er, Allée des Moineaux, Rue des Bûcherons et Rue Emile Herman  Rue Marlida (Marloie) : - Création d’un chemin réservé UNIdirectionnel (coté maison impaire) en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue des Sarts (Aye) : - Création d’un trottoir (coté école) en béton. - Pose d’un enduit superficiel sur la voirie "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP05F-1102/6219/2025-127",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP05F-1102/6219/2025-127",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Aménagements de trottoirs et sécurité 2025"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-18",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Les travaux consistent en :  Rue Béverée (Marche-en-Famenne) : - Création d’un trottoir (coté maison paire) en béton. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue Jean Jadot et Rue de l’Yser (On) - Création d’un trottoir en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux - Réaménagement du carrefour avec la rue Albert1er, Allée des Moineaux, Rue des Bûcherons et Rue Emile Herman  Rue Marlida (Marloie) : - Création d’un chemin réservé UNIdirectionnel (coté maison impaire) en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue des Sarts (Aye) : - Création d’un trottoir (coté école) en béton. - Pose d’un enduit superficiel sur la voirie "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Aménagements de trottoirs et sécurité 2025"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "4a3a5e91-0f81-4bd9-8951-44311312684a"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE343"
-   ],
-   "organisation": {
-    "organisationId": 255,
+    "organisationId": 3,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Marche-en-Famenne"
-     },
-     {
-      "language": "FR",
-      "text": "Marche-en-Famenne"
+      "text": "Office Central d'Action Sociale et Culturelle"
      },
      {
       "language": "NL",
-      "text": "Marche-en-Famenne"
+      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
+     },
+     {
+      "language": "FR",
+      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
      },
      {
       "language": "EN",
-      "text": "Marche-en-Famenne"
+      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
      }
     ],
-    "tree": "200004.200021.255"
+    "tree": "200002.200010.3"
    },
-   "procedureId": "f929dd1b-fe99-40d0-85a7-c47dc5e46aef",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP05F-1102/6219/2025-127_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "cf35b69a-5597-45dc-b42f-44d55ada12b8",
-   "publishedAt": [
-    "2026-12-18T09:34:46.026321"
-   ],
-   "referenceNumber": "PPP05F-1102/6219/2025-127_001",
-   "sentAt": [
-    "2026-12-18T09:34:46.026321"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-26T14:00:00"
-  }
- ],
- "exemple_attribution": [
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      },
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     },
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Marché public de travaux ayant pour objet le réaménagement de différents espaces de la Résidence Roger Decamps."
-     },
-     {
-      "language": "NL",
-      "text": "Overheidsopdracht voor werken met als de herinrichting van verschillende ruimtes van de Residentie Roger Decamps."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "MP26-053",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "MP26-053",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Travaux de réaménagement de différents espaces de la Résidence Roger Decamps"
-     },
-     {
-      "language": "NL",
-      "text": "WERKZAAMHEDEN VOOR DE HERINRICHTING VAN VERSCHILLENDE RUIMTES VAN DE RESIDENTIE ROGER DECAMPS"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-18",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Marché public de travaux ayant pour objet le réaménagement de différents espaces de la Résidence Roger Decamps."
-      },
-      {
-       "language": "NL",
-       "text": "Overheidsopdracht voor werken met als de herinrichting van verschillende ruimtes van de Residentie Roger Decamps."
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "MP26-053 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "MP26-053 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "20cc3af5-d3db-44e3-a3b1-2153c9e162bd"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 1800,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "CPAS d'Evere"
-     },
-     {
-      "language": "FR",
-      "text": "CPAS d'Evere"
-     },
-     {
-      "language": "NL",
-      "text": "CPAS d'Evere"
-     },
-     {
-      "language": "EN",
-      "text": "CPAS d'Evere"
-     }
-    ],
-    "tree": "200004.200022.1800"
-   },
-   "procedureId": "a3ba6521-6208-47d7-b83b-c929d88d05d0",
+   "procedureId": "5a03166f-f723-41ec-b0ae-cbb5ba9b72eb",
    "publicationDate": "2026-12-18",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "MP26-053_pub01"
+    "21041_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "391ec306-e469-4516-9e09-22e219387820",
+   "publicationWorkspaceId": "b302280d-4e83-4de6-83ba-9745428702bd",
    "publishedAt": [
-    "2026-12-18T09:33:46.019456"
+    "2026-12-01T16:43:46.018097",
+    "2026-12-18T11:21:46.2787"
    ],
-   "referenceNumber": "MP26-053_pub01",
+   "referenceNumber": "21041_pub01",
    "sentAt": [
-    "2026-12-18T09:33:46.019456"
+    "2026-12-01T16:43:46.018097",
+    "2026-12-18T11:21:46.2787"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-06T10:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45421131-1",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Plaatsen van deuren"
+      },
+      {
+       "language": "EN",
+       "text": "Installation of doors"
+      },
+      {
+       "language": "DE",
+       "text": "Einbau von Türen"
+      },
+      {
+       "language": "FR",
+       "text": "Pose de portes"
+      }
+     ]
+    },
+    {
+     "code": "45422000-1",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Timmer- en schrijnwerk"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de charpenterie"
+      },
+      {
+       "language": "DE",
+       "text": "Zimmer- und Tischlerarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Carpentry installation work"
+      }
+     ]
+    },
+    {
+     "code": "45332000-3",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de plomberie et de pose de conduits d'évacuation"
+      },
+      {
+       "language": "NL",
+       "text": "Loodgieterswerk en leggen van afvoerbuizen"
+      },
+      {
+       "language": "DE",
+       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
+      },
+      {
+       "language": "EN",
+       "text": "Plumbing and drain-laying work"
+      }
+     ]
+    },
+    {
+     "code": "45332400-7",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Installation von Sanitäreinrichtungen"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van sanitair"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'installation d'appareils sanitaires"
+      },
+      {
+       "language": "EN",
+       "text": "Sanitary fixture installation work"
+      }
+     ]
+    },
+    {
+     "code": "45330000-9",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de plomberie"
+      },
+      {
+       "language": "DE",
+       "text": "Installateurarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Loodgieterswerk"
+      },
+      {
+       "language": "EN",
+       "text": "Plumbing and sanitary works"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45332400-7",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Installation von Sanitäreinrichtungen"
+     },
+     {
+      "language": "NL",
+      "text": "Installeren van sanitair"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installation d'appareils sanitaires"
+     },
+     {
+      "language": "EN",
+      "text": "Sanitary fixture installation work"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-18",
+   "dossier": {
+    "accreditations": {
+     "D16": 1
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Chièvres pour un total de 36 maisons et 16 appartements, à Rumes pour 1 maison et à Tournai pour 64 maisons. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 160.000€. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment ce montant serait atteint soit à l'expiration de la dernière prolongation possible. Le marché n’est pas divisé en lot. La constitution d’un lot unique se justifie par la nature similaire des logements concernés et leur localisation dans une même zone géographique."
+     },
+     {
+      "language": "NL",
+      "text": "De huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (in totaal 36 huizen en 16 appartementen), te Rumes (1 huis) en te Doornik (64 huizen). Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer. De maximaal mogelijke waarde van de opdracht is €160.000. De opdracht wordt van rechtswege beëindigd ofwel wanneer deze bedragen worden bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. De opdracht is niet opgedeeld in percelen. De vorming van één enkel perceel wordt gerechtvaardigd door de vergelijkbare aard van de betrokken woningen en hun ligging in hetzelfde geografische gebied."
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D16",
+      "levels": [
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "21042",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "21042",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
+     },
+     {
+      "language": "NL",
+      "text": "Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-18",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Chièvres pour un total de 36 maisons et 16 appartements, à Rumes pour 1 maison et à Tournai pour 64 maisons. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 160.000€. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment ce montant serait atteint soit à l'expiration de la dernière prolongation possible. Le marché n’est pas divisé en lot. La constitution d’un lot unique se justifie par la nature similaire des logements concernés et leur localisation dans une même zone géographique."
+      },
+      {
+       "language": "NL",
+       "text": "De huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (in totaal 36 huizen en 16 appartementen), te Rumes (1 huis) en te Doornik (64 huizen). Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer. De maximaal mogelijke waarde van de opdracht is €160.000. De opdracht wordt van rechtswege beëindigd ofwel wanneer deze bedragen worden bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. De opdracht is niet opgedeeld in percelen. De vorming van één enkel perceel wordt gerechtvaardigd door de vergelijkbare aard van de betrokken woningen en hun ligging in hetzelfde geografische gebied."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "21042 - Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
+      },
+      {
+       "language": "FR",
+       "text": "21042 - Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "6d39e346-00f0-4e40-b82b-52b95bd45883"
+   ],
+   "noticeSubType": "E3",
+   "nutsCodes": [
+    "BE328",
+    "BE32A"
+   ],
+   "organisation": {
+    "organisationId": 3,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Office Central d'Action Sociale et Culturelle"
+     },
+     {
+      "language": "NL",
+      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
+     },
+     {
+      "language": "FR",
+      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
+     },
+     {
+      "language": "EN",
+      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
+     }
+    ],
+    "tree": "200002.200010.3"
+   },
+   "procedureId": "7cc6d680-2f89-4a81-b12a-bfbf8d0bb357",
+   "publicationDate": "2026-12-18",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "21042_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "6c74d7a0-fe82-4f4c-9c90-cb3473d2a6bc",
+   "publishedAt": [
+    "2026-12-18T11:33:46.032184"
+   ],
+   "referenceNumber": "21042_pub01",
+   "sentAt": [
+    "2026-12-18T11:33:46.032184"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-12T10:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45233222-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Paving and asphalting works"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de pavage et de resurfaçage de chaussées"
+      },
+      {
+       "language": "NL",
+       "text": "Bestratings- en asfalteerwerkzaamheden"
+      },
+      {
+       "language": "DE",
+       "text": "Straßenpflaster- und Asphaltarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45233222-1",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Paving and asphalting works"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de pavage et de resurfaçage de chaussées"
+     },
+     {
+      "language": "NL",
+      "text": "Bestratings- en asfalteerwerkzaamheden"
+     },
+     {
+      "language": "DE",
+      "text": "Straßenpflaster- und Asphaltarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-18",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP00B-1901/6329/2026081",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP00B-1901/6329/2026081",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-18",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "82c6adbf-b966-4991-895c-f07056a30de4"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE241"
+   ],
+   "organisation": {
+    "organisationId": 445,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Kampenhout"
+     },
+     {
+      "language": "DE",
+      "text": "Kampenhout"
+     },
+     {
+      "language": "EN",
+      "text": "Kampenhout"
+     },
+     {
+      "language": "NL",
+      "text": "Kampenhout"
+     }
+    ],
+    "tree": "200004.200021.445"
+   },
+   "procedureId": "99ab186e-c62b-420a-bc4e-a72616f26455",
+   "publicationDate": "2026-12-18",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP00B-1901/6329/2026081_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "31142005-90e5-4efd-9552-96d5a09fe8f8",
+   "publishedAt": [
+    "2026-12-18T11:28:45.012296"
+   ],
+   "referenceNumber": "PPP00B-1901/6329/2026081_002",
+   "sentAt": [
+    "2026-12-18T11:28:45.012296"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45233222-1",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Paving and asphalting works"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de pavage et de resurfaçage de chaussées"
+      },
+      {
+       "language": "NL",
+       "text": "Bestratings- en asfalteerwerkzaamheden"
+      },
+      {
+       "language": "DE",
+       "text": "Straßenpflaster- und Asphaltarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45233222-1",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Paving and asphalting works"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de pavage et de resurfaçage de chaussées"
+     },
+     {
+      "language": "NL",
+      "text": "Bestratings- en asfalteerwerkzaamheden"
+     },
+     {
+      "language": "DE",
+      "text": "Straßenpflaster- und Asphaltarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-18",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP00B-1901/6329/2026081",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP00B-1901/6329/2026081",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-18",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "82c6adbf-b966-4991-895c-f07056a30de4"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE241"
+   ],
+   "organisation": {
+    "organisationId": 445,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Kampenhout"
+     },
+     {
+      "language": "DE",
+      "text": "Kampenhout"
+     },
+     {
+      "language": "EN",
+      "text": "Kampenhout"
+     },
+     {
+      "language": "NL",
+      "text": "Kampenhout"
+     }
+    ],
+    "tree": "200004.200021.445"
+   },
+   "procedureId": "99ab186e-c62b-420a-bc4e-a72616f26455",
+   "publicationDate": "2026-12-18",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP00B-1901/6329/2026081_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "31142005-90e5-4efd-9552-96d5a09fe8f8",
+   "publishedAt": [
+    "2026-12-18T11:28:45.012296"
+   ],
+   "referenceNumber": "PPP00B-1901/6329/2026081_002",
+   "sentAt": [
+    "2026-12-18T11:28:45.012296"
    ],
    "tedPublished": false
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:02:03Z",
+ "updated": "2026-12-18T13:01:31Z",
  "days_back": 3,
  "sources": {
   "TED": {
@@ -9,14 +9,14 @@
   },
   "Bulletin des Adjudications": {
    "ok": true,
-   "new": 17,
+   "new": 6,
    "echecs_suite": 0
   },
   "Permis Bruxelles": {
    "ok": true,
-   "new": 0,
+   "new": 6,
    "echecs_suite": 0
   }
  },
- "radar_public": 4841
+ "radar_public": 4853
 }
