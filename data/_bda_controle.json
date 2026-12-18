@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300373
+  "totalCount": 300377
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -420,12 +420,12 @@
        "text": "Loodgieterswerk en leggen van afvoerbuizen"
       },
       {
-       "language": "EN",
-       "text": "Plumbing and drain-laying work"
-      },
-      {
        "language": "DE",
        "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
+      },
+      {
+       "language": "EN",
+       "text": "Plumbing and drain-laying work"
       }
      ]
     },
