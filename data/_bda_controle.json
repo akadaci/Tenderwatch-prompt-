@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300305
+  "totalCount": 300340
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -55,45 +55,87 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45331000-6",
+     "code": "66172000-6",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Installeren van verwarming, ventilatie en airconditioning"
+       "language": "FR",
+       "text": "Services de traitement des transactions financières et services de chambre de compensation"
       },
       {
        "language": "DE",
-       "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
+       "text": "Bearbeitung und Clearing von Finanzgeschäften"
       },
       {
        "language": "EN",
-       "text": "Heating, ventilation and air-conditioning installation work"
+       "text": "Financial transaction processing and clearing-house services"
+      },
+      {
+       "language": "NL",
+       "text": "Afhandelen van financiële transacties en clearingsdiensten"
+      }
+     ]
+    },
+    {
+     "code": "50000000-5",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Reparatur- und Wartungsdienste"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie- en onderhoudsdiensten"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien"
+      }
+     ]
+    },
+    {
+     "code": "30000000-9",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
+      },
+      {
+       "language": "NL",
+       "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
+      },
+      {
+       "language": "DE",
+       "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
+      },
+      {
+       "language": "FR",
+       "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45331000-6",
+    "code": "30000000-9",
     "descriptions": [
      {
+      "language": "EN",
+      "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
+     },
+     {
       "language": "NL",
-      "text": "Installeren van verwarming, ventilatie en airconditioning"
+      "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
      },
      {
       "language": "DE",
-      "text": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+      "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
      },
      {
       "language": "FR",
-      "text": "Travaux d'installation de matériel de chauffage, de ventilation et de climatisation"
-     },
-     {
-      "language": "EN",
-      "text": "Heating, ventilation and air-conditioning installation work"
+      "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
      }
     ]
    },
@@ -103,28 +145,41 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le présent marché est un marché de travaux ayant pour objet l’installation, conformément aux règles de l’art, de travaux portant sur un système d'aspiration industrielle de copeaux, poussières et sciures de bois au CDC Wallonie situé Rue Fonteny Maroy, 23 à 6800 Libramont, en ce compris la fourniture des matériaux à mettre en œuvre, le transport, la main-d’œuvre, l’évacuation des démolitions, tous les moyens d’exécution relatifs aux travaux concernés ainsi qu’un contrat d'entretien et de maintenance pour une période de 4 ans. "
+      "text": "Achat de terminaux de paiement pour les guichets en gare SNCB, associé à un contrat de maintenance de 8 ans pour le support technique de ceux-ci."
+     },
+     {
+      "language": "NL",
+      "text": "Aankoop van betaalterminals voor de loketten van NMBS-stations, gecombineerd met een onderhoudscontract van 8 jaar voor technische ondersteuning. "
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "DMP2600361/HNDLSL/ASPIRATION COPEAUX",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "DMP2600361/HNDLSL/ASPIRATION COPEAUX",
+    "legalBasis": "D25",
+    "number": "WS3367357282",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "WS3367357282",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "FR",
-      "text": "Marché de travaux DNSH ayant pour objet l’installation d’un système d’aspiration industrielle de copeaux, poussières et sciures de bois au CDC Wallonie Bois"
+      "text": "Achat de terminaux de paiement pour les guichets en gare SNCB, associé à un contrat de maintenance de 8 ans pour le support technique de ceux-ci."
+     },
+     {
+      "language": "NL",
+      "text": "Aankoop van betaalterminals voor de loketten van NMBS-stations, gecombineerd met een onderhoudscontract van 8 jaar voor technische ondersteuning."
      }
     ]
    },
-   "insertionDate": "2026-12-18",
+   "insertionDate": "2026-11-16",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "L’objet du marché est l’installation d’un système d’aspiration industrielle de copeaux, poussières et sciures de bois au centre de compétences Wallonie Bois. "
+       "text": "Achat de terminaux de paiement pour les guichets en gare SNCB, associé à un contrat de maintenance de 8 ans pour le support technique de ceux-ci."
+      },
+      {
+       "language": "NL",
+       "text": "Aankoop van betaalterminals voor de loketten van NMBS-stations, gecombineerd met een onderhoudscontract van 8 jaar voor technische ondersteuning. "
       }
      ],
      "reservedExecution": [
@@ -135,274 +190,134 @@
      ],
      "titles": [
       {
+       "language": "NL",
+       "text": "WS3367357282 - 1"
+      },
+      {
        "language": "FR",
-       "text": "DMP2600361/HNDLSL/ASPIRATION COPEAUX - 1"
+       "text": "WS3367357282 - 1"
       }
      ]
     }
    ],
    "natures": [
+    "SERVICES",
+    "SUPPLIES",
     "WORKS"
    ],
    "noticeIds": [
-    "b33cd0b5-4860-4a11-aef5-cb43b957ff9c"
+    "263eab18-4eb0-492d-bc9f-309a0b3a6511",
+    "184c4c08-1231-47a8-b865-a61b028f55f8"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E3",
    "nutsCodes": [
-    "BE344"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 134,
+    "organisationId": 5631,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "language": "NL",
+      "text": "NMBS-Procurement"
      },
      {
-      "language": "NL",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "language": "FR",
+      "text": "SNCB-Procurement"
      },
      {
       "language": "DE",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "SNCB-Procurement"
      },
      {
       "language": "EN",
-      "text": "Office Wallon de la formation professionnelle et de l'emploi"
+      "text": "SNCB-Procurement"
      }
     ],
-    "tree": "200003.200016.134"
+    "tree": "200002.200014.4613.5631"
    },
-   "procedureId": "2ad7b14d-e678-4372-b9e2-524b3a817259",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "DMP2600361/HNDLSL/ASPIRATION COPEAUX_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "cdc264a9-a34f-4db7-84b3-96df01371890",
-   "publishedAt": [
-    "2026-12-18T00:00:46.83333"
-   ],
-   "referenceNumber": "DMP2600361/HNDLSL/ASPIRATION COPEAUX_pub01",
-   "sentAt": [
-    "2026-12-18T00:00:46.83333"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-01T10:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "79111000-5",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Legal advisory services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de conseil juridique"
-      },
-      {
-       "language": "DE",
-       "text": "Rechtsberatung"
-      },
-      {
-       "language": "NL",
-       "text": "Juridisch advies"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "79111000-5",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Legal advisory services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de conseil juridique"
-     },
-     {
-      "language": "DE",
-      "text": "Rechtsberatung"
-     },
-     {
-      "language": "NL",
-      "text": "Juridisch advies"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché porte sur une mission de soutien juridique visant à conseiller, orienter, soutenir et rédiger des textes réglementaires dans le cadre de la mise en oeuvre de la loi du 6 novembre 2022 sur l'amélioration de la qualité de l'air intérieur dans les lieux clos accessibles au public."
-     },
-     {
-      "language": "NL",
-      "text": "De onderhavige opdracht betreft een juridische ondersteuningsopdracht die tot doel heeft te adviseren, te begeleiden, te ondersteunen en regelgevende teksten op te stellen in het kader van de uitvoering van de wet van 6 november 2022 betreffende de verbetering van de binnenluchtkwaliteit in gesloten plaatsen die publiek toegankelijk zijn."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "DGEM/QAI/HDV/26065",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "DGEM/QAI/HDV/26065",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Marché de soutien juridique pour les conseils, orientations, soutien, rédaction de textes réglementaires dans le cadre de la mise en oeuvre de la loi du 6 novembre 2022"
-     },
-     {
-      "language": "NL",
-      "text": "Juridische ondersteuningsopdracht met het oog op advies, begeleiding, ondersteuning, redactie van regelgevende teksten in het kader van de uitvoering van de wet van 6 november 2022"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-18",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Le présent marché porte sur une mission de soutien juridique visant à conseiller, orienter, soutenir et rédiger des textes réglementaires dans le cadre de la mise en oeuvre de la loi du 6 novembre 2022 sur l'amélioration de la qualité de l'air intérieur dans les lieux clos accessibles au public."
-      },
-      {
-       "language": "NL",
-       "text": "De onderhavige opdracht betreft een juridische ondersteuningsopdracht die tot doel heeft te adviseren, te begeleiden, te ondersteunen en regelgevende teksten op te stellen in het kader van de uitvoering van de wet van 6 november 2022 betreffende de verbetering van de binnenluchtkwaliteit in gesloten plaatsen die publiek toegankelijk zijn."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "DGEM/QAI/HDV/26065 - 1"
-      },
-      {
-       "language": "NL",
-       "text": "DGEM/QAI/HDV/26065 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "a9a57d81-2286-42d5-b5be-0e5713e0023b"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 10741,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "DGEM"
-     },
-     {
-      "language": "NL",
-      "text": "DGEM"
-     }
-    ],
-    "tree": "200002.200008.18.10741"
-   },
-   "procedureId": "a21b1f34-3de1-45c6-9356-a6b489c04117",
+   "procedureId": "994ec7ad-8ea9-4de5-91fb-5a2d14fbb588",
    "publicationDate": "2026-12-18",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "DGEM/QAI/HDV/26065_pub02"
+    "WS3367357282_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d2eff219-b068-47bc-b1b5-f2d7a6853a69",
+   "publicationWorkspaceId": "957d43a3-ac88-43ed-bc91-9e046b3d4675",
    "publishedAt": [
-    "2026-12-18T00:00:51.906591"
+    "2026-12-18T09:38:45.034658",
+    "2026-11-16T15:10:45.22475"
    ],
-   "referenceNumber": "DGEM/QAI/HDV/26065_pub02",
+   "referenceNumber": "WS3367357282_pub01",
    "sentAt": [
-    "2026-12-18T00:00:51.906591"
+    "2026-12-18T09:38:45.034658",
+    "2026-11-16T15:10:45.22475"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-05T13:30:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45400000-1",
+     "code": "45232400-6",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Baufertigstellung"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de parachèvement de bâtiment"
-      },
-      {
-       "language": "EN",
-       "text": "Building completion work"
+       "text": "Bauarbeiten für Abwasserkanäle"
       },
       {
        "language": "NL",
-       "text": "Afwerking van gebouwen"
+       "text": "Bouwwerkzaamheden voor riool"
+      },
+      {
+       "language": "EN",
+       "text": "Sewer construction work"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction d'égouts"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45400000-1",
+    "code": "45232400-6",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Baufertigstellung"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de parachèvement de bâtiment"
-     },
-     {
-      "language": "EN",
-      "text": "Building completion work"
+      "text": "Bauarbeiten für Abwasserkanäle"
      },
      {
       "language": "NL",
-      "text": "Afwerking van gebouwen"
+      "text": "Bouwwerkzaamheden voor riool"
+     },
+     {
+      "language": "EN",
+      "text": "Sewer construction work"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction d'égouts"
      }
     ]
    },
    "dispatchDate": "2026-12-18",
    "dossier": {
     "accreditations": {
-     "D": 4
+     "C1": 4
     },
     "descriptions": [
      {
       "language": "FR",
-      "text": "Plus en détail, les travaux comprennent : •Des démontages et démolitions de faux-plafonds, de menuiseries, de revêtements muraux, de maçonneries, de revêtement de sol ; •La mise en oeuvre de maçonnerie ; •Des percements en toiture ; •La mise en oeuvre de chapes et revêtements de sols intérieurs (linoléum, carrelages) ; •La mise en oeuvre de menuiseries intérieures : de contre-cloisons, de cloisons, de portes intérieures simples et RF, de la réfection de boiseries, des faux-plafonds, des soubassements métalliques ; •Des travaux de parachèvements : plafonnages muraux, de la réfection de carrelages muraux, des peintures."
+      "text": "Le présent marché a pour objet  la « construction et mise en service d’égouttage prioritaires dans les rues Deplasse, Gérard Cossement, Prisonniers Politiques, boulevard des Alliés et drève des Préaches à Dottignies»"
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "D",
+      "categoryCode": "C1",
       "levels": [
        4,
        3,
@@ -412,23 +327,23 @@
      }
     ],
     "legalBasis": "D24",
-    "number": "SI 264 50270-11",
+    "number": "IPALLE/BET/TL/P27206/2026/Deplasse",
     "procurementProcedureType": "OPEN",
-    "referenceNumber": "SI 264 50270-11",
+    "referenceNumber": "IPALLE/BET/TL/P27206/2026/Deplasse",
     "titles": [
      {
       "language": "FR",
-      "text": "Ecole Fondamentale annexée Huy: rénovation complète du bâtiment 03701 suite au sinistre de dégât des eaux (SI090486825)"
+      "text": "Travaux d'égouttage rues Deplasse, Cossement, des Prisonniers Politiques, bd des Alliés et Drève des Préaches à Mouscron"
      }
     ]
    },
-   "insertionDate": "2026-12-18",
+   "insertionDate": "2026-11-12",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Plus en détail, les travaux comprennent : •Des démontages et démolitions de faux-plafonds, de menuiseries, de revêtements muraux, de maçonneries, de revêtement de sol ; •La mise en oeuvre de maçonnerie ; •Des percements en toiture ; •La mise en oeuvre de chapes et revêtements de sols intérieurs (linoléum, carrelages) ; •La mise en oeuvre de menuiseries intérieures : de contre-cloisons, de cloisons, de portes intérieures simples et RF, de la réfection de boiseries, des faux-plafonds, des soubassements métalliques ; •Des travaux de parachèvements : plafonnages muraux, de la réfection de carrelages muraux, des peintures."
+       "text": "Le présent marché a pour objet la construction et mise en service d’égouttage prioritaires dans les rues Deplasse, Gérard Cossement, Prisonniers Politiques, boulevard des Alliés et drève des Préaches à Dottignies."
       }
      ],
      "reservedExecution": [
@@ -440,7 +355,7 @@
      "titles": [
       {
        "language": "FR",
-       "text": "Ecole Fondamentale annexée Huy: rénovation complète du bâtiment 03701 suite au sinistre de dégât des eaux (SI090486825)"
+       "text": "IPALLE/BET/TL/P27206/2026/Deplasse - 1"
       }
      ]
     }
@@ -449,98 +364,100 @@
     "WORKS"
    ],
    "noticeIds": [
-    "64b7b38d-4c0c-44b3-abb5-a9056c0e8be9"
+    "c6673f85-e3cb-49cd-9e5a-8e1d55f77dd5",
+    "18f95eaf-e583-4912-93b3-869443b5d73f"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE331"
+    "BE328"
    ],
    "organisation": {
-    "organisationId": 7122,
+    "organisationId": 550,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Direction régionale de Liège"
-     },
-     {
-      "language": "FR",
-      "text": "Direction régionale de Liège"
-     },
-     {
       "language": "NL",
-      "text": "Direction régionale de Liège"
+      "text": "Ipalle"
+     },
+     {
+      "language": "DE",
+      "text": "Ipalle"
      },
      {
       "language": "EN",
-      "text": "Direction régionale de Liège"
+      "text": "Ipalle"
+     },
+     {
+      "language": "FR",
+      "text": "Intercommunale de Gestion de l'Environnement"
      }
     ],
-    "tree": "200003.200018.2560.5245.6216.6699.7122"
+    "tree": "200004.200023.550"
    },
-   "procedureId": "968587f0-5508-41db-926a-a8e86d8484da",
+   "procedureId": "8fe137e9-172e-4d5d-b033-bdbac045ec56",
    "publicationDate": "2026-12-18",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "SI 264 50270-11_pub02"
+    "IPALLE/BET/TL/P27206/2026/Deplasse_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5e6498e5-7d18-4947-b409-a27b7bba923a",
+   "publicationWorkspaceId": "49201d9d-bfef-4565-aa99-77e34b22e445",
    "publishedAt": [
-    "2026-12-18T00:00:49.901498"
+    "2026-11-12T11:03:46.014964",
+    "2026-12-18T09:23:46.014662"
    ],
-   "referenceNumber": "SI 264 50270-11_pub02",
+   "referenceNumber": "IPALLE/BET/TL/P27206/2026/Deplasse_pub01",
    "sentAt": [
-    "2026-12-18T00:00:49.901498"
+    "2026-11-12T11:03:46.014964",
+    "2026-12-18T09:23:46.014662"
    ],
-   "tedPublished": false
-  }
- ],
- "exemple_attribution": [
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-07T09:00:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79111000-5",
+     "code": "45000000-7",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Legal advisory services"
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
       },
       {
        "language": "FR",
-       "text": "Services de conseil juridique"
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
       },
       {
        "language": "DE",
-       "text": "Rechtsberatung"
-      },
-      {
-       "language": "NL",
-       "text": "Juridisch advies"
+       "text": "Bauarbeiten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79111000-5",
+    "code": "45000000-7",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Legal advisory services"
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
      },
      {
       "language": "FR",
-      "text": "Services de conseil juridique"
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
      },
      {
       "language": "DE",
-      "text": "Rechtsberatung"
-     },
-     {
-      "language": "NL",
-      "text": "Juridisch advies"
+      "text": "Bauarbeiten"
      }
     ]
    },
@@ -550,26 +467,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le présent marché porte sur une mission de soutien juridique visant à conseiller, orienter, soutenir et rédiger des textes réglementaires dans le cadre de la mise en oeuvre de la loi du 6 novembre 2022 sur l'amélioration de la qualité de l'air intérieur dans les lieux clos accessibles au public."
-     },
-     {
-      "language": "NL",
-      "text": "De onderhavige opdracht betreft een juridische ondersteuningsopdracht die tot doel heeft te adviseren, te begeleiden, te ondersteunen en regelgevende teksten op te stellen in het kader van de uitvoering van de wet van 6 november 2022 betreffende de verbetering van de binnenluchtkwaliteit in gesloten plaatsen die publiek toegankelijk zijn."
+      "text": "Les travaux consistent en :  Rue Béverée (Marche-en-Famenne) : - Création d’un trottoir (coté maison paire) en béton. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue Jean Jadot et Rue de l’Yser (On) - Création d’un trottoir en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux - Réaménagement du carrefour avec la rue Albert1er, Allée des Moineaux, Rue des Bûcherons et Rue Emile Herman  Rue Marlida (Marloie) : - Création d’un chemin réservé UNIdirectionnel (coté maison impaire) en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue des Sarts (Aye) : - Création d’un trottoir (coté école) en béton. - Pose d’un enduit superficiel sur la voirie "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "DGEM/QAI/HDV/26065",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "DGEM/QAI/HDV/26065",
+    "number": "PPP05F-1102/6219/2025-127",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP05F-1102/6219/2025-127",
     "titles": [
      {
       "language": "FR",
-      "text": "Marché de soutien juridique pour les conseils, orientations, soutien, rédaction de textes réglementaires dans le cadre de la mise en oeuvre de la loi du 6 novembre 2022"
-     },
-     {
-      "language": "NL",
-      "text": "Juridische ondersteuningsopdracht met het oog op advies, begeleiding, ondersteuning, redactie van regelgevende teksten in het kader van de uitvoering van de wet van 6 november 2022"
+      "text": "Aménagements de trottoirs et sécurité 2025"
      }
     ]
    },
@@ -579,11 +488,7 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Le présent marché porte sur une mission de soutien juridique visant à conseiller, orienter, soutenir et rédiger des textes réglementaires dans le cadre de la mise en oeuvre de la loi du 6 novembre 2022 sur l'amélioration de la qualité de l'air intérieur dans les lieux clos accessibles au public."
-      },
-      {
-       "language": "NL",
-       "text": "De onderhavige opdracht betreft een juridische ondersteuningsopdracht die tot doel heeft te adviseren, te begeleiden, te ondersteunen en regelgevende teksten op te stellen in het kader van de uitvoering van de wet van 6 november 2022 betreffende de verbetering van de binnenluchtkwaliteit in gesloten plaatsen die publiek toegankelijk zijn."
+       "text": "Les travaux consistent en :  Rue Béverée (Marche-en-Famenne) : - Création d’un trottoir (coté maison paire) en béton. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue Jean Jadot et Rue de l’Yser (On) - Création d’un trottoir en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux - Réaménagement du carrefour avec la rue Albert1er, Allée des Moineaux, Rue des Bûcherons et Rue Emile Herman  Rue Marlida (Marloie) : - Création d’un chemin réservé UNIdirectionnel (coté maison impaire) en enrobé. - Réfection des revêtements de voiries avec raclage-pose d’enrobé bitumineux  Rue des Sarts (Aye) : - Création d’un trottoir (coté école) en béton. - Pose d’un enduit superficiel sur la voirie "
       }
      ],
      "reservedExecution": [
@@ -595,57 +500,215 @@
      "titles": [
       {
        "language": "FR",
-       "text": "DGEM/QAI/HDV/26065 - 1"
-      },
-      {
-       "language": "NL",
-       "text": "DGEM/QAI/HDV/26065 - 1"
+       "text": "Aménagements de trottoirs et sécurité 2025"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "a9a57d81-2286-42d5-b5be-0e5713e0023b"
+    "4a3a5e91-0f81-4bd9-8951-44311312684a"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE343"
+   ],
+   "organisation": {
+    "organisationId": 255,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Marche-en-Famenne"
+     },
+     {
+      "language": "FR",
+      "text": "Marche-en-Famenne"
+     },
+     {
+      "language": "NL",
+      "text": "Marche-en-Famenne"
+     },
+     {
+      "language": "EN",
+      "text": "Marche-en-Famenne"
+     }
+    ],
+    "tree": "200004.200021.255"
+   },
+   "procedureId": "f929dd1b-fe99-40d0-85a7-c47dc5e46aef",
+   "publicationDate": "2026-12-18",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP05F-1102/6219/2025-127_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "cf35b69a-5597-45dc-b42f-44d55ada12b8",
+   "publishedAt": [
+    "2026-12-18T09:34:46.026321"
+   ],
+   "referenceNumber": "PPP05F-1102/6219/2025-127_001",
+   "sentAt": [
+    "2026-12-18T09:34:46.026321"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-26T14:00:00"
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45000000-7",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
+      },
+      {
+       "language": "DE",
+       "text": "Bauarbeiten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45000000-7",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     },
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-18",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Marché public de travaux ayant pour objet le réaménagement de différents espaces de la Résidence Roger Decamps."
+     },
+     {
+      "language": "NL",
+      "text": "Overheidsopdracht voor werken met als de herinrichting van verschillende ruimtes van de Residentie Roger Decamps."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "MP26-053",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "MP26-053",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Travaux de réaménagement de différents espaces de la Résidence Roger Decamps"
+     },
+     {
+      "language": "NL",
+      "text": "WERKZAAMHEDEN VOOR DE HERINRICHTING VAN VERSCHILLENDE RUIMTES VAN DE RESIDENTIE ROGER DECAMPS"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-18",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Marché public de travaux ayant pour objet le réaménagement de différents espaces de la Résidence Roger Decamps."
+      },
+      {
+       "language": "NL",
+       "text": "Overheidsopdracht voor werken met als de herinrichting van verschillende ruimtes van de Residentie Roger Decamps."
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "MP26-053 - 1"
+      },
+      {
+       "language": "FR",
+       "text": "MP26-053 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "20cc3af5-d3db-44e3-a3b1-2153c9e162bd"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
     "BE100"
    ],
    "organisation": {
-    "organisationId": 10741,
+    "organisationId": 1800,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "CPAS d'Evere"
+     },
+     {
       "language": "FR",
-      "text": "DGEM"
+      "text": "CPAS d'Evere"
      },
      {
       "language": "NL",
-      "text": "DGEM"
+      "text": "CPAS d'Evere"
+     },
+     {
+      "language": "EN",
+      "text": "CPAS d'Evere"
      }
     ],
-    "tree": "200002.200008.18.10741"
+    "tree": "200004.200022.1800"
    },
-   "procedureId": "a21b1f34-3de1-45c6-9356-a6b489c04117",
+   "procedureId": "a3ba6521-6208-47d7-b83b-c929d88d05d0",
    "publicationDate": "2026-12-18",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "DGEM/QAI/HDV/26065_pub02"
+    "MP26-053_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d2eff219-b068-47bc-b1b5-f2d7a6853a69",
+   "publicationWorkspaceId": "391ec306-e469-4516-9e09-22e219387820",
    "publishedAt": [
-    "2026-12-18T00:00:51.906591"
+    "2026-12-18T09:33:46.019456"
    ],
-   "referenceNumber": "DGEM/QAI/HDV/26065_pub02",
+   "referenceNumber": "MP26-053_pub01",
    "sentAt": [
-    "2026-12-18T00:00:51.906591"
+    "2026-12-18T09:33:46.019456"
    ],
    "tedPublished": false
   }
