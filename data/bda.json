@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T19:16:44Z",
+ "updated": "2026-12-18T21:01:52Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 1055,
- "kept": 462,
- "count": 5058,
+ "received": 1056,
+ "kept": 463,
+ "count": 5059,
  "new_ids": [
-  "bda-e0d09275-dd50-4323-b7d4-b87ba4b9384b"
+  "bda-fba2f541-b3fe-4504-8693-6e83beb86f5f"
  ],
  "records": [
   {
@@ -2738,6 +2738,27 @@
    "procedure": "41547f66-5775-4c22-814b-2489c339bcf2",
    "dossier": "CT26-228",
    "first_seen": "2026-12-18T19:16:44Z"
+  },
+  {
+   "id": "bda-fba2f541-b3fe-4504-8693-6e83beb86f5f",
+   "source_type": "BDA",
+   "nom": "Marché public de travaux relatif “aux travaux de réhabilitation et de construction d’infrastructures dans quinze (15) centres de formation technique et professionnelle au Burundi”",
+   "lieu": "",
+   "province": "",
+   "mo": "Enabel",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/fba2f541-b3fe-4504-8693-6e83beb86f5f",
+   "verif": "vérifié",
+   "verif_date": "2026-12-18",
+   "preuve": "Bulletin des Adjudications, réf. BDI23004-10018 (avis de marché, sous-type eForms 16), publié le 2026-12-18.",
+   "date_publication": "2026-12-18",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "Le présent marché a pour objet l’exécution, par des entreprises de travaux, des interventions de réhabilitation et de construction neuve définies dans les plans, cahiers techniques et bordereaux de prix du dossier de consultation. Il s’agit d’un marché de travaux qui consiste à :(1) Réhabiliter les ",
+   "procedure": "0f8713c5-b1ea-4fdb-ba9c-ddd9e5329784",
+   "dossier": "BDI23004-10018",
+   "first_seen": "2026-12-18T21:01:52Z"
   },
   {
    "id": "bda-ce1f5e74-5584-4c54-894f-821d875c0169",
