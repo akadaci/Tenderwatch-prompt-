@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300391
+  "totalCount": 300392
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -48,6 +48,168 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72210000-0",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services de programmation de progiciels"
+      },
+      {
+       "language": "NL",
+       "text": "Programmering van softwarepakketten"
+      },
+      {
+       "language": "DE",
+       "text": "Programmierung von Softwarepaketen"
+      },
+      {
+       "language": "EN",
+       "text": "Programming services of packaged software products"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72210000-0",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services de programmation de progiciels"
+     },
+     {
+      "language": "NL",
+      "text": "Programmering van softwarepakketten"
+     },
+     {
+      "language": "DE",
+      "text": "Programmierung von Softwarepaketen"
+     },
+     {
+      "language": "EN",
+      "text": "Programming services of packaged software products"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-19",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Perceel Nr. 1: Software subsidieloket: Toelichting: Perceel 1 “Software subsidieloket”    Toelichting: De software subsidieloket moet volgende handelingen kunnen doen:                   - Het online aanvragen van gemeentelijke subsidies en/of erkenning via aanvraagformulier.                  - Het verwerken van deze aanvraag en uitsturen naar advies verlenende instanties.                  - Het kunnen raadplegen van de status van subsidiedossiers (vergund of geweigerde aanvragen) met een koppeling met het verenigingsloket.                  - Gebruikers zijn hoofdzakelijk verenigingen, instellingen/organisaties en particulieren.                  - Het loket dient naadloos aan te sluiten op de wensen die Boom heeft rond                                     administratieve vereenvoudiging:                                              ° een gebruiksvriendelijke frontoffice                                            ° maximaal hergebruik van gekende data                                            ° de aanvraag komt bij de juiste persoon terecht                                            ° meldingen worden automatisch gegenereerd                                            ° het subsidiebedrag wordt automatisch berekend                                            ° alle gegevens worden bijgehouden in één overzichtelijk systeem en kunnen gemakkelijk gerapporteerd worden naar het college                                            ° financieel uitbetalingsoverzicht kan gegenereerd worden en bezorgd worden aan de financiële dienst. Er is geen verlenging voorzien voor dit perceel. Perceel Nr. 2: Software zaalverhuur: Toelichting: Perceel 2 “Software zalenverhuur”    De software voor zalenverhuur moet gebruikers in staat stellen om op een eenvoudige en gebruiksvriendelijke manier zalen en terreinen te reserveren en te betalen.  Afhankelijk van de locatie en het type infrastructuur zijn bepaalde activiteiten al dan niet toegestaan en gelden specifieke verhuurregels, zoals verhuur per tijdsblok of per dagdeel. De infrastructuur kan gehuurd worden door verschillende categorieën van gebruikers, elk met hun eigen retributies, voorwaarden en eventuele beperkingen.  Het systeem moet daarnaast de volledige administratieve opvolging ondersteunen, waaronder de dagelijkse verhuur, facturatie, waarborgen, poetsopvolging en documentstromen.  Een koppeling met het verenigingsloket (en verenigingsregister) is hierbij zeer belangrijk. Beschikbaarheid en blokkeringen moeten automatisch beheerd worden op basis van locatie, gebruikerscategorie en activiteit.  Tarieven en voorwaarden moeten correct en automatisch gekoppeld worden, met ondersteuning voor zowel eenmalige als vaste verhuur, maandelijkse facturatie en elektronische facturatie via Peppol.  Tot slot moet de software uitgebreide rapporterings- en overzichtsmogelijkheden bieden en integraties ondersteunen met externe systemen, zodat een efficiënte, transparante en correcte werking gegarandeerd wordt. Er is geen verlenging voorzien voor dit perceel.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "2026-GEM-0007",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "2026-GEM-0007",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Levering van Softwarepakket voor Subsidieloket en zaalverhuur"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-19",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Perceel Nr. 1: Software subsidieloket: Toelichting: Perceel 1 “Software subsidieloket”    Toelichting: De software subsidieloket moet volgende handelingen kunnen doen:                   - Het online aanvragen van gemeentelijke subsidies en/of erkenning via aanvraagformulier.                  - Het verwerken van deze aanvraag en uitsturen naar advies verlenende instanties.                  - Het kunnen raadplegen van de status van subsidiedossiers (vergund of geweigerde aanvragen) met een koppeling met het verenigingsloket.                  - Gebruikers zijn hoofdzakelijk verenigingen, instellingen/organisaties en particulieren.                  - Het loket dient naadloos aan te sluiten op de wensen die Boom heeft rond                                     administratieve vereenvoudiging:                                              ° een gebruiksvriendelijke frontoffice                                            ° maximaal hergebruik van gekende data                                            ° de aanvraag komt bij de juiste persoon terecht                                            ° meldingen worden automatisch gegenereerd                                            ° het subsidiebedrag wordt automatisch berekend                                            ° alle gegevens worden bijgehouden in één overzichtelijk systeem en kunnen gemakkelijk gerapporteerd worden naar het college                                            ° financieel uitbetalingsoverzicht kan gegenereerd worden en bezorgd worden aan de financiële dienst. Er is geen verlenging voorzien voor dit perceel. "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "2026-GEM-0007 - 1"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Perceel Nr. 2: Software zaalverhuur: Toelichting: Perceel 2 “Software zalenverhuur”    De software voor zalenverhuur moet gebruikers in staat stellen om op een eenvoudige en gebruiksvriendelijke manier zalen en terreinen te reserveren en te betalen.  Afhankelijk van de locatie en het type infrastructuur zijn bepaalde activiteiten al dan niet toegestaan en gelden specifieke verhuurregels, zoals verhuur per tijdsblok of per dagdeel. De infrastructuur kan gehuurd worden door verschillende categorieën van gebruikers, elk met hun eigen retributies, voorwaarden en eventuele beperkingen.  Het systeem moet daarnaast de volledige administratieve opvolging ondersteunen, waaronder de dagelijkse verhuur, facturatie, waarborgen, poetsopvolging en documentstromen.  Een koppeling met het verenigingsloket (en verenigingsregister) is hierbij zeer belangrijk. Beschikbaarheid en blokkeringen moeten automatisch beheerd worden op basis van locatie, gebruikerscategorie en activiteit.  Tarieven en voorwaarden moeten correct en automatisch gekoppeld worden, met ondersteuning voor zowel eenmalige als vaste verhuur, maandelijkse facturatie en elektronische facturatie via Peppol.  Tot slot moet de software uitgebreide rapporterings- en overzichtsmogelijkheden bieden en integraties ondersteunen met externe systemen, zodat een efficiënte, transparante en correcte werking gegarandeerd wordt. Er is geen verlenging voorzien voor dit perceel. "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "2026-GEM-0007 - 2"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "484ef896-ba55-4c67-bda4-9f5374fdf99c"
+   ],
+   "noticeSubType": "E3",
+   "nutsCodes": [
+    "BE211"
+   ],
+   "organisation": {
+    "organisationId": 668,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Boom"
+     },
+     {
+      "language": "NL",
+      "text": "Boom"
+     },
+     {
+      "language": "EN",
+      "text": "Boom"
+     },
+     {
+      "language": "DE",
+      "text": "Boom"
+     }
+    ],
+    "tree": "200004.200021.668"
+   },
+   "procedureId": "cd642152-dc85-4b11-b046-3d6abb837969",
+   "publicationDate": "2026-12-19",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "2026-GEM-0007_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "fed6116d-a7fa-4b79-89ce-a7c445a9156b",
+   "publishedAt": [
+    "2026-12-19T12:06:45.026362"
+   ],
+   "referenceNumber": "2026-GEM-0007_pub01",
+   "sentAt": [
+    "2026-12-19T12:06:45.026362"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-15T10:15:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -293,12 +455,12 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
-      },
-      {
        "language": "NL",
        "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
+      },
+      {
+       "language": "FR",
+       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
       }
      ]
     }
@@ -450,12 +612,12 @@
      "code": "45332000-3",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
-      },
-      {
        "language": "FR",
        "text": "Travaux de plomberie et de pose de conduits d'évacuation"
+      },
+      {
+       "language": "DE",
+       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
       },
       {
        "language": "NL",
@@ -613,147 +775,6 @@
    ],
    "tedPublished": false,
    "vaultSubmissionDeadline": "2027-01-12T10:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45233222-1",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Travaux de pavage et de resurfaçage de chaussées"
-      },
-      {
-       "language": "NL",
-       "text": "Bestratings- en asfalteerwerkzaamheden"
-      },
-      {
-       "language": "DE",
-       "text": "Straßenpflaster- und Asphaltarbeiten"
-      },
-      {
-       "language": "EN",
-       "text": "Paving and asphalting works"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45233222-1",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Travaux de pavage et de resurfaçage de chaussées"
-     },
-     {
-      "language": "NL",
-      "text": "Bestratings- en asfalteerwerkzaamheden"
-     },
-     {
-      "language": "DE",
-      "text": "Straßenpflaster- und Asphaltarbeiten"
-     },
-     {
-      "language": "EN",
-      "text": "Paving and asphalting works"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP00B-1901/6329/2026081",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP00B-1901/6329/2026081",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-18",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "82c6adbf-b966-4991-895c-f07056a30de4"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE241"
-   ],
-   "organisation": {
-    "organisationId": 445,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Kampenhout"
-     },
-     {
-      "language": "DE",
-      "text": "Kampenhout"
-     },
-     {
-      "language": "FR",
-      "text": "Kampenhout"
-     },
-     {
-      "language": "EN",
-      "text": "Kampenhout"
-     }
-    ],
-    "tree": "200004.200021.445"
-   },
-   "procedureId": "99ab186e-c62b-420a-bc4e-a72616f26455",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP00B-1901/6329/2026081_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "31142005-90e5-4efd-9552-96d5a09fe8f8",
-   "publishedAt": [
-    "2026-12-18T11:28:45.012296"
-   ],
-   "referenceNumber": "PPP00B-1901/6329/2026081_002",
-   "sentAt": [
-    "2026-12-18T11:28:45.012296"
-   ],
-   "tedPublished": false
   }
  ],
  "exemple_attribution": [
