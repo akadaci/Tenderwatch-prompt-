@@ -212,6 +212,161 @@
   {
    "cpvAdditionalCodes": [
     {
+     "code": "45310000-3",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Aanleg van elektriciteit"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'équipement électrique"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von elektrischen Leitungen"
+      },
+      {
+       "language": "EN",
+       "text": "Electrical installation work"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45310000-3",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Aanleg van elektriciteit"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'équipement électrique"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von elektrischen Leitungen"
+     },
+     {
+      "language": "EN",
+      "text": "Electrical installation work"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-20",
+   "dossier": {
+    "accreditations": {
+     "P2": 2
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT. Une séance d'information sur le projet est prévue le mercredi 16 décembre 2026 à 14h30 sur le site où devront être réalisés les travaux. "
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "P2",
+      "levels": [
+       1,
+       2
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "RWT-2026/108",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "RWT-2026/108",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT."
+     }
+    ]
+   },
+   "insertionDate": "2026-12-09",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "RWT-2026/108 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "a625557f-273c-4070-908b-a310533fd714",
+    "29813c95-8330-4770-85e1-e69d109d856c"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE32D"
+   ],
+   "organisation": {
+    "organisationId": 2621,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "BEFIN "
+     },
+     {
+      "language": "FR",
+      "text": "BEFIN "
+     },
+     {
+      "language": "NL",
+      "text": "BEFIN "
+     },
+     {
+      "language": "EN",
+      "text": "BEFIN "
+     }
+    ],
+    "tree": "200004.200036.2621"
+   },
+   "procedureId": "f30c46c6-7b13-4e24-92b5-e7d1ce56242b",
+   "publicationDate": "2026-12-20",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "RWT-2026/108_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "5076436a-ef21-42de-b3de-12e47eb59c12",
+   "publishedAt": [
+    "2026-12-20T17:47:45.030224",
+    "2026-12-09T15:01:46.018205"
+   ],
+   "referenceNumber": "RWT-2026/108_pub01",
+   "sentAt": [
+    "2026-12-20T17:47:45.030224",
+    "2026-12-09T15:01:46.018205"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-29T10:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
      "code": "72210000-0",
      "descriptions": [
       {
@@ -370,318 +525,6 @@
    ],
    "tedPublished": false,
    "vaultSubmissionDeadline": "2027-02-15T10:15:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "44162000-3",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Piping"
-      },
-      {
-       "language": "DE",
-       "text": "Rohrleitungssysteme"
-      },
-      {
-       "language": "FR",
-       "text": "Tuyauterie"
-      },
-      {
-       "language": "NL",
-       "text": "Pijpleidingstelsels"
-      }
-     ]
-    },
-    {
-     "code": "44163000-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Pijpen en fittings"
-      },
-      {
-       "language": "DE",
-       "text": "Rohrleitungen und Formstücke"
-      },
-      {
-       "language": "FR",
-       "text": "Tuyaux et raccords"
-      },
-      {
-       "language": "EN",
-       "text": "Pipes and fittings"
-      }
-     ]
-    },
-    {
-     "code": "44131000-7",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Sewage chambers"
-      },
-      {
-       "language": "DE",
-       "text": "Sinkkästen"
-      },
-      {
-       "language": "FR",
-       "text": "Chambres à eaux d'égouts"
-      },
-      {
-       "language": "NL",
-       "text": "Rioolkolken"
-      }
-     ]
-    },
-    {
-     "code": "45432112-2",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Verlegen von Bodenplatten"
-      },
-      {
-       "language": "EN",
-       "text": "Laying of paving"
-      },
-      {
-       "language": "NL",
-       "text": "Aanbrengen van bestrating"
-      },
-      {
-       "language": "FR",
-       "text": "Pose de pavage"
-      }
-     ]
-    },
-    {
-     "code": "44163130-0",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Rioolbuizen"
-      },
-      {
-       "language": "DE",
-       "text": "Abzugsrohre"
-      },
-      {
-       "language": "EN",
-       "text": "Sewer pipes"
-      },
-      {
-       "language": "FR",
-       "text": "Canalisations d'égouts"
-      }
-     ]
-    },
-    {
-     "code": "45454100-5",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Restoration work"
-      },
-      {
-       "language": "DE",
-       "text": "Mit Instandsetzungsarbeiten verbundene Arbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Restauratiewerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de réfection"
-      }
-     ]
-    },
-    {
-     "code": "45432100-5",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Floor laying and covering work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de pose de revêtements de sols"
-      },
-      {
-       "language": "NL",
-       "text": "Aanbrengen en afwerken van vloeren"
-      },
-      {
-       "language": "DE",
-       "text": "Bodenverlege- und Bodenbelagsarbeiten"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45432100-5",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Floor laying and covering work"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de pose de revêtements de sols"
-     },
-     {
-      "language": "NL",
-      "text": "Aanbrengen en afwerken van vloeren"
-     },
-     {
-      "language": "DE",
-      "text": "Bodenverlege- und Bodenbelagsarbeiten"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {
-     "D1": 1,
-     "D10": 1,
-     "D25": 1
-    },
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Deze huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor de werken van vervanging van buitenvloeren en afvoerleidingen werken in logementen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) voor in totaal 40 woningen in Beauvechain, 24 woningen in Hamme-Mille, 20 woningen in Piétrebais, 2 woningen in Grez-Doiceau en 15 woningen en 10 appartementen in Nijvel. Het betreft een contract van 1 jaar met jaarlijks de mogelijkheid om de opdracht onder exact dezelfde voorwaarden te verlengen en dit maximaal 3 keer (zie punt 2.5 van het bestek). De maximale waarde van de opdracht is €100.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of wanneer de laatst mogelijke verlenging eindigt."
-     },
-     {
-      "language": "FR",
-      "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de réfection de revêtements de sol extérieur et de tuyaux d’égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) pour un total de 40 maisons à Beauvechain, 24 maisons à Hamme-Mille, 20 maisons à Piétrebais, 2 maisons à Grez-Doiceau et 15 maisons ainsi que 10 appartements à Nivelles. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 100.000 €. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment où ce montant serait atteint soit à l'expiration de la dernière prolongation possible."
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D1",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D10",
-      "levels": [
-       1
-      ]
-     },
-     {
-      "categoryCode": "D25",
-      "levels": [
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "21041",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "21041",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
-     },
-     {
-      "language": "NL",
-      "text": "Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles "
-     }
-    ]
-   },
-   "insertionDate": "2026-12-01",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Deze huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor de werken van vervanging van buitenvloeren en afvoerleidingen werken in logementen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) voor in totaal 40 woningen in Beauvechain, 24 woningen in Hamme-Mille, 20 woningen in Piétrebais, 2 woningen in Grez-Doiceau en 15 woningen en 10 appartementen in Nijvel. Het betreft een contract van 1 jaar met jaarlijks de mogelijkheid om de opdracht onder exact dezelfde voorwaarden te verlengen en dit maximaal 3 keer (zie punt 2.5 van het bestek). De maximale waarde van de opdracht is €100.000. Het contract eindigt automatisch wanneer dit bedrag is bereikt of wanneer de laatst mogelijke verlenging eindigt."
-      },
-      {
-       "language": "FR",
-       "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de réfection de revêtements de sol extérieur et de tuyaux d’égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) pour un total de 40 maisons à Beauvechain, 24 maisons à Hamme-Mille, 20 maisons à Piétrebais, 2 maisons à Grez-Doiceau et 15 maisons ainsi que 10 appartements à Nivelles. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 100.000 €. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment où ce montant serait atteint soit à l'expiration de la dernière prolongation possible."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
-      },
-      {
-       "language": "FR",
-       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "def64f1c-4017-42be-a0bf-3798d999a4e6",
-    "84fb5477-fa56-47f4-815f-80040790d724"
-   ],
-   "noticeSubType": "E3",
-   "nutsCodes": [
-    "BE310"
-   ],
-   "organisation": {
-    "organisationId": 3,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
-     },
-     {
-      "language": "FR",
-      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
-     },
-     {
-      "language": "EN",
-      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
-     },
-     {
-      "language": "DE",
-      "text": "Office Central d'Action Sociale et Culturelle"
-     }
-    ],
-    "tree": "200002.200010.3"
-   },
-   "procedureId": "5a03166f-f723-41ec-b0ae-cbb5ba9b72eb",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "21041_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b302280d-4e83-4de6-83ba-9745428702bd",
-   "publishedAt": [
-    "2026-12-01T16:43:46.018097",
-    "2026-12-18T11:21:46.2787"
-   ],
-   "referenceNumber": "21041_pub01",
-   "sentAt": [
-    "2026-12-01T16:43:46.018097",
-    "2026-12-18T11:21:46.2787"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-06T10:00:00"
   }
  ],
  "exemple_attribution": [
@@ -788,7 +631,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
@@ -796,7 +639,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
