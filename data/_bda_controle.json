@@ -3,44 +3,33 @@
   "totalCount": 300392
  },
  "types": [
-  "ACTIVE|10|['SERVICES', 'SUPPLIES']",
-  "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|13|['SERVICES']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES', 'WORKS']",
-  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
-  "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
   "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
-  "ACTIVE|18|['SUPPLIES', 'SERVICES']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
-  "ACTIVE|20|['WORKS']",
   "ACTIVE|23|['WORKS']",
-  "ACTIVE|25|['SUPPLIES']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES', 'SERVICES']",
-  "ACTIVE|29|['SUPPLIES', 'WORKS']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|30|['WORKS']",
   "ACTIVE|33|['SERVICES']",
-  "ACTIVE|33|['SUPPLIES']",
-  "ACTIVE|39|['SERVICES']",
   "ACTIVE|7|['WORKS']",
   "ACTIVE|E3|['SERVICES', 'SUPPLIES', 'WORKS']",
   "ACTIVE|E3|['SERVICES', 'WORKS']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
-  "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES', 'WORKS']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES', 'WORKS']",
@@ -612,12 +601,12 @@
      "code": "45332000-3",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de plomberie et de pose de conduits d'évacuation"
-      },
-      {
        "language": "DE",
        "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de plomberie et de pose de conduits d'évacuation"
       },
       {
        "language": "NL",
@@ -881,7 +870,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
@@ -889,7 +878,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
