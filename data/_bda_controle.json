@@ -323,11 +323,11 @@
     "organisationId": 2621,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "BEFIN "
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "BEFIN "
      },
      {
@@ -631,7 +631,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
@@ -639,7 +639,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
