@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300392
+  "totalCount": 300399
  },
  "types": [
   "ACTIVE|13|['SERVICES']",
@@ -40,110 +40,88 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79341200-8",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services de gestion publicitaire"
-      },
-      {
-       "language": "NL",
-       "text": "Diensten voor reclamebeheer"
-      },
-      {
-       "language": "DE",
-       "text": "Werbeverwaltung"
-      },
-      {
-       "language": "EN",
-       "text": "Advertising management services"
-      }
-     ]
-    },
-    {
-     "code": "79341400-0",
+     "code": "73000000-2",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Advertising campaign services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de campagne publicitaire"
-      },
-      {
-       "language": "DE",
-       "text": "Werbekampagnen"
+       "text": "Research and development services and related consultancy services"
       },
       {
        "language": "NL",
-       "text": "Reclamecampagnediensten"
+       "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
+      },
+      {
+       "language": "DE",
+       "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+      },
+      {
+       "language": "FR",
+       "text": "Services de recherche et développement et services de conseil connexes"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79341200-8",
+    "code": "73000000-2",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services de gestion publicitaire"
+      "language": "EN",
+      "text": "Research and development services and related consultancy services"
      },
      {
       "language": "NL",
-      "text": "Diensten voor reclamebeheer"
+      "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
      },
      {
       "language": "DE",
-      "text": "Werbeverwaltung"
+      "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
      },
      {
-      "language": "EN",
-      "text": "Advertising management services"
+      "language": "FR",
+      "text": "Services de recherche et développement et services de conseil connexes"
      }
     ]
    },
-   "dispatchDate": "2026-12-20",
+   "dispatchDate": "2026-12-21",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Accompagnement dans le choix et l'achat d'espaces médiatiques pour le compte du SPF Justice"
+      "language": "NL",
+      "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
      },
      {
-      "language": "NL",
-      "text": "De begeleiding bij de keuze en de aankoop van mediaruimte voor rekening van de FOD JUSTITIE"
+      "language": "FR",
+      "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias belges, de presse écrite ou audiovisuels (télévisions et radios)."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "BESTEK nr. JUS-2026-MEDIA",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "BESTEK nr. JUS-2026-MEDIA",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "DGEM/CC/LD/26044",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "DGEM/CC/LD/26044",
     "titles": [
      {
-      "language": "FR",
-      "text": "Accompagnement dans le choix et l'achat d'espaces médiatiques pour le compte du SPF Justice"
+      "language": "NL",
+      "text": "De ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu-informatie"
      },
      {
-      "language": "NL",
-      "text": "De begeleiding bij de keuze en de aankoop van mediaruimte voor rekening van de FOD JUSTITIE"
+      "language": "FR",
+      "text": "Le développement d’outils d’appui et de formations en vue de renforcer l’intégrité de l’information environnementale"
      }
     ]
    },
-   "insertionDate": "2026-12-02",
+   "insertionDate": "2026-12-21",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Accompagnement dans le choix et l'achat d'espaces médiatiques pour le compte du SPF Justice"
+       "language": "NL",
+       "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
       },
       {
-       "language": "NL",
-       "text": "De begeleiding bij de keuze en de aankoop van mediaruimte voor rekening van de FOD JUSTITIE"
+       "language": "FR",
+       "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias Belges, de presse écrite ou audiovisuels (télévisions et radios)."
       }
      ],
      "reservedExecution": [
@@ -155,11 +133,11 @@
      "titles": [
       {
        "language": "FR",
-       "text": "BESTEK nr. JUS-2026-MEDIA - 1"
+       "text": "DGEM/CC/LD/26044 - 1"
       },
       {
        "language": "NL",
-       "text": "BESTEK nr. JUS-2026-MEDIA - 1"
+       "text": "DGEM/CC/LD/26044 - 1"
       }
      ]
     }
@@ -168,439 +146,430 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "3dff47f5-4b0e-4cbe-acad-963c1194a7b7",
-    "4967eacc-909b-4c89-aa7d-c47824b60afe"
+    "da221bbf-e484-44f3-9b2f-165497968f0a"
    ],
-   "noticeSubType": "E3",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 9126,
+    "organisationId": 18,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Aankopen en overheidsopdrachten"
+      "text": "FOD Volksgezondheid Veiligheid van de Voedselketen en Leefmilieu"
+     },
+     {
+      "language": "DE",
+      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
+     },
+     {
+      "language": "FR",
+      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
+     },
+     {
+      "language": "EN",
+      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
      }
     ],
-    "tree": "200002.200008.24.9121.9221.9126"
+    "tree": "200002.200008.18"
    },
-   "procedureId": "d244225c-c71a-49d9-9ae2-8b49147ea2e4",
-   "publicationDate": "2026-12-20",
+   "procedureId": "8a41daaa-271b-4a45-8807-29fc23c0e169",
+   "publicationDate": "2026-12-21",
    "publicationLanguages": [
     "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "BESTEK nr. JUS-2026-MEDIA_pub01"
+    "DGEM/CC/LD/26044_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3f07e2f9-7d21-4c73-a5ac-faa5b7ec025d",
+   "publicationWorkspaceId": "3cccd7d0-485e-4ecc-9b54-f97b15427bd6",
    "publishedAt": [
-    "2026-12-20T09:33:45.032729",
-    "2026-12-02T12:04:45.014425"
+    "2026-12-21T00:00:47.005968"
    ],
-   "referenceNumber": "BESTEK nr. JUS-2026-MEDIA_pub01",
+   "referenceNumber": "DGEM/CC/LD/26044_pub02",
    "sentAt": [
-    "2026-12-20T09:33:45.032729",
-    "2026-12-02T12:04:45.014425"
+    "2026-12-21T00:00:47.005968"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2026-12-23T10:00:00"
+   "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45310000-3",
+     "code": "31214110-3",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Aanleg van elektriciteit"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'équipement électrique"
+       "language": "EN",
+       "text": "Isolating switches"
       },
       {
        "language": "DE",
-       "text": "Installation von elektrischen Leitungen"
+       "text": "Trennschalter"
       },
       {
-       "language": "EN",
-       "text": "Electrical installation work"
+       "language": "NL",
+       "text": "Isolatieschakelaars"
+      },
+      {
+       "language": "FR",
+       "text": "Sectionneurs"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45310000-3",
+    "code": "31214110-3",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Aanleg van elektriciteit"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'équipement électrique"
+      "language": "EN",
+      "text": "Isolating switches"
      },
      {
       "language": "DE",
-      "text": "Installation von elektrischen Leitungen"
-     },
-     {
-      "language": "EN",
-      "text": "Electrical installation work"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-20",
-   "dossier": {
-    "accreditations": {
-     "P2": 2
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT. Une séance d'information sur le projet est prévue le mercredi 16 décembre 2026 à 14h30 sur le site où devront être réalisés les travaux. "
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "P2",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "RWT-2026/108",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "RWT-2026/108",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT."
-     }
-    ]
-   },
-   "insertionDate": "2026-12-09",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Conception et réalisation de travaux de placement de panneaux photovoltaïques sur un terrain adjacent à la Maison de repos « Le Chalon » de l’AIGT"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "RWT-2026/108 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "a625557f-273c-4070-908b-a310533fd714",
-    "29813c95-8330-4770-85e1-e69d109d856c"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE32D"
-   ],
-   "organisation": {
-    "organisationId": 2621,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "BEFIN "
-     },
-     {
-      "language": "DE",
-      "text": "BEFIN "
+      "text": "Trennschalter"
      },
      {
       "language": "NL",
-      "text": "BEFIN "
+      "text": "Isolatieschakelaars"
      },
-     {
-      "language": "EN",
-      "text": "BEFIN "
-     }
-    ],
-    "tree": "200004.200036.2621"
-   },
-   "procedureId": "f30c46c6-7b13-4e24-92b5-e7d1ce56242b",
-   "publicationDate": "2026-12-20",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "RWT-2026/108_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5076436a-ef21-42de-b3de-12e47eb59c12",
-   "publishedAt": [
-    "2026-12-20T17:47:45.030224",
-    "2026-12-09T15:01:46.018205"
-   ],
-   "referenceNumber": "RWT-2026/108_pub01",
-   "sentAt": [
-    "2026-12-20T17:47:45.030224",
-    "2026-12-09T15:01:46.018205"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-29T10:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "72210000-0",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services de programmation de progiciels"
-      },
-      {
-       "language": "NL",
-       "text": "Programmering van softwarepakketten"
-      },
-      {
-       "language": "DE",
-       "text": "Programmierung von Softwarepaketen"
-      },
-      {
-       "language": "EN",
-       "text": "Programming services of packaged software products"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "72210000-0",
-    "descriptions": [
      {
       "language": "FR",
-      "text": "Services de programmation de progiciels"
-     },
-     {
-      "language": "NL",
-      "text": "Programmering van softwarepakketten"
-     },
-     {
-      "language": "DE",
-      "text": "Programmierung von Softwarepaketen"
-     },
-     {
-      "language": "EN",
-      "text": "Programming services of packaged software products"
+      "text": "Sectionneurs"
      }
     ]
    },
-   "dispatchDate": "2026-12-19",
+   "dispatchDate": "2026-12-21",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Perceel Nr. 1: Software subsidieloket: Toelichting: Perceel 1 “Software subsidieloket”    Toelichting: De software subsidieloket moet volgende handelingen kunnen doen:                   - Het online aanvragen van gemeentelijke subsidies en/of erkenning via aanvraagformulier.                  - Het verwerken van deze aanvraag en uitsturen naar advies verlenende instanties.                  - Het kunnen raadplegen van de status van subsidiedossiers (vergund of geweigerde aanvragen) met een koppeling met het verenigingsloket.                  - Gebruikers zijn hoofdzakelijk verenigingen, instellingen/organisaties en particulieren.                  - Het loket dient naadloos aan te sluiten op de wensen die Boom heeft rond                                     administratieve vereenvoudiging:                                              ° een gebruiksvriendelijke frontoffice                                            ° maximaal hergebruik van gekende data                                            ° de aanvraag komt bij de juiste persoon terecht                                            ° meldingen worden automatisch gegenereerd                                            ° het subsidiebedrag wordt automatisch berekend                                            ° alle gegevens worden bijgehouden in één overzichtelijk systeem en kunnen gemakkelijk gerapporteerd worden naar het college                                            ° financieel uitbetalingsoverzicht kan gegenereerd worden en bezorgd worden aan de financiële dienst. Er is geen verlenging voorzien voor dit perceel. Perceel Nr. 2: Software zaalverhuur: Toelichting: Perceel 2 “Software zalenverhuur”    De software voor zalenverhuur moet gebruikers in staat stellen om op een eenvoudige en gebruiksvriendelijke manier zalen en terreinen te reserveren en te betalen.  Afhankelijk van de locatie en het type infrastructuur zijn bepaalde activiteiten al dan niet toegestaan en gelden specifieke verhuurregels, zoals verhuur per tijdsblok of per dagdeel. De infrastructuur kan gehuurd worden door verschillende categorieën van gebruikers, elk met hun eigen retributies, voorwaarden en eventuele beperkingen.  Het systeem moet daarnaast de volledige administratieve opvolging ondersteunen, waaronder de dagelijkse verhuur, facturatie, waarborgen, poetsopvolging en documentstromen.  Een koppeling met het verenigingsloket (en verenigingsregister) is hierbij zeer belangrijk. Beschikbaarheid en blokkeringen moeten automatisch beheerd worden op basis van locatie, gebruikerscategorie en activiteit.  Tarieven en voorwaarden moeten correct en automatisch gekoppeld worden, met ondersteuning voor zowel eenmalige als vaste verhuur, maandelijkse facturatie en elektronische facturatie via Peppol.  Tot slot moet de software uitgebreide rapporterings- en overzichtsmogelijkheden bieden en integraties ondersteunen met externe systemen, zodat een efficiënte, transparante en correcte werking gegarandeerd wordt. Er is geen verlenging voorzien voor dit perceel.  "
+      "text": "Proefbestelling voor een kwalificatie"
+     },
+     {
+      "language": "FR",
+      "text": "Commande d'essai pour une qualification"
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "2026-GEM-0007",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "2026-GEM-0007",
+    "legalBasis": "D25",
+    "number": "0000839630_MMI",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "0000839630_MMI",
     "titles": [
      {
+      "language": "FR",
+      "text": "Sectionneurs pour lignes 1x25 kV~ et 2x25 kV~_Commande d'essai"
+     },
+     {
       "language": "NL",
-      "text": "Levering van Softwarepakket voor Subsidieloket en zaalverhuur"
+      "text": "Scheiders voor lijnen 1x25 kV~ en 2x25 kV~__Proefbestelling"
      }
     ]
    },
-   "insertionDate": "2026-12-19",
+   "insertionDate": "2026-12-21",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Perceel Nr. 1: Software subsidieloket: Toelichting: Perceel 1 “Software subsidieloket”    Toelichting: De software subsidieloket moet volgende handelingen kunnen doen:                   - Het online aanvragen van gemeentelijke subsidies en/of erkenning via aanvraagformulier.                  - Het verwerken van deze aanvraag en uitsturen naar advies verlenende instanties.                  - Het kunnen raadplegen van de status van subsidiedossiers (vergund of geweigerde aanvragen) met een koppeling met het verenigingsloket.                  - Gebruikers zijn hoofdzakelijk verenigingen, instellingen/organisaties en particulieren.                  - Het loket dient naadloos aan te sluiten op de wensen die Boom heeft rond                                     administratieve vereenvoudiging:                                              ° een gebruiksvriendelijke frontoffice                                            ° maximaal hergebruik van gekende data                                            ° de aanvraag komt bij de juiste persoon terecht                                            ° meldingen worden automatisch gegenereerd                                            ° het subsidiebedrag wordt automatisch berekend                                            ° alle gegevens worden bijgehouden in één overzichtelijk systeem en kunnen gemakkelijk gerapporteerd worden naar het college                                            ° financieel uitbetalingsoverzicht kan gegenereerd worden en bezorgd worden aan de financiële dienst. Er is geen verlenging voorzien voor dit perceel. "
+       "text": "Scheiders voor lijnen 1x25 kV~ en 2x25 kV~__Proefbestelling"
+      },
+      {
+       "language": "FR",
+       "text": "Sectionneurs pour lignes 1x25 kV~ et 2x25 kV~"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "2026-GEM-0007 - 1"
-      }
-     ]
-    },
-    {
-     "descriptions": [
+       "text": "0000839630_MMI - 1"
+      },
       {
-       "language": "NL",
-       "text": "Perceel Nr. 2: Software zaalverhuur: Toelichting: Perceel 2 “Software zalenverhuur”    De software voor zalenverhuur moet gebruikers in staat stellen om op een eenvoudige en gebruiksvriendelijke manier zalen en terreinen te reserveren en te betalen.  Afhankelijk van de locatie en het type infrastructuur zijn bepaalde activiteiten al dan niet toegestaan en gelden specifieke verhuurregels, zoals verhuur per tijdsblok of per dagdeel. De infrastructuur kan gehuurd worden door verschillende categorieën van gebruikers, elk met hun eigen retributies, voorwaarden en eventuele beperkingen.  Het systeem moet daarnaast de volledige administratieve opvolging ondersteunen, waaronder de dagelijkse verhuur, facturatie, waarborgen, poetsopvolging en documentstromen.  Een koppeling met het verenigingsloket (en verenigingsregister) is hierbij zeer belangrijk. Beschikbaarheid en blokkeringen moeten automatisch beheerd worden op basis van locatie, gebruikerscategorie en activiteit.  Tarieven en voorwaarden moeten correct en automatisch gekoppeld worden, met ondersteuning voor zowel eenmalige als vaste verhuur, maandelijkse facturatie en elektronische facturatie via Peppol.  Tot slot moet de software uitgebreide rapporterings- en overzichtsmogelijkheden bieden en integraties ondersteunen met externe systemen, zodat een efficiënte, transparante en correcte werking gegarandeerd wordt. Er is geen verlenging voorzien voor dit perceel. "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "2026-GEM-0007 - 2"
+       "language": "FR",
+       "text": "0000839630_MMI - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "484ef896-ba55-4c67-bda4-9f5374fdf99c"
+    "84560b03-d178-4c98-a3ec-a85c738110fb"
    ],
-   "noticeSubType": "E3",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE211"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 668,
+    "organisationId": 5863,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "Infrabel - Goods & Services"
+     },
+     {
       "language": "FR",
-      "text": "Boom"
+      "text": "Infrabel - Goods & Services"
      },
      {
       "language": "NL",
-      "text": "Boom"
+      "text": "Infrabel - Goods & Services"
      },
      {
       "language": "EN",
-      "text": "Boom"
-     },
-     {
-      "language": "DE",
-      "text": "Boom"
+      "text": "Infrabel - Goods & Services"
      }
     ],
-    "tree": "200004.200021.668"
+    "tree": "200002.200014.4784.5863"
    },
-   "procedureId": "cd642152-dc85-4b11-b046-3d6abb837969",
-   "publicationDate": "2026-12-19",
+   "procedureId": "066303a8-5be3-4985-872e-238c2664dad7",
+   "publicationDate": "2026-12-21",
    "publicationLanguages": [
-    "NL"
+    "NL",
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "2026-GEM-0007_pub01"
+    "0000839630_MMI_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "fed6116d-a7fa-4b79-89ce-a7c445a9156b",
+   "publicationWorkspaceId": "4efb474a-ae81-40db-a6de-a5db330dda41",
    "publishedAt": [
-    "2026-12-19T12:06:45.026362"
+    "2026-12-21T00:00:45.035982"
    ],
-   "referenceNumber": "2026-GEM-0007_pub01",
+   "referenceNumber": "0000839630_MMI_pub01",
    "sentAt": [
-    "2026-12-19T12:06:45.026362"
+    "2026-12-21T00:00:45.035982"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-15T10:15:00"
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "31600000-2",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Elektrische uitrusting"
+      },
+      {
+       "language": "FR",
+       "text": "Matériel électrique"
+      },
+      {
+       "language": "DE",
+       "text": "Elektrische Ausrüstung"
+      },
+      {
+       "language": "EN",
+       "text": "Electrical equipment and apparatus"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "31600000-2",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Elektrische uitrusting"
+     },
+     {
+      "language": "FR",
+      "text": "Matériel électrique"
+     },
+     {
+      "language": "DE",
+      "text": "Elektrische Ausrüstung"
+     },
+     {
+      "language": "EN",
+      "text": "Electrical equipment and apparatus"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-21",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0KZ-479/6129/Stock/foutnit mat électrique",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0KZ-479/6129/Stock/foutnit mat électrique",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-21",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "1d899d35-2de8-4dc6-b91a-ed3f2a76e137"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 890,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Société Régionale du Logement de Herstal"
+     },
+     {
+      "language": "DE",
+      "text": "Société Régionale du Logement de Herstal"
+     },
+     {
+      "language": "FR",
+      "text": "Société Régionale du Logement de Herstal"
+     },
+     {
+      "language": "EN",
+      "text": "Société Régionale du Logement de Herstal"
+     }
+    ],
+    "tree": "200004.200028.890"
+   },
+   "procedureId": "9366f96e-20e0-4013-8f8f-30cc2d82d355",
+   "publicationDate": "2026-12-21",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0KZ-479/6129/Stock/foutnit mat électrique_003"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "068bfddc-1896-4303-af14-ee2fc61fd8c9",
+   "publishedAt": [
+    "2026-12-21T00:00:45.70487"
+   ],
+   "referenceNumber": "PPP0KZ-479/6129/Stock/foutnit mat électrique_003",
+   "sentAt": [
+    "2026-12-21T00:00:45.70487"
+   ],
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233222-1",
+     "code": "73000000-2",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de pavage et de resurfaçage de chaussées"
+       "language": "EN",
+       "text": "Research and development services and related consultancy services"
       },
       {
        "language": "NL",
-       "text": "Bestratings- en asfalteerwerkzaamheden"
+       "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
       },
       {
        "language": "DE",
-       "text": "Straßenpflaster- und Asphaltarbeiten"
+       "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
       },
       {
-       "language": "EN",
-       "text": "Paving and asphalting works"
+       "language": "FR",
+       "text": "Services de recherche et développement et services de conseil connexes"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45233222-1",
+    "code": "73000000-2",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux de pavage et de resurfaçage de chaussées"
+      "language": "EN",
+      "text": "Research and development services and related consultancy services"
      },
      {
       "language": "NL",
-      "text": "Bestratings- en asfalteerwerkzaamheden"
+      "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
      },
      {
       "language": "DE",
-      "text": "Straßenpflaster- und Asphaltarbeiten"
+      "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
      },
      {
-      "language": "EN",
-      "text": "Paving and asphalting works"
+      "language": "FR",
+      "text": "Services de recherche et développement et services de conseil connexes"
      }
     ]
    },
-   "dispatchDate": "2026-12-18",
+   "dispatchDate": "2026-12-21",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+      "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
+     },
+     {
+      "language": "FR",
+      "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias belges, de presse écrite ou audiovisuels (télévisions et radios)."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00B-1901/6329/2026081",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP00B-1901/6329/2026081",
+    "number": "DGEM/CC/LD/26044",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "DGEM/CC/LD/26044",
     "titles": [
      {
       "language": "NL",
-      "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+      "text": "De ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu-informatie"
+     },
+     {
+      "language": "FR",
+      "text": "Le développement d’outils d’appui et de formations en vue de renforcer l’intégrité de l’information environnementale"
      }
     ]
    },
-   "insertionDate": "2026-12-18",
+   "insertionDate": "2026-12-21",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+       "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
+      },
+      {
+       "language": "FR",
+       "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias Belges, de presse écrite ou audiovisuels (télévisions et radios)."
       }
      ],
      "reservedExecution": [
@@ -611,61 +580,66 @@
      ],
      "titles": [
       {
+       "language": "FR",
+       "text": "DGEM/CC/LD/26044 - 1"
+      },
+      {
        "language": "NL",
-       "text": "Wegen - buitengewoon onderhoud bitumineuze verhardingen: uitvoeren van periodiek structureel onderhoud van de gemeentewegen 2027"
+       "text": "DGEM/CC/LD/26044 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "82c6adbf-b966-4991-895c-f07056a30de4"
+    "da221bbf-e484-44f3-9b2f-165497968f0a"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE241"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 445,
+    "organisationId": 18,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Kampenhout"
+      "language": "NL",
+      "text": "FOD Volksgezondheid Veiligheid van de Voedselketen en Leefmilieu"
      },
      {
       "language": "DE",
-      "text": "Kampenhout"
+      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
      },
      {
-      "language": "NL",
-      "text": "Kampenhout"
+      "language": "FR",
+      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
      },
      {
       "language": "EN",
-      "text": "Kampenhout"
+      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
      }
     ],
-    "tree": "200004.200021.445"
+    "tree": "200002.200008.18"
    },
-   "procedureId": "99ab186e-c62b-420a-bc4e-a72616f26455",
-   "publicationDate": "2026-12-18",
+   "procedureId": "8a41daaa-271b-4a45-8807-29fc23c0e169",
+   "publicationDate": "2026-12-21",
    "publicationLanguages": [
-    "NL"
+    "NL",
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00B-1901/6329/2026081_002"
+    "DGEM/CC/LD/26044_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "31142005-90e5-4efd-9552-96d5a09fe8f8",
+   "publicationWorkspaceId": "3cccd7d0-485e-4ecc-9b54-f97b15427bd6",
    "publishedAt": [
-    "2026-12-18T11:28:45.012296"
+    "2026-12-21T00:00:47.005968"
    ],
-   "referenceNumber": "PPP00B-1901/6329/2026081_002",
+   "referenceNumber": "DGEM/CC/LD/26044_pub02",
    "sentAt": [
-    "2026-12-18T11:28:45.012296"
+    "2026-12-21T00:00:47.005968"
    ],
    "tedPublished": false
   }
