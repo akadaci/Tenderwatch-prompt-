@@ -616,12 +616,12 @@
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
-      },
-      {
        "language": "FR",
        "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
+      },
+      {
+       "language": "NL",
+       "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
       }
      ]
     }
@@ -788,7 +788,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
@@ -796,7 +796,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {

@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-20T11:01:51Z",
+ "updated": "2026-12-20T13:47:45Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 71,
+ "received": 66,
  "kept": 20,
- "count": 360,
- "new_ids": [],
+ "count": 361,
+ "new_ids": [
+  "nova-07/PFD/2057045"
+ ],
  "records": [
+  {
+   "id": "nova-07/PFD/2057045",
+   "source_type": "Permis",
+   "nom": "Permis d'urbanisme délivré par le FD",
+   "lieu": "Chaussée d'Alsemberg 194, 1190 Forest",
+   "type": "Permis d'urbanisme délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='07/PFD/2057045'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-20",
+   "preuve": "Demande de permis 07/PFD/2057045 reçue le 2026-12-20 (urban.brussels, service NOVA), surface projetée 3812 m².",
+   "date_publication": "2026-12-20",
+   "notes": "Autorité : BUP",
+   "first_seen": "2026-12-20T13:47:45Z"
+  },
   {
    "id": "nova-11/PU/2057042",
    "source_type": "Permis",
