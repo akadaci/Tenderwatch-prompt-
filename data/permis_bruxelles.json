@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-20T03:01:43Z",
+ "updated": "2026-12-20T05:01:43Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 77,
- "kept": 20,
- "count": 359,
- "new_ids": [],
+ "received": 78,
+ "kept": 21,
+ "count": 360,
+ "new_ids": [
+  "nova-11/PU/2057042"
+ ],
  "records": [
+  {
+   "id": "nova-11/PU/2057042",
+   "source_type": "Permis",
+   "nom": "Permis d'urbanisme privé",
+   "lieu": "Avenue de l'Hôpital Français 59, 1081 Koekelberg",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='11/PU/2057042'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-20",
+   "preuve": "Demande de permis 11/PU/2057042 reçue le 2026-12-19 (urban.brussels, service NOVA), surface projetée 1399 m².",
+   "date_publication": "2026-12-19",
+   "notes": "Autorité : Koekelberg",
+   "first_seen": "2026-12-20T05:01:43Z"
+  },
   {
    "id": "nova-19/PU/2056937",
    "source_type": "Permis",

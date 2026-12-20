@@ -601,12 +601,12 @@
      "code": "45332000-3",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de plomberie et de pose de conduits d'évacuation"
-      },
-      {
        "language": "DE",
        "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de plomberie et de pose de conduits d'évacuation"
       },
       {
        "language": "NL",
@@ -870,7 +870,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
@@ -878,7 +878,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
