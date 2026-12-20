@@ -40,6 +40,178 @@
   {
    "cpvAdditionalCodes": [
     {
+     "code": "79341200-8",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services de gestion publicitaire"
+      },
+      {
+       "language": "NL",
+       "text": "Diensten voor reclamebeheer"
+      },
+      {
+       "language": "DE",
+       "text": "Werbeverwaltung"
+      },
+      {
+       "language": "EN",
+       "text": "Advertising management services"
+      }
+     ]
+    },
+    {
+     "code": "79341400-0",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Advertising campaign services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de campagne publicitaire"
+      },
+      {
+       "language": "DE",
+       "text": "Werbekampagnen"
+      },
+      {
+       "language": "NL",
+       "text": "Reclamecampagnediensten"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "79341200-8",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services de gestion publicitaire"
+     },
+     {
+      "language": "NL",
+      "text": "Diensten voor reclamebeheer"
+     },
+     {
+      "language": "DE",
+      "text": "Werbeverwaltung"
+     },
+     {
+      "language": "EN",
+      "text": "Advertising management services"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-20",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Accompagnement dans le choix et l'achat d'espaces médiatiques pour le compte du SPF Justice"
+     },
+     {
+      "language": "NL",
+      "text": "De begeleiding bij de keuze en de aankoop van mediaruimte voor rekening van de FOD JUSTITIE"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "BESTEK nr. JUS-2026-MEDIA",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "BESTEK nr. JUS-2026-MEDIA",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Accompagnement dans le choix et l'achat d'espaces médiatiques pour le compte du SPF Justice"
+     },
+     {
+      "language": "NL",
+      "text": "De begeleiding bij de keuze en de aankoop van mediaruimte voor rekening van de FOD JUSTITIE"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-02",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Accompagnement dans le choix et l'achat d'espaces médiatiques pour le compte du SPF Justice"
+      },
+      {
+       "language": "NL",
+       "text": "De begeleiding bij de keuze en de aankoop van mediaruimte voor rekening van de FOD JUSTITIE"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "BESTEK nr. JUS-2026-MEDIA - 1"
+      },
+      {
+       "language": "NL",
+       "text": "BESTEK nr. JUS-2026-MEDIA - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "3dff47f5-4b0e-4cbe-acad-963c1194a7b7",
+    "4967eacc-909b-4c89-aa7d-c47824b60afe"
+   ],
+   "noticeSubType": "E3",
+   "nutsCodes": [
+    "BE"
+   ],
+   "organisation": {
+    "organisationId": 9126,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Aankopen en overheidsopdrachten"
+     }
+    ],
+    "tree": "200002.200008.24.9121.9221.9126"
+   },
+   "procedureId": "d244225c-c71a-49d9-9ae2-8b49147ea2e4",
+   "publicationDate": "2026-12-20",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "BESTEK nr. JUS-2026-MEDIA_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "3f07e2f9-7d21-4c73-a5ac-faa5b7ec025d",
+   "publishedAt": [
+    "2026-12-20T09:33:45.032729",
+    "2026-12-02T12:04:45.014425"
+   ],
+   "referenceNumber": "BESTEK nr. JUS-2026-MEDIA_pub01",
+   "sentAt": [
+    "2026-12-20T09:33:45.032729",
+    "2026-12-02T12:04:45.014425"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2026-12-23T10:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
      "code": "72210000-0",
      "descriptions": [
       {
@@ -444,12 +616,12 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
-      },
-      {
        "language": "NL",
        "text": "21041 - Een overeenkomst met één enkele onderneming voor de vervanging van buitenvloeren en afvoerleidingen werken in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais en Nivelles"
+      },
+      {
+       "language": "FR",
+       "text": "21041 - Un contrat avec une seule entreprise pour les travaux de revêtements de sol à l’extérieur et de tuyaux d'égouttage dans des logements de l’Office Central d’Action Sociale et Culturelle de la Défense (Def+) à Hamme-Mille, Grez Doiceau, Jodoigne, Beauvechain, Pietrebais et Nivelles"
       }
      ]
     }
@@ -510,260 +682,6 @@
    ],
    "tedPublished": false,
    "vaultSubmissionDeadline": "2027-01-06T10:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45421131-1",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Installation of doors"
-      },
-      {
-       "language": "FR",
-       "text": "Pose de portes"
-      },
-      {
-       "language": "NL",
-       "text": "Plaatsen van deuren"
-      },
-      {
-       "language": "DE",
-       "text": "Einbau von Türen"
-      }
-     ]
-    },
-    {
-     "code": "45332400-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van sanitair"
-      },
-      {
-       "language": "EN",
-       "text": "Sanitary fixture installation work"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation d'appareils sanitaires"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Sanitäreinrichtungen"
-      }
-     ]
-    },
-    {
-     "code": "45330000-9",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installateurarbeiten"
-      },
-      {
-       "language": "EN",
-       "text": "Plumbing and sanitary works"
-      },
-      {
-       "language": "NL",
-       "text": "Loodgieterswerk"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de plomberie"
-      }
-     ]
-    },
-    {
-     "code": "45422000-1",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Carpentry installation work"
-      },
-      {
-       "language": "DE",
-       "text": "Zimmer- und Tischlerarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Timmer- en schrijnwerk"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de charpenterie"
-      }
-     ]
-    },
-    {
-     "code": "45332000-3",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Installateurarbeiten und Verlegung von Abwasserleitungen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de plomberie et de pose de conduits d'évacuation"
-      },
-      {
-       "language": "NL",
-       "text": "Loodgieterswerk en leggen van afvoerbuizen"
-      },
-      {
-       "language": "EN",
-       "text": "Plumbing and drain-laying work"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45332400-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Installeren van sanitair"
-     },
-     {
-      "language": "EN",
-      "text": "Sanitary fixture installation work"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'installation d'appareils sanitaires"
-     },
-     {
-      "language": "DE",
-      "text": "Installation von Sanitäreinrichtungen"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-18",
-   "dossier": {
-    "accreditations": {
-     "D16": 1
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Chièvres pour un total de 36 maisons et 16 appartements, à Rumes pour 1 maison et à Tournai pour 64 maisons. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 160.000€. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment ce montant serait atteint soit à l'expiration de la dernière prolongation possible. Le marché n’est pas divisé en lot. La constitution d’un lot unique se justifie par la nature similaire des logements concernés et leur localisation dans une même zone géographique."
-     },
-     {
-      "language": "NL",
-      "text": "De huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (in totaal 36 huizen en 16 appartementen), te Rumes (1 huis) en te Doornik (64 huizen). Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer. De maximaal mogelijke waarde van de opdracht is €160.000. De opdracht wordt van rechtswege beëindigd ofwel wanneer deze bedragen worden bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. De opdracht is niet opgedeeld in percelen. De vorming van één enkel perceel wordt gerechtvaardigd door de vergelijkbare aard van de betrokken woningen en hun ligging in hetzelfde geografische gebied."
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D16",
-      "levels": [
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "21042",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "21042",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-18",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Le présent marché porte sur un accord-cadre avec une seule entreprise pour des travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central d’Action Sociale et Culturelle du Ministère De La Défense (ci-après Def+) à Chièvres pour un total de 36 maisons et 16 appartements, à Rumes pour 1 maison et à Tournai pour 64 maisons. Il s’agit d’un contrat de 1 an avec la possibilité annuelle de prolonger le contrat d’une manière tacite sous exactement les mêmes conditions et au maximum 3 fois (voir point 2.5 du CSC). La valeur maximale possible du marché est de 160.000€. Le marché prend fin de plein droit ce qui arrive d’abord, soit au moment ce montant serait atteint soit à l'expiration de la dernière prolongation possible. Le marché n’est pas divisé en lot. La constitution d’un lot unique se justifie par la nature similaire des logements concernés et leur localisation dans une même zone géographique."
-      },
-      {
-       "language": "NL",
-       "text": "De huidige opdracht betreft een raamovereenkomst met één enkele onderneming voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres (in totaal 36 huizen en 16 appartementen), te Rumes (1 huis) en te Doornik (64 huizen). Het gaat om een contract van 1 jaar met de mogelijkheid om het contract jaarlijks stilzwijgend te verlengen onder exact dezelfde voorwaarden en maximaal 3 keer. De maximaal mogelijke waarde van de opdracht is €160.000. De opdracht wordt van rechtswege beëindigd ofwel wanneer deze bedragen worden bereikt ofwel wanneer de laatst mogelijke verlenging eindigt, naargelang het eerste wat gebeurt. De opdracht is niet opgedeeld in percelen. De vorming van één enkel perceel wordt gerechtvaardigd door de vergelijkbare aard van de betrokken woningen en hun ligging in hetzelfde geografische gebied."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "21042 - Travaux de renouvellement des installations sanitaires et faïences murales dans des logements de l’Office Central D’Action Sociale et Culturelle du Ministère de la Défense (Def+) à Chièvres, Rumes, Tournai"
-      },
-      {
-       "language": "NL",
-       "text": "21042 - Werkzaamheden voor het vernieuwen van de sanitaire installaties en wandtegels in woningen van de Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging (Def+) te Chièvres, Rumes, Doornik"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "6d39e346-00f0-4e40-b82b-52b95bd45883"
-   ],
-   "noticeSubType": "E3",
-   "nutsCodes": [
-    "BE328",
-    "BE32A"
-   ],
-   "organisation": {
-    "organisationId": 3,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Centrale Dienst voor Sociale en Culturele Actie van het Ministerie van Landsverdediging"
-     },
-     {
-      "language": "FR",
-      "text": "Office Central d'Action Sociale et Culturelle du Ministère de la Défense"
-     },
-     {
-      "language": "EN",
-      "text": "Central Office of Sociale and Cultural Action of the Ministry of Defense"
-     },
-     {
-      "language": "DE",
-      "text": "Office Central d'Action Sociale et Culturelle"
-     }
-    ],
-    "tree": "200002.200010.3"
-   },
-   "procedureId": "7cc6d680-2f89-4a81-b12a-bfbf8d0bb357",
-   "publicationDate": "2026-12-18",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "21042_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "6c74d7a0-fe82-4f4c-9c90-cb3473d2a6bc",
-   "publishedAt": [
-    "2026-12-18T11:33:46.032184"
-   ],
-   "referenceNumber": "21042_pub01",
-   "sentAt": [
-    "2026-12-18T11:33:46.032184"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-12T10:00:00"
   }
  ],
  "exemple_attribution": [
@@ -870,7 +788,7 @@
     "organisationId": 445,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Kampenhout"
      },
      {
@@ -878,7 +796,7 @@
       "text": "Kampenhout"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Kampenhout"
      },
      {
