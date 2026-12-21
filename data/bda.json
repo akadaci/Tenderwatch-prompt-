@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-21T17:03:25Z",
+ "updated": "2026-12-21T19:01:50Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 452,
  "kept": 209,
  "count": 5126,
- "new_ids": [
-  "bda-0306989f-4c85-480a-9646-e3e5684037de",
-  "bda-d9fcf3c1-aa0f-4153-9a15-96b2106e3328",
-  "bda-cda2f60a-c50b-4ff9-9425-8e7748c0b3ca",
-  "bda-fdbf5ec0-9fe5-4fd6-ab13-774a38ae34a6",
-  "bda-3591df9b-9a2f-4d0e-9900-e688e2558b42"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-5ddfbfd9-0a76-424a-b993-c33cfe0f1fe0",
@@ -384,7 +378,7 @@
    "verif_date": "2026-12-21",
    "preuve": "Bulletin des Adjudications, réf. FLU25W011 (avis de marché, sous-type eForms 10), publié le 2026-12-21.",
    "date_publication": "2026-12-21",
-   "cpv": "45233120,45232411,45233300,45232130,45232400,45112100,45112000,45200000,45112400",
+   "cpv": "45233120,45232411,45232130,45233300,45232400,45112100,45112000,45200000,45112400",
    "ted_ref": "FLU25W011_AO",
    "notes": "Dit aankoopdossier kadert in de exploitatiewerken op rioleringsstelsels. De opdracht betreft: 1. Werkvoorbereiding en werfinrichting per opdracht; 2. Werken aan riooldeksels; 3. Maken van grachtinbuizingen; 4. Uitvoeren van proefsleuven; 5. Allerhande leveringen en werken in regie voor o.a.: • Werke",
    "procedure": "ddb1ca11-1695-480c-a072-7dd5df88c362",
