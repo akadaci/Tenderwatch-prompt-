@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T01:01:25Z",
+ "updated": "2026-12-21T02:40:24Z",
  "days_back": 3,
  "sources": {
   "TED": {
    "ok": true,
-   "new": 58,
+   "new": 0,
    "echecs_suite": 0
   },
   "Bulletin des Adjudications": {
