@@ -234,12 +234,12 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Proefbestelling voor een kwalificatie"
-     },
-     {
       "language": "FR",
       "text": "Commande d'essai pour une qualification"
+     },
+     {
+      "language": "NL",
+      "text": "Proefbestelling voor een kwalificatie"
      }
     ],
     "enterpriseCategories": [],
