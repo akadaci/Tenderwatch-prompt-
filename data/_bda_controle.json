@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300612
+  "totalCount": 300624
  },
  "types": [
   "ACTIVE|10|['SERVICES', 'SUPPLIES']",
@@ -44,76 +44,76 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45112720-8",
+     "code": "77310000-6",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Landscaping work for sports grounds and recreational areas"
-      },
-      {
-       "language": "NL",
-       "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
-      },
-      {
        "language": "FR",
-       "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+       "text": "Réalisation et entretien d'espaces verts"
+      },
+      {
+       "language": "EN",
+       "text": "Planting and maintenance services of green areas"
       },
       {
        "language": "DE",
-       "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
+       "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+      },
+      {
+       "language": "NL",
+       "text": "Beplanten en onderhouden van groengebieden"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45112720-8",
+    "code": "77310000-6",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Landscaping work for sports grounds and recreational areas"
-     },
-     {
-      "language": "NL",
-      "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
-     },
-     {
       "language": "FR",
-      "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+      "text": "Réalisation et entretien d'espaces verts"
+     },
+     {
+      "language": "EN",
+      "text": "Planting and maintenance services of green areas"
      },
      {
       "language": "DE",
-      "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
+      "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+     },
+     {
+      "language": "NL",
+      "text": "Beplanten en onderhouden van groengebieden"
      }
     ]
    },
-   "dispatchDate": "2026-12-21",
+   "dispatchDate": "2026-12-22",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
+      "language": "NL",
+      "text": "Deze opdracht omvat het vermenigvuldigen en het opkweken van waterplanten en het manueel aanplanten bij ideale weersomstandigheden. Het vermenigvuldigen en opkweken omvat volgende 4 autochtone soorten: Moerashertshooi (Hypericum elodes), Oeverkruid (Littorella uniflora), Moerasweegbree (Baldellia ranunculoides) en Drijvende waterweegbree (Luronium natans). De beoogde verdeling van de te vermeerderen planten over de vier soorten is: 50% moerashertshooi, 30% oeverkruid, 10% moerasweegbree en 10% drijvende waterweegbree. Deze verdeling is indicatief en kan door de aanbestedende overheid worden bijgestuurd in functie van de beschikbaarheid van het moedermateriaal en de haalbaarheid van de opkweek.  Bij aanvang van de opdracht zal autochtoon bronmateriaal (meestal de watervorm van de soorten) door de opdrachtgever worden ter beschikking gesteld. Het is verboden ander bronmateriaal te gebruiken voor dit opkweekprogramma. Deze opdracht omvat ook het manueel aanplanten in specifieke zones. De aanplantingen situeren zich op 2 locaties in de Kraenepoel op het grondgebied Aalter in Oost-Vlaanderen. Om een afspraak te maken voor een plaatsbezoek neemt men minimaal 10 kalenderdagen voorafgaand aan de openingszitting contact op met mevr. Joy Laquiere: 050/45.81.46 of joy.laquiere@vlm.be De opdracht bestaat uit een vast gedeelte (opkweken en manueel aanplanten van 86.000 waterplanten) en uit een voorwaardelijk gedeelte (opkweken en manueel aanplanten van 10.000 extra waterplanten). De gedetailleerde beschrijving van de opdracht is terug te vinden in de technische specificaties."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP05K-1897/6227/2025/3P/1806",
+    "number": "PPP08P-2159/6467/OVL/2026/NIR11009_006",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP05K-1897/6227/2025/3P/1806",
+    "referenceNumber": "PPP08P-2159/6467/OVL/2026/NIR11009_006",
     "titles": [
      {
-      "language": "FR",
-      "text": "Création d'un skate-park au Parc Pater à Soignies"
+      "language": "NL",
+      "text": "NI Kraenepoel: opkweek en aanplant autochtone waterplanten"
      }
     ]
    },
-   "insertionDate": "2026-12-21",
+   "insertionDate": "2026-12-22",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
+       "language": "NL",
+       "text": "Deze opdracht omvat het vermenigvuldigen en het opkweken van waterplanten en het manueel aanplanten bij ideale weersomstandigheden. Het vermenigvuldigen en opkweken omvat volgende 4 autochtone soorten: Moerashertshooi (Hypericum elodes), Oeverkruid (Littorella uniflora), Moerasweegbree (Baldellia ranunculoides) en Drijvende waterweegbree (Luronium natans). De beoogde verdeling van de te vermeerderen planten over de vier soorten is: 50% moerashertshooi, 30% oeverkruid, 10% moerasweegbree en 10% drijvende waterweegbree. Deze verdeling is indicatief en kan door de aanbestedende overheid worden bijgestuurd in functie van de beschikbaarheid van het moedermateriaal en de haalbaarheid van de opkweek.  Bij aanvang van de opdracht zal autochtoon bronmateriaal (meestal de watervorm van de soorten) door de opdrachtgever worden ter beschikking gesteld. Het is verboden ander bronmateriaal te gebruiken voor dit opkweekprogramma. Deze opdracht omvat ook het manueel aanplanten in specifieke zones. De aanplantingen situeren zich op 2 locaties in de Kraenepoel op het grondgebied Aalter in Oost-Vlaanderen. Om een afspraak te maken voor een plaatsbezoek neemt men minimaal 10 kalenderdagen voorafgaand aan de openingszitting contact op met mevr. Joy Laquiere: 050/45.81.46 of joy.laquiere@vlm.be De opdracht bestaat uit een vast gedeelte (opkweken en manueel aanplanten van 86.000 waterplanten) en uit een voorwaardelijk gedeelte (opkweken en manueel aanplanten van 10.000 extra waterplanten). De gedetailleerde beschrijving van de opdracht is terug te vinden in de technische specificaties."
       }
      ],
      "reservedExecution": [
@@ -124,165 +124,8 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Création d'un skate-park au Parc Pater à Soignies"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "3cd2333f-8bb0-4261-908c-01548e8c394b"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE32C"
-   ],
-   "organisation": {
-    "organisationId": 332,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Soignies "
-     },
-     {
-      "language": "DE",
-      "text": "Soignies "
-     },
-     {
-      "language": "EN",
-      "text": "Soignies "
-     },
-     {
-      "language": "NL",
-      "text": "Soignies "
-     }
-    ],
-    "tree": "200004.200021.332"
-   },
-   "procedureId": "9fffaba6-7477-4687-a3a3-2e39176139c3",
-   "publicationDate": "2026-12-21",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP05K-1897/6227/2025/3P/1806_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9f39ed23-0f8c-4c81-b5a4-e73e99ffbf93",
-   "publishedAt": [
-    "2026-12-21T00:00:46.770692"
-   ],
-   "referenceNumber": "PPP05K-1897/6227/2025/3P/1806_002",
-   "sentAt": [
-    "2026-12-21T00:00:46.770692"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "73000000-2",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Research and development services and related consultancy services"
-      },
-      {
        "language": "NL",
-       "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
-      },
-      {
-       "language": "DE",
-       "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
-      },
-      {
-       "language": "FR",
-       "text": "Services de recherche et développement et services de conseil connexes"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "73000000-2",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Research and development services and related consultancy services"
-     },
-     {
-      "language": "NL",
-      "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
-     },
-     {
-      "language": "DE",
-      "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
-     },
-     {
-      "language": "FR",
-      "text": "Services de recherche et développement et services de conseil connexes"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-21",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
-     },
-     {
-      "language": "FR",
-      "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias belges, de presse écrite ou audiovisuels (télévisions et radios)."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "DGEM/CC/LD/26044",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "DGEM/CC/LD/26044",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "De ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu-informatie"
-     },
-     {
-      "language": "FR",
-      "text": "Le développement d’outils d’appui et de formations en vue de renforcer l’intégrité de l’information environnementale"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-21",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
-      },
-      {
-       "language": "FR",
-       "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias Belges, de presse écrite ou audiovisuels (télévisions et radios)."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "DGEM/CC/LD/26044 - 1"
-      },
-      {
-       "language": "NL",
-       "text": "DGEM/CC/LD/26044 - 1"
+       "text": "NI Kraenepoel: opkweek en aanplant autochtone waterplanten"
       }
      ]
     }
@@ -291,134 +134,134 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "da221bbf-e484-44f3-9b2f-165497968f0a"
+    "0b9d2a4e-bbbe-46e0-8b57-a086ae6bc8ef"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
     "BE100"
    ],
    "organisation": {
-    "organisationId": 18,
+    "organisationId": 5722,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "FOD Volksgezondheid Veiligheid van de Voedselketen en Leefmilieu"
-     },
-     {
-      "language": "DE",
-      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
-     },
-     {
       "language": "FR",
-      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
+      "text": "Vlaamse Landmaatschappij"
      },
      {
       "language": "EN",
-      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
+      "text": "Vlaamse Landmaatschappij"
+     },
+     {
+      "language": "NL",
+      "text": "Vlaamse Landmaatschappij"
+     },
+     {
+      "language": "DE",
+      "text": "Vlaamse Landmaatschappij"
      }
     ],
-    "tree": "200002.200008.18"
+    "tree": "200003.200015.73.4646.5722"
    },
-   "procedureId": "8a41daaa-271b-4a45-8807-29fc23c0e169",
-   "publicationDate": "2026-12-21",
+   "procedureId": "232d8e46-c8af-46a0-abb7-4421bd54d9e8",
+   "publicationDate": "2026-12-22",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "DGEM/CC/LD/26044_pub02"
+    "PPP08P-2159/6467/OVL/2026/NIR11009_006_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3cccd7d0-485e-4ecc-9b54-f97b15427bd6",
+   "publicationWorkspaceId": "ba5aeadc-f127-4476-8ba8-d9008af85c36",
    "publishedAt": [
-    "2026-12-21T00:00:47.005968"
+    "2026-12-22T00:00:49.543974"
    ],
-   "referenceNumber": "DGEM/CC/LD/26044_pub02",
+   "referenceNumber": "PPP08P-2159/6467/OVL/2026/NIR11009_006_001",
    "sentAt": [
-    "2026-12-21T00:00:47.005968"
+    "2026-12-22T00:00:49.543974"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-25T12:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "92512000-3",
+     "code": "65120000-0",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Archiefdiensten"
-      },
-      {
-       "language": "EN",
-       "text": "Archive services"
-      },
-      {
-       "language": "FR",
-       "text": "Services d'archives"
+       "text": "Exploitatie van een waterzuiveringsinstallatie"
       },
       {
        "language": "DE",
-       "text": "Dienstleistungen von Archiven"
+       "text": "Betrieb einer Wasseraufbereitungsanlage"
+      },
+      {
+       "language": "FR",
+       "text": "Exploitation d'une station d'épuration d'eau"
+      },
+      {
+       "language": "EN",
+       "text": "Operation of a water-purification plant"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "92512000-3",
+    "code": "65120000-0",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Archiefdiensten"
-     },
-     {
-      "language": "EN",
-      "text": "Archive services"
-     },
-     {
-      "language": "FR",
-      "text": "Services d'archives"
+      "text": "Exploitatie van een waterzuiveringsinstallatie"
      },
      {
       "language": "DE",
-      "text": "Dienstleistungen von Archiven"
+      "text": "Betrieb einer Wasseraufbereitungsanlage"
+     },
+     {
+      "language": "FR",
+      "text": "Exploitation d'une station d'épuration d'eau"
+     },
+     {
+      "language": "EN",
+      "text": "Operation of a water-purification plant"
      }
     ]
    },
-   "dispatchDate": "2026-12-21",
+   "dispatchDate": "2026-12-22",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "De opdracht bestaat uit de selectie, vernietiging, inventarisatie en het herordenen van het archief van de gemeente en het OCMW van Putte alsook opleidingen voor personeel lokaal bestuur. Het beoogde resultaat is om te komen tot een fysiek geordend en toegankelijk archief.  De opdracht is erg ruim en omvat o.a.:   - Bewaartermijnen van bestuursdocumenten in kaart brengen [AO1.1]  - In kaart brengen welke bestuursdocumenten vernietigd mogen worden   - Documenten effectief vernietigen conform de geldende regelgeving   - Ordenen van het resterende archief   - Integratie serieregisters  - Inventariseren van (de inhoud van) archiefdozen in een inventarislijst   - Opleiding geven aan personeel omtrent archiefbeheer   …   Huidig aanwezige archiefdozen: +/- 6000 stuks   "
+      "language": "FR",
+      "text": "L'objet du présent marché de services consiste en la passation d'un contrat de 4 ans avec une société spécialisée pour la surveillance et l'entretien des stations de pompage et d'épuration installées sur le territoire de la commune de Chaudfontaine.  L'entreprise comprend notamment :  A. Station(s) d'épuration :  • Contrôle de l'appareillage électrique ; • Entretien du surpresseur d'air ; • Vérification de la rampe d'insufflation d'air ; • Vérification des cycles d'aération et de décantation et évacuation ; • Vérification des taux de masse biologique ; • Vérification du fonctionnement des sondes niveau et niveau bas (si elles existent) ; • Mesure du PH de l'effluent ; • Mesure du taux d'oxygène dissous ; • Contrôle de l'état général de la cellule de traitement.  B. Station(s) de pompage :  • Contrôle de l'appareillage électrique ; • Entretien des pompes de refoulement (graissage, intensité absorbée, remplacement bague d'usure...) ; • Vérification du fonctionnement des vannes de brassage et nettoyage si nécessaire ; • Vérification du fonctionnement des détecteurs de niveaux ; • Nettoyage du déversoir d'orage (s'il existe) ; • Nettoyage du panier dégrilleur (s'il existe) ; • Vérification de la pompe vide cave (si elle existe) ; • Vérification du fonctionnement du transmetteur d'alarme (s'il existe) ; • Vérification du taux de charge de la batterie du transmetteur (si elle existe) ; • Contrôle de l'état général de la cellule.  C. Bassin(s) d'orage enterré(s) :  • Contrôle de l'appareillage électrique ; • Entretien des malaxeurs ABS (graissage palier, contrôle intensité absorbée, remplacement joint d'usure...) ; • Vérification du fonctionnement des détecteurs de niveau ; • Contrôle de l'état général du bassin.  D. Pompe(s) de relevage :  • Contrôle général de la chambre de relevage ; • Vérification du fonctionnement de tous les composants mécaniques et électrotechniques ; • Vérification de l'étanchéité des raccords de conduites (clapet, refoulement...) ; • Mesure du PH et de la température des eaux dans la chambre de relevage ; • Vérification visuelle de la conduite de refoulement ; • Nettoyage de la sonde de niveau et/ou des contacteurs de niveau ; • Contrôle et/ou entretien des pompes de relevage ; • Contrôle des appareillages de protection et de commandes électriques ; • Fourniture et placement des pièces d'usure normale éventuellement nécessaires au bon fonctionnement des appareillages (lubrifiant, graisse, joints pour pompe...) ; • Le soumissionnaire se doit d'alerter suite aux problèmes éventuels non repris dans cette liste.  E. Prestation(s) exceptionnelle(s) :  • Si pour une raison ou une autre, le pouvoir adjudicataire se trouve confronté à une problématique liée aux compétences du soumissionnaire, il peut, en urgence lui demander de faire une offre de prix. Il s'agit de prestations exceptionnelles et non prévue dans les précédents articles.  Les installations soumis à ce contrat de surveillance et d'entretien sont :   1. Station(s) de pompage : • La crèche de Beaufays : Voie de l'Air Pur 196A à Beaufays.  2. Bassin(s) d'orage enterré(s) :  • Vaux-sous-Chèvremont : situé dans l'Ecole du Val, rue de la station 4.  3. Station(s) d'épuration :  • Lotissement des Hautes Collines à Beaufays : située rue Haute Colline et de type STEP-OXYVOR ; • Lotissement rue de la Béole à Chaudfontaine : située rue de la Béole et de type STEP-AIROXY 50 EH.  4. Pompe(s) de relevage :  • Rue du Beauséjour à Ninane : située dans l'accès piétonnier ; • Hall omnisports de Ninane : située rue de la Loignerie ; • École de Ninane : située rue des Vergers ; • Lotissement Monchamps : situé rue des Muriers à Beaufays (mise en service courant 2023). Il est possible que l'AIDE reprenne à sa charge le suivi et l'entretien de la station. L'entretien n'irait alors pas au terme du marché. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07A-1461/6194/2026-677",
+    "number": "PPP07G-3115/6838/V-2026-3115",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07A-1461/6194/2026-677",
+    "referenceNumber": "PPP07G-3115/6838/V-2026-3115",
     "titles": [
      {
-      "language": "NL",
-      "text": "Archiefbeheer: Selectie, vernietiging, inventarisatie en herordening van het gemeentelijk- en OCMW archief, inclusief opleiding"
+      "language": "FR",
+      "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
      }
     ]
    },
-   "insertionDate": "2026-12-21",
+   "insertionDate": "2026-12-22",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "De opdracht bestaat uit de selectie, vernietiging, inventarisatie en het herordenen van het archief van de gemeente en het OCMW van Putte alsook opleidingen voor personeel lokaal bestuur. Het beoogde resultaat is om te komen tot een fysiek geordend en toegankelijk archief.  De opdracht is erg ruim en omvat o.a.:   - Bewaartermijnen van bestuursdocumenten in kaart brengen [AO1.1]  - In kaart brengen welke bestuursdocumenten vernietigd mogen worden   - Documenten effectief vernietigen conform de geldende regelgeving   - Ordenen van het resterende archief   - Integratie serieregisters  - Inventariseren van (de inhoud van) archiefdozen in een inventarislijst   - Opleiding geven aan personeel omtrent archiefbeheer   …   Huidig aanwezige archiefdozen: +/- 6000 stuks   "
+       "language": "FR",
+       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
       }
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Archiefbeheer: Selectie, vernietiging, inventarisatie en herordening van het gemeentelijk- en OCMW archief, inclusief opleiding"
+       "language": "FR",
+       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
       }
      ]
     }
@@ -427,51 +270,187 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "843d633f-c53d-42f3-a4e4-621cdcc0d5d9"
+    "22b3266e-c8b8-4aa6-ba3f-904feb71fc1f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE212"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 185,
+    "organisationId": 766,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Gemeente Putte"
-     },
-     {
       "language": "DE",
-      "text": "Putte"
+      "text": "Chaudfontaine"
      },
      {
-      "language": "FR",
-      "text": "Putte"
+      "language": "NL",
+      "text": "Chaudfontaine"
      },
      {
       "language": "EN",
-      "text": "Putte"
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "FR",
+      "text": "Commune de Chaudfontaine"
      }
     ],
-    "tree": "200004.200021.185"
+    "tree": "200004.200021.766"
    },
-   "procedureId": "37daf6ba-fb5c-4c2e-9168-3ca67cb048f9",
-   "publicationDate": "2026-12-21",
+   "procedureId": "901064db-47a6-4f2b-8419-9d9a2686b85f",
+   "publicationDate": "2026-12-22",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07A-1461/6194/2026-677_002"
+    "PPP07G-3115/6838/V-2026-3115_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "1036fc19-6437-4f60-91b6-c8c8c19dbec4",
+   "publicationWorkspaceId": "ea5ae8e2-e560-45a3-b331-060093e70979",
    "publishedAt": [
-    "2026-12-21T00:00:46.023032"
+    "2026-12-22T00:00:45.019441"
    ],
-   "referenceNumber": "PPP07A-1461/6194/2026-677_002",
+   "referenceNumber": "PPP07G-3115/6838/V-2026-3115_002",
    "sentAt": [
-    "2026-12-21T00:00:46.023032"
+    "2026-12-22T00:00:45.019441"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "44800000-8",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Peintures, vernis et mastics"
+      },
+      {
+       "language": "EN",
+       "text": "Paints, varnishes and mastics"
+      },
+      {
+       "language": "DE",
+       "text": "Anstrichfarben, Lacke und Mastixharze"
+      },
+      {
+       "language": "NL",
+       "text": "Verf, vernis en mastiek"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "44800000-8",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Peintures, vernis et mastics"
+     },
+     {
+      "language": "EN",
+      "text": "Paints, varnishes and mastics"
+     },
+     {
+      "language": "DE",
+      "text": "Anstrichfarben, Lacke und Mastixharze"
+     },
+     {
+      "language": "NL",
+      "text": "Verf, vernis en mastiek"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-22",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Il s'agit d'un marché à commandes successives avec une facturation régulière. Chaque facture sera payée après exécution complète de la commande concernée.  Ce marché reste ouvert à tous les services de l'Administration Communale de Chaudfontaine.  Livraison :  Le Pouvoir Adjudicateur se laisse la possibilité : • SOIT de demander une livraison. L’adresse de livraison sera alors précisée sur le bon de commande. Merci de renseigner le prix de la livraison à Chaudfontaine sur le métré - Annexe B ;  • SOIT de venir enlever du matériel directement en magasin. Dans ce cas, la personne qui vient enlever doit recevoir un bordereau de livraison listant le matériel enlevé ainsi que la quantité. La facture devra être envoyée ultérieurement suivant les modalités spécifiées au point II.8. En aucun cas la facture sera remise le jour de l’enlèvement de matériel. "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP07G-3107/6829/B-2026-3107",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07G-3107/6829/B-2026-3107",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Accord-cadre : Fourniture de peinture et accessoires - Marché conjoint CPAS, RCA, RSI et Régie des quartiers 2026-2028"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-22",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Accord-cadre : Fourniture de peinture et accessoires - Marché conjoint CPAS, RCA, RSI et Régie des quartiers 2026-2028"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Accord-cadre : Fourniture de peinture et accessoires - Marché conjoint CPAS, RCA, RSI et Régie des quartiers 2026-2028"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "e6a5635a-0190-4379-a64c-767d16fce060"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 766,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "NL",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "EN",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "FR",
+      "text": "Commune de Chaudfontaine"
+     }
+    ],
+    "tree": "200004.200021.766"
+   },
+   "procedureId": "20282301-39e1-4a2e-ad09-015e2502de36",
+   "publicationDate": "2026-12-22",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07G-3107/6829/B-2026-3107_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "6b5ccfa4-d243-4da3-9045-403afb24783d",
+   "publishedAt": [
+    "2026-12-22T00:00:47.575514"
+   ],
+   "referenceNumber": "PPP07G-3107/6829/B-2026-3107_002",
+   "sentAt": [
+    "2026-12-22T00:00:47.575514"
    ],
    "tedPublished": false
   }
@@ -480,141 +459,135 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45112720-8",
+     "code": "65120000-0",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Landscaping work for sports grounds and recreational areas"
-      },
-      {
        "language": "NL",
-       "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+       "text": "Exploitatie van een waterzuiveringsinstallatie"
       },
       {
        "language": "DE",
-       "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
+       "text": "Betrieb einer Wasseraufbereitungsanlage"
+      },
+      {
+       "language": "FR",
+       "text": "Exploitation d'une station d'épuration d'eau"
+      },
+      {
+       "language": "EN",
+       "text": "Operation of a water-purification plant"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45112720-8",
+    "code": "65120000-0",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Landscaping work for sports grounds and recreational areas"
-     },
-     {
       "language": "NL",
-      "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+      "text": "Exploitatie van een waterzuiveringsinstallatie"
      },
      {
       "language": "DE",
-      "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
+      "text": "Betrieb einer Wasseraufbereitungsanlage"
+     },
+     {
+      "language": "FR",
+      "text": "Exploitation d'une station d'épuration d'eau"
+     },
+     {
+      "language": "EN",
+      "text": "Operation of a water-purification plant"
      }
     ]
    },
-   "dispatchDate": "2026-12-21",
+   "dispatchDate": "2026-12-22",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
+      "text": "L'objet du présent marché de services consiste en la passation d'un contrat de 4 ans avec une société spécialisée pour la surveillance et l'entretien des stations de pompage et d'épuration installées sur le territoire de la commune de Chaudfontaine.  L'entreprise comprend notamment :  A. Station(s) d'épuration :  • Contrôle de l'appareillage électrique ; • Entretien du surpresseur d'air ; • Vérification de la rampe d'insufflation d'air ; • Vérification des cycles d'aération et de décantation et évacuation ; • Vérification des taux de masse biologique ; • Vérification du fonctionnement des sondes niveau et niveau bas (si elles existent) ; • Mesure du PH de l'effluent ; • Mesure du taux d'oxygène dissous ; • Contrôle de l'état général de la cellule de traitement.  B. Station(s) de pompage :  • Contrôle de l'appareillage électrique ; • Entretien des pompes de refoulement (graissage, intensité absorbée, remplacement bague d'usure...) ; • Vérification du fonctionnement des vannes de brassage et nettoyage si nécessaire ; • Vérification du fonctionnement des détecteurs de niveaux ; • Nettoyage du déversoir d'orage (s'il existe) ; • Nettoyage du panier dégrilleur (s'il existe) ; • Vérification de la pompe vide cave (si elle existe) ; • Vérification du fonctionnement du transmetteur d'alarme (s'il existe) ; • Vérification du taux de charge de la batterie du transmetteur (si elle existe) ; • Contrôle de l'état général de la cellule.  C. Bassin(s) d'orage enterré(s) :  • Contrôle de l'appareillage électrique ; • Entretien des malaxeurs ABS (graissage palier, contrôle intensité absorbée, remplacement joint d'usure...) ; • Vérification du fonctionnement des détecteurs de niveau ; • Contrôle de l'état général du bassin.  D. Pompe(s) de relevage :  • Contrôle général de la chambre de relevage ; • Vérification du fonctionnement de tous les composants mécaniques et électrotechniques ; • Vérification de l'étanchéité des raccords de conduites (clapet, refoulement...) ; • Mesure du PH et de la température des eaux dans la chambre de relevage ; • Vérification visuelle de la conduite de refoulement ; • Nettoyage de la sonde de niveau et/ou des contacteurs de niveau ; • Contrôle et/ou entretien des pompes de relevage ; • Contrôle des appareillages de protection et de commandes électriques ; • Fourniture et placement des pièces d'usure normale éventuellement nécessaires au bon fonctionnement des appareillages (lubrifiant, graisse, joints pour pompe...) ; • Le soumissionnaire se doit d'alerter suite aux problèmes éventuels non repris dans cette liste.  E. Prestation(s) exceptionnelle(s) :  • Si pour une raison ou une autre, le pouvoir adjudicataire se trouve confronté à une problématique liée aux compétences du soumissionnaire, il peut, en urgence lui demander de faire une offre de prix. Il s'agit de prestations exceptionnelles et non prévue dans les précédents articles.  Les installations soumis à ce contrat de surveillance et d'entretien sont :   1. Station(s) de pompage : • La crèche de Beaufays : Voie de l'Air Pur 196A à Beaufays.  2. Bassin(s) d'orage enterré(s) :  • Vaux-sous-Chèvremont : situé dans l'Ecole du Val, rue de la station 4.  3. Station(s) d'épuration :  • Lotissement des Hautes Collines à Beaufays : située rue Haute Colline et de type STEP-OXYVOR ; • Lotissement rue de la Béole à Chaudfontaine : située rue de la Béole et de type STEP-AIROXY 50 EH.  4. Pompe(s) de relevage :  • Rue du Beauséjour à Ninane : située dans l'accès piétonnier ; • Hall omnisports de Ninane : située rue de la Loignerie ; • École de Ninane : située rue des Vergers ; • Lotissement Monchamps : situé rue des Muriers à Beaufays (mise en service courant 2023). Il est possible que l'AIDE reprenne à sa charge le suivi et l'entretien de la station. L'entretien n'irait alors pas au terme du marché. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP05K-1897/6227/2025/3P/1806",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP05K-1897/6227/2025/3P/1806",
+    "number": "PPP07G-3115/6838/V-2026-3115",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07G-3115/6838/V-2026-3115",
     "titles": [
      {
       "language": "FR",
-      "text": "Création d'un skate-park au Parc Pater à Soignies"
+      "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
      }
     ]
    },
-   "insertionDate": "2026-12-21",
+   "insertionDate": "2026-12-22",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
+       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Création d'un skate-park au Parc Pater à Soignies"
+       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "3cd2333f-8bb0-4261-908c-01548e8c394b"
+    "22b3266e-c8b8-4aa6-ba3f-904feb71fc1f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32C"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 332,
+    "organisationId": 766,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Soignies "
-     },
-     {
       "language": "DE",
-      "text": "Soignies "
-     },
-     {
-      "language": "EN",
-      "text": "Soignies "
+      "text": "Chaudfontaine"
      },
      {
       "language": "NL",
-      "text": "Soignies "
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "EN",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "FR",
+      "text": "Commune de Chaudfontaine"
      }
     ],
-    "tree": "200004.200021.332"
+    "tree": "200004.200021.766"
    },
-   "procedureId": "9fffaba6-7477-4687-a3a3-2e39176139c3",
-   "publicationDate": "2026-12-21",
+   "procedureId": "901064db-47a6-4f2b-8419-9d9a2686b85f",
+   "publicationDate": "2026-12-22",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP05K-1897/6227/2025/3P/1806_002"
+    "PPP07G-3115/6838/V-2026-3115_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9f39ed23-0f8c-4c81-b5a4-e73e99ffbf93",
+   "publicationWorkspaceId": "ea5ae8e2-e560-45a3-b331-060093e70979",
    "publishedAt": [
-    "2026-12-21T00:00:46.770692"
+    "2026-12-22T00:00:45.019441"
    ],
-   "referenceNumber": "PPP05K-1897/6227/2025/3P/1806_002",
+   "referenceNumber": "PPP07G-3115/6838/V-2026-3115_002",
    "sentAt": [
-    "2026-12-21T00:00:46.770692"
+    "2026-12-22T00:00:45.019441"
    ],
    "tedPublished": false
   }
