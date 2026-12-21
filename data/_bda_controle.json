@@ -1,20 +1,30 @@
 {
  "meta": {
-  "totalCount": 300399
+  "totalCount": 300469
  },
  "types": [
+  "ACTIVE|10|['SERVICES', 'SUPPLIES']",
+  "ACTIVE|10|['WORKS']",
+  "ACTIVE|11|['WORKS']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
+  "ACTIVE|17|['SERVICES', 'SUPPLIES', 'WORKS']",
+  "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|20|['SUPPLIES']",
+  "ACTIVE|21|['SERVICES']",
   "ACTIVE|29|['SERVICES']",
+  "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
+  "ACTIVE|30|['SUPPLIES', 'SERVICES']",
+  "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|E3|['SERVICES', 'SUPPLIES', 'WORKS']",
   "ACTIVE|E3|['SERVICES', 'WORKS']",
@@ -29,6 +39,147 @@
   {
    "cpvAdditionalCodes": [
     {
+     "code": "45112720-8",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Landscaping work for sports grounds and recreational areas"
+      },
+      {
+       "language": "NL",
+       "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+      },
+      {
+       "language": "DE",
+       "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45112720-8",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Landscaping work for sports grounds and recreational areas"
+     },
+     {
+      "language": "NL",
+      "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+     },
+     {
+      "language": "DE",
+      "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-21",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP05K-1897/6227/2025/3P/1806",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP05K-1897/6227/2025/3P/1806",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Création d'un skate-park au Parc Pater à Soignies"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-21",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Création d'un skate-park au Parc Pater à Soignies"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "3cd2333f-8bb0-4261-908c-01548e8c394b"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE32C"
+   ],
+   "organisation": {
+    "organisationId": 332,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Soignies "
+     },
+     {
+      "language": "DE",
+      "text": "Soignies "
+     },
+     {
+      "language": "EN",
+      "text": "Soignies "
+     },
+     {
+      "language": "NL",
+      "text": "Soignies "
+     }
+    ],
+    "tree": "200004.200021.332"
+   },
+   "procedureId": "9fffaba6-7477-4687-a3a3-2e39176139c3",
+   "publicationDate": "2026-12-21",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP05K-1897/6227/2025/3P/1806_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "9f39ed23-0f8c-4c81-b5a4-e73e99ffbf93",
+   "publishedAt": [
+    "2026-12-21T00:00:46.770692"
+   ],
+   "referenceNumber": "PPP05K-1897/6227/2025/3P/1806_002",
+   "sentAt": [
+    "2026-12-21T00:00:46.770692"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
      "code": "73000000-2",
      "descriptions": [
       {
@@ -187,45 +338,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "31214110-3",
+     "code": "92512000-3",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Isolating switches"
-      },
-      {
-       "language": "DE",
-       "text": "Trennschalter"
-      },
-      {
        "language": "NL",
-       "text": "Isolatieschakelaars"
+       "text": "Archiefdiensten"
+      },
+      {
+       "language": "EN",
+       "text": "Archive services"
       },
       {
        "language": "FR",
-       "text": "Sectionneurs"
+       "text": "Services d'archives"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Archiven"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "31214110-3",
+    "code": "92512000-3",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Isolating switches"
-     },
-     {
-      "language": "DE",
-      "text": "Trennschalter"
-     },
-     {
       "language": "NL",
-      "text": "Isolatieschakelaars"
+      "text": "Archiefdiensten"
+     },
+     {
+      "language": "EN",
+      "text": "Archive services"
      },
      {
       "language": "FR",
-      "text": "Sectionneurs"
+      "text": "Services d'archives"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen von Archiven"
      }
     ]
    },
@@ -234,172 +385,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Commande d'essai pour une qualification"
-     },
-     {
       "language": "NL",
-      "text": "Proefbestelling voor een kwalificatie"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D25",
-    "number": "0000839630_MMI",
-    "procurementProcedureType": "NEG_WO_CALL_25",
-    "referenceNumber": "0000839630_MMI",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Sectionneurs pour lignes 1x25 kV~ et 2x25 kV~_Commande d'essai"
-     },
-     {
-      "language": "NL",
-      "text": "Scheiders voor lijnen 1x25 kV~ en 2x25 kV~__Proefbestelling"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-21",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Scheiders voor lijnen 1x25 kV~ en 2x25 kV~__Proefbestelling"
-      },
-      {
-       "language": "FR",
-       "text": "Sectionneurs pour lignes 1x25 kV~ et 2x25 kV~"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "0000839630_MMI - 1"
-      },
-      {
-       "language": "FR",
-       "text": "0000839630_MMI - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "84560b03-d178-4c98-a3ec-a85c738110fb"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 5863,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Infrabel - Goods & Services"
-     },
-     {
-      "language": "FR",
-      "text": "Infrabel - Goods & Services"
-     },
-     {
-      "language": "NL",
-      "text": "Infrabel - Goods & Services"
-     },
-     {
-      "language": "EN",
-      "text": "Infrabel - Goods & Services"
-     }
-    ],
-    "tree": "200002.200014.4784.5863"
-   },
-   "procedureId": "066303a8-5be3-4985-872e-238c2664dad7",
-   "publicationDate": "2026-12-21",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "0000839630_MMI_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4efb474a-ae81-40db-a6de-a5db330dda41",
-   "publishedAt": [
-    "2026-12-21T00:00:45.035982"
-   ],
-   "referenceNumber": "0000839630_MMI_pub01",
-   "sentAt": [
-    "2026-12-21T00:00:45.035982"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "31600000-2",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Elektrische uitrusting"
-      },
-      {
-       "language": "FR",
-       "text": "Matériel électrique"
-      },
-      {
-       "language": "DE",
-       "text": "Elektrische Ausrüstung"
-      },
-      {
-       "language": "EN",
-       "text": "Electrical equipment and apparatus"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "31600000-2",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Elektrische uitrusting"
-     },
-     {
-      "language": "FR",
-      "text": "Matériel électrique"
-     },
-     {
-      "language": "DE",
-      "text": "Elektrische Ausrüstung"
-     },
-     {
-      "language": "EN",
-      "text": "Electrical equipment and apparatus"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-21",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+      "text": "De opdracht bestaat uit de selectie, vernietiging, inventarisatie en het herordenen van het archief van de gemeente en het OCMW van Putte alsook opleidingen voor personeel lokaal bestuur. Het beoogde resultaat is om te komen tot een fysiek geordend en toegankelijk archief.  De opdracht is erg ruim en omvat o.a.:   - Bewaartermijnen van bestuursdocumenten in kaart brengen [AO1.1]  - In kaart brengen welke bestuursdocumenten vernietigd mogen worden   - Documenten effectief vernietigen conform de geldende regelgeving   - Ordenen van het resterende archief   - Integratie serieregisters  - Inventariseren van (de inhoud van) archiefdozen in een inventarislijst   - Opleiding geven aan personeel omtrent archiefbeheer   …   Huidig aanwezige archiefdozen: +/- 6000 stuks   "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0KZ-479/6129/Stock/foutnit mat électrique",
+    "number": "PPP07A-1461/6194/2026-677",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0KZ-479/6129/Stock/foutnit mat électrique",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "PPP07A-1461/6194/2026-677",
     "titles": [
      {
-      "language": "FR",
-      "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+      "language": "NL",
+      "text": "Archiefbeheer: Selectie, vernietiging, inventarisatie en herordening van het gemeentelijk- en OCMW archief, inclusief opleiding"
      }
     ]
    },
@@ -408,67 +406,67 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+       "language": "NL",
+       "text": "De opdracht bestaat uit de selectie, vernietiging, inventarisatie en het herordenen van het archief van de gemeente en het OCMW van Putte alsook opleidingen voor personeel lokaal bestuur. Het beoogde resultaat is om te komen tot een fysiek geordend en toegankelijk archief.  De opdracht is erg ruim en omvat o.a.:   - Bewaartermijnen van bestuursdocumenten in kaart brengen [AO1.1]  - In kaart brengen welke bestuursdocumenten vernietigd mogen worden   - Documenten effectief vernietigen conform de geldende regelgeving   - Ordenen van het resterende archief   - Integratie serieregisters  - Inventariseren van (de inhoud van) archiefdozen in een inventarislijst   - Opleiding geven aan personeel omtrent archiefbeheer   …   Huidig aanwezige archiefdozen: +/- 6000 stuks   "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Marché stock de Fourniture de matériel électrique pour la SRL Herstal"
+       "language": "NL",
+       "text": "Archiefbeheer: Selectie, vernietiging, inventarisatie en herordening van het gemeentelijk- en OCMW archief, inclusief opleiding"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "1d899d35-2de8-4dc6-b91a-ed3f2a76e137"
+    "843d633f-c53d-42f3-a4e4-621cdcc0d5d9"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE212"
    ],
    "organisation": {
-    "organisationId": 890,
+    "organisationId": 185,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Société Régionale du Logement de Herstal"
+      "language": "NL",
+      "text": "Gemeente Putte"
      },
      {
       "language": "DE",
-      "text": "Société Régionale du Logement de Herstal"
+      "text": "Putte"
      },
      {
-      "language": "NL",
-      "text": "Société Régionale du Logement de Herstal"
+      "language": "FR",
+      "text": "Putte"
      },
      {
       "language": "EN",
-      "text": "Société Régionale du Logement de Herstal"
+      "text": "Putte"
      }
     ],
-    "tree": "200004.200028.890"
+    "tree": "200004.200021.185"
    },
-   "procedureId": "9366f96e-20e0-4013-8f8f-30cc2d82d355",
+   "procedureId": "37daf6ba-fb5c-4c2e-9168-3ca67cb048f9",
    "publicationDate": "2026-12-21",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0KZ-479/6129/Stock/foutnit mat électrique_003"
+    "PPP07A-1461/6194/2026-677_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "068bfddc-1896-4303-af14-ee2fc61fd8c9",
+   "publicationWorkspaceId": "1036fc19-6437-4f60-91b6-c8c8c19dbec4",
    "publishedAt": [
-    "2026-12-21T00:00:45.70487"
+    "2026-12-21T00:00:46.023032"
    ],
-   "referenceNumber": "PPP0KZ-479/6129/Stock/foutnit mat électrique_003",
+   "referenceNumber": "PPP07A-1461/6194/2026-677_002",
    "sentAt": [
-    "2026-12-21T00:00:45.70487"
+    "2026-12-21T00:00:46.023032"
    ],
    "tedPublished": false
   }
@@ -477,45 +475,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "73000000-2",
+     "code": "45112720-8",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Research and development services and related consultancy services"
+       "text": "Landscaping work for sports grounds and recreational areas"
       },
       {
        "language": "NL",
-       "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
-      },
-      {
-       "language": "DE",
-       "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+       "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
       },
       {
        "language": "FR",
-       "text": "Services de recherche et développement et services de conseil connexes"
+       "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+      },
+      {
+       "language": "DE",
+       "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "73000000-2",
+    "code": "45112720-8",
     "descriptions": [
      {
       "language": "EN",
-      "text": "Research and development services and related consultancy services"
+      "text": "Landscaping work for sports grounds and recreational areas"
      },
      {
       "language": "NL",
-      "text": "Onderzoek en ontwikkeling, en aanverwante adviezen"
-     },
-     {
-      "language": "DE",
-      "text": "Forschungs- und Entwicklungsdienste und zugehörige Beratung"
+      "text": "Landschappelijk ontwerp voor sport- en recreatieterreinen"
      },
      {
       "language": "FR",
-      "text": "Services de recherche et développement et services de conseil connexes"
+      "text": "Travaux d'aménagement paysager de terrains de sport et d'aires de loisirs"
+     },
+     {
+      "language": "DE",
+      "text": "Landschaftsgärtnerische Bauleistungen für Sport- und Freizeitanlagen"
      }
     ]
    },
@@ -524,27 +522,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
-     },
-     {
       "language": "FR",
-      "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias belges, de presse écrite ou audiovisuels (télévisions et radios)."
+      "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "DGEM/CC/LD/26044",
+    "number": "PPP05K-1897/6227/2025/3P/1806",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "DGEM/CC/LD/26044",
+    "referenceNumber": "PPP05K-1897/6227/2025/3P/1806",
     "titles": [
      {
-      "language": "NL",
-      "text": "De ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu-informatie"
-     },
-     {
       "language": "FR",
-      "text": "Le développement d’outils d’appui et de formations en vue de renforcer l’intégrité de l’information environnementale"
+      "text": "Création d'un skate-park au Parc Pater à Soignies"
      }
     ]
    },
@@ -553,12 +543,8 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "De onderhavige opdracht heeft betrekking op de ontwikkeling van ondersteunende instrumenten en opleidingen ter versterking van de integriteit van milieu- en klimaatinformatie in de Belgische geschreven en audiovisuele media (televisie en radio)."
-      },
-      {
        "language": "FR",
-       "text": "Le présent marché porte sur le développement d’outils d’appui et de formations visant à renforcer l’intégrité de l’information environnementale et climatique dans les médias Belges, de presse écrite ou audiovisuels (télévisions et radios)."
+       "text": "Marché de travaux ayant pour objet la création d’un skatepark au parc Pater.  L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situant dans un parc, dont les accès sont restreints.   Il est également attiré l’attention sur le fait que ce marché s’inscrit dans un projet global comprenant un autre marché (Travaux d’aménagement de l’extension du parc) qui fait l’objet d’un autre Cahier Spécial des Charges.  Le marché comprend également :   • les travaux de nivellement pour la création des plateformes du skatepark ; • l’exécution des surfaces du skatepark, y compris lissage et de toutes formes (courbes, plans inclinés, dalles horizontales) ; • la fourniture et pose des accessoires métalliques ; • l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'œuvre comprises.  Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges.  "
       }
      ],
      "reservedExecution": [
@@ -570,65 +556,60 @@
      "titles": [
       {
        "language": "FR",
-       "text": "DGEM/CC/LD/26044 - 1"
-      },
-      {
-       "language": "NL",
-       "text": "DGEM/CC/LD/26044 - 1"
+       "text": "Création d'un skate-park au Parc Pater à Soignies"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "da221bbf-e484-44f3-9b2f-165497968f0a"
+    "3cd2333f-8bb0-4261-908c-01548e8c394b"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE32C"
    ],
    "organisation": {
-    "organisationId": 18,
+    "organisationId": 332,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "FOD Volksgezondheid Veiligheid van de Voedselketen en Leefmilieu"
+      "language": "FR",
+      "text": "Soignies "
      },
      {
       "language": "DE",
-      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
-     },
-     {
-      "language": "FR",
-      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
+      "text": "Soignies "
      },
      {
       "language": "EN",
-      "text": "SPF Santé Publique Sécurité de la Chaîne Alimentaire et Environnement"
+      "text": "Soignies "
+     },
+     {
+      "language": "NL",
+      "text": "Soignies "
      }
     ],
-    "tree": "200002.200008.18"
+    "tree": "200004.200021.332"
    },
-   "procedureId": "8a41daaa-271b-4a45-8807-29fc23c0e169",
+   "procedureId": "9fffaba6-7477-4687-a3a3-2e39176139c3",
    "publicationDate": "2026-12-21",
    "publicationLanguages": [
-    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "DGEM/CC/LD/26044_pub02"
+    "PPP05K-1897/6227/2025/3P/1806_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "3cccd7d0-485e-4ecc-9b54-f97b15427bd6",
+   "publicationWorkspaceId": "9f39ed23-0f8c-4c81-b5a4-e73e99ffbf93",
    "publishedAt": [
-    "2026-12-21T00:00:47.005968"
+    "2026-12-21T00:00:46.770692"
    ],
-   "referenceNumber": "DGEM/CC/LD/26044_pub02",
+   "referenceNumber": "PPP05K-1897/6227/2025/3P/1806_002",
    "sentAt": [
-    "2026-12-21T00:00:47.005968"
+    "2026-12-21T00:00:46.770692"
    ],
    "tedPublished": false
   }
