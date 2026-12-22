@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T17:15:20Z",
+ "updated": "2026-12-22T19:01:39Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 540,
  "kept": 204,
- "count": 5245,
+ "count": 5246,
  "new_ids": [
-  "bda-afbeafe4-1f49-436d-ae3f-7239372c74a5"
+  "bda-dc880cf5-1fd7-4a15-b912-b35a429ba743"
  ],
  "records": [
   {
@@ -2803,6 +2803,27 @@
    "first_seen": "2026-12-22T17:15:20Z"
   },
   {
+   "id": "bda-dc880cf5-1fd7-4a15-b912-b35a429ba743",
+   "source_type": "BDA",
+   "nom": "Nouvelle conduite Eau - Liaison St-Jacques - Dairomont",
+   "lieu": "Liège",
+   "province": "Liège",
+   "mo": "Trois-Ponts",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/dc880cf5-1fd7-4a15-b912-b35a429ba743",
+   "verif": "vérifié",
+   "verif_date": "2026-12-22",
+   "preuve": "Bulletin des Adjudications, réf. PPP0WU-6734/6081/2026/5058 (attribution, sous-type eForms E4), publié le 2026-12-22.",
+   "date_publication": "2026-12-22",
+   "cpv": "45332200",
+   "ted_ref": "",
+   "notes": "Les travaux sont exécutés sur des voiries appartenant au réseau III. Les travaux comprennent principalement des travaux d'adduction et de distribution d’eau - La réalisation des fouilles et fouilles de reconnaissance nécessaires aux travaux de distribution d’eau ainsi que l’évacuation des matériaux ",
+   "procedure": "7895796b-1c2c-4e5d-b8d0-3e9e2b176a37",
+   "dossier": "PPP0WU-6734/6081/2026/5058",
+   "first_seen": "2026-12-22T19:01:39Z"
+  },
+  {
    "id": "bda-5ddfbfd9-0a76-424a-b993-c33cfe0f1fe0",
    "source_type": "BDA",
    "nom": "Herbouw van polyvalente ruimte",
@@ -4391,7 +4412,7 @@
    "verif_date": "2026-12-22",
    "preuve": "Bulletin des Adjudications, réf. PPP010-4230/6212/Dejaeghere (avis de marché, sous-type eForms 16), publié le 2026-12-21.",
    "date_publication": "2026-12-21",
-   "cpv": "45216121,45111000,45210000,45331000,45310000,45313100,45233250,45332400",
+   "cpv": "45216121,45210000,45111000,45331000,45310000,45313100,45233250,45332400",
    "ted_ref": "",
    "notes": "via bestek adminsitratieve bepaling",
    "procedure": "3af37fff-7c0a-41ac-a1ef-efe8d5bb453f",
