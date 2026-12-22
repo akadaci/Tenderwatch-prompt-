@@ -1,11 +1,15 @@
 {
- "updated": "2026-12-22T03:02:18Z",
+ "updated": "2026-12-22T05:01:49Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 23,
- "kept": 8,
- "count": 372,
- "new_ids": [],
+ "received": 42,
+ "kept": 11,
+ "count": 375,
+ "new_ids": [
+  "nova-14/PFD/2057165",
+  "nova-18/PFD/2057123",
+  "nova-07/PU/2057098"
+ ],
  "records": [
   {
    "id": "nova-05/PU/2057105",
@@ -72,6 +76,54 @@
    "first_seen": "2026-12-21T13:01:52Z"
   },
   {
+   "id": "nova-14/PFD/2057165",
+   "source_type": "Permis",
+   "nom": "Permis d'urbanisme délivré par le FD",
+   "lieu": "Rue Royale 169, 1210 Saint-Josse-ten-Noode",
+   "type": "Permis d'urbanisme délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='14/PFD/2057165'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-22",
+   "preuve": "Demande de permis 14/PFD/2057165 reçue le 2026-12-21 (urban.brussels, service NOVA), surface projetée 8226 m².",
+   "date_publication": "2026-12-21",
+   "notes": "Autorité : BUP",
+   "first_seen": "2026-12-22T05:01:49Z"
+  },
+  {
+   "id": "nova-18/PFD/2057123",
+   "source_type": "Permis",
+   "nom": "Fusionner deux logements au bloc B, étage +7, en une seule unité de deux chambres avec espace bureau, sans modification de la volumétrie ni des façades.",
+   "lieu": "Gulledelle 100, 1200 Woluwe-Saint-Lambert",
+   "type": "Permis d'urbanisme délivré par le FD",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='18/PFD/2057123'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-22",
+   "preuve": "Demande de permis 18/PFD/2057123 reçue le 2026-12-21 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-21",
+   "notes": "Autorité : BUP",
+   "first_seen": "2026-12-22T05:01:49Z"
+  },
+  {
+   "id": "nova-07/PU/2057098",
+   "source_type": "Permis",
+   "nom": "La présente note vise à démontrer que la division de l’immeuble situé au 325 chaussée de Bruxelles à Forest, en un commerce et 4 logements, ainsi que certains éléments de façade, sont antérieurs au 1e",
+   "lieu": "Chaussée de Bruxelles 325, 1190 Forest",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='07/PU/2057098'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-22",
+   "preuve": "Demande de permis 07/PU/2057098 reçue le 2026-12-21 (urban.brussels, service NOVA), surface projetée 582 m².",
+   "date_publication": "2026-12-21",
+   "notes": "Autorité : Forest",
+   "first_seen": "2026-12-22T05:01:49Z"
+  },
+  {
    "id": "nova-07/PFD/2057045",
    "source_type": "Permis",
    "nom": "zie ook beschrijvende nota: Verbouwing en herbestemming van een voormalig laboratoriumcomplex en herenhuis tot 29 woningen en een kantoor, met gedeeltelijke afbraak, nieuwbouw, bodemsanering, parkeer-",
@@ -122,7 +174,7 @@
   {
    "id": "nova-11/PU/2057042",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme privé",
+   "nom": "Deze aanvraag voor een stedenbouwkundige vergunning heeft als doel de bestaande situatie officieel in orde te brengen. Het gaat om de wijziging van de bestemming van een kantoor naar een woning (studi",
    "lieu": "Avenue de l'Hôpital Français 59, 1081 Koekelberg",
    "type": "Permis d'urbanisme privé",
    "mo": "",

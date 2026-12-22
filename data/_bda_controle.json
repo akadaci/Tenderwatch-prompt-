@@ -1,15 +1,18 @@
 {
  "meta": {
-  "totalCount": 300624
+  "totalCount": 300714
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
   "ACTIVE|17|['SERVICES']",
+  "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
+  "ACTIVE|21|['SERVICES']",
   "ACTIVE|29|['SERVICES', 'WORKS']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES', 'SERVICES']",
@@ -18,8 +21,12 @@
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|30|['WORKS']",
+  "ACTIVE|31|['SUPPLIES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['WORKS']",
+  "ACTIVE|38|['SERVICES']",
+  "ACTIVE|38|['WORKS']",
+  "ACTIVE|7|['SERVICES']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
@@ -31,66 +38,81 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "77310000-6",
+     "code": "45000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Réalisation et entretien d'espaces verts"
-      },
-      {
-       "language": "EN",
-       "text": "Planting and maintenance services of green areas"
-      },
-      {
        "language": "DE",
-       "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+       "text": "Bauarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
       },
       {
        "language": "NL",
-       "text": "Beplanten en onderhouden van groengebieden"
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "77310000-6",
+    "code": "45000000-7",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Réalisation et entretien d'espaces verts"
-     },
-     {
-      "language": "EN",
-      "text": "Planting and maintenance services of green areas"
-     },
-     {
       "language": "DE",
-      "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+      "text": "Bauarbeiten"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
      },
      {
       "language": "NL",
-      "text": "Beplanten en onderhouden van groengebieden"
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
      }
     ]
    },
    "dispatchDate": "2026-12-22",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "C": 7
+    },
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Deze opdracht omvat het vermenigvuldigen en het opkweken van waterplanten en het manueel aanplanten bij ideale weersomstandigheden. Het vermenigvuldigen en opkweken omvat volgende 4 autochtone soorten: Moerashertshooi (Hypericum elodes), Oeverkruid (Littorella uniflora), Moerasweegbree (Baldellia ranunculoides) en Drijvende waterweegbree (Luronium natans). De beoogde verdeling van de te vermeerderen planten over de vier soorten is: 50% moerashertshooi, 30% oeverkruid, 10% moerasweegbree en 10% drijvende waterweegbree. Deze verdeling is indicatief en kan door de aanbestedende overheid worden bijgestuurd in functie van de beschikbaarheid van het moedermateriaal en de haalbaarheid van de opkweek.  Bij aanvang van de opdracht zal autochtoon bronmateriaal (meestal de watervorm van de soorten) door de opdrachtgever worden ter beschikking gesteld. Het is verboden ander bronmateriaal te gebruiken voor dit opkweekprogramma. Deze opdracht omvat ook het manueel aanplanten in specifieke zones. De aanplantingen situeren zich op 2 locaties in de Kraenepoel op het grondgebied Aalter in Oost-Vlaanderen. Om een afspraak te maken voor een plaatsbezoek neemt men minimaal 10 kalenderdagen voorafgaand aan de openingszitting contact op met mevr. Joy Laquiere: 050/45.81.46 of joy.laquiere@vlm.be De opdracht bestaat uit een vast gedeelte (opkweken en manueel aanplanten van 86.000 waterplanten) en uit een voorwaardelijk gedeelte (opkweken en manueel aanplanten van 10.000 extra waterplanten). De gedetailleerde beschrijving van de opdracht is terug te vinden in de technische specificaties."
+      "language": "FR",
+      "text": "Marché de travaux ayant pour objet le collecteur de Strée. Les travaux s’effectuent sur un réseau de type réseaux II, IIIa et IIIb. L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situe à la fois sur des routes communales et nationale (N53) ainsi qu’en prairies et zones de cultures privées. Les travaux comprennent également la pose de conduites sous les ruisseaux de la Marzelle et de la Biesmelle (tous deux de 2ème catégorie). Le marché prévoit un phasage dans l’organisation du chantier, pour une bonne gestion de la circulation (voir article 79). Le soumissionnaire reste cependant libre de la manière dont le chantier est organisé, les phases peuvent être réalisées dans l’ordre qu’il souhaite et seul le délai global est à respecter. Le marché comprend également :   l'enlèvement des filets d'eau, bordures, avaloirs... et des revêtements existants ;   les démolitions des fondations/sous-fondations, l'exécution des tranchées et déblais, et l'évacuation des matériaux excédentaires en dehors du chantier en un lieu constitué par une décharge agréée ou un centre de recyclage ;   la démolition et l’évacuation de l’égout existant et des raccordements particuliers et d’avaloirs ;   la fourniture et la pose des tuyaux d'égouttage et d’assainissement neufs, y compris les raccordements particuliers et raccordements en attente ;   l’exécution et la mise en service des stations de pompage ;   la fourniture, la pose et le raccordement d'avaloirs neufs ;   l'exécution des coffres et des revêtements des routes, l'aménagement des accotements suivant les indications des plans annexés au cahier spécial des charges;   le remaniement des revêtements, bordures et filets d'eau des routes débouchant sur les routes à améliorer de manière à obtenir un raccordement uniforme entre les revêtements nouveaux et anciens ;   la mise à niveau des trappillons existants, des regards, etc. ;   l'établissement de la signalisation et du marquage routier ;   la réparation de toutes installations endommagées par les travaux ;   le maintien des installations des concessionnaires, y compris les câbles et conduites rencontrés lors des terrassements d’égout et de raccordements particuliers ;   le maintien des bouches et des bornes d'incendie visibles, accessibles et opérationnelles, ainsi que leur signalisation ;   le maintien des accès aux habitations et aux garages ;   tous les transports nécessaires et l'évacuation, en dehors des dépendances de la route, des terres excédantes, boues, tous déchets, matériaux et objets quelconques à provenir des démontages, des démolitions et non réutilisables ainsi que leur mise en décharge suivant les prescriptions de la circulaire de la R.W. du 23 février 1995 et/ou l’AGW Terres du 05/07/2018 ;   la fourniture par l'entrepreneur des matériaux neufs à mettre en oeuvre dans l'entreprise, à moins que le cahier spécial des charges ou le métré ne le précise autrement ;   l'établissement de la signalisation et du marquage routier ;   l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'oeuvre comprises. Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges. Dans le cadre du présent marché, le pouvoir adjudicateur souhaite lutter contre le dumping social et la fraude sociale. Aucune visite des lieux n’est organisée pour le présent marché."
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "C",
+      "levels": [
+       7,
+       6,
+       5,
+       4,
+       3,
+       2,
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP08P-2159/6467/OVL/2026/NIR11009_006",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP08P-2159/6467/OVL/2026/NIR11009_006",
+    "number": "Igretec_64270_2025-065",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "Igretec_64270_2025-065",
     "titles": [
      {
-      "language": "NL",
-      "text": "NI Kraenepoel: opkweek en aanplant autochtone waterplanten"
+      "language": "FR",
+      "text": "Collecteur de Strée "
      }
     ]
    },
@@ -99,119 +121,119 @@
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Deze opdracht omvat het vermenigvuldigen en het opkweken van waterplanten en het manueel aanplanten bij ideale weersomstandigheden. Het vermenigvuldigen en opkweken omvat volgende 4 autochtone soorten: Moerashertshooi (Hypericum elodes), Oeverkruid (Littorella uniflora), Moerasweegbree (Baldellia ranunculoides) en Drijvende waterweegbree (Luronium natans). De beoogde verdeling van de te vermeerderen planten over de vier soorten is: 50% moerashertshooi, 30% oeverkruid, 10% moerasweegbree en 10% drijvende waterweegbree. Deze verdeling is indicatief en kan door de aanbestedende overheid worden bijgestuurd in functie van de beschikbaarheid van het moedermateriaal en de haalbaarheid van de opkweek.  Bij aanvang van de opdracht zal autochtoon bronmateriaal (meestal de watervorm van de soorten) door de opdrachtgever worden ter beschikking gesteld. Het is verboden ander bronmateriaal te gebruiken voor dit opkweekprogramma. Deze opdracht omvat ook het manueel aanplanten in specifieke zones. De aanplantingen situeren zich op 2 locaties in de Kraenepoel op het grondgebied Aalter in Oost-Vlaanderen. Om een afspraak te maken voor een plaatsbezoek neemt men minimaal 10 kalenderdagen voorafgaand aan de openingszitting contact op met mevr. Joy Laquiere: 050/45.81.46 of joy.laquiere@vlm.be De opdracht bestaat uit een vast gedeelte (opkweken en manueel aanplanten van 86.000 waterplanten) en uit een voorwaardelijk gedeelte (opkweken en manueel aanplanten van 10.000 extra waterplanten). De gedetailleerde beschrijving van de opdracht is terug te vinden in de technische specificaties."
+       "language": "FR",
+       "text": "Marché de travaux ayant pour objet le collecteur de Strée. "
       }
      ],
      "reservedExecution": [
-      "NO"
+      "UNKNOWN"
      ],
      "reservedParticipation": [
       "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "NI Kraenepoel: opkweek en aanplant autochtone waterplanten"
+       "language": "FR",
+       "text": "Igretec_64270_2025-065 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "0b9d2a4e-bbbe-46e0-8b57-a086ae6bc8ef"
+    "757118ca-a958-427e-9479-12eab2b9f6b7"
    ],
    "noticeSubType": "16",
    "nutsCodes": [
-    "BE100"
+    "BE32D"
    ],
    "organisation": {
-    "organisationId": 5722,
+    "organisationId": 547,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Vlaamse Landmaatschappij"
-     },
-     {
-      "language": "EN",
-      "text": "Vlaamse Landmaatschappij"
-     },
-     {
       "language": "FR",
-      "text": "Vlaamse Landmaatschappij"
+      "text": "Igretec"
      },
      {
       "language": "DE",
-      "text": "Vlaamse Landmaatschappij"
+      "text": "Igretec"
+     },
+     {
+      "language": "EN",
+      "text": "Igretec"
+     },
+     {
+      "language": "NL",
+      "text": "Igretec"
      }
     ],
-    "tree": "200003.200015.73.4646.5722"
+    "tree": "200004.200023.547"
    },
-   "procedureId": "232d8e46-c8af-46a0-abb7-4421bd54d9e8",
+   "procedureId": "51f1aeee-f0fc-4335-b4d7-a68cdd502780",
    "publicationDate": "2026-12-22",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP08P-2159/6467/OVL/2026/NIR11009_006_001"
+    "Igretec_64270_2025-065_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ba5aeadc-f127-4476-8ba8-d9008af85c36",
+   "publicationWorkspaceId": "16fe53f0-4a9a-4212-8541-ac83086f86ff",
    "publishedAt": [
-    "2026-12-22T00:00:49.543974"
+    "2026-12-22T00:00:48.3899"
    ],
-   "referenceNumber": "PPP08P-2159/6467/OVL/2026/NIR11009_006_001",
+   "referenceNumber": "Igretec_64270_2025-065_pub01",
    "sentAt": [
-    "2026-12-22T00:00:49.543974"
+    "2026-12-22T00:00:48.3899"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-25T12:00:00"
+   "vaultSubmissionDeadline": "2027-04-01T14:30:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "65120000-0",
+     "code": "66171000-9",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Exploitatie van een waterzuiveringsinstallatie"
+       "text": "Diensten voor financieel advies"
       },
       {
        "language": "DE",
-       "text": "Betrieb einer Wasseraufbereitungsanlage"
+       "text": "Finanzberatung"
       },
       {
        "language": "FR",
-       "text": "Exploitation d'une station d'épuration d'eau"
+       "text": "Services de conseils financiers"
       },
       {
        "language": "EN",
-       "text": "Operation of a water-purification plant"
+       "text": "Financial consultancy services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "65120000-0",
+    "code": "66171000-9",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Exploitatie van een waterzuiveringsinstallatie"
+      "text": "Diensten voor financieel advies"
      },
      {
       "language": "DE",
-      "text": "Betrieb einer Wasseraufbereitungsanlage"
+      "text": "Finanzberatung"
      },
      {
       "language": "FR",
-      "text": "Exploitation d'une station d'épuration d'eau"
+      "text": "Services de conseils financiers"
      },
      {
       "language": "EN",
-      "text": "Operation of a water-purification plant"
+      "text": "Financial consultancy services"
      }
     ]
    },
@@ -220,19 +242,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "L'objet du présent marché de services consiste en la passation d'un contrat de 4 ans avec une société spécialisée pour la surveillance et l'entretien des stations de pompage et d'épuration installées sur le territoire de la commune de Chaudfontaine.  L'entreprise comprend notamment :  A. Station(s) d'épuration :  • Contrôle de l'appareillage électrique ; • Entretien du surpresseur d'air ; • Vérification de la rampe d'insufflation d'air ; • Vérification des cycles d'aération et de décantation et évacuation ; • Vérification des taux de masse biologique ; • Vérification du fonctionnement des sondes niveau et niveau bas (si elles existent) ; • Mesure du PH de l'effluent ; • Mesure du taux d'oxygène dissous ; • Contrôle de l'état général de la cellule de traitement.  B. Station(s) de pompage :  • Contrôle de l'appareillage électrique ; • Entretien des pompes de refoulement (graissage, intensité absorbée, remplacement bague d'usure...) ; • Vérification du fonctionnement des vannes de brassage et nettoyage si nécessaire ; • Vérification du fonctionnement des détecteurs de niveaux ; • Nettoyage du déversoir d'orage (s'il existe) ; • Nettoyage du panier dégrilleur (s'il existe) ; • Vérification de la pompe vide cave (si elle existe) ; • Vérification du fonctionnement du transmetteur d'alarme (s'il existe) ; • Vérification du taux de charge de la batterie du transmetteur (si elle existe) ; • Contrôle de l'état général de la cellule.  C. Bassin(s) d'orage enterré(s) :  • Contrôle de l'appareillage électrique ; • Entretien des malaxeurs ABS (graissage palier, contrôle intensité absorbée, remplacement joint d'usure...) ; • Vérification du fonctionnement des détecteurs de niveau ; • Contrôle de l'état général du bassin.  D. Pompe(s) de relevage :  • Contrôle général de la chambre de relevage ; • Vérification du fonctionnement de tous les composants mécaniques et électrotechniques ; • Vérification de l'étanchéité des raccords de conduites (clapet, refoulement...) ; • Mesure du PH et de la température des eaux dans la chambre de relevage ; • Vérification visuelle de la conduite de refoulement ; • Nettoyage de la sonde de niveau et/ou des contacteurs de niveau ; • Contrôle et/ou entretien des pompes de relevage ; • Contrôle des appareillages de protection et de commandes électriques ; • Fourniture et placement des pièces d'usure normale éventuellement nécessaires au bon fonctionnement des appareillages (lubrifiant, graisse, joints pour pompe...) ; • Le soumissionnaire se doit d'alerter suite aux problèmes éventuels non repris dans cette liste.  E. Prestation(s) exceptionnelle(s) :  • Si pour une raison ou une autre, le pouvoir adjudicataire se trouve confronté à une problématique liée aux compétences du soumissionnaire, il peut, en urgence lui demander de faire une offre de prix. Il s'agit de prestations exceptionnelles et non prévue dans les précédents articles.  Les installations soumis à ce contrat de surveillance et d'entretien sont :   1. Station(s) de pompage : • La crèche de Beaufays : Voie de l'Air Pur 196A à Beaufays.  2. Bassin(s) d'orage enterré(s) :  • Vaux-sous-Chèvremont : situé dans l'Ecole du Val, rue de la station 4.  3. Station(s) d'épuration :  • Lotissement des Hautes Collines à Beaufays : située rue Haute Colline et de type STEP-OXYVOR ; • Lotissement rue de la Béole à Chaudfontaine : située rue de la Béole et de type STEP-AIROXY 50 EH.  4. Pompe(s) de relevage :  • Rue du Beauséjour à Ninane : située dans l'accès piétonnier ; • Hall omnisports de Ninane : située rue de la Loignerie ; • École de Ninane : située rue des Vergers ; • Lotissement Monchamps : situé rue des Muriers à Beaufays (mise en service courant 2023). Il est possible que l'AIDE reprenne à sa charge le suivi et l'entretien de la station. L'entretien n'irait alors pas au terme du marché. "
+      "language": "NL",
+      "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-3115/6838/V-2026-3115",
+    "number": "PPP00T-4182/6856/2026165",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3115/6838/V-2026-3115",
+    "referenceNumber": "PPP00T-4182/6856/2026165",
     "titles": [
      {
-      "language": "FR",
-      "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
+      "language": "NL",
+      "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
      }
     ]
    },
@@ -241,14 +263,14 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
+       "language": "NL",
+       "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
+       "language": "NL",
+       "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
       }
      ]
     }
@@ -257,96 +279,96 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "22b3266e-c8b8-4aa6-ba3f-904feb71fc1f"
+    "7525f2d7-3e75-4923-aa6d-1f7c9d6efbbf"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 766,
+    "organisationId": 260,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "NL",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "EN",
-      "text": "Chaudfontaine"
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Commune de Chaudfontaine"
+      "text": "Koksijde"
+     },
+     {
+      "language": "NL",
+      "text": "Koksijde"
+     },
+     {
+      "language": "EN",
+      "text": "Koksijde"
      }
     ],
-    "tree": "200004.200021.766"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "901064db-47a6-4f2b-8419-9d9a2686b85f",
+   "procedureId": "ee28a112-eb23-444c-8546-3a7201d153b8",
    "publicationDate": "2026-12-22",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-3115/6838/V-2026-3115_002"
+    "PPP00T-4182/6856/2026165_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ea5ae8e2-e560-45a3-b331-060093e70979",
+   "publicationWorkspaceId": "9551ff35-b9ef-411e-8700-efaf8de469da",
    "publishedAt": [
-    "2026-12-22T00:00:45.019441"
+    "2026-12-22T00:00:47.886997"
    ],
-   "referenceNumber": "PPP07G-3115/6838/V-2026-3115_002",
+   "referenceNumber": "PPP00T-4182/6856/2026165_002",
    "sentAt": [
-    "2026-12-22T00:00:45.019441"
+    "2026-12-22T00:00:47.886997"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "44800000-8",
+     "code": "90919200-4",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Peintures, vernis et mastics"
+       "language": "NL",
+       "text": "Schoonmaken van kantoren"
       },
       {
-       "language": "EN",
-       "text": "Paints, varnishes and mastics"
+       "language": "FR",
+       "text": "Services de nettoyage de bureaux"
       },
       {
        "language": "DE",
-       "text": "Anstrichfarben, Lacke und Mastixharze"
+       "text": "Büroreinigung"
       },
       {
-       "language": "NL",
-       "text": "Verf, vernis en mastiek"
+       "language": "EN",
+       "text": "Office cleaning services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "44800000-8",
+    "code": "90919200-4",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Peintures, vernis et mastics"
+      "language": "NL",
+      "text": "Schoonmaken van kantoren"
      },
      {
-      "language": "EN",
-      "text": "Paints, varnishes and mastics"
+      "language": "FR",
+      "text": "Services de nettoyage de bureaux"
      },
      {
       "language": "DE",
-      "text": "Anstrichfarben, Lacke und Mastixharze"
+      "text": "Büroreinigung"
      },
      {
-      "language": "NL",
-      "text": "Verf, vernis en mastiek"
+      "language": "EN",
+      "text": "Office cleaning services"
      }
     ]
    },
@@ -355,20 +377,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Il s'agit d'un marché à commandes successives avec une facturation régulière. Chaque facture sera payée après exécution complète de la commande concernée.  Ce marché reste ouvert à tous les services de l'Administration Communale de Chaudfontaine.  Livraison :  Le Pouvoir Adjudicateur se laisse la possibilité : • SOIT de demander une livraison. L’adresse de livraison sera alors précisée sur le bon de commande. Merci de renseigner le prix de la livraison à Chaudfontaine sur le métré - Annexe B ;  • SOIT de venir enlever du matériel directement en magasin. Dans ce cas, la personne qui vient enlever doit recevoir un bordereau de livraison listant le matériel enlevé ainsi que la quantité. La facture devra être envoyée ultérieurement suivant les modalités spécifiées au point II.8. En aucun cas la facture sera remise le jour de l’enlèvement de matériel. "
+      "language": "NL",
+      "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Tijdens de schoolvakanties wordt er NIET gepoetst. Ook de eerste week van het schooljaar wordt niet gepoetst. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-3107/6829/B-2026-3107",
+    "number": "PPP00T-4189/6830/2026172",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3107/6829/B-2026-3107",
+    "referenceNumber": "PPP00T-4189/6830/2026172",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Accord-cadre : Fourniture de peinture et accessoires - Marché conjoint CPAS, RCA, RSI et Régie des quartiers 2026-2028"
+      "language": "NL",
+      "text": "Schoonmaken gemeentelijke basisschool Koksijde  - dienstjaar 2027"
      }
     ]
    },
@@ -377,67 +399,67 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Accord-cadre : Fourniture de peinture et accessoires - Marché conjoint CPAS, RCA, RSI et Régie des quartiers 2026-2028"
+       "language": "NL",
+       "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Tijdens de schoolvakanties wordt er NIET gepoetst. Ook de eerste week van het schooljaar wordt niet gepoetst. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Accord-cadre : Fourniture de peinture et accessoires - Marché conjoint CPAS, RCA, RSI et Régie des quartiers 2026-2028"
+       "language": "NL",
+       "text": "Schoonmaken gemeentelijke basisschool Koksijde  - dienstjaar 2027"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "e6a5635a-0190-4379-a64c-767d16fce060"
+    "a8e127cd-44dd-4fbb-9675-c4f0239e646d"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 766,
+    "organisationId": 260,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "NL",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "EN",
-      "text": "Chaudfontaine"
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Commune de Chaudfontaine"
+      "text": "Koksijde"
+     },
+     {
+      "language": "NL",
+      "text": "Koksijde"
+     },
+     {
+      "language": "EN",
+      "text": "Koksijde"
      }
     ],
-    "tree": "200004.200021.766"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "20282301-39e1-4a2e-ad09-015e2502de36",
+   "procedureId": "9f3de127-e8f2-402a-8c62-0255bd5f43e9",
    "publicationDate": "2026-12-22",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-3107/6829/B-2026-3107_002"
+    "PPP00T-4189/6830/2026172_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "6b5ccfa4-d243-4da3-9045-403afb24783d",
+   "publicationWorkspaceId": "c9587c81-6025-4b1e-be7f-34d13375f98b",
    "publishedAt": [
-    "2026-12-22T00:00:47.575514"
+    "2026-12-22T00:00:49.017851"
    ],
-   "referenceNumber": "PPP07G-3107/6829/B-2026-3107_002",
+   "referenceNumber": "PPP00T-4189/6830/2026172_002",
    "sentAt": [
-    "2026-12-22T00:00:47.575514"
+    "2026-12-22T00:00:49.017851"
    ],
    "tedPublished": false
   }
@@ -446,45 +468,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "65120000-0",
+     "code": "66171000-9",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Exploitatie van een waterzuiveringsinstallatie"
+       "text": "Diensten voor financieel advies"
       },
       {
        "language": "DE",
-       "text": "Betrieb einer Wasseraufbereitungsanlage"
+       "text": "Finanzberatung"
       },
       {
        "language": "FR",
-       "text": "Exploitation d'une station d'épuration d'eau"
+       "text": "Services de conseils financiers"
       },
       {
        "language": "EN",
-       "text": "Operation of a water-purification plant"
+       "text": "Financial consultancy services"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "65120000-0",
+    "code": "66171000-9",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Exploitatie van een waterzuiveringsinstallatie"
+      "text": "Diensten voor financieel advies"
      },
      {
       "language": "DE",
-      "text": "Betrieb einer Wasseraufbereitungsanlage"
+      "text": "Finanzberatung"
      },
      {
       "language": "FR",
-      "text": "Exploitation d'une station d'épuration d'eau"
+      "text": "Services de conseils financiers"
      },
      {
       "language": "EN",
-      "text": "Operation of a water-purification plant"
+      "text": "Financial consultancy services"
      }
     ]
    },
@@ -493,19 +515,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "L'objet du présent marché de services consiste en la passation d'un contrat de 4 ans avec une société spécialisée pour la surveillance et l'entretien des stations de pompage et d'épuration installées sur le territoire de la commune de Chaudfontaine.  L'entreprise comprend notamment :  A. Station(s) d'épuration :  • Contrôle de l'appareillage électrique ; • Entretien du surpresseur d'air ; • Vérification de la rampe d'insufflation d'air ; • Vérification des cycles d'aération et de décantation et évacuation ; • Vérification des taux de masse biologique ; • Vérification du fonctionnement des sondes niveau et niveau bas (si elles existent) ; • Mesure du PH de l'effluent ; • Mesure du taux d'oxygène dissous ; • Contrôle de l'état général de la cellule de traitement.  B. Station(s) de pompage :  • Contrôle de l'appareillage électrique ; • Entretien des pompes de refoulement (graissage, intensité absorbée, remplacement bague d'usure...) ; • Vérification du fonctionnement des vannes de brassage et nettoyage si nécessaire ; • Vérification du fonctionnement des détecteurs de niveaux ; • Nettoyage du déversoir d'orage (s'il existe) ; • Nettoyage du panier dégrilleur (s'il existe) ; • Vérification de la pompe vide cave (si elle existe) ; • Vérification du fonctionnement du transmetteur d'alarme (s'il existe) ; • Vérification du taux de charge de la batterie du transmetteur (si elle existe) ; • Contrôle de l'état général de la cellule.  C. Bassin(s) d'orage enterré(s) :  • Contrôle de l'appareillage électrique ; • Entretien des malaxeurs ABS (graissage palier, contrôle intensité absorbée, remplacement joint d'usure...) ; • Vérification du fonctionnement des détecteurs de niveau ; • Contrôle de l'état général du bassin.  D. Pompe(s) de relevage :  • Contrôle général de la chambre de relevage ; • Vérification du fonctionnement de tous les composants mécaniques et électrotechniques ; • Vérification de l'étanchéité des raccords de conduites (clapet, refoulement...) ; • Mesure du PH et de la température des eaux dans la chambre de relevage ; • Vérification visuelle de la conduite de refoulement ; • Nettoyage de la sonde de niveau et/ou des contacteurs de niveau ; • Contrôle et/ou entretien des pompes de relevage ; • Contrôle des appareillages de protection et de commandes électriques ; • Fourniture et placement des pièces d'usure normale éventuellement nécessaires au bon fonctionnement des appareillages (lubrifiant, graisse, joints pour pompe...) ; • Le soumissionnaire se doit d'alerter suite aux problèmes éventuels non repris dans cette liste.  E. Prestation(s) exceptionnelle(s) :  • Si pour une raison ou une autre, le pouvoir adjudicataire se trouve confronté à une problématique liée aux compétences du soumissionnaire, il peut, en urgence lui demander de faire une offre de prix. Il s'agit de prestations exceptionnelles et non prévue dans les précédents articles.  Les installations soumis à ce contrat de surveillance et d'entretien sont :   1. Station(s) de pompage : • La crèche de Beaufays : Voie de l'Air Pur 196A à Beaufays.  2. Bassin(s) d'orage enterré(s) :  • Vaux-sous-Chèvremont : situé dans l'Ecole du Val, rue de la station 4.  3. Station(s) d'épuration :  • Lotissement des Hautes Collines à Beaufays : située rue Haute Colline et de type STEP-OXYVOR ; • Lotissement rue de la Béole à Chaudfontaine : située rue de la Béole et de type STEP-AIROXY 50 EH.  4. Pompe(s) de relevage :  • Rue du Beauséjour à Ninane : située dans l'accès piétonnier ; • Hall omnisports de Ninane : située rue de la Loignerie ; • École de Ninane : située rue des Vergers ; • Lotissement Monchamps : situé rue des Muriers à Beaufays (mise en service courant 2023). Il est possible que l'AIDE reprenne à sa charge le suivi et l'entretien de la station. L'entretien n'irait alors pas au terme du marché. "
+      "language": "NL",
+      "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-3115/6838/V-2026-3115",
+    "number": "PPP00T-4182/6856/2026165",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3115/6838/V-2026-3115",
+    "referenceNumber": "PPP00T-4182/6856/2026165",
     "titles": [
      {
-      "language": "FR",
-      "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
+      "language": "NL",
+      "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
      }
     ]
    },
@@ -514,14 +536,14 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
+       "language": "NL",
+       "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Contrat de surveillance et d'entretien des stations de pompage et d'épuration du 1er janvier 2027 au 31 décembre 2030"
+       "language": "NL",
+       "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
       }
      ]
     }
@@ -530,51 +552,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "22b3266e-c8b8-4aa6-ba3f-904feb71fc1f"
+    "7525f2d7-3e75-4923-aa6d-1f7c9d6efbbf"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE258"
    ],
    "organisation": {
-    "organisationId": 766,
+    "organisationId": 260,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "NL",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "EN",
-      "text": "Chaudfontaine"
+      "text": "Koksijde"
      },
      {
       "language": "FR",
-      "text": "Commune de Chaudfontaine"
+      "text": "Koksijde"
+     },
+     {
+      "language": "NL",
+      "text": "Koksijde"
+     },
+     {
+      "language": "EN",
+      "text": "Koksijde"
      }
     ],
-    "tree": "200004.200021.766"
+    "tree": "200004.200021.260"
    },
-   "procedureId": "901064db-47a6-4f2b-8419-9d9a2686b85f",
+   "procedureId": "ee28a112-eb23-444c-8546-3a7201d153b8",
    "publicationDate": "2026-12-22",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-3115/6838/V-2026-3115_002"
+    "PPP00T-4182/6856/2026165_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ea5ae8e2-e560-45a3-b331-060093e70979",
+   "publicationWorkspaceId": "9551ff35-b9ef-411e-8700-efaf8de469da",
    "publishedAt": [
-    "2026-12-22T00:00:45.019441"
+    "2026-12-22T00:00:47.886997"
    ],
-   "referenceNumber": "PPP07G-3115/6838/V-2026-3115_002",
+   "referenceNumber": "PPP00T-4182/6856/2026165_002",
    "sentAt": [
-    "2026-12-22T00:00:45.019441"
+    "2026-12-22T00:00:47.886997"
    ],
    "tedPublished": false
   }
