@@ -1,10 +1,11 @@
 {
  "meta": {
-  "totalCount": 300714
+  "totalCount": 300716
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
+  "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
   "ACTIVE|17|['SERVICES']",
@@ -425,11 +426,11 @@
     "organisationId": 260,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "Koksijde"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "Koksijde"
      },
      {

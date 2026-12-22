@@ -1,30 +1,12 @@
 {
- "updated": "2026-12-22T05:01:45Z",
+ "updated": "2026-12-22T07:01:54Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 286,
- "kept": 98,
- "count": 5150,
+ "received": 288,
+ "kept": 99,
+ "count": 5151,
  "new_ids": [
-  "bda-62482291-134d-48cd-b38a-cb5fda00b080",
-  "bda-a0615fe9-d84d-4354-a802-98a5072f950b",
-  "bda-c2e4e5be-4427-4dc1-99d1-56af1509e268",
-  "bda-49b08243-c454-497e-9efb-5112abe12044",
-  "bda-7b9e45b9-fc08-4691-9664-4653b72a17f7",
-  "bda-8964eb07-a912-41e3-b484-42a42aa0af7f",
-  "bda-7aa5e418-7212-4656-83ed-4c3672d08a69",
-  "bda-6b31ddda-133b-43e7-bd89-72003f36316b",
-  "bda-a3aac81c-a0be-4544-947a-f907a91ca42b",
-  "bda-2d3cc6ee-fe15-4e1f-8af6-3365aa8dde40",
-  "bda-a2b2b9ab-7f17-45ba-beab-87616d793529",
-  "bda-3356c0bf-0a54-4b82-9576-e95e7ddc26fc",
-  "bda-290196fb-7e3a-4035-89e4-ae2ff5440094",
-  "bda-919cca17-7c19-46a9-9a42-4adf8d455548",
-  "bda-128555bb-eb7c-4587-98bc-52922ba00bba",
-  "bda-94311e75-08bd-4061-b475-d87dbf4fb84e",
-  "bda-ef8fa5aa-3c3a-4107-8b76-0b71cba3378e",
-  "bda-56526840-1f1f-4cc4-bef8-a98c3e661953",
-  "bda-d9741823-e2bc-4f67-8a04-a959323f198e"
+  "bda-e33b80ba-dc50-4b05-82a3-adea720591f4"
  ],
  "records": [
   {
@@ -614,6 +596,27 @@
    "procedure": "d2290703-eb66-48d5-8711-fa927ac87094",
    "dossier": "PPP0EQ-1249/6276/EDI26007",
    "first_seen": "2026-12-22T05:01:45Z"
+  },
+  {
+   "id": "bda-e33b80ba-dc50-4b05-82a3-adea720591f4",
+   "source_type": "BDA",
+   "nom": "Travaux sous forme d’accord-cadre pour la conception et réalisation des systèmes solaires dans différentes régions de la RDC",
+   "lieu": "",
+   "province": "",
+   "mo": "Enabel",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/e33b80ba-dc50-4b05-82a3-adea720591f4",
+   "verif": "vérifié",
+   "verif_date": "2026-12-22",
+   "preuve": "Bulletin des Adjudications, réf. COD2299611SH6-10540 (avis de marché, sous-type eForms 16), publié le 2026-12-22.",
+   "date_publication": "2026-12-22",
+   "cpv": "45311200,09332000,45317000",
+   "ted_ref": "",
+   "notes": "Travaux de conception et réalisation des systèmes solaires dans différentes régions de la RDC",
+   "procedure": "cbad34d9-d8a1-4626-8fbb-f39bfb73e83d",
+   "dossier": "COD2299611SH6-10540",
+   "first_seen": "2026-12-22T07:01:54Z"
   },
   {
    "id": "bda-5ddfbfd9-0a76-424a-b993-c33cfe0f1fe0",
