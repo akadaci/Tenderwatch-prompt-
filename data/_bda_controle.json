@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300746
+  "totalCount": 300761
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -37,6 +37,169 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "09332000-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Installation solaire"
+      },
+      {
+       "language": "NL",
+       "text": "Zonne-energie-installatie"
+      },
+      {
+       "language": "DE",
+       "text": "Sonnenenergieanlage"
+      },
+      {
+       "language": "EN",
+       "text": "Solar installation"
+      }
+     ]
+    },
+    {
+     "code": "45317000-2",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Autres travaux d'installation électrique"
+      },
+      {
+       "language": "DE",
+       "text": "Sonstige Elektroinstallationsarbeiten"
+      },
+      {
+       "language": "NL",
+       "text": "Overige elektrische installatiewerkzaamheden"
+      },
+      {
+       "language": "EN",
+       "text": "Other electrical installation work"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45311200-2",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Electrical fitting work"
+     },
+     {
+      "language": "DE",
+      "text": "Elektroinstallationsarbeiten"
+     },
+     {
+      "language": "NL",
+      "text": "Aanbrengen van elektrische fittings"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installations électriques"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-22",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Travaux de conception et réalisation des systèmes solaires dans différentes régions de la RDC "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "COD2299611SH6-10540",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "COD2299611SH6-10540",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Travaux sous forme d’accord-cadre pour la conception et réalisation des systèmes solaires dans différentes régions de la RDC "
+     }
+    ]
+   },
+   "insertionDate": "2026-12-22",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux sous forme d'accord-cadre pour la conception et la réalisation des systèmes solaires dans les différentes régions de la RDC"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "COD2299611SH6-10540 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES",
+    "WORKS"
+   ],
+   "noticeIds": [
+    "a038a95e-d43b-4838-8570-ffb2a823066a"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [],
+   "organisation": {
+    "organisationId": 139,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Enabel"
+     },
+     {
+      "language": "DE",
+      "text": "Enabel"
+     },
+     {
+      "language": "FR",
+      "text": "Enabel"
+     },
+     {
+      "language": "NL",
+      "text": "Enabel"
+     }
+    ],
+    "tree": "200002.200014.139"
+   },
+   "procedureId": "cbad34d9-d8a1-4626-8fbb-f39bfb73e83d",
+   "publicationDate": "2026-12-22",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "COD2299611SH6-10540_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "e33b80ba-dc50-4b05-82a3-adea720591f4",
+   "publishedAt": [
+    "2026-12-22T06:46:45.017749"
+   ],
+   "referenceNumber": "COD2299611SH6-10540_pub01",
+   "sentAt": [
+    "2026-12-22T06:46:45.017749"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-01T10:30:00"
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -85,19 +248,22 @@
    "dispatchDate": "2026-12-22",
    "dossier": {
     "accreditations": {
-     "C": 7
+     "D": 6
     },
     "descriptions": [
      {
       "language": "FR",
-      "text": "Marché de travaux ayant pour objet le collecteur de Strée. Les travaux s’effectuent sur un réseau de type réseaux II, IIIa et IIIb. L'attention de l'entrepreneur est attirée sur le fait qu'il s'agit de travaux se situe à la fois sur des routes communales et nationale (N53) ainsi qu’en prairies et zones de cultures privées. Les travaux comprennent également la pose de conduites sous les ruisseaux de la Marzelle et de la Biesmelle (tous deux de 2ème catégorie). Le marché prévoit un phasage dans l’organisation du chantier, pour une bonne gestion de la circulation (voir article 79). Le soumissionnaire reste cependant libre de la manière dont le chantier est organisé, les phases peuvent être réalisées dans l’ordre qu’il souhaite et seul le délai global est à respecter. Le marché comprend également :   l'enlèvement des filets d'eau, bordures, avaloirs... et des revêtements existants ;   les démolitions des fondations/sous-fondations, l'exécution des tranchées et déblais, et l'évacuation des matériaux excédentaires en dehors du chantier en un lieu constitué par une décharge agréée ou un centre de recyclage ;   la démolition et l’évacuation de l’égout existant et des raccordements particuliers et d’avaloirs ;   la fourniture et la pose des tuyaux d'égouttage et d’assainissement neufs, y compris les raccordements particuliers et raccordements en attente ;   l’exécution et la mise en service des stations de pompage ;   la fourniture, la pose et le raccordement d'avaloirs neufs ;   l'exécution des coffres et des revêtements des routes, l'aménagement des accotements suivant les indications des plans annexés au cahier spécial des charges;   le remaniement des revêtements, bordures et filets d'eau des routes débouchant sur les routes à améliorer de manière à obtenir un raccordement uniforme entre les revêtements nouveaux et anciens ;   la mise à niveau des trappillons existants, des regards, etc. ;   l'établissement de la signalisation et du marquage routier ;   la réparation de toutes installations endommagées par les travaux ;   le maintien des installations des concessionnaires, y compris les câbles et conduites rencontrés lors des terrassements d’égout et de raccordements particuliers ;   le maintien des bouches et des bornes d'incendie visibles, accessibles et opérationnelles, ainsi que leur signalisation ;   le maintien des accès aux habitations et aux garages ;   tous les transports nécessaires et l'évacuation, en dehors des dépendances de la route, des terres excédantes, boues, tous déchets, matériaux et objets quelconques à provenir des démontages, des démolitions et non réutilisables ainsi que leur mise en décharge suivant les prescriptions de la circulaire de la R.W. du 23 février 1995 et/ou l’AGW Terres du 05/07/2018 ;   la fourniture par l'entrepreneur des matériaux neufs à mettre en oeuvre dans l'entreprise, à moins que le cahier spécial des charges ou le métré ne le précise autrement ;   l'établissement de la signalisation et du marquage routier ;   l'entretien des travaux jusqu'à l'expiration des délais de garantie, toutes fournitures et main-d'oeuvre comprises. Les travaux décrits ci-dessus ne sont pas exhaustifs, le détail des travaux est repris dans les clauses techniques et le métré récapitulatif annexés au présent cahier spécial des charges. Dans le cadre du présent marché, le pouvoir adjudicateur souhaite lutter contre le dumping social et la fraude sociale. Aucune visite des lieux n’est organisée pour le présent marché."
+      "text": "Le présent marché public concerne : marché public ponctuel pour la rénovation générale des blocs A37 et A34 du Kw West de Brasschaat"
+     },
+     {
+      "language": "NL",
+      "text": "De onderhavige overheidsopdracht betreft: punctuele overheidsopdracht voor de algemene renovatie van blokken A37 en A34 in Kw West van Brasschaat."
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "C",
+      "categoryCode": "D",
       "levels": [
-       7,
        6,
        5,
        4,
@@ -108,35 +274,47 @@
      }
     ],
     "legalBasis": "D24",
-    "number": "Igretec_64270_2025-065",
+    "number": "26IP109",
     "procurementProcedureType": "OPEN",
-    "referenceNumber": "Igretec_64270_2025-065",
+    "referenceNumber": "26IP109",
     "titles": [
      {
+      "language": "NL",
+      "text": "Punctuele overheidsopdracht voor de algemene renovatie van blokken A37 en A34 in Kw West van Brasschaat"
+     },
+     {
       "language": "FR",
-      "text": "Collecteur de Strée "
+      "text": "Marché public ponctuel pour la rénovation générale des blocs A37 et A34 du Kw West de Brasschaat"
      }
     ]
    },
-   "insertionDate": "2026-12-22",
+   "insertionDate": "2026-09-25",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Marché de travaux ayant pour objet le collecteur de Strée. "
+       "text": "Le présent marché public concerne : marché public ponctuel pour la rénovation générale des blocs A37 et A34 du Kw West de Brasschaat"
+      },
+      {
+       "language": "NL",
+       "text": "De onderhavige overheidsopdracht betreft: punctuele overheidsopdracht voor de algemene renovatie van blokken A37 en A34 in Kw West van Brasschaat."
       }
      ],
      "reservedExecution": [
-      "UNKNOWN"
+      "NO"
      ],
      "reservedParticipation": [
       "NONE"
      ],
      "titles": [
       {
+       "language": "NL",
+       "text": "26IP109 - 1"
+      },
+      {
        "language": "FR",
-       "text": "Igretec_64270_2025-065 - 1"
+       "text": "26IP109 - 1"
       }
      ]
     }
@@ -145,370 +323,255 @@
     "WORKS"
    ],
    "noticeIds": [
-    "757118ca-a958-427e-9479-12eab2b9f6b7"
+    "5b27f114-7020-4e22-9f0e-7101ff69d4ce",
+    "1e6a29c9-e5f4-4cfa-94f7-02c087578190",
+    "9e4e073c-10c6-442c-bd2e-867d03793a64",
+    "b5a02eb7-df4e-4d90-a60d-f706986ba7d2",
+    "e28186e0-c80d-44c4-be62-6159bfd5c391",
+    "db09539d-985d-4f03-8c82-6a8fa759a792"
    ],
    "noticeSubType": "16",
    "nutsCodes": [
-    "BE32D"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 547,
+    "organisationId": 6401,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Igretec"
-     },
-     {
       "language": "DE",
-      "text": "Igretec"
+      "text": "MRMP-I/P - Direction Générale Material Resources - Division Marchés Publics - Section Infrastructure - Sous-section Programmes"
      },
      {
       "language": "EN",
-      "text": "Igretec"
+      "text": "MRMP-I/P - Direction Générale Material Resources - Division Marchés Publics - Section Infrastructure - Sous-section Programmes"
+     },
+     {
+      "language": "FR",
+      "text": "MRMP-I/P - Défense - Direction Générale Material Resources - Division Marchés Publics - Section Infrastructure - Sous-section Programmes"
      },
      {
       "language": "NL",
-      "text": "Igretec"
+      "text": "MRMP-I/P - Defensie - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie Infrastuctuur - Ondersectie Programma's"
      }
     ],
-    "tree": "200004.200023.547"
+    "tree": "200002.200008.2.4586.6401"
    },
-   "procedureId": "51f1aeee-f0fc-4335-b4d7-a68cdd502780",
+   "procedureId": "b06e6a48-a853-4bb4-b28f-7f9ba8b07144",
+   "publicationDate": "2026-12-22",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "26IP109_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "16426b83-638d-4419-aa25-abcaf26873ee",
+   "publishedAt": [
+    "2026-11-24T13:58:46.027816",
+    "2026-11-16T13:42:45.04619",
+    "2026-12-22T08:23:46.033537",
+    "2026-12-03T15:54:45.015453",
+    "2026-11-04T08:38:45.229564",
+    "2026-09-25T14:48:45.012564"
+   ],
+   "referenceNumber": "26IP109_pub01",
+   "sentAt": [
+    "2026-11-24T13:58:46.027816",
+    "2026-11-16T13:42:45.04619",
+    "2026-12-22T08:23:46.033537",
+    "2026-12-03T15:54:45.015453",
+    "2026-11-04T08:38:45.229564",
+    "2026-09-25T14:48:45.012564"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-22T10:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72411000-4",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Anbieter von Internetdiensten (ISP)"
+      },
+      {
+       "language": "NL",
+       "text": "Internetproviders (ISP)"
+      },
+      {
+       "language": "FR",
+       "text": "Fournisseur de services internet (ISP)"
+      },
+      {
+       "language": "EN",
+       "text": "Internet service providers ISP"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72400000-4",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services internet"
+     },
+     {
+      "language": "DE",
+      "text": "Internetdienste"
+     },
+     {
+      "language": "EN",
+      "text": "Internet services"
+     },
+     {
+      "language": "NL",
+      "text": "Internetdiensten"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-22",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services relatif à la fourniture et installation d’une connexion internet VSAT-LEO dans les provinces du SUD UBANGI et de la TSHOPO"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "COD2299611SH6-10853",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "COD2299611SH6-10853",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Fourniture et installation d’une connexion internet VSAT-LEO dans les provinces du SUD UBANGI et de la TSHOPO"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-22",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services relatif à la fourniture et installation d’une connexion internet VSAT-LEO dans les provinces du SUD UBANGI et de la TSHOPO"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "COD2299611SH6-10853 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "7a1c95a1-dbd8-458c-af18-14784b6b1329"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [],
+   "organisation": {
+    "organisationId": 139,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Enabel"
+     },
+     {
+      "language": "DE",
+      "text": "Enabel"
+     },
+     {
+      "language": "FR",
+      "text": "Enabel"
+     },
+     {
+      "language": "NL",
+      "text": "Enabel"
+     }
+    ],
+    "tree": "200002.200014.139"
+   },
+   "procedureId": "5adfef17-4749-4c82-8618-05b5346d88bc",
    "publicationDate": "2026-12-22",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "Igretec_64270_2025-065_pub01"
+    "COD2299611SH6-10853_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "16fe53f0-4a9a-4212-8541-ac83086f86ff",
+   "publicationWorkspaceId": "bde07af7-2e7a-4969-aff5-42d91aa54d82",
    "publishedAt": [
-    "2026-12-22T00:00:48.3899"
+    "2026-12-22T06:14:45.030433"
    ],
-   "referenceNumber": "Igretec_64270_2025-065_pub01",
+   "referenceNumber": "COD2299611SH6-10853_pub01",
    "sentAt": [
-    "2026-12-22T00:00:48.3899"
+    "2026-12-22T06:14:45.030433"
    ],
    "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-04-01T14:30:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "66171000-9",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Diensten voor financieel advies"
-      },
-      {
-       "language": "DE",
-       "text": "Finanzberatung"
-      },
-      {
-       "language": "FR",
-       "text": "Services de conseils financiers"
-      },
-      {
-       "language": "EN",
-       "text": "Financial consultancy services"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "66171000-9",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Diensten voor financieel advies"
-     },
-     {
-      "language": "DE",
-      "text": "Finanzberatung"
-     },
-     {
-      "language": "FR",
-      "text": "Services de conseils financiers"
-     },
-     {
-      "language": "EN",
-      "text": "Financial consultancy services"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-22",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP00T-4182/6856/2026165",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4182/6856/2026165",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-22",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "7525f2d7-3e75-4923-aa6d-1f7c9d6efbbf"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE258"
-   ],
-   "organisation": {
-    "organisationId": 260,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "Koksijde"
-     },
-     {
-      "language": "FR",
-      "text": "Koksijde"
-     },
-     {
-      "language": "NL",
-      "text": "Koksijde"
-     },
-     {
-      "language": "EN",
-      "text": "Koksijde"
-     }
-    ],
-    "tree": "200004.200021.260"
-   },
-   "procedureId": "ee28a112-eb23-444c-8546-3a7201d153b8",
-   "publicationDate": "2026-12-22",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP00T-4182/6856/2026165_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9551ff35-b9ef-411e-8700-efaf8de469da",
-   "publishedAt": [
-    "2026-12-22T00:00:47.886997"
-   ],
-   "referenceNumber": "PPP00T-4182/6856/2026165_002",
-   "sentAt": [
-    "2026-12-22T00:00:47.886997"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "90919200-4",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Schoonmaken van kantoren"
-      },
-      {
-       "language": "FR",
-       "text": "Services de nettoyage de bureaux"
-      },
-      {
-       "language": "DE",
-       "text": "Büroreinigung"
-      },
-      {
-       "language": "EN",
-       "text": "Office cleaning services"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "90919200-4",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Schoonmaken van kantoren"
-     },
-     {
-      "language": "FR",
-      "text": "Services de nettoyage de bureaux"
-     },
-     {
-      "language": "DE",
-      "text": "Büroreinigung"
-     },
-     {
-      "language": "EN",
-      "text": "Office cleaning services"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-22",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Tijdens de schoolvakanties wordt er NIET gepoetst. Ook de eerste week van het schooljaar wordt niet gepoetst. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP00T-4189/6830/2026172",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4189/6830/2026172",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Schoonmaken gemeentelijke basisschool Koksijde  - dienstjaar 2027"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-22",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De volledige oplijsting is terug te vinden in het inventarisformulier en in de takenfiches opgenomen in het bestek.  Takenfiche: Alle groene kolommen behoren tot deze dienstenopdracht, dus uit te voeren door de extern aangestelde firma. De andere kolommen zijn taken die worden uitgevoerd door de gemeentelijke diensten.   Inventaris: Alle vermelde hoeveelheden zijn vermoedelijke hoeveelheden voor het volledige dienstjaar 2027.  Tijdens de schoolvakanties wordt er NIET gepoetst. Ook de eerste week van het schooljaar wordt niet gepoetst. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Schoonmaken gemeentelijke basisschool Koksijde  - dienstjaar 2027"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "a8e127cd-44dd-4fbb-9675-c4f0239e646d"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE258"
-   ],
-   "organisation": {
-    "organisationId": 260,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Koksijde"
-     },
-     {
-      "language": "DE",
-      "text": "Koksijde"
-     },
-     {
-      "language": "NL",
-      "text": "Koksijde"
-     },
-     {
-      "language": "EN",
-      "text": "Koksijde"
-     }
-    ],
-    "tree": "200004.200021.260"
-   },
-   "procedureId": "9f3de127-e8f2-402a-8c62-0255bd5f43e9",
-   "publicationDate": "2026-12-22",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP00T-4189/6830/2026172_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "c9587c81-6025-4b1e-be7f-34d13375f98b",
-   "publishedAt": [
-    "2026-12-22T00:00:49.017851"
-   ],
-   "referenceNumber": "PPP00T-4189/6830/2026172_002",
-   "sentAt": [
-    "2026-12-22T00:00:49.017851"
-   ],
-   "tedPublished": false
+   "vaultSubmissionDeadline": "2027-01-21T10:30:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "66171000-9",
+     "code": "71351914-3",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Diensten voor financieel advies"
+       "language": "EN",
+       "text": "Archaeological services"
       },
       {
        "language": "DE",
-       "text": "Finanzberatung"
+       "text": "Archäologische Untersuchungen"
       },
       {
        "language": "FR",
-       "text": "Services de conseils financiers"
+       "text": "Services archéologiques"
       },
       {
-       "language": "EN",
-       "text": "Financial consultancy services"
+       "language": "NL",
+       "text": "Archeologische diensten"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "66171000-9",
+    "code": "71351914-3",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Diensten voor financieel advies"
+      "language": "EN",
+      "text": "Archaeological services"
      },
      {
       "language": "DE",
-      "text": "Finanzberatung"
+      "text": "Archäologische Untersuchungen"
      },
      {
       "language": "FR",
-      "text": "Services de conseils financiers"
+      "text": "Services archéologiques"
      },
      {
-      "language": "EN",
-      "text": "Financial consultancy services"
+      "language": "NL",
+      "text": "Archeologische diensten"
      }
     ]
    },
@@ -518,18 +581,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
+      "text": "zie bestek"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP00T-4182/6856/2026165",
+    "number": "0100/2026/061",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP00T-4182/6856/2026165",
+    "referenceNumber": "0100/2026/061",
     "titles": [
      {
       "language": "NL",
-      "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
+      "text": "Archeologisch onderzoek kasteelsite ‘De Geus’ te Kemmel: aanvraag van een onderzoek met wetenschappelijke vraagstelling, uitvoering en rapportage"
      }
     ]
    },
@@ -539,13 +602,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Voorwerp van deze diensten: Aanstelling van een commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging voor Vreemdelingenverkeer van Koksijde-Oostduinkerke VZW voor de jaarrekeningen 2026-2027-2028.  Categorie volgens bijlage bij de wet van 15 juni 2006: 9. Diensten van accountancy, controle en boekhouding. CPC-Indeling: 862"
+       "text": "zie bestek"
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Aanstelling commissaris-revisor voor het Autonoom Gemeentebedrijf Koksijde en voor de Gemeentelijke Vereniging Voor Vreemdelingenverkeer van Koksijde - Jaarrekening 2026-2027-2028"
+       "text": "0100/2026/061 - 1"
       }
      ]
     }
@@ -554,51 +617,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "7525f2d7-3e75-4923-aa6d-1f7c9d6efbbf"
+    "1cd32bad-c340-4a2a-83eb-870441b11815"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE258"
+    "BE253"
    ],
    "organisation": {
-    "organisationId": 260,
+    "organisationId": 512,
     "organisationNames": [
      {
+      "language": "NL",
+      "text": "Provincie West-Vlaanderen"
+     },
+     {
       "language": "DE",
-      "text": "Koksijde"
+      "text": "Provincie West-Vlaanderen"
      },
      {
       "language": "FR",
-      "text": "Koksijde"
-     },
-     {
-      "language": "NL",
-      "text": "Koksijde"
+      "text": "Provincie West-Vlaanderen"
      },
      {
       "language": "EN",
-      "text": "Koksijde"
+      "text": "Provincie West-Vlaanderen"
      }
     ],
-    "tree": "200004.200021.260"
+    "tree": "200004.200020.512"
    },
-   "procedureId": "ee28a112-eb23-444c-8546-3a7201d153b8",
+   "procedureId": "c9c9f17a-9031-4d1a-820e-8f19b2bef223",
    "publicationDate": "2026-12-22",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP00T-4182/6856/2026165_002"
+    "0100/2026/061_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9551ff35-b9ef-411e-8700-efaf8de469da",
+   "publicationWorkspaceId": "29fb3071-f77f-4b40-bcfd-91bd3ac72f8b",
    "publishedAt": [
-    "2026-12-22T00:00:47.886997"
+    "2026-12-22T08:28:46.040265"
    ],
-   "referenceNumber": "PPP00T-4182/6856/2026165_002",
+   "referenceNumber": "0100/2026/061_pub01",
    "sentAt": [
-    "2026-12-22T00:00:47.886997"
+    "2026-12-22T08:28:46.040265"
    ],
    "tedPublished": false
   }
