@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 300925
+  "totalCount": 300930
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -44,427 +44,212 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "09332000-5",
+     "code": "33162000-3",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Installation solaire"
+       "language": "DE",
+       "text": "OP-Ausrüstung und OP-Instrumente"
       },
       {
        "language": "NL",
-       "text": "Zonne-energie-installatie"
-      },
-      {
-       "language": "DE",
-       "text": "Sonnenenergieanlage"
+       "text": "Apparatuur en instrumentarium voor OK"
       },
       {
        "language": "EN",
-       "text": "Solar installation"
-      }
-     ]
-    },
-    {
-     "code": "45317000-2",
-     "descriptions": [
+       "text": "Operating theatre devices and instruments"
+      },
       {
        "language": "FR",
-       "text": "Autres travaux d'installation électrique"
-      },
-      {
-       "language": "DE",
-       "text": "Sonstige Elektroinstallationsarbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Overige elektrische installatiewerkzaamheden"
-      },
-      {
-       "language": "EN",
-       "text": "Other electrical installation work"
+       "text": "Appareils et instruments pour bloc opératoire"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45311200-2",
+    "code": "33162000-3",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Electrical fitting work"
-     },
-     {
       "language": "DE",
-      "text": "Elektroinstallationsarbeiten"
+      "text": "OP-Ausrüstung und OP-Instrumente"
      },
      {
       "language": "NL",
-      "text": "Aanbrengen van elektrische fittings"
+      "text": "Apparatuur en instrumentarium voor OK"
+     },
+     {
+      "language": "EN",
+      "text": "Operating theatre devices and instruments"
      },
      {
       "language": "FR",
-      "text": "Travaux d'installations électriques"
+      "text": "Appareils et instruments pour bloc opératoire"
      }
     ]
    },
-   "dispatchDate": "2026-12-22",
+   "dispatchDate": "2026-12-23",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux de conception et réalisation des systèmes solaires dans différentes régions de la RDC "
+      "language": "NL",
+      "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "COD2299611SH6-10540",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "COD2299611SH6-10540",
+    "number": "PPP0LQ-855/6257/NS-2026-010",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0LQ-855/6257/NS-2026-010",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Travaux sous forme d’accord-cadre pour la conception et réalisation des systèmes solaires dans différentes régions de la RDC "
+      "language": "NL",
+      "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
      }
     ]
    },
-   "insertionDate": "2026-12-22",
+   "insertionDate": "2026-12-23",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux sous forme d'accord-cadre pour la conception et la réalisation des systèmes solaires dans les différentes régions de la RDC"
+       "language": "NL",
+       "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "COD2299611SH6-10540 - 1"
+       "language": "NL",
+       "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES",
-    "WORKS"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "a038a95e-d43b-4838-8570-ffb2a823066a"
+    "5fa53c14-9f91-48af-954a-52170ea46610"
    ],
-   "noticeSubType": "16",
-   "nutsCodes": [],
-   "organisation": {
-    "organisationId": 139,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Enabel"
-     },
-     {
-      "language": "DE",
-      "text": "Enabel"
-     },
-     {
-      "language": "FR",
-      "text": "Enabel"
-     },
-     {
-      "language": "NL",
-      "text": "Enabel"
-     }
-    ],
-    "tree": "200002.200014.139"
-   },
-   "procedureId": "cbad34d9-d8a1-4626-8fbb-f39bfb73e83d",
-   "publicationDate": "2026-12-22",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "COD2299611SH6-10540_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "e33b80ba-dc50-4b05-82a3-adea720591f4",
-   "publishedAt": [
-    "2026-12-22T06:46:45.017749"
-   ],
-   "referenceNumber": "COD2299611SH6-10540_pub01",
-   "sentAt": [
-    "2026-12-22T06:46:45.017749"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-01T10:30:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45000000-7",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Bauarbeiten"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de construction"
-      },
-      {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
-      },
-      {
-       "language": "EN",
-       "text": "Construction work"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45000000-7",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Bauarbeiten"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de construction"
-     },
-     {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
-     },
-     {
-      "language": "EN",
-      "text": "Construction work"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-22",
-   "dossier": {
-    "accreditations": {
-     "D": 6
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché public concerne : marché public ponctuel pour la rénovation générale des blocs A37 et A34 du Kw West de Brasschaat"
-     },
-     {
-      "language": "NL",
-      "text": "De onderhavige overheidsopdracht betreft: punctuele overheidsopdracht voor de algemene renovatie van blokken A37 en A34 in Kw West van Brasschaat."
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D",
-      "levels": [
-       6,
-       5,
-       4,
-       3,
-       2,
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "26IP109",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "26IP109",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Punctuele overheidsopdracht voor de algemene renovatie van blokken A37 en A34 in Kw West van Brasschaat"
-     },
-     {
-      "language": "FR",
-      "text": "Marché public ponctuel pour la rénovation générale des blocs A37 et A34 du Kw West de Brasschaat"
-     }
-    ]
-   },
-   "insertionDate": "2026-09-25",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Le présent marché public concerne : marché public ponctuel pour la rénovation générale des blocs A37 et A34 du Kw West de Brasschaat"
-      },
-      {
-       "language": "NL",
-       "text": "De onderhavige overheidsopdracht betreft: punctuele overheidsopdracht voor de algemene renovatie van blokken A37 en A34 in Kw West van Brasschaat."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "26IP109 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "26IP109 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "5b27f114-7020-4e22-9f0e-7101ff69d4ce",
-    "1e6a29c9-e5f4-4cfa-94f7-02c087578190",
-    "9e4e073c-10c6-442c-bd2e-867d03793a64",
-    "b5a02eb7-df4e-4d90-a60d-f706986ba7d2",
-    "e28186e0-c80d-44c4-be62-6159bfd5c391",
-    "db09539d-985d-4f03-8c82-6a8fa759a792"
-   ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE211"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 6401,
+    "organisationId": 878,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "MRMP-I/P - Direction Générale Material Resources - Division Marchés Publics - Section Infrastructure - Sous-section Programmes"
-     },
-     {
-      "language": "EN",
-      "text": "MRMP-I/P - Direction Générale Material Resources - Division Marchés Publics - Section Infrastructure - Sous-section Programmes"
+      "text": "vzw Jessa Ziekenhuis"
      },
      {
       "language": "FR",
-      "text": "MRMP-I/P - Défense - Direction Générale Material Resources - Division Marchés Publics - Section Infrastructure - Sous-section Programmes"
+      "text": "vzw Jessa Ziekenhuis"
      },
      {
       "language": "NL",
-      "text": "MRMP-I/P - Defensie - Algemene Directie Material Resources - Divisie Overheidsopdrachten - Sectie Infrastuctuur - Ondersectie Programma's"
+      "text": "vzw Jessa Ziekenhuis"
+     },
+     {
+      "language": "EN",
+      "text": "vzw Jessa Ziekenhuis"
      }
     ],
-    "tree": "200002.200008.2.4586.6401"
+    "tree": "200004.200027.878"
    },
-   "procedureId": "b06e6a48-a853-4bb4-b28f-7f9ba8b07144",
-   "publicationDate": "2026-12-22",
+   "procedureId": "d243df03-5191-4450-be61-244e4225b5d8",
+   "publicationDate": "2026-12-23",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "26IP109_pub01"
+    "PPP0LQ-855/6257/NS-2026-010_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "16426b83-638d-4419-aa25-abcaf26873ee",
+   "publicationWorkspaceId": "6bee3c69-9322-49f7-8c4d-daec94b188fe",
    "publishedAt": [
-    "2026-11-24T13:58:46.027816",
-    "2026-11-16T13:42:45.04619",
-    "2026-12-22T08:23:46.033537",
-    "2026-12-03T15:54:45.015453",
-    "2026-11-04T08:38:45.229564",
-    "2026-09-25T14:48:45.012564"
+    "2026-12-23T00:00:46.06122"
    ],
-   "referenceNumber": "26IP109_pub01",
+   "referenceNumber": "PPP0LQ-855/6257/NS-2026-010_002",
    "sentAt": [
-    "2026-11-24T13:58:46.027816",
-    "2026-11-16T13:42:45.04619",
-    "2026-12-22T08:23:46.033537",
-    "2026-12-03T15:54:45.015453",
-    "2026-11-04T08:38:45.229564",
-    "2026-09-25T14:48:45.012564"
+    "2026-12-23T00:00:46.06122"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-22T10:00:00"
+   "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "72411000-4",
+     "code": "42995100-8",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Anbieter von Internetdiensten (ISP)"
-      },
-      {
        "language": "NL",
-       "text": "Internetproviders (ISP)"
-      },
-      {
-       "language": "FR",
-       "text": "Fournisseur de services internet (ISP)"
+       "text": "Wasstraat"
       },
       {
        "language": "EN",
-       "text": "Internet service providers ISP"
+       "text": "Tunnel washer"
+      },
+      {
+       "language": "FR",
+       "text": "Tunnel de lavage"
+      },
+      {
+       "language": "DE",
+       "text": "Tunnel-Waschstraße"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "72400000-4",
+    "code": "42995100-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services internet"
-     },
-     {
-      "language": "DE",
-      "text": "Internetdienste"
+      "language": "NL",
+      "text": "Wasstraat"
      },
      {
       "language": "EN",
-      "text": "Internet services"
+      "text": "Tunnel washer"
      },
      {
-      "language": "NL",
-      "text": "Internetdiensten"
+      "language": "FR",
+      "text": "Tunnel de lavage"
+     },
+     {
+      "language": "DE",
+      "text": "Tunnel-Waschstraße"
      }
     ]
    },
-   "dispatchDate": "2026-12-22",
+   "dispatchDate": "2026-12-23",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Services relatif à la fourniture et installation d’une connexion internet VSAT-LEO dans les provinces du SUD UBANGI et de la TSHOPO"
+      "language": "NL",
+      "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "COD2299611SH6-10853",
+    "number": "PPP0B9-700/6161/2026_LEV_wasstraat",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "COD2299611SH6-10853",
+    "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat",
     "titles": [
      {
-      "language": "FR",
-      "text": "Fourniture et installation d’une connexion internet VSAT-LEO dans les provinces du SUD UBANGI et de la TSHOPO"
+      "language": "NL",
+      "text": "Aankoop wasstraat"
      }
     ]
    },
-   "insertionDate": "2026-12-22",
+   "insertionDate": "2026-12-23",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Services relatif à la fourniture et installation d’une connexion internet VSAT-LEO dans les provinces du SUD UBANGI et de la TSHOPO"
+       "language": "NL",
+       "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
       }
      ],
      "reservedExecution": [
@@ -475,8 +260,158 @@
      ],
      "titles": [
       {
+       "language": "NL",
+       "text": "Aankoop wasstraat"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "062d2c26-94fc-4a44-8f2e-16e640c05f5f"
+   ],
+   "noticeSubType": "29",
+   "nutsCodes": [
+    "BE224"
+   ],
+   "organisation": {
+    "organisationId": 479,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Zonhoven"
+     },
+     {
+      "language": "DE",
+      "text": "Zonhoven"
+     },
+     {
+      "language": "NL",
+      "text": "Gemeente Zonhoven"
+     },
+     {
+      "language": "EN",
+      "text": "Zonhoven"
+     }
+    ],
+    "tree": "200004.200021.479"
+   },
+   "procedureId": "190e6f9f-2ad7-41df-9b65-4fdc8521c019",
+   "publicationDate": "2026-12-23",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0B9-700/6161/2026_LEV_wasstraat_pub02"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "5531feab-7fd1-4345-8e9b-15af7b3f3875",
+   "publishedAt": [
+    "2026-12-23T00:00:45.839992"
+   ],
+   "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat_pub02",
+   "sentAt": [
+    "2026-12-23T00:00:45.839992"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "90911300-9",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Wassen van ramen"
+      },
+      {
        "language": "FR",
-       "text": "COD2299611SH6-10853 - 1"
+       "text": "Services de nettoyage de vitres"
+      },
+      {
+       "language": "EN",
+       "text": "Window-cleaning services"
+      },
+      {
+       "language": "DE",
+       "text": "Fensterreinigung"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "90911300-9",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Wassen van ramen"
+     },
+     {
+      "language": "FR",
+      "text": "Services de nettoyage de vitres"
+     },
+     {
+      "language": "EN",
+      "text": "Window-cleaning services"
+     },
+     {
+      "language": "DE",
+      "text": "Fensterreinigung"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-23",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Poetsen ramen en zonnepanelen (WZC, Kinderopvang en Sociaal Huis)"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP099-462/6180/2026207",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP099-462/6180/2026207",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Poetsen ramen en zonnepanelen (WZC, Kinderopvang en Sociaal Huis)"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-23",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Poetsen ramen WZC Hof Ter Veldeken"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Poetsen ramen WZC Hof Ter Veldeken"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Poetsen ramen OCMW"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Poetsen ramen OCMW"
       }
      ]
     }
@@ -485,187 +420,189 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "7a1c95a1-dbd8-458c-af18-14784b6b1329"
+    "47b9f108-9f51-4464-8217-0aa29a9233b0"
    ],
-   "noticeSubType": "16",
-   "nutsCodes": [],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE232"
+   ],
    "organisation": {
-    "organisationId": 139,
+    "organisationId": 502,
     "organisationNames": [
      {
       "language": "EN",
-      "text": "Enabel"
+      "text": "Lebbeke"
      },
      {
       "language": "DE",
-      "text": "Enabel"
+      "text": "Lebbeke"
      },
      {
       "language": "FR",
-      "text": "Enabel"
+      "text": "Lebbeke"
      },
      {
       "language": "NL",
-      "text": "Enabel"
+      "text": "Lebbeke"
      }
     ],
-    "tree": "200002.200014.139"
+    "tree": "200004.200021.502"
    },
-   "procedureId": "5adfef17-4749-4c82-8618-05b5346d88bc",
-   "publicationDate": "2026-12-22",
+   "procedureId": "dd34e5ad-2ab6-4071-b1bb-cdc9174bc398",
+   "publicationDate": "2026-12-23",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "COD2299611SH6-10853_pub01"
+    "PPP099-462/6180/2026207_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "bde07af7-2e7a-4969-aff5-42d91aa54d82",
+   "publicationWorkspaceId": "f09b4cc8-38bc-4035-bdb4-36df81e86d6e",
    "publishedAt": [
-    "2026-12-22T06:14:45.030433"
+    "2026-12-23T00:00:45.446638"
    ],
-   "referenceNumber": "COD2299611SH6-10853_pub01",
+   "referenceNumber": "PPP099-462/6180/2026207_002",
    "sentAt": [
-    "2026-12-22T06:14:45.030433"
+    "2026-12-23T00:00:45.446638"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-21T10:30:00"
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71351914-3",
+     "code": "33162000-3",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Archaeological services"
-      },
-      {
        "language": "DE",
-       "text": "Archäologische Untersuchungen"
-      },
-      {
-       "language": "FR",
-       "text": "Services archéologiques"
+       "text": "OP-Ausrüstung und OP-Instrumente"
       },
       {
        "language": "NL",
-       "text": "Archeologische diensten"
+       "text": "Apparatuur en instrumentarium voor OK"
+      },
+      {
+       "language": "EN",
+       "text": "Operating theatre devices and instruments"
+      },
+      {
+       "language": "FR",
+       "text": "Appareils et instruments pour bloc opératoire"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71351914-3",
+    "code": "33162000-3",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Archaeological services"
-     },
-     {
       "language": "DE",
-      "text": "Archäologische Untersuchungen"
-     },
-     {
-      "language": "FR",
-      "text": "Services archéologiques"
+      "text": "OP-Ausrüstung und OP-Instrumente"
      },
      {
       "language": "NL",
-      "text": "Archeologische diensten"
+      "text": "Apparatuur en instrumentarium voor OK"
+     },
+     {
+      "language": "EN",
+      "text": "Operating theatre devices and instruments"
+     },
+     {
+      "language": "FR",
+      "text": "Appareils et instruments pour bloc opératoire"
      }
     ]
    },
-   "dispatchDate": "2026-12-22",
+   "dispatchDate": "2026-12-23",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "zie bestek"
+      "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "0100/2026/061",
+    "number": "PPP0LQ-855/6257/NS-2026-010",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "0100/2026/061",
+    "referenceNumber": "PPP0LQ-855/6257/NS-2026-010",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Archeologisch onderzoek kasteelsite ‘De Geus’ te Kemmel: aanvraag van een onderzoek met wetenschappelijke vraagstelling, uitvoering en rapportage"
+      "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
      }
     ]
    },
-   "insertionDate": "2026-12-22",
+   "insertionDate": "2026-12-23",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "zie bestek"
+       "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "0100/2026/061 - 1"
+       "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "1cd32bad-c340-4a2a-83eb-870441b11815"
+    "5fa53c14-9f91-48af-954a-52170ea46610"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE253"
+    "BE224"
    ],
    "organisation": {
-    "organisationId": 512,
+    "organisationId": 878,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Provincie West-Vlaanderen"
-     },
-     {
       "language": "DE",
-      "text": "Provincie West-Vlaanderen"
+      "text": "vzw Jessa Ziekenhuis"
      },
      {
       "language": "FR",
-      "text": "Provincie West-Vlaanderen"
+      "text": "vzw Jessa Ziekenhuis"
+     },
+     {
+      "language": "NL",
+      "text": "vzw Jessa Ziekenhuis"
      },
      {
       "language": "EN",
-      "text": "Provincie West-Vlaanderen"
+      "text": "vzw Jessa Ziekenhuis"
      }
     ],
-    "tree": "200004.200020.512"
+    "tree": "200004.200027.878"
    },
-   "procedureId": "c9c9f17a-9031-4d1a-820e-8f19b2bef223",
-   "publicationDate": "2026-12-22",
+   "procedureId": "d243df03-5191-4450-be61-244e4225b5d8",
+   "publicationDate": "2026-12-23",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "0100/2026/061_pub01"
+    "PPP0LQ-855/6257/NS-2026-010_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "29fb3071-f77f-4b40-bcfd-91bd3ac72f8b",
+   "publicationWorkspaceId": "6bee3c69-9322-49f7-8c4d-daec94b188fe",
    "publishedAt": [
-    "2026-12-22T08:28:46.040265"
+    "2026-12-23T00:00:46.06122"
    ],
-   "referenceNumber": "0100/2026/061_pub01",
+   "referenceNumber": "PPP0LQ-855/6257/NS-2026-010_002",
    "sentAt": [
-    "2026-12-22T08:28:46.040265"
+    "2026-12-23T00:00:46.06122"
    ],
    "tedPublished": false
   }
