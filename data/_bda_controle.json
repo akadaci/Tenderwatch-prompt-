@@ -1,19 +1,23 @@
 {
  "meta": {
-  "totalCount": 300930
+  "totalCount": 300998
  },
  "types": [
+  "ACTIVE|16|['SERVICES', 'SUPPLIES', 'WORKS']",
+  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
+  "ACTIVE|17|['SERVICES', 'SUPPLIES']",
   "ACTIVE|17|['SERVICES']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
   "ACTIVE|19|['SERVICES']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|21|['SERVICES']",
+  "ACTIVE|29|['SERVICES', 'SUPPLIES']",
   "ACTIVE|29|['SERVICES', 'WORKS']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES', 'SERVICES']",
@@ -41,142 +45,6 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "33162000-3",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "OP-Ausrüstung und OP-Instrumente"
-      },
-      {
-       "language": "NL",
-       "text": "Apparatuur en instrumentarium voor OK"
-      },
-      {
-       "language": "EN",
-       "text": "Operating theatre devices and instruments"
-      },
-      {
-       "language": "FR",
-       "text": "Appareils et instruments pour bloc opératoire"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "33162000-3",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "OP-Ausrüstung und OP-Instrumente"
-     },
-     {
-      "language": "NL",
-      "text": "Apparatuur en instrumentarium voor OK"
-     },
-     {
-      "language": "EN",
-      "text": "Operating theatre devices and instruments"
-     },
-     {
-      "language": "FR",
-      "text": "Appareils et instruments pour bloc opératoire"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-23",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0LQ-855/6257/NS-2026-010",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0LQ-855/6257/NS-2026-010",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-23",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "5fa53c14-9f91-48af-954a-52170ea46610"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE224"
-   ],
-   "organisation": {
-    "organisationId": 878,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "vzw Jessa Ziekenhuis"
-     },
-     {
-      "language": "FR",
-      "text": "vzw Jessa Ziekenhuis"
-     },
-     {
-      "language": "NL",
-      "text": "vzw Jessa Ziekenhuis"
-     },
-     {
-      "language": "EN",
-      "text": "vzw Jessa Ziekenhuis"
-     }
-    ],
-    "tree": "200004.200027.878"
-   },
-   "procedureId": "d243df03-5191-4450-be61-244e4225b5d8",
-   "publicationDate": "2026-12-23",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0LQ-855/6257/NS-2026-010_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "6bee3c69-9322-49f7-8c4d-daec94b188fe",
-   "publishedAt": [
-    "2026-12-23T00:00:46.06122"
-   ],
-   "referenceNumber": "PPP0LQ-855/6257/NS-2026-010_002",
-   "sentAt": [
-    "2026-12-23T00:00:46.06122"
-   ],
-   "tedPublished": false
-  },
   {
    "cpvAdditionalCodes": [
     {
@@ -321,158 +189,6 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "90911300-9",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Wassen van ramen"
-      },
-      {
-       "language": "FR",
-       "text": "Services de nettoyage de vitres"
-      },
-      {
-       "language": "EN",
-       "text": "Window-cleaning services"
-      },
-      {
-       "language": "DE",
-       "text": "Fensterreinigung"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "90911300-9",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Wassen van ramen"
-     },
-     {
-      "language": "FR",
-      "text": "Services de nettoyage de vitres"
-     },
-     {
-      "language": "EN",
-      "text": "Window-cleaning services"
-     },
-     {
-      "language": "DE",
-      "text": "Fensterreinigung"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-23",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Poetsen ramen en zonnepanelen (WZC, Kinderopvang en Sociaal Huis)"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP099-462/6180/2026207",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP099-462/6180/2026207",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Poetsen ramen en zonnepanelen (WZC, Kinderopvang en Sociaal Huis)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-23",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Poetsen ramen WZC Hof Ter Veldeken"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Poetsen ramen WZC Hof Ter Veldeken"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Poetsen ramen OCMW"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Poetsen ramen OCMW"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "47b9f108-9f51-4464-8217-0aa29a9233b0"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE232"
-   ],
-   "organisation": {
-    "organisationId": 502,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Lebbeke"
-     },
-     {
-      "language": "DE",
-      "text": "Lebbeke"
-     },
-     {
-      "language": "FR",
-      "text": "Lebbeke"
-     },
-     {
-      "language": "NL",
-      "text": "Lebbeke"
-     }
-    ],
-    "tree": "200004.200021.502"
-   },
-   "procedureId": "dd34e5ad-2ab6-4071-b1bb-cdc9174bc398",
-   "publicationDate": "2026-12-23",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP099-462/6180/2026207_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f09b4cc8-38bc-4035-bdb4-36df81e86d6e",
-   "publishedAt": [
-    "2026-12-23T00:00:45.446638"
-   ],
-   "referenceNumber": "PPP099-462/6180/2026207_002",
-   "sentAt": [
-    "2026-12-23T00:00:45.446638"
-   ],
-   "tedPublished": false
-  }
- ],
- "exemple_attribution": [
-  {
-   "cpvAdditionalCodes": [
-    {
      "code": "33162000-3",
      "descriptions": [
       {
@@ -603,6 +319,301 @@
    "referenceNumber": "PPP0LQ-855/6257/NS-2026-010_002",
    "sentAt": [
     "2026-12-23T00:00:46.06122"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45261900-3",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Réparation et entretien de toiture"
+      },
+      {
+       "language": "DE",
+       "text": "Dachreparatur und Dachwartung"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie en onderhoud van daken"
+      },
+      {
+       "language": "EN",
+       "text": "Roof repair and maintenance work"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45261900-3",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Réparation et entretien de toiture"
+     },
+     {
+      "language": "DE",
+      "text": "Dachreparatur und Dachwartung"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie en onderhoud van daken"
+     },
+     {
+      "language": "EN",
+      "text": "Roof repair and maintenance work"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-23",
+   "dossier": {
+    "accreditations": {
+     "D12": 3
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Rénovation de la toiture : couverture et charpente"
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D12",
+      "levels": [
+       3,
+       2,
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "AF 264 38847 11",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "AF 264 38847 11",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Athénée Royal Prince Baudouin (AF 264 38847 11)_rénovation de la toiture : couverture et charpente"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-23",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Plus en détail, les travaux comprennent : • Démontage et évacuation de la couverture existante en ardoises en amiante-ciment ; • Remplacement de la charpente existante en bois ; • Fourniture et pose d’isolation pour toiture (type de pose Sarking) ; • Fourniture et pose de couvertures en ardoises artificielles."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "AF 264 38847 11 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "b8170a6c-696e-4e1f-88b6-a101e8b2f564"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE331"
+   ],
+   "organisation": {
+    "organisationId": 7122,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "NL",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "FR",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "EN",
+      "text": "Direction régionale de Liège"
+     }
+    ],
+    "tree": "200003.200018.2560.5245.6216.6699.7122"
+   },
+   "procedureId": "c25e04b9-4733-4bb3-86df-524b29a7224b",
+   "publicationDate": "2026-12-23",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "AF 264 38847 11_pub02"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "7dea1c27-bb87-448e-95a5-65b79c89964d",
+   "publishedAt": [
+    "2026-12-23T00:00:45.028392"
+   ],
+   "referenceNumber": "AF 264 38847 11_pub02",
+   "sentAt": [
+    "2026-12-23T00:00:45.028392"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "42995100-8",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Wasstraat"
+      },
+      {
+       "language": "EN",
+       "text": "Tunnel washer"
+      },
+      {
+       "language": "FR",
+       "text": "Tunnel de lavage"
+      },
+      {
+       "language": "DE",
+       "text": "Tunnel-Waschstraße"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "42995100-8",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Wasstraat"
+     },
+     {
+      "language": "EN",
+      "text": "Tunnel washer"
+     },
+     {
+      "language": "FR",
+      "text": "Tunnel de lavage"
+     },
+     {
+      "language": "DE",
+      "text": "Tunnel-Waschstraße"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-23",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0B9-700/6161/2026_LEV_wasstraat",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Aankoop wasstraat"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-23",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Aankoop wasstraat"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "062d2c26-94fc-4a44-8f2e-16e640c05f5f"
+   ],
+   "noticeSubType": "29",
+   "nutsCodes": [
+    "BE224"
+   ],
+   "organisation": {
+    "organisationId": 479,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Zonhoven"
+     },
+     {
+      "language": "DE",
+      "text": "Zonhoven"
+     },
+     {
+      "language": "EN",
+      "text": "Zonhoven"
+     },
+     {
+      "language": "NL",
+      "text": "Gemeente Zonhoven"
+     }
+    ],
+    "tree": "200004.200021.479"
+   },
+   "procedureId": "190e6f9f-2ad7-41df-9b65-4fdc8521c019",
+   "publicationDate": "2026-12-23",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0B9-700/6161/2026_LEV_wasstraat_pub02"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "5531feab-7fd1-4345-8e9b-15af7b3f3875",
+   "publishedAt": [
+    "2026-12-23T00:00:45.839992"
+   ],
+   "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat_pub02",
+   "sentAt": [
+    "2026-12-23T00:00:45.839992"
    ],
    "tedPublished": false
   }
