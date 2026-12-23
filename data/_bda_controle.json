@@ -1,8 +1,9 @@
 {
  "meta": {
-  "totalCount": 301033
+  "totalCount": 301080
  },
  "types": [
+  "ACTIVE|10|['WORKS']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES', 'WORKS']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
@@ -38,6 +39,7 @@
   "ACTIVE|38|['WORKS']",
   "ACTIVE|7|['SERVICES']",
   "ACTIVE|E1|['SERVICES']",
+  "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E3|['WORKS']",
@@ -49,45 +51,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "42995100-8",
+     "code": "79211200-8",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Wasstraat"
+       "language": "DE",
+       "text": "Erstellung von Bilanzabschlüssen"
       },
       {
        "language": "EN",
-       "text": "Tunnel washer"
+       "text": "Compilation of financial statements services"
       },
       {
        "language": "FR",
-       "text": "Tunnel de lavage"
+       "text": "Services d'établissement d'états financiers"
       },
       {
-       "language": "DE",
-       "text": "Tunnel-Waschstraße"
+       "language": "NL",
+       "text": "Opstellen van financiële verslagen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "42995100-8",
+    "code": "79211200-8",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Wasstraat"
+      "language": "DE",
+      "text": "Erstellung von Bilanzabschlüssen"
      },
      {
       "language": "EN",
-      "text": "Tunnel washer"
+      "text": "Compilation of financial statements services"
      },
      {
       "language": "FR",
-      "text": "Tunnel de lavage"
+      "text": "Services d'établissement d'états financiers"
      },
      {
-      "language": "DE",
-      "text": "Tunnel-Waschstraße"
+      "language": "NL",
+      "text": "Opstellen van financiële verslagen"
      }
     ]
    },
@@ -97,160 +99,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
+      "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0B9-700/6161/2026_LEV_wasstraat",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Aankoop wasstraat"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-23",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Aankoop wasstraat"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "062d2c26-94fc-4a44-8f2e-16e640c05f5f"
-   ],
-   "noticeSubType": "29",
-   "nutsCodes": [
-    "BE224"
-   ],
-   "organisation": {
-    "organisationId": 479,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Zonhoven"
-     },
-     {
-      "language": "DE",
-      "text": "Zonhoven"
-     },
-     {
-      "language": "EN",
-      "text": "Zonhoven"
-     },
-     {
-      "language": "NL",
-      "text": "Gemeente Zonhoven"
-     }
-    ],
-    "tree": "200004.200021.479"
-   },
-   "procedureId": "190e6f9f-2ad7-41df-9b65-4fdc8521c019",
-   "publicationDate": "2026-12-23",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0B9-700/6161/2026_LEV_wasstraat_pub02"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5531feab-7fd1-4345-8e9b-15af7b3f3875",
-   "publishedAt": [
-    "2026-12-23T00:00:45.839992"
-   ],
-   "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat_pub02",
-   "sentAt": [
-    "2026-12-23T00:00:45.839992"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "33162000-3",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "OP-Ausrüstung und OP-Instrumente"
-      },
-      {
-       "language": "NL",
-       "text": "Apparatuur en instrumentarium voor OK"
-      },
-      {
-       "language": "EN",
-       "text": "Operating theatre devices and instruments"
-      },
-      {
-       "language": "FR",
-       "text": "Appareils et instruments pour bloc opératoire"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "33162000-3",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "OP-Ausrüstung und OP-Instrumente"
-     },
-     {
-      "language": "NL",
-      "text": "Apparatuur en instrumentarium voor OK"
-     },
-     {
-      "language": "EN",
-      "text": "Operating theatre devices and instruments"
-     },
-     {
-      "language": "FR",
-      "text": "Appareils et instruments pour bloc opératoire"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-23",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0LQ-855/6257/NS-2026-010",
+    "number": "PPP066-3897/6551/D2026liv626",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0LQ-855/6257/NS-2026-010",
+    "referenceNumber": "PPP066-3897/6551/D2026liv626",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
+      "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
      }
     ]
    },
@@ -260,143 +121,163 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Aankoop van elektrochirurgische apparatuur dewelke uitgebreide snij- en coagulatietechnieken (Argon-geassisteerd) biedt bij gynaecologische en plastische ingrepen.  De aankoop omvat ook de toestel-gebonden verbruiksgoederen en het onderhoud.  Het aangeboden onderhoudscontract kan worden verlengd over de gehele levensduur van het toestel. Het ziekenhuis gaat uit van een levensduur van 10 jaar. "
+       "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
       }
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Levering elektrochirurgische generator voor plastische en gynaecologische ingrepen"
+       "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "5fa53c14-9f91-48af-954a-52170ea46610"
+    "cc04b715-5b40-4ffa-99d1-c6e63b957a9d"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
     "BE224"
    ],
    "organisation": {
-    "organisationId": 878,
+    "organisationId": 633,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "vzw Jessa Ziekenhuis"
+      "language": "NL",
+      "text": "Beringen"
      },
      {
       "language": "FR",
-      "text": "vzw Jessa Ziekenhuis"
-     },
-     {
-      "language": "NL",
-      "text": "vzw Jessa Ziekenhuis"
+      "text": "Beringen"
      },
      {
       "language": "EN",
-      "text": "vzw Jessa Ziekenhuis"
+      "text": "Beringen"
+     },
+     {
+      "language": "DE",
+      "text": "Beringen"
      }
     ],
-    "tree": "200004.200027.878"
+    "tree": "200004.200021.633"
    },
-   "procedureId": "d243df03-5191-4450-be61-244e4225b5d8",
+   "procedureId": "cf0b6a8a-4958-446d-9589-c6ba4c804bbf",
    "publicationDate": "2026-12-23",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0LQ-855/6257/NS-2026-010_002"
+    "PPP066-3897/6551/D2026liv626_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "6bee3c69-9322-49f7-8c4d-daec94b188fe",
+   "publicationWorkspaceId": "aa5857ed-4447-487a-b1c6-f25b48cf072e",
    "publishedAt": [
-    "2026-12-23T00:00:46.06122"
+    "2026-12-23T08:07:46.014613"
    ],
-   "referenceNumber": "PPP0LQ-855/6257/NS-2026-010_002",
+   "referenceNumber": "PPP066-3897/6551/D2026liv626_002",
    "sentAt": [
-    "2026-12-23T00:00:46.06122"
+    "2026-12-23T08:07:46.014613"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45261900-3",
+     "code": "45233222-1",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Réparation et entretien de toiture"
-      },
-      {
-       "language": "DE",
-       "text": "Dachreparatur und Dachwartung"
+       "text": "Travaux de pavage et de resurfaçage de chaussées"
       },
       {
        "language": "NL",
-       "text": "Reparatie en onderhoud van daken"
+       "text": "Bestratings- en asfalteerwerkzaamheden"
+      },
+      {
+       "language": "DE",
+       "text": "Straßenpflaster- und Asphaltarbeiten"
       },
       {
        "language": "EN",
-       "text": "Roof repair and maintenance work"
+       "text": "Paving and asphalting works"
+      }
+     ]
+    },
+    {
+     "code": "45233250-6",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Travaux de revêtements, excepté revêtements de chaussées"
+      },
+      {
+       "language": "NL",
+       "text": "Aanbrengen van verhardingen, met uitzondering van wegdek"
+      },
+      {
+       "language": "DE",
+       "text": "Belagarbeiten, außer Fahrbahnen"
+      },
+      {
+       "language": "EN",
+       "text": "Surfacing work except for roads"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45261900-3",
+    "code": "45233222-1",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Réparation et entretien de toiture"
-     },
-     {
-      "language": "DE",
-      "text": "Dachreparatur und Dachwartung"
+      "text": "Travaux de pavage et de resurfaçage de chaussées"
      },
      {
       "language": "NL",
-      "text": "Reparatie en onderhoud van daken"
+      "text": "Bestratings- en asfalteerwerkzaamheden"
+     },
+     {
+      "language": "DE",
+      "text": "Straßenpflaster- und Asphaltarbeiten"
      },
      {
       "language": "EN",
-      "text": "Roof repair and maintenance work"
+      "text": "Paving and asphalting works"
      }
     ]
    },
    "dispatchDate": "2026-12-23",
    "dossier": {
     "accreditations": {
-     "D12": 3
+     "C": 2
     },
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Rénovation de la toiture : couverture et charpente"
+      "language": "NL",
+      "text": "Uitvoering en uitwerking van het Wayfinding dossier van Stad Diksmuide.  Tussen de site van de IJzertoren en de Grote Markt wordt er een wayfinding parcours (her)aangelegd. Dit houdt onder andere de onderstaande werken in: - Heraanleg en vergroenen van stukken voetpad/parkeerstrook in de IJzerlaan - Heraanleg van het Italiëplein (inclusief het verplaatsen van 4 oorlogsmonumenten) - Heraanleg en vergroenen van boomspiegels in de Generaal Baron Jacquesstraat - Leveren en plaatsen van zitmeubilair - Leveren en plaatsen van toegangspoort op het Italiëplein en andere wayfinding elementen (infopanelen, wegwijzers, verfmarkeringen, ...) "
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "D12",
+      "categoryCode": "C",
       "levels": [
-       3,
-       2,
-       1
+       1,
+       2
       ]
      }
     ],
     "legalBasis": "D24",
-    "number": "AF 264 38847 11",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "AF 264 38847 11",
+    "number": "0408",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "0408",
     "titles": [
      {
-      "language": "FR",
-      "text": "Athénée Royal Prince Baudouin (AF 264 38847 11)_rénovation de la toiture : couverture et charpente"
+      "language": "NL",
+      "text": "Omgevingswerken Wayfinding Diksmuide"
      }
     ]
    },
@@ -405,8 +286,8 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Plus en détail, les travaux comprennent : • Démontage et évacuation de la couverture existante en ardoises en amiante-ciment ; • Remplacement de la charpente existante en bois ; • Fourniture et pose d’isolation pour toiture (type de pose Sarking) ; • Fourniture et pose de couvertures en ardoises artificielles."
+       "language": "NL",
+       "text": "Omgevingswerken wayfinding Diksmuide"
       }
      ],
      "reservedExecution": [
@@ -417,8 +298,8 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "AF 264 38847 11 - 1"
+       "language": "NL",
+       "text": "0408 - 1"
       }
      ]
     }
@@ -427,51 +308,186 @@
     "WORKS"
    ],
    "noticeIds": [
-    "b8170a6c-696e-4e1f-88b6-a101e8b2f564"
+    "eaad5209-b5c6-4cf3-a9a2-126cd3532ba9"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "33",
    "nutsCodes": [
-    "BE331"
+    "BE252"
    ],
    "organisation": {
-    "organisationId": 7122,
+    "organisationId": 1238,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Direction régionale de Liège"
+      "language": "EN",
+      "text": "Diksmuide"
      },
      {
-      "language": "NL",
-      "text": "Direction régionale de Liège"
+      "language": "DE",
+      "text": "Diksmuide"
      },
      {
       "language": "FR",
-      "text": "Direction régionale de Liège"
+      "text": "Diksmuide"
+     },
+     {
+      "language": "NL",
+      "text": "Diksmuide"
+     }
+    ],
+    "tree": "200004.200021.1238"
+   },
+   "procedureId": "7d5dfe71-cda8-4139-99f3-07d32cf22917",
+   "publicationDate": "2026-12-23",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "0408_pub02"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "a4d4552b-c6ca-4787-889c-052b4b998b37",
+   "publishedAt": [
+    "2026-12-23T08:02:46.045739"
+   ],
+   "referenceNumber": "0408_pub02",
+   "sentAt": [
+    "2026-12-23T08:02:46.045739"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "72000000-5",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+      },
+      {
+       "language": "DE",
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
+      },
+      {
+       "language": "NL",
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "72000000-5",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
+     },
+     {
+      "language": "DE",
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
      },
      {
       "language": "EN",
-      "text": "Direction régionale de Liège"
+      "text": "IT services: consulting, software development, Internet and support"
+     },
+     {
+      "language": "NL",
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-23",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "CONSULTANCE VISANT A ACCOMPAGNER AU PROJET EUROPEEN AFIN D'UTILISER ET D'INTEGRER LES SOLUTIONS D'INTELLIGENCES ARTIFICIELLES DANS LES SOINS DE SANTE."
      }
     ],
-    "tree": "200003.200018.2560.5245.6216.6699.7122"
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0L1-39147/6489/2026-0528",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0L1-39147/6489/2026-0528",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "CONSULTANCE D'INTEGRATION DE L'IA DANS LES SOINS DE SANTÉ"
+     }
+    ]
    },
-   "procedureId": "c25e04b9-4733-4bb3-86df-524b29a7224b",
+   "insertionDate": "2026-12-23",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "CONSULTANCE VISANT A ACCOMPAGNER AU PROJET EUROPEEN AFIN D'UTILISER ET D'INTEGRER LES SOLUTIONS D'INTELLIGENCES ARTIFICIELLES DANS LES SOINS DE SANTE."
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "CONSULTANCE D'INTEGRATION DE L'IA DANS LES SOINS DE SANTÉ"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "c4f13d77-f537-40c6-9885-21b321e9e9a3"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE32B"
+   ],
+   "organisation": {
+    "organisationId": 889,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "HUmani SC"
+     },
+     {
+      "language": "DE",
+      "text": "I.S.P.P.C"
+     },
+     {
+      "language": "EN",
+      "text": "I.S.P.P.C"
+     },
+     {
+      "language": "NL",
+      "text": "I.S.P.P.C"
+     }
+    ],
+    "tree": "200004.200027.889"
+   },
+   "procedureId": "0e3a19a2-f10f-4223-81eb-63acb12b4db4",
    "publicationDate": "2026-12-23",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "AF 264 38847 11_pub02"
+    "PPP0L1-39147/6489/2026-0528_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "7dea1c27-bb87-448e-95a5-65b79c89964d",
+   "publicationWorkspaceId": "62a4d8c9-cf68-4bf9-b0d0-df7b0a4b5310",
    "publishedAt": [
-    "2026-12-23T00:00:45.028392"
+    "2026-12-23T07:37:45.069057"
    ],
-   "referenceNumber": "AF 264 38847 11_pub02",
+   "referenceNumber": "PPP0L1-39147/6489/2026-0528_002",
    "sentAt": [
-    "2026-12-23T00:00:45.028392"
+    "2026-12-23T07:37:45.069057"
    ],
    "tedPublished": false
   }
@@ -480,45 +496,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "42995100-8",
+     "code": "79211200-8",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Wasstraat"
+       "language": "DE",
+       "text": "Erstellung von Bilanzabschlüssen"
       },
       {
        "language": "EN",
-       "text": "Tunnel washer"
+       "text": "Compilation of financial statements services"
       },
       {
        "language": "FR",
-       "text": "Tunnel de lavage"
+       "text": "Services d'établissement d'états financiers"
       },
       {
-       "language": "DE",
-       "text": "Tunnel-Waschstraße"
+       "language": "NL",
+       "text": "Opstellen van financiële verslagen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "42995100-8",
+    "code": "79211200-8",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Wasstraat"
+      "language": "DE",
+      "text": "Erstellung von Bilanzabschlüssen"
      },
      {
       "language": "EN",
-      "text": "Tunnel washer"
+      "text": "Compilation of financial statements services"
      },
      {
       "language": "FR",
-      "text": "Tunnel de lavage"
+      "text": "Services d'établissement d'états financiers"
      },
      {
-      "language": "DE",
-      "text": "Tunnel-Waschstraße"
+      "language": "NL",
+      "text": "Opstellen van financiële verslagen"
      }
     ]
    },
@@ -528,18 +544,19 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
+      "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0B9-700/6161/2026_LEV_wasstraat",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat",
+    "number": "PPP066-3897/6551/D2026liv626",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP066-3897/6551/D2026liv626",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "NL",
-      "text": "Aankoop wasstraat"
+      "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
      }
     ]
    },
@@ -549,72 +566,66 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "De gemeente wenst een professionele wasinstallatie te realiseren voor het reinigen van dienstvoertuigen, vrachtwagens, bestelwagens en gespecialiseerd rollend materieel. De bestaande situatie voldoet niet langer aan de operationele behoeften op vlak van capaciteit, gebruiksgemak, duurzaamheid en veiligheid. De opdracht omvat de levering, plaatsing, aansluiting, indienststelling en keuring van een complete wasinstallatie bestaande uit een technische ruimte, een binnenwasplaats en een buitenwasplaats. De installatie moet geschikt zijn voor intensief professioneel gebruik en toelaten om voertuigen efficiënt te reinigen met koud, warm en heet water, aangevuld met een schuim- en zeepinstallatie. De technische ruimte dient onder meer uitgerust te worden met een industriële hogedrukreiniger met een minimale werkdruk van 160 bar en een minimaal waterdebiet van 1.100 l/u, een doseerinstallatie voor reinigingsmiddelen, een elektrische stuurkast en alle noodzakelijke veiligheids- en beveiligingsvoorzieningen. Indien een oliegestookte uitvoering wordt aangeboden, omvat de opdracht eveneens de levering, plaatsing en keuring van een dubbelwandige brandstoftank van 750 liter, inclusief alle vereiste aansluitingen en rookgasafvoer. Voor zowel de binnen- als buitenwasplaats dient een ergonomische installatie te worden voorzien met zwenkarmen (180° en 360°), bedieningsunits, ophangsystemen voor lansen en borstels, alsook alle noodzakelijke toebehoren zoals spuitlansen, wasborstels, schuimlansen, verspuitlansen, regelbare druklansen en, voor de buiteninstallatie, een vuilfrees."
+       "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "Aankoop wasstraat"
+       "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "062d2c26-94fc-4a44-8f2e-16e640c05f5f"
+    "cc04b715-5b40-4ffa-99d1-c6e63b957a9d"
    ],
-   "noticeSubType": "29",
+   "noticeSubType": "E4",
    "nutsCodes": [
     "BE224"
    ],
    "organisation": {
-    "organisationId": 479,
+    "organisationId": 633,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Zonhoven"
+      "language": "NL",
+      "text": "Beringen"
      },
      {
-      "language": "DE",
-      "text": "Zonhoven"
+      "language": "FR",
+      "text": "Beringen"
      },
      {
       "language": "EN",
-      "text": "Zonhoven"
+      "text": "Beringen"
      },
      {
-      "language": "NL",
-      "text": "Gemeente Zonhoven"
+      "language": "DE",
+      "text": "Beringen"
      }
     ],
-    "tree": "200004.200021.479"
+    "tree": "200004.200021.633"
    },
-   "procedureId": "190e6f9f-2ad7-41df-9b65-4fdc8521c019",
+   "procedureId": "cf0b6a8a-4958-446d-9589-c6ba4c804bbf",
    "publicationDate": "2026-12-23",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0B9-700/6161/2026_LEV_wasstraat_pub02"
+    "PPP066-3897/6551/D2026liv626_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "5531feab-7fd1-4345-8e9b-15af7b3f3875",
+   "publicationWorkspaceId": "aa5857ed-4447-487a-b1c6-f25b48cf072e",
    "publishedAt": [
-    "2026-12-23T00:00:45.839992"
+    "2026-12-23T08:07:46.014613"
    ],
-   "referenceNumber": "PPP0B9-700/6161/2026_LEV_wasstraat_pub02",
+   "referenceNumber": "PPP066-3897/6551/D2026liv626_002",
    "sentAt": [
-    "2026-12-23T00:00:45.839992"
+    "2026-12-23T08:07:46.014613"
    ],
    "tedPublished": false
   }
