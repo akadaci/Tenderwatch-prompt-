@@ -1,23 +1,11 @@
 {
- "updated": "2026-12-23T23:02:34Z",
+ "updated": "2026-12-23T23:31:08Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 789,
  "kept": 287,
  "count": 5321,
- "new_ids": [
-  "bda-69dac0a9-659d-4d01-a370-d6a1a0c2a641",
-  "bda-da47b368-ef5b-47c8-9a12-63f6f60a5bde",
-  "bda-7d7037ab-8514-40fd-971b-e069ed06592a",
-  "bda-6026cfb1-b808-41e3-9f51-9e082d9fdd68",
-  "bda-ca0b92b4-a83b-4eba-907a-ee3ffaf3b45f",
-  "bda-ecd68fed-95d3-4e6e-b955-8fbe50ab17a6",
-  "bda-ee252653-a12d-4794-9d16-c42afeb4c724",
-  "bda-c5b6136e-2942-468d-84bf-088c36c83db2",
-  "bda-24c0c850-8a5e-4e48-b059-67907ed77d53",
-  "bda-11e2d1e9-5173-487d-b801-5800fcaa3c3c",
-  "bda-2b6bd848-20b1-461e-9418-77a6de6f43e2"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-69dac0a9-659d-4d01-a370-d6a1a0c2a641",
@@ -3204,7 +3192,7 @@
    "verif_date": "2026-12-23",
    "preuve": "Bulletin des Adjudications, réf. 25-039 Tubize (attribution, sous-type eForms E4), publié le 2026-12-22.",
    "date_publication": "2026-12-22",
-   "cpv": "71221000,71400000,71200000",
+   "cpv": "71221000,71200000,71400000",
    "ted_ref": "",
    "notes": "Le présent marché subséquent comporte deux lots faisant ainsi référence aux 2 projets dont il est question et qui consistent : Lot 1 – Site RUTB - Chalet des sports : la démolition de l’infrastructure sportive existante, la conception d’une nouvelle infrastructure sportive, la rénovation des deux te",
    "procedure": "fd8b4657-cc05-4d1c-8d43-7e4227e67a29",
@@ -3771,7 +3759,7 @@
    "verif_date": "2026-12-23",
    "preuve": "Bulletin des Adjudications, réf. PPP0O5-1426/6546/2637T (attribution, sous-type eForms E4), publié le 2026-12-22.",
    "date_publication": "2026-12-22",
-   "cpv": "45000000,45421000,45311000,45400000,45331210,45110000,45431000,45232460,45332400,45331000",
+   "cpv": "45000000,45421000,45311000,45400000,45110000,45331210,45431000,45232460,45332400,45331000",
    "ted_ref": "",
    "notes": "Le marché de travaux porte sur la rénovation et la réorganisation, en deux phases (un internat et puis l’autre), des internats de la Faculté de Médecine Vétérinaire de l’ULiège, situés au niveau -1 des bâtiments B41 et B42. Le marché de travaux est divisé en 7 lots comme suit : - LOT 1 : Démolitions",
    "procedure": "f05262d2-a4e9-4e90-828e-90e254149f35",
