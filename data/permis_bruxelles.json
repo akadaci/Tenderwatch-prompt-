@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T11:01:59Z",
+ "updated": "2026-12-23T13:02:35Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 67,
- "kept": 24,
+ "received": 79,
+ "kept": 23,
  "count": 389,
  "new_ids": [],
  "records": [
@@ -106,7 +106,7 @@
   {
    "id": "nova-07/PU/2057297",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme privé",
+   "nom": "Construction d'une annexe arrière d'un niveau pour agrandir le logement du rez-de-chaussée, réaménagement intérieur de ce logement et aménagement d'une partie de la toiture plate de l'annexe en terras",
    "lieu": "Avenue Molière 53, 1190 Forest",
    "type": "Permis d'urbanisme privé",
    "mo": "",
