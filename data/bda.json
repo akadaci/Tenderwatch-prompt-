@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T19:02:06Z",
+ "updated": "2026-12-23T21:02:00Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 783,
- "kept": 276,
+ "kept": 277,
  "count": 5310,
  "new_ids": [],
  "records": [
@@ -1560,6 +1560,27 @@
    "procedure": "74e9cc10-803d-4b44-84f5-de536abe3989",
    "dossier": "MAR23001-10483",
    "first_seen": "2026-12-23T17:02:32Z"
+  },
+  {
+   "id": "bda-2cfe5657-d4da-44b1-ab20-64a96da2e931",
+   "source_type": "BDA",
+   "nom": "Opdracht voor de realisatie van een modulaire en demonteerbare leeromgeving op de site van Kamp C, in het kader van het Interreg Vlaanderen-Nederland project BE.HOT!",
+   "lieu": "Anvers",
+   "province": "Anvers",
+   "mo": "APB Kamp C",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/2cfe5657-d4da-44b1-ab20-64a96da2e931",
+   "verif": "vérifié",
+   "verif_date": "2026-12-23",
+   "preuve": "Bulletin des Adjudications, réf. 2026_02 (avis de marché, sous-type eForms E3), publié le 2026-12-23.",
+   "date_publication": "2026-12-23",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "APB Kamp C zoekt een multidisciplinair consortium voor de realisatie van een interactieve leeromgeving rond duurzaam en bio-circulair bouwen voor jongeren op de site van Kamp C (Britselaan 20, 2260 Westerlo), in het kader van het Interreg Vlaanderen-Nederland project BE.HOT! (Building Eco. Heroes of",
+   "procedure": "95ba5310-312b-490e-8e47-1061d5924e37",
+   "dossier": "2026_02",
+   "first_seen": "2026-12-04T13:01:50Z"
   },
   {
    "id": "bda-6b5ccfa4-d243-4da3-9045-403afb24783d",
@@ -27473,27 +27494,6 @@
    "notes": "Gistel – Ellestraat 19-25 – Gedeeltelijke afkoppeling warmtenet en installatie van individuele warmtepompen",
    "procedure": "f24ac889-dbfe-48f7-9814-19e763347ae2",
    "dossier": "PPP0O3-798/6413/WIV-PO-2026-0496-01",
-   "first_seen": "2026-12-04T13:01:50Z"
-  },
-  {
-   "id": "bda-2cfe5657-d4da-44b1-ab20-64a96da2e931",
-   "source_type": "BDA",
-   "nom": "Opdracht voor de realisatie van een modulaire en demonteerbare leeromgeving op de site van Kamp C, in het kader van het Interreg Vlaanderen-Nederland project BE.HOT!",
-   "lieu": "Anvers",
-   "province": "Anvers",
-   "mo": "APB Kamp C",
-   "etape": 4,
-   "sur_ted": false,
-   "source": "https://www.publicprocurement.be/publication-workspaces/2cfe5657-d4da-44b1-ab20-64a96da2e931",
-   "verif": "vérifié",
-   "verif_date": "2026-12-07",
-   "preuve": "Bulletin des Adjudications, réf. 2026_02 (avis de marché, sous-type eForms E3), publié le 2026-12-04.",
-   "date_publication": "2026-12-04",
-   "cpv": "45000000",
-   "ted_ref": "",
-   "notes": "APB Kamp C zoekt een multidisciplinair consortium voor de realisatie van een interactieve leeromgeving rond duurzaam en bio-circulair bouwen voor jongeren op de site van Kamp C (Britselaan 20, 2260 Westerlo), in het kader van het Interreg Vlaanderen-Nederland project BE.HOT! (Building Eco. Heroes of",
-   "procedure": "95ba5310-312b-490e-8e47-1061d5924e37",
-   "dossier": "2026_02",
    "first_seen": "2026-12-04T13:01:50Z"
   },
   {
