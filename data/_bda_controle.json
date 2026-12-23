@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301001
+  "totalCount": 301033
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES', 'WORKS']",
@@ -28,6 +28,7 @@
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|30|['WORKS']",
   "ACTIVE|31|['SUPPLIES']",
+  "ACTIVE|32|['SERVICES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|33|['WORKS']",
@@ -156,12 +157,12 @@
       "text": "Zonhoven"
      },
      {
-      "language": "NL",
-      "text": "Gemeente Zonhoven"
-     },
-     {
       "language": "EN",
       "text": "Zonhoven"
+     },
+     {
+      "language": "NL",
+      "text": "Gemeente Zonhoven"
      }
     ],
     "tree": "200004.200021.479"
@@ -587,12 +588,12 @@
       "text": "Zonhoven"
      },
      {
-      "language": "NL",
-      "text": "Gemeente Zonhoven"
-     },
-     {
       "language": "EN",
       "text": "Zonhoven"
+     },
+     {
+      "language": "NL",
+      "text": "Gemeente Zonhoven"
      }
     ],
     "tree": "200004.200021.479"
