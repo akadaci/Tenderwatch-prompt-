@@ -1,19 +1,11 @@
 {
- "updated": "2026-12-23T05:01:55Z",
+ "updated": "2026-12-23T07:01:53Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 639,
- "kept": 218,
+ "kept": 217,
  "count": 5254,
- "new_ids": [
-  "bda-9559ede4-5a01-476c-86c1-0cef4fd75fc2",
-  "bda-c56d314a-a030-47c0-9e1c-cac05a0d31d2",
-  "bda-a2444c70-97db-46c3-aaef-d21d057d919e",
-  "bda-d11d34b2-07cc-4d40-bc3b-175cff863530",
-  "bda-b343c018-529e-4622-a16d-80d486e9cd8b",
-  "bda-0a0168a5-a978-403e-aaba-b9267be1e609",
-  "bda-3501bba5-478a-4a35-a654-4853d7b28868"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-7dea1c27-bb87-448e-95a5-65b79c89964d",
@@ -2234,7 +2226,7 @@
    "verif_date": "2026-12-23",
    "preuve": "Bulletin des Adjudications, réf. PPP0O5-1426/6546/2637T (attribution, sous-type eForms E4), publié le 2026-12-22.",
    "date_publication": "2026-12-22",
-   "cpv": "45000000,45421000,45311000,45400000,45110000,45331210,45431000,45232460,45332400,45331000",
+   "cpv": "45000000,45421000,45311000,45400000,45331210,45110000,45431000,45232460,45332400,45331000",
    "ted_ref": "",
    "notes": "Le marché de travaux porte sur la rénovation et la réorganisation, en deux phases (un internat et puis l’autre), des internats de la Faculté de Médecine Vétérinaire de l’ULiège, situés au niveau -1 des bâtiments B41 et B42. Le marché de travaux est divisé en 7 lots comme suit : - LOT 1 : Démolitions",
    "procedure": "f05262d2-a4e9-4e90-828e-90e254149f35",
