@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301146
+  "totalCount": 301165
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -53,219 +53,372 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79211200-8",
+     "code": "45332200-5",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Erstellung von Bilanzabschlüssen"
+       "language": "FR",
+       "text": "Travaux d'installation de distribution d'eau"
       },
       {
        "language": "EN",
-       "text": "Compilation of financial statements services"
+       "text": "Water plumbing work"
       },
       {
-       "language": "FR",
-       "text": "Services d'établissement d'états financiers"
+       "language": "DE",
+       "text": "Wasserinstallationsarbeiten"
       },
       {
        "language": "NL",
-       "text": "Opstellen van financiële verslagen"
+       "text": "Loodgieterswerkzaamheden aan waterleidingen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79211200-8",
+    "code": "45332200-5",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Erstellung von Bilanzabschlüssen"
+      "language": "FR",
+      "text": "Travaux d'installation de distribution d'eau"
      },
      {
       "language": "EN",
-      "text": "Compilation of financial statements services"
+      "text": "Water plumbing work"
      },
      {
-      "language": "FR",
-      "text": "Services d'établissement d'états financiers"
+      "language": "DE",
+      "text": "Wasserinstallationsarbeiten"
      },
      {
       "language": "NL",
-      "text": "Opstellen van financiële verslagen"
+      "text": "Loodgieterswerkzaamheden aan waterleidingen"
      }
     ]
    },
-   "dispatchDate": "2026-12-23",
+   "dispatchDate": "2026-12-24",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D16": 1
+    },
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
+      "language": "FR",
+      "text": "Remplacement du réseau d'adduction d'eau"
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D16",
+      "levels": [
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP066-3897/6551/D2026liv626",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP066-3897/6551/D2026liv626",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "AF 254 23474 21 (2026)",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "AF 254 23474 21 (2026)",
     "titles": [
      {
-      "language": "NL",
-      "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
+      "language": "FR",
+      "text": "Athénée royal Verdi (AF 254 23474 21) : remplacement du réseau d'adduction d'eau"
      }
     ]
    },
-   "insertionDate": "2026-12-23",
+   "insertionDate": "2026-12-24",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
+       "language": "FR",
+       "text": "Plus en détail, les travaux comprennent : • Le démontage et l’évacuation des tuyaux d’alimentation d’EFS (en tout lieu, faux-plafond, vides ventilés, gaines techniques…) ; • La pose d’un nouveau réseau d’adduction d’eau (tuyauteries, calorifuges et tous les équipements nécessaires au bon fonctionnement) et son raccordement ;  • OPTION le démontage et la pose de nouveaux robinets."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
+       "language": "FR",
+       "text": "AF 254 23474 21 (2026) - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "cc04b715-5b40-4ffa-99d1-c6e63b957a9d"
+    "93421f31-aac3-428b-996c-ca070ee24a91"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE224"
+    "BE335"
    ],
    "organisation": {
-    "organisationId": 633,
+    "organisationId": 7122,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "Direction régionale de Liège"
+     },
+     {
       "language": "NL",
-      "text": "Beringen"
+      "text": "Direction régionale de Liège"
      },
      {
       "language": "FR",
-      "text": "Beringen"
+      "text": "Direction régionale de Liège"
      },
      {
       "language": "EN",
-      "text": "Beringen"
-     },
-     {
-      "language": "DE",
-      "text": "Beringen"
+      "text": "Direction régionale de Liège"
      }
     ],
-    "tree": "200004.200021.633"
+    "tree": "200003.200018.2560.5245.6216.6699.7122"
    },
-   "procedureId": "cf0b6a8a-4958-446d-9589-c6ba4c804bbf",
-   "publicationDate": "2026-12-23",
+   "procedureId": "4252b70b-d902-4c0a-89a0-7a7850098436",
+   "publicationDate": "2026-12-24",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP066-3897/6551/D2026liv626_002"
+    "AF 254 23474 21 (2026)_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "aa5857ed-4447-487a-b1c6-f25b48cf072e",
+   "publicationWorkspaceId": "69dac0a9-659d-4d01-a370-d6a1a0c2a641",
    "publishedAt": [
-    "2026-12-23T08:07:46.014613"
+    "2026-12-24T00:00:52.259111"
    ],
-   "referenceNumber": "PPP066-3897/6551/D2026liv626_002",
+   "referenceNumber": "AF 254 23474 21 (2026)_pub02",
    "sentAt": [
-    "2026-12-23T08:07:46.014613"
+    "2026-12-24T00:00:52.259111"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45233222-1",
+     "code": "30000000-9",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Travaux de pavage et de resurfaçage de chaussées"
-      },
-      {
-       "language": "NL",
-       "text": "Bestratings- en asfalteerwerkzaamheden"
-      },
-      {
-       "language": "DE",
-       "text": "Straßenpflaster- und Asphaltarbeiten"
+       "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
       },
       {
        "language": "EN",
-       "text": "Paving and asphalting works"
+       "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
+      },
+      {
+       "language": "DE",
+       "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
+      },
+      {
+       "language": "NL",
+       "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
       }
      ]
     },
     {
-     "code": "45233250-6",
+     "code": "31224500-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux de revêtements, excepté revêtements de chaussées"
-      },
-      {
-       "language": "NL",
-       "text": "Aanbrengen van verhardingen, met uitzondering van wegdek"
+       "language": "EN",
+       "text": "Terminals"
       },
       {
        "language": "DE",
-       "text": "Belagarbeiten, außer Fahrbahnen"
+       "text": "Anschlussklemmen"
       },
       {
-       "language": "EN",
-       "text": "Surfacing work except for roads"
+       "language": "FR",
+       "text": "Bornes"
+      },
+      {
+       "language": "NL",
+       "text": "Terminals"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45233222-1",
+    "code": "30000000-9",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Travaux de pavage et de resurfaçage de chaussées"
-     },
-     {
-      "language": "NL",
-      "text": "Bestratings- en asfalteerwerkzaamheden"
-     },
-     {
-      "language": "DE",
-      "text": "Straßenpflaster- und Asphaltarbeiten"
+      "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
      },
      {
       "language": "EN",
-      "text": "Paving and asphalting works"
+      "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
+     },
+     {
+      "language": "DE",
+      "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
+     },
+     {
+      "language": "NL",
+      "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
      }
     ]
    },
-   "dispatchDate": "2026-12-23",
+   "dispatchDate": "2026-12-24",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Service Population - Acquisition de bornes AMF"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP05W-3639/6173/2026/0011",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP05W-3639/6173/2026/0011",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Service Population - Acquisition de bornes AMF"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-24",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Service Population - Acquisition de bornes AMF"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Service Population - Acquisition de bornes AMF"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "2b6ae141-7fbd-4866-b972-c7c30b219783"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE32B"
+   ],
+   "organisation": {
+    "organisationId": 171,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Châtelet "
+     },
+     {
+      "language": "NL",
+      "text": "Châtelet "
+     },
+     {
+      "language": "EN",
+      "text": "Châtelet "
+     },
+     {
+      "language": "DE",
+      "text": "Châtelet "
+     }
+    ],
+    "tree": "200004.200021.171"
+   },
+   "procedureId": "f41fce6d-7f70-46de-9219-534a255b7a3d",
+   "publicationDate": "2026-12-24",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP05W-3639/6173/2026/0011_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "d9c03678-2dea-4fd2-ba80-22b8d4991556",
+   "publishedAt": [
+    "2026-12-24T00:00:51.02039"
+   ],
+   "referenceNumber": "PPP05W-3639/6173/2026/0011_002",
+   "sentAt": [
+    "2026-12-24T00:00:51.02039"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45313100-5",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Lift installation work"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Aufzügen"
+      },
+      {
+       "language": "NL",
+       "text": "Installeren van liften"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'installation d'ascenseurs"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45313100-5",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Lift installation work"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Aufzügen"
+     },
+     {
+      "language": "NL",
+      "text": "Installeren van liften"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installation d'ascenseurs"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-24",
    "dossier": {
     "accreditations": {
-     "C": 2
+     "N1": 2
     },
     "descriptions": [
      {
       "language": "NL",
-      "text": "Uitvoering en uitwerking van het Wayfinding dossier van Stad Diksmuide.  Tussen de site van de IJzertoren en de Grote Markt wordt er een wayfinding parcours (her)aangelegd. Dit houdt onder andere de onderstaande werken in: - Heraanleg en vergroenen van stukken voetpad/parkeerstrook in de IJzerlaan - Heraanleg van het Italiëplein (inclusief het verplaatsen van 4 oorlogsmonumenten) - Heraanleg en vergroenen van boomspiegels in de Generaal Baron Jacquesstraat - Leveren en plaatsen van zitmeubilair - Leveren en plaatsen van toegangspoort op het Italiëplein en andere wayfinding elementen (infopanelen, wegwijzers, verfmarkeringen, ...) "
+      "text": " 1000 BRUSSEL : FOD JUSTITIE – JUSTITIEPALEIS - Vervangen van 2 liftinstallaties (nr. 022 & 023)  "
+     },
+     {
+      "language": "FR",
+      "text": " 1000 BRUXELLES : SPF JUSTICE – PALAIS DE JUSTICE - Travaux de remplacement de deux ascenseurs  (n° 022 et 023)  "
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "C",
+      "categoryCode": "N1",
       "levels": [
        1,
        2
@@ -273,23 +426,31 @@
      }
     ],
     "legalBasis": "D24",
-    "number": "0408",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "0408",
+    "number": "RDGB-BRU-2026-230063-333",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "RDGB-BRU-2026-230063-333",
     "titles": [
      {
+      "language": "FR",
+      "text": " 1000 BRUXELLES : SPF JUSTICE – PALAIS DE JUSTICE  - Travaux de remplacement de deux ascenseurs  (n° 022 et 023) "
+     },
+     {
       "language": "NL",
-      "text": "Omgevingswerken Wayfinding Diksmuide"
+      "text": " 1000 BRUSSEL : FOD JUSTITIE – JUSTITIEPALEIS  - Vervangen van 2 liftinstallaties (nr. 022 & 023) "
      }
     ]
    },
-   "insertionDate": "2026-12-23",
+   "insertionDate": "2026-12-24",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "Omgevingswerken wayfinding Diksmuide"
+       "text": " 1000 BRUSSEL : FOD JUSTITIE – JUSTITIEPALEIS - Vervangen van 2 liftinstallaties (nr. 022 & 023)  "
+      },
+      {
+       "language": "FR",
+       "text": " 1000 BRUXELLES : SPF JUSTICE – PALAIS DE JUSTICE - Travaux de remplacement de deux ascenseurs  (n° 022 et 023)  "
       }
      ],
      "reservedExecution": [
@@ -301,7 +462,11 @@
      "titles": [
       {
        "language": "NL",
-       "text": "0408 - 1"
+       "text": "RDGB-BRU-2026-230063-333 - 1"
+      },
+      {
+       "language": "FR",
+       "text": "RDGB-BRU-2026-230063-333 - 1"
       }
      ]
     }
@@ -310,186 +475,52 @@
     "WORKS"
    ],
    "noticeIds": [
-    "eaad5209-b5c6-4cf3-a9a2-126cd3532ba9"
-   ],
-   "noticeSubType": "33",
-   "nutsCodes": [
-    "BE252"
-   ],
-   "organisation": {
-    "organisationId": 1238,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "Diksmuide"
-     },
-     {
-      "language": "DE",
-      "text": "Diksmuide"
-     },
-     {
-      "language": "FR",
-      "text": "Diksmuide"
-     },
-     {
-      "language": "NL",
-      "text": "Diksmuide"
-     }
-    ],
-    "tree": "200004.200021.1238"
-   },
-   "procedureId": "7d5dfe71-cda8-4139-99f3-07d32cf22917",
-   "publicationDate": "2026-12-23",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "0408_pub02"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "a4d4552b-c6ca-4787-889c-052b4b998b37",
-   "publishedAt": [
-    "2026-12-23T08:02:46.045739"
-   ],
-   "referenceNumber": "0408_pub02",
-   "sentAt": [
-    "2026-12-23T08:02:46.045739"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "72000000-5",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-      },
-      {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "72000000-5",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-     },
-     {
-      "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
-      "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
-     },
-     {
-      "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-23",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "CONSULTANCE VISANT A ACCOMPAGNER AU PROJET EUROPEEN AFIN D'UTILISER ET D'INTEGRER LES SOLUTIONS D'INTELLIGENCES ARTIFICIELLES DANS LES SOINS DE SANTE."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0L1-39147/6489/2026-0528",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0L1-39147/6489/2026-0528",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "CONSULTANCE D'INTEGRATION DE L'IA DANS LES SOINS DE SANTÉ"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-23",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "CONSULTANCE VISANT A ACCOMPAGNER AU PROJET EUROPEEN AFIN D'UTILISER ET D'INTEGRER LES SOLUTIONS D'INTELLIGENCES ARTIFICIELLES DANS LES SOINS DE SANTE."
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "CONSULTANCE D'INTEGRATION DE L'IA DANS LES SOINS DE SANTÉ"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "c4f13d77-f537-40c6-9885-21b321e9e9a3"
+    "a09d1eb7-c74b-42d7-a7c3-9142c427f107"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 889,
+    "organisationId": 5078,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "HUmani SC"
-     },
-     {
-      "language": "DE",
-      "text": "I.S.P.P.C"
-     },
-     {
       "language": "EN",
-      "text": "I.S.P.P.C"
+      "text": "Buildingsagency - Direction Electromechanical"
      },
      {
       "language": "NL",
-      "text": "I.S.P.P.C"
+      "text": "Regie der Gebouwen - Centrum voor technische expertise & innovatie"
+     },
+     {
+      "language": "DE",
+      "text": "Regie der Gebouwen - Directie Elektromechanical"
+     },
+     {
+      "language": "FR",
+      "text": "Régie des Bâtiments - Centre d’expertise technique et d’innovation"
      }
     ],
-    "tree": "200004.200027.889"
+    "tree": "200002.200010.5.5078"
    },
-   "procedureId": "0e3a19a2-f10f-4223-81eb-63acb12b4db4",
-   "publicationDate": "2026-12-23",
+   "procedureId": "3c9c3bff-0dd8-4614-a007-549035fdbf43",
+   "publicationDate": "2026-12-24",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0L1-39147/6489/2026-0528_002"
+    "RDGB-BRU-2026-230063-333_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "62a4d8c9-cf68-4bf9-b0d0-df7b0a4b5310",
+   "publicationWorkspaceId": "da47b368-ef5b-47c8-9a12-63f6f60a5bde",
    "publishedAt": [
-    "2026-12-23T07:37:45.069057"
+    "2026-12-24T00:00:52.545969"
    ],
-   "referenceNumber": "PPP0L1-39147/6489/2026-0528_002",
+   "referenceNumber": "RDGB-BRU-2026-230063-333_pub02",
    "sentAt": [
-    "2026-12-23T07:37:45.069057"
+    "2026-12-24T00:00:52.545969"
    ],
    "tedPublished": false
   }
@@ -498,136 +529,150 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79211200-8",
+     "code": "45332200-5",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Erstellung von Bilanzabschlüssen"
+       "language": "FR",
+       "text": "Travaux d'installation de distribution d'eau"
       },
       {
        "language": "EN",
-       "text": "Compilation of financial statements services"
+       "text": "Water plumbing work"
       },
       {
-       "language": "FR",
-       "text": "Services d'établissement d'états financiers"
+       "language": "DE",
+       "text": "Wasserinstallationsarbeiten"
       },
       {
        "language": "NL",
-       "text": "Opstellen van financiële verslagen"
+       "text": "Loodgieterswerkzaamheden aan waterleidingen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79211200-8",
+    "code": "45332200-5",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Erstellung von Bilanzabschlüssen"
+      "language": "FR",
+      "text": "Travaux d'installation de distribution d'eau"
      },
      {
       "language": "EN",
-      "text": "Compilation of financial statements services"
+      "text": "Water plumbing work"
      },
      {
-      "language": "FR",
-      "text": "Services d'établissement d'états financiers"
+      "language": "DE",
+      "text": "Wasserinstallationsarbeiten"
      },
      {
       "language": "NL",
-      "text": "Opstellen van financiële verslagen"
+      "text": "Loodgieterswerkzaamheden aan waterleidingen"
      }
     ]
    },
-   "dispatchDate": "2026-12-23",
+   "dispatchDate": "2026-12-24",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D16": 1
+    },
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
+      "language": "FR",
+      "text": "Remplacement du réseau d'adduction d'eau"
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D16",
+      "levels": [
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP066-3897/6551/D2026liv626",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP066-3897/6551/D2026liv626",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "number": "AF 254 23474 21 (2026)",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "AF 254 23474 21 (2026)",
     "titles": [
      {
-      "language": "NL",
-      "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
+      "language": "FR",
+      "text": "Athénée royal Verdi (AF 254 23474 21) : remplacement du réseau d'adduction d'eau"
      }
     ]
    },
-   "insertionDate": "2026-12-23",
+   "insertionDate": "2026-12-24",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Voorwerp van deze diensten: Aanstellen van een landmeter-expert msog voor het opstellen van schattingsverslagen voor transacties onroerende goederen. Het niet-exclusief raamcontract loopt over een periode van 4 jaar vanaf 1 januari 2027 tot en met 31 december 2030.  De opdracht is opgedeeld in 2 delen: - Gronden: Hieronder vallen alle gronden, ongeacht hun stedenbouwkundige bestemming.  Aaneengesloten percelen worden aanzien als één perceel, tenzij er grondige redenen zijn om een onderscheid te maken in de percelen wat betreft hun waardebepaling.  Indien slechts een deel van een perceel (of percelen) dient te worden geschat, zal duidelijk aangegeven worden over welk deel het gaat.  - Gebouwen (incl. bijhorende grond) Het gebouw wordt geschat, inclusief de bijhorende grond en de bijgebouwen. Het kan gaan om woningen, appartementen, bedrijfsgebouwen, administratieve gebouwen en dergelijke. Er kan gevraagd worden een grondwaarde en opstalwaarde apart weer te geven in het schattingsverslag.  Plaats van dienstverlening: diverse locaties grondgebied Beringen en uitzonderlijk buiten haar grensgemeenten "
+       "language": "FR",
+       "text": "Plus en détail, les travaux comprennent : • Le démontage et l’évacuation des tuyaux d’alimentation d’EFS (en tout lieu, faux-plafond, vides ventilés, gaines techniques…) ; • La pose d’un nouveau réseau d’adduction d’eau (tuyauteries, calorifuges et tous les équipements nécessaires au bon fonctionnement) et son raccordement ;  • OPTION le démontage et la pose de nouveaux robinets."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "Raamovereenkomst - Aanstellen landmeter-expert msog voor het opstellen van schattingsverslagen"
+       "language": "FR",
+       "text": "AF 254 23474 21 (2026) - 1"
       }
      ]
     }
    ],
    "natures": [
-    "SERVICES"
+    "WORKS"
    ],
    "noticeIds": [
-    "cc04b715-5b40-4ffa-99d1-c6e63b957a9d"
+    "93421f31-aac3-428b-996c-ca070ee24a91"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE224"
+    "BE335"
    ],
    "organisation": {
-    "organisationId": 633,
+    "organisationId": 7122,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "Direction régionale de Liège"
+     },
+     {
       "language": "NL",
-      "text": "Beringen"
+      "text": "Direction régionale de Liège"
      },
      {
       "language": "FR",
-      "text": "Beringen"
+      "text": "Direction régionale de Liège"
      },
      {
       "language": "EN",
-      "text": "Beringen"
-     },
-     {
-      "language": "DE",
-      "text": "Beringen"
+      "text": "Direction régionale de Liège"
      }
     ],
-    "tree": "200004.200021.633"
+    "tree": "200003.200018.2560.5245.6216.6699.7122"
    },
-   "procedureId": "cf0b6a8a-4958-446d-9589-c6ba4c804bbf",
-   "publicationDate": "2026-12-23",
+   "procedureId": "4252b70b-d902-4c0a-89a0-7a7850098436",
+   "publicationDate": "2026-12-24",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP066-3897/6551/D2026liv626_002"
+    "AF 254 23474 21 (2026)_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "aa5857ed-4447-487a-b1c6-f25b48cf072e",
+   "publicationWorkspaceId": "69dac0a9-659d-4d01-a370-d6a1a0c2a641",
    "publishedAt": [
-    "2026-12-23T08:07:46.014613"
+    "2026-12-24T00:00:52.259111"
    ],
-   "referenceNumber": "PPP066-3897/6551/D2026liv626_002",
+   "referenceNumber": "AF 254 23474 21 (2026)_pub02",
    "sentAt": [
-    "2026-12-23T08:07:46.014613"
+    "2026-12-24T00:00:52.259111"
    ],
    "tedPublished": false
   }
