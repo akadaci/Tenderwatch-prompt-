@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301323
+  "totalCount": 301327
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -55,377 +55,83 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45252130-8",
+     "code": "50000000-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Sewage plant equipment"
-      },
-      {
-       "language": "FR",
-       "text": "Équipement de station d'épuration"
+       "language": "NL",
+       "text": "Reparatie- en onderhoudsdiensten"
       },
       {
        "language": "DE",
-       "text": "Ausrüstung für Kläranlage"
+       "text": "Reparatur- und Wartungsdienste"
       },
       {
-       "language": "NL",
-       "text": "Uitrusting voor rioolwaterzuivering"
+       "language": "EN",
+       "text": "Repair and maintenance services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45252130-8",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Sewage plant equipment"
-     },
-     {
-      "language": "FR",
-      "text": "Équipement de station d'épuration"
-     },
-     {
-      "language": "DE",
-      "text": "Ausrüstung für Kläranlage"
-     },
-     {
-      "language": "NL",
-      "text": "Uitrusting voor rioolwaterzuivering"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-24",
-   "dossier": {
-    "accreditations": {
-     "V": 2,
-     "L2": 2
-    },
+    "code": "50000000-5",
     "descriptions": [
      {
       "language": "NL",
-      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken   "
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "L2",
-      "levels": [
-       1,
-       2
-      ]
-     },
-     {
-      "categoryCode": "V",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "A5020036/2",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "A5020036/2",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-24",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken "
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "A5020036/2 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "369cecbc-395b-416d-b242-0e91702b5e31"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE234"
-   ],
-   "organisation": {
-    "organisationId": 4618,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Aquafin NV - Directie Projectmanagement"
-     },
-     {
-      "language": "NL",
-      "text": "Aquafin NV - Directie Projectmanagement"
+      "text": "Reparatie- en onderhoudsdiensten"
      },
      {
       "language": "DE",
-      "text": "Aquafin NV - Directie Projectmanagement"
+      "text": "Reparatur- und Wartungsdienste"
      },
      {
       "language": "EN",
-      "text": "Aquafin NV - Directie Projectmanagement"
-     }
-    ],
-    "tree": "200004.200036.42.4618"
-   },
-   "procedureId": "d5456e7d-a52f-40e5-bb10-e943f46112c5",
-   "publicationDate": "2026-12-24",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "A5020036/2_pub02"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "82aad2f7-fb21-4977-af39-610dac62b32e",
-   "publishedAt": [
-    "2026-12-24T10:52:46.015521"
-   ],
-   "referenceNumber": "A5020036/2_pub02",
-   "sentAt": [
-    "2026-12-24T10:52:46.015521"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "35811100-3",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Fire-brigade uniforms"
-      },
-      {
-       "language": "NL",
-       "text": "Brandweeruniformen"
-      },
-      {
-       "language": "FR",
-       "text": "Uniformes de pompiers"
-      },
-      {
-       "language": "DE",
-       "text": "Feuerwehruniformen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "35811100-3",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Fire-brigade uniforms"
-     },
-     {
-      "language": "NL",
-      "text": "Brandweeruniformen"
+      "text": "Repair and maintenance services"
      },
      {
       "language": "FR",
-      "text": "Uniformes de pompiers"
-     },
-     {
-      "language": "DE",
-      "text": "Feuerwehruniformen"
+      "text": "Services de réparation et d'entretien"
      }
     ]
    },
-   "dispatchDate": "2026-12-24",
+   "dispatchDate": "2026-12-25",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Hulpverleningszone Noord-Limburg wenst over te gaan tot de aankoop van brandweerpakken voor de jeugdbrandweer. Deze kleding zal door de leden van de jeugdbrandweer gedragen worden bij oefeningen,  wedstrijden en demonstraties. De kleding moet comfortabel zitten, voldoende sterk zijn, functioneel zijn en een moderne uitstraling hebben.   Deze kleding is geen persoonlijk beschermingsmiddel. "
+      "language": "FR",
+      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP12L-294/6029/HVZNL2026-05",
+    "number": "PPP0FF-6069/6549/CPAS/CB/2026-016",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP12L-294/6029/HVZNL2026-05",
+    "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "NL",
-      "text": "Aankoop meegroei-interventiekleding voor jeugdbrandweer HVZ Noord-Limburg"
+      "language": "FR",
+      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
      }
     ]
    },
-   "insertionDate": "2026-12-24",
+   "insertionDate": "2026-12-25",
    "lots": [
     {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Hulpverleningszone Noord-Limburg wenst over te gaan tot de aankoop van brandweerpakken voor de jeugdbrandweer. Deze kleding zal door de leden van de jeugdbrandweer gedragen worden bij oefeningen,  wedstrijden en demonstraties. De kleding moet comfortabel zitten, voldoende sterk zijn, functioneel zijn en een moderne uitstraling hebben.   Deze kleding is geen persoonlijk beschermingsmiddel. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Aankoop meegroei-interventiekleding voor jeugdbrandweer HVZ Noord-Limburg"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "7bdb5445-03ad-4be9-be79-3010e9e0562c"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE225"
-   ],
-   "organisation": {
-    "organisationId": 1952,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Hulpverleningszone Noord-Limburg"
-     },
-     {
-      "language": "NL",
-      "text": "Hulpverleningszone Noord-Limburg"
-     },
-     {
-      "language": "DE",
-      "text": "Hulpverleningszone Noord-Limburg"
-     },
-     {
-      "language": "EN",
-      "text": "Hulpverleningszone Noord-Limburg"
-     }
-    ],
-    "tree": "200004.200025.1952"
-   },
-   "procedureId": "49ca75cd-6c96-4c2d-815a-d759f368190f",
-   "publicationDate": "2026-12-24",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP12L-294/6029/HVZNL2026-05_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "39a9f7f0-57b9-4f7a-8b95-a85c2278c2c9",
-   "publishedAt": [
-    "2026-12-24T10:46:46.015878"
-   ],
-   "referenceNumber": "PPP12L-294/6029/HVZNL2026-05_002",
-   "sentAt": [
-    "2026-12-24T10:46:46.015878"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "72000000-5",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-      },
-      {
-       "language": "DE",
-       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-      },
-      {
-       "language": "EN",
-       "text": "IT services: consulting, software development, Internet and support"
-      },
-      {
-       "language": "NL",
-       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "72000000-5",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
-     },
-     {
-      "language": "DE",
-      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
-     },
-     {
-      "language": "EN",
-      "text": "IT services: consulting, software development, Internet and support"
-     },
-     {
-      "language": "NL",
-      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-24",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "AANKOOP-Onderhoudscontract 3 jaar voor Symphony A3 toestel"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "BB-1345750-24.12.2026",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "BB-1345750-24.12.2026",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "AANKOOP-Onderhoudscontract 3 jaar voor Symphony A3 toestel"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-24",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "AANKOOP-Onderhoudscontract 3 jaar voor Symphony A3 toestel"
+       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
       }
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "BB-1345750-24.12.2026 - 1"
+       "language": "FR",
+       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
       }
      ]
     }
@@ -434,147 +140,127 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "2c0a0647-43c6-4ee7-8f43-a6418bed9700"
+    "8eea438d-46b4-4534-b4a3-c5cb91c0d620"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE"
+    "BE328"
    ],
    "organisation": {
-    "organisationId": 1134,
+    "organisationId": 648,
     "organisationNames": [
      {
       "language": "NL",
-      "text": "Vrije Universiteit Brussel"
+      "text": "CPAS de Tournai"
      },
      {
       "language": "DE",
-      "text": "Vrije Universiteit Brussel"
+      "text": "CPAS de Tournai"
      },
      {
       "language": "FR",
-      "text": "Vrije Universiteit Brussel"
+      "text": "CPAS de Tournai"
      },
      {
       "language": "EN",
-      "text": "Vrije Universiteit Brussel"
+      "text": "CPAS de Tournai"
      }
     ],
-    "tree": "200004.200026.1134"
+    "tree": "200004.200022.648"
    },
-   "procedureId": "b182d228-df4a-4707-9ba4-7af12756d059",
-   "publicationDate": "2026-12-24",
+   "procedureId": "94fb14b2-1731-4e0e-9895-69f791937682",
+   "publicationDate": "2026-12-25",
    "publicationLanguages": [
-    "NL"
+    "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "BB-1345750-24.12.2026_pub01"
+    "PPP0FF-6069/6549/CPAS/CB/2026-016_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4c5bbcfb-6906-448a-b34c-f79cf912471e",
+   "publicationWorkspaceId": "61bca8db-f09c-436f-b993-c03d63fb2ea3",
    "publishedAt": [
-    "2026-12-24T11:09:46.221345"
+    "2026-12-25T00:00:46.084257"
    ],
-   "referenceNumber": "BB-1345750-24.12.2026_pub01",
+   "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016_002",
    "sentAt": [
-    "2026-12-24T11:09:46.221345"
+    "2026-12-25T00:00:46.084257"
    ],
    "tedPublished": false
-  }
- ],
- "exemple_attribution": [
+  },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45252130-8",
+     "code": "45259000-7",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Sewage plant equipment"
+       "language": "NL",
+       "text": "Reparatie en onderhoud van installaties"
       },
       {
-       "language": "FR",
-       "text": "Équipement de station d'épuration"
+       "language": "EN",
+       "text": "Repair and maintenance of plant"
       },
       {
        "language": "DE",
-       "text": "Ausrüstung für Kläranlage"
+       "text": "Reparatur und Wartung von Anlagen"
       },
       {
-       "language": "NL",
-       "text": "Uitrusting voor rioolwaterzuivering"
+       "language": "FR",
+       "text": "Réparation et entretien d'équipements"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45252130-8",
+    "code": "45259000-7",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Sewage plant equipment"
+      "language": "NL",
+      "text": "Reparatie en onderhoud van installaties"
      },
      {
-      "language": "FR",
-      "text": "Équipement de station d'épuration"
+      "language": "EN",
+      "text": "Repair and maintenance of plant"
      },
      {
       "language": "DE",
-      "text": "Ausrüstung für Kläranlage"
+      "text": "Reparatur und Wartung von Anlagen"
      },
      {
-      "language": "NL",
-      "text": "Uitrusting voor rioolwaterzuivering"
+      "language": "FR",
+      "text": "Réparation et entretien d'équipements"
      }
     ]
    },
-   "dispatchDate": "2026-12-24",
+   "dispatchDate": "2026-12-25",
    "dossier": {
-    "accreditations": {
-     "V": 2,
-     "L2": 2
-    },
+    "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken   "
+      "text": "De firma die instaat voor het onderhoud van de liften van het merk \"Kone\" op Campus Merelbeke, heeft het onderhoudscontract opgezegd. Hierdoor dient een nieuw onderhoudscontract te worden afgesloten. De dienstverlening omvat het periodiek nazicht, het preventief en curatief onderhoud van liftinstallaties."
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "L2",
-      "levels": [
-       1,
-       2
-      ]
-     },
-     {
-      "categoryCode": "V",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
+    "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "A5020036/2",
+    "number": "PPP01G-3588/6989/CG/2026/011\"",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "A5020036/2",
+    "referenceNumber": "PPP01G-3588/6989/CG/2026/011\"",
     "titles": [
      {
       "language": "NL",
-      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart"
+      "text": "Onderhoudscontract voor liften merk KONE"
      }
     ]
    },
-   "insertionDate": "2026-12-24",
+   "insertionDate": "2026-12-25",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken "
+       "text": "De firma die instaat voor het onderhoud van de liften van het merk \"Kone\" op Campus Merelbeke, heeft het onderhoudscontract opgezegd. Hierdoor dient een nieuw onderhoudscontract te worden afgesloten. De dienstverlening omvat het periodiek nazicht, het preventief en curatief onderhoud van liftinstallaties."
       }
      ],
      "reservedExecution": [
@@ -586,7 +272,7 @@
      "titles": [
       {
        "language": "NL",
-       "text": "A5020036/2 - 1"
+       "text": "Onderhoudscontract voor liften merk KONE"
       }
      ]
     }
@@ -595,51 +281,339 @@
     "WORKS"
    ],
    "noticeIds": [
-    "369cecbc-395b-416d-b242-0e91702b5e31"
+    "161af594-ac6e-455f-ab6b-ddfd5e83756f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
     "BE234"
    ],
    "organisation": {
-    "organisationId": 4618,
+    "organisationId": 160,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Aquafin NV - Directie Projectmanagement"
-     },
-     {
       "language": "NL",
-      "text": "Aquafin NV - Directie Projectmanagement"
+      "text": "Universiteit Gent"
      },
      {
       "language": "DE",
-      "text": "Aquafin NV - Directie Projectmanagement"
+      "text": "Universiteit Gent"
+     },
+     {
+      "language": "FR",
+      "text": "Universiteit Gent"
      },
      {
       "language": "EN",
-      "text": "Aquafin NV - Directie Projectmanagement"
+      "text": "Universiteit Gent"
      }
     ],
-    "tree": "200004.200036.42.4618"
+    "tree": "200004.200026.160"
    },
-   "procedureId": "d5456e7d-a52f-40e5-bb10-e943f46112c5",
-   "publicationDate": "2026-12-24",
+   "procedureId": "b4192469-c822-4227-bc1e-22787d79963e",
+   "publicationDate": "2026-12-25",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "A5020036/2_pub02"
+    "PPP01G-3588/6989/CG/2026/011\"_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "82aad2f7-fb21-4977-af39-610dac62b32e",
+   "publicationWorkspaceId": "b2564486-a5a4-4885-8c1e-f152ae8d5131",
    "publishedAt": [
-    "2026-12-24T10:52:46.015521"
+    "2026-12-25T00:00:46.35477"
    ],
-   "referenceNumber": "A5020036/2_pub02",
+   "referenceNumber": "PPP01G-3588/6989/CG/2026/011\"_002",
    "sentAt": [
-    "2026-12-24T10:52:46.015521"
+    "2026-12-25T00:00:46.35477"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45421000-4",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Bautischlerarbeiten"
+      },
+      {
+       "language": "EN",
+       "text": "Joinery work"
+      },
+      {
+       "language": "NL",
+       "text": "Bouwtimmerwerk"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de menuiserie"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45421000-4",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Bautischlerarbeiten"
+     },
+     {
+      "language": "EN",
+      "text": "Joinery work"
+     },
+     {
+      "language": "NL",
+      "text": "Bouwtimmerwerk"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de menuiserie"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-25",
+   "dossier": {
+    "accreditations": {
+     "D20": 1
+    },
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Plus en détail, les travaux comprennent : •Retrait des menuiseries extérieures existantes ; •Fournitures et pose de nouvelles menuiseries extérieures ; •Ragréages intérieurs ; •Remplacement des tablettes de fenêtres ; •Ragréages châssis bois façade arrière"
+     }
+    ],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D20",
+      "levels": [
+       1
+      ]
+     }
+    ],
+    "legalBasis": "D24",
+    "number": "AF 264 04379-11",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "AF 264 04379-11",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Athénée Royal Princesse Elisabeth - Bloc 1 : Remplacement châssis"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-25",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Plus en détail, les travaux comprennent : •Retrait des menuiseries extérieures existantes ; •Fournitures et pose de nouvelles menuiseries extérieures ; •Ragréages intérieurs ; •Remplacement des tablettes de fenêtres ; •Ragréages châssis bois façade arrière"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Athénée Royal Princesse Elisabeth - Bloc 1 : Remplacement châssis"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "ed86c6d4-9a81-4486-b8dd-e1ebba5bab95"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 7122,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "NL",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "FR",
+      "text": "Direction régionale de Liège"
+     },
+     {
+      "language": "EN",
+      "text": "Direction régionale de Liège"
+     }
+    ],
+    "tree": "200003.200018.2560.5245.6216.6699.7122"
+   },
+   "procedureId": "a7448d48-8995-4290-b491-5b7eeee1b9ba",
+   "publicationDate": "2026-12-25",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "AF 264 04379-11_pub02"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "f06d06db-b8b8-423b-b32f-da691779fae8",
+   "publishedAt": [
+    "2026-12-25T00:00:45.787825"
+   ],
+   "referenceNumber": "AF 264 04379-11_pub02",
+   "sentAt": [
+    "2026-12-25T00:00:45.787825"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "50000000-5",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Reparatie- en onderhoudsdiensten"
+      },
+      {
+       "language": "DE",
+       "text": "Reparatur- und Wartungsdienste"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "50000000-5",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Reparatie- en onderhoudsdiensten"
+     },
+     {
+      "language": "DE",
+      "text": "Reparatur- und Wartungsdienste"
+     },
+     {
+      "language": "EN",
+      "text": "Repair and maintenance services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de réparation et d'entretien"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-25",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0FF-6069/6549/CPAS/CB/2026-016",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-25",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "8eea438d-46b4-4534-b4a3-c5cb91c0d620"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE328"
+   ],
+   "organisation": {
+    "organisationId": 648,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "CPAS de Tournai"
+     },
+     {
+      "language": "DE",
+      "text": "CPAS de Tournai"
+     },
+     {
+      "language": "FR",
+      "text": "CPAS de Tournai"
+     },
+     {
+      "language": "EN",
+      "text": "CPAS de Tournai"
+     }
+    ],
+    "tree": "200004.200022.648"
+   },
+   "procedureId": "94fb14b2-1731-4e0e-9895-69f791937682",
+   "publicationDate": "2026-12-25",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0FF-6069/6549/CPAS/CB/2026-016_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "61bca8db-f09c-436f-b993-c03d63fb2ea3",
+   "publishedAt": [
+    "2026-12-25T00:00:46.084257"
+   ],
+   "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016_002",
+   "sentAt": [
+    "2026-12-25T00:00:46.084257"
    ],
    "tedPublished": false
   }
