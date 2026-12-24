@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301293
+  "totalCount": 301307
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -55,75 +55,84 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45332200-5",
+     "code": "45252130-8",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux d'installation de distribution d'eau"
+       "language": "EN",
+       "text": "Sewage plant equipment"
       },
       {
-       "language": "EN",
-       "text": "Water plumbing work"
+       "language": "FR",
+       "text": "Équipement de station d'épuration"
       },
       {
        "language": "DE",
-       "text": "Wasserinstallationsarbeiten"
+       "text": "Ausrüstung für Kläranlage"
       },
       {
        "language": "NL",
-       "text": "Loodgieterswerkzaamheden aan waterleidingen"
+       "text": "Uitrusting voor rioolwaterzuivering"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45332200-5",
+    "code": "45252130-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux d'installation de distribution d'eau"
+      "language": "EN",
+      "text": "Sewage plant equipment"
      },
      {
-      "language": "EN",
-      "text": "Water plumbing work"
+      "language": "FR",
+      "text": "Équipement de station d'épuration"
      },
      {
       "language": "DE",
-      "text": "Wasserinstallationsarbeiten"
+      "text": "Ausrüstung für Kläranlage"
      },
      {
       "language": "NL",
-      "text": "Loodgieterswerkzaamheden aan waterleidingen"
+      "text": "Uitrusting voor rioolwaterzuivering"
      }
     ]
    },
    "dispatchDate": "2026-12-24",
    "dossier": {
     "accreditations": {
-     "D16": 1
+     "V": 2,
+     "L2": 2
     },
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Remplacement du réseau d'adduction d'eau"
+      "language": "NL",
+      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken   "
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "D16",
+      "categoryCode": "L2",
       "levels": [
-       1
+       1,
+       2
+      ]
+     },
+     {
+      "categoryCode": "V",
+      "levels": [
+       1,
+       2
       ]
      }
     ],
     "legalBasis": "D24",
-    "number": "AF 254 23474 21 (2026)",
+    "number": "A5020036/2",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "AF 254 23474 21 (2026)",
+    "referenceNumber": "A5020036/2",
     "titles": [
      {
-      "language": "FR",
-      "text": "Athénée royal Verdi (AF 254 23474 21) : remplacement du réseau d'adduction d'eau"
+      "language": "NL",
+      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart"
      }
     ]
    },
@@ -132,8 +141,8 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Plus en détail, les travaux comprennent : • Le démontage et l’évacuation des tuyaux d’alimentation d’EFS (en tout lieu, faux-plafond, vides ventilés, gaines techniques…) ; • La pose d’un nouveau réseau d’adduction d’eau (tuyauteries, calorifuges et tous les équipements nécessaires au bon fonctionnement) et son raccordement ;  • OPTION le démontage et la pose de nouveaux robinets."
+       "language": "NL",
+       "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken "
       }
      ],
      "reservedExecution": [
@@ -144,8 +153,8 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "AF 254 23474 21 (2026) - 1"
+       "language": "NL",
+       "text": "A5020036/2 - 1"
       }
      ]
     }
@@ -154,117 +163,96 @@
     "WORKS"
    ],
    "noticeIds": [
-    "93421f31-aac3-428b-996c-ca070ee24a91"
+    "369cecbc-395b-416d-b242-0e91702b5e31"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE335"
+    "BE234"
    ],
    "organisation": {
-    "organisationId": 7122,
+    "organisationId": 4618,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Direction régionale de Liège"
+      "language": "FR",
+      "text": "Aquafin NV - Directie Projectmanagement"
      },
      {
       "language": "NL",
-      "text": "Direction régionale de Liège"
+      "text": "Aquafin NV - Directie Projectmanagement"
      },
      {
-      "language": "FR",
-      "text": "Direction régionale de Liège"
+      "language": "DE",
+      "text": "Aquafin NV - Directie Projectmanagement"
      },
      {
       "language": "EN",
-      "text": "Direction régionale de Liège"
+      "text": "Aquafin NV - Directie Projectmanagement"
      }
     ],
-    "tree": "200003.200018.2560.5245.6216.6699.7122"
+    "tree": "200004.200036.42.4618"
    },
-   "procedureId": "4252b70b-d902-4c0a-89a0-7a7850098436",
+   "procedureId": "d5456e7d-a52f-40e5-bb10-e943f46112c5",
    "publicationDate": "2026-12-24",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "AF 254 23474 21 (2026)_pub02"
+    "A5020036/2_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "69dac0a9-659d-4d01-a370-d6a1a0c2a641",
+   "publicationWorkspaceId": "82aad2f7-fb21-4977-af39-610dac62b32e",
    "publishedAt": [
-    "2026-12-24T00:00:52.259111"
+    "2026-12-24T10:52:46.015521"
    ],
-   "referenceNumber": "AF 254 23474 21 (2026)_pub02",
+   "referenceNumber": "A5020036/2_pub02",
    "sentAt": [
-    "2026-12-24T00:00:52.259111"
+    "2026-12-24T10:52:46.015521"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "30000000-9",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
-      },
-      {
-       "language": "EN",
-       "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
-      },
-      {
-       "language": "DE",
-       "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
-      },
-      {
-       "language": "NL",
-       "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
-      }
-     ]
-    },
-    {
-     "code": "31224500-7",
+     "code": "35811100-3",
      "descriptions": [
       {
        "language": "EN",
-       "text": "Terminals"
-      },
-      {
-       "language": "DE",
-       "text": "Anschlussklemmen"
-      },
-      {
-       "language": "FR",
-       "text": "Bornes"
+       "text": "Fire-brigade uniforms"
       },
       {
        "language": "NL",
-       "text": "Terminals"
+       "text": "Brandweeruniformen"
+      },
+      {
+       "language": "FR",
+       "text": "Uniformes de pompiers"
+      },
+      {
+       "language": "DE",
+       "text": "Feuerwehruniformen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "30000000-9",
+    "code": "35811100-3",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Machines, matériel et fourniture informatique et de bureau, excepté les meubles et logiciels"
-     },
-     {
       "language": "EN",
-      "text": "Office and computing machinery, equipment and supplies except furniture and software packages"
-     },
-     {
-      "language": "DE",
-      "text": "Maschinen, Material und Zubehör für Büro und Computer, außer Möbeln und Softwarepaketen"
+      "text": "Fire-brigade uniforms"
      },
      {
       "language": "NL",
-      "text": "Kantoormachines en gegevensverwerkende apparatuur, kantooruitrusting en -benodigdheden, uitgez. meubilair en softwarepakketten"
+      "text": "Brandweeruniformen"
+     },
+     {
+      "language": "FR",
+      "text": "Uniformes de pompiers"
+     },
+     {
+      "language": "DE",
+      "text": "Feuerwehruniformen"
      }
     ]
    },
@@ -273,19 +261,20 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Service Population - Acquisition de bornes AMF"
+      "language": "NL",
+      "text": "Hulpverleningszone Noord-Limburg wenst over te gaan tot de aankoop van brandweerpakken voor de jeugdbrandweer. Deze kleding zal door de leden van de jeugdbrandweer gedragen worden bij oefeningen,  wedstrijden en demonstraties. De kleding moet comfortabel zitten, voldoende sterk zijn, functioneel zijn en een moderne uitstraling hebben.   Deze kleding is geen persoonlijk beschermingsmiddel. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP05W-3639/6173/2026/0011",
+    "number": "PPP12L-294/6029/HVZNL2026-05",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP05W-3639/6173/2026/0011",
+    "referenceNumber": "PPP12L-294/6029/HVZNL2026-05",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
-      "language": "FR",
-      "text": "Service Population - Acquisition de bornes AMF"
+      "language": "NL",
+      "text": "Aankoop meegroei-interventiekleding voor jeugdbrandweer HVZ Noord-Limburg"
      }
     ]
    },
@@ -294,14 +283,14 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Service Population - Acquisition de bornes AMF"
+       "language": "NL",
+       "text": "Hulpverleningszone Noord-Limburg wenst over te gaan tot de aankoop van brandweerpakken voor de jeugdbrandweer. Deze kleding zal door de leden van de jeugdbrandweer gedragen worden bij oefeningen,  wedstrijden en demonstraties. De kleding moet comfortabel zitten, voldoende sterk zijn, functioneel zijn en een moderne uitstraling hebben.   Deze kleding is geen persoonlijk beschermingsmiddel. "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "Service Population - Acquisition de bornes AMF"
+       "language": "NL",
+       "text": "Aankoop meegroei-interventiekleding voor jeugdbrandweer HVZ Noord-Limburg"
       }
      ]
     }
@@ -310,135 +299,117 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "2b6ae141-7fbd-4866-b972-c7c30b219783"
+    "7bdb5445-03ad-4be9-be79-3010e9e0562c"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE32B"
+    "BE225"
    ],
    "organisation": {
-    "organisationId": 171,
+    "organisationId": 1952,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Châtelet "
+      "text": "Hulpverleningszone Noord-Limburg"
      },
      {
       "language": "NL",
-      "text": "Châtelet "
-     },
-     {
-      "language": "EN",
-      "text": "Châtelet "
+      "text": "Hulpverleningszone Noord-Limburg"
      },
      {
       "language": "DE",
-      "text": "Châtelet "
+      "text": "Hulpverleningszone Noord-Limburg"
+     },
+     {
+      "language": "EN",
+      "text": "Hulpverleningszone Noord-Limburg"
      }
     ],
-    "tree": "200004.200021.171"
+    "tree": "200004.200025.1952"
    },
-   "procedureId": "f41fce6d-7f70-46de-9219-534a255b7a3d",
+   "procedureId": "49ca75cd-6c96-4c2d-815a-d759f368190f",
    "publicationDate": "2026-12-24",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP05W-3639/6173/2026/0011_002"
+    "PPP12L-294/6029/HVZNL2026-05_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d9c03678-2dea-4fd2-ba80-22b8d4991556",
+   "publicationWorkspaceId": "39a9f7f0-57b9-4f7a-8b95-a85c2278c2c9",
    "publishedAt": [
-    "2026-12-24T00:00:51.02039"
+    "2026-12-24T10:46:46.015878"
    ],
-   "referenceNumber": "PPP05W-3639/6173/2026/0011_002",
+   "referenceNumber": "PPP12L-294/6029/HVZNL2026-05_002",
    "sentAt": [
-    "2026-12-24T00:00:51.02039"
+    "2026-12-24T10:46:46.015878"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45313100-5",
+     "code": "72000000-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Lift installation work"
+       "language": "FR",
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       },
       {
        "language": "DE",
-       "text": "Installation von Aufzügen"
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
       },
       {
        "language": "NL",
-       "text": "Installeren van liften"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation d'ascenseurs"
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45313100-5",
+    "code": "72000000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Lift installation work"
+      "language": "FR",
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      },
      {
       "language": "DE",
-      "text": "Installation von Aufzügen"
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
      },
      {
       "language": "NL",
-      "text": "Installeren van liften"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'installation d'ascenseurs"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
      }
     ]
    },
    "dispatchDate": "2026-12-24",
    "dossier": {
-    "accreditations": {
-     "N1": 2
-    },
+    "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": " 1000 BRUSSEL : FOD JUSTITIE – JUSTITIEPALEIS - Vervangen van 2 liftinstallaties (nr. 022 & 023)  "
-     },
-     {
-      "language": "FR",
-      "text": " 1000 BRUXELLES : SPF JUSTICE – PALAIS DE JUSTICE - Travaux de remplacement de deux ascenseurs  (n° 022 et 023)  "
+      "text": "AANKOOP-Onderhoudscontract 3 jaar voor Symphony A3 toestel"
      }
     ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "N1",
-      "levels": [
-       1,
-       2
-      ]
-     }
-    ],
+    "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "RDGB-BRU-2026-230063-333",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "RDGB-BRU-2026-230063-333",
+    "number": "BB-1345750-24.12.2026",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "BB-1345750-24.12.2026",
     "titles": [
      {
-      "language": "FR",
-      "text": " 1000 BRUXELLES : SPF JUSTICE – PALAIS DE JUSTICE  - Travaux de remplacement de deux ascenseurs  (n° 022 et 023) "
-     },
-     {
       "language": "NL",
-      "text": " 1000 BRUSSEL : FOD JUSTITIE – JUSTITIEPALEIS  - Vervangen van 2 liftinstallaties (nr. 022 & 023) "
+      "text": "AANKOOP-Onderhoudscontract 3 jaar voor Symphony A3 toestel"
      }
     ]
    },
@@ -448,81 +419,66 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": " 1000 BRUSSEL : FOD JUSTITIE – JUSTITIEPALEIS - Vervangen van 2 liftinstallaties (nr. 022 & 023)  "
-      },
-      {
-       "language": "FR",
-       "text": " 1000 BRUXELLES : SPF JUSTICE – PALAIS DE JUSTICE - Travaux de remplacement de deux ascenseurs  (n° 022 et 023)  "
+       "text": "AANKOOP-Onderhoudscontract 3 jaar voor Symphony A3 toestel"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "NL",
-       "text": "RDGB-BRU-2026-230063-333 - 1"
-      },
-      {
-       "language": "FR",
-       "text": "RDGB-BRU-2026-230063-333 - 1"
+       "text": "BB-1345750-24.12.2026 - 1"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SERVICES"
    ],
    "noticeIds": [
-    "a09d1eb7-c74b-42d7-a7c3-9142c427f107"
+    "2c0a0647-43c6-4ee7-8f43-a6418bed9700"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 5078,
+    "organisationId": 1134,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Buildingsagency - Direction Electromechanical"
-     },
-     {
       "language": "NL",
-      "text": "Regie der Gebouwen - Centrum voor technische expertise & innovatie"
+      "text": "Vrije Universiteit Brussel"
      },
      {
       "language": "DE",
-      "text": "Regie der Gebouwen - Directie Elektromechanical"
+      "text": "Vrije Universiteit Brussel"
      },
      {
       "language": "FR",
-      "text": "Régie des Bâtiments - Centre d’expertise technique et d’innovation"
+      "text": "Vrije Universiteit Brussel"
+     },
+     {
+      "language": "EN",
+      "text": "Vrije Universiteit Brussel"
      }
     ],
-    "tree": "200002.200010.5.5078"
+    "tree": "200004.200026.1134"
    },
-   "procedureId": "3c9c3bff-0dd8-4614-a007-549035fdbf43",
+   "procedureId": "b182d228-df4a-4707-9ba4-7af12756d059",
    "publicationDate": "2026-12-24",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "RDGB-BRU-2026-230063-333_pub02"
+    "BB-1345750-24.12.2026_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "da47b368-ef5b-47c8-9a12-63f6f60a5bde",
+   "publicationWorkspaceId": "4c5bbcfb-6906-448a-b34c-f79cf912471e",
    "publishedAt": [
-    "2026-12-24T00:00:52.545969"
+    "2026-12-24T11:09:46.221345"
    ],
-   "referenceNumber": "RDGB-BRU-2026-230063-333_pub02",
+   "referenceNumber": "BB-1345750-24.12.2026_pub01",
    "sentAt": [
-    "2026-12-24T00:00:52.545969"
+    "2026-12-24T11:09:46.221345"
    ],
    "tedPublished": false
   }
@@ -531,75 +487,84 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45332200-5",
+     "code": "45252130-8",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Travaux d'installation de distribution d'eau"
+       "language": "EN",
+       "text": "Sewage plant equipment"
       },
       {
-       "language": "EN",
-       "text": "Water plumbing work"
+       "language": "FR",
+       "text": "Équipement de station d'épuration"
       },
       {
        "language": "DE",
-       "text": "Wasserinstallationsarbeiten"
+       "text": "Ausrüstung für Kläranlage"
       },
       {
        "language": "NL",
-       "text": "Loodgieterswerkzaamheden aan waterleidingen"
+       "text": "Uitrusting voor rioolwaterzuivering"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45332200-5",
+    "code": "45252130-8",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Travaux d'installation de distribution d'eau"
+      "language": "EN",
+      "text": "Sewage plant equipment"
      },
      {
-      "language": "EN",
-      "text": "Water plumbing work"
+      "language": "FR",
+      "text": "Équipement de station d'épuration"
      },
      {
       "language": "DE",
-      "text": "Wasserinstallationsarbeiten"
+      "text": "Ausrüstung für Kläranlage"
      },
      {
       "language": "NL",
-      "text": "Loodgieterswerkzaamheden aan waterleidingen"
+      "text": "Uitrusting voor rioolwaterzuivering"
      }
     ]
    },
    "dispatchDate": "2026-12-24",
    "dossier": {
     "accreditations": {
-     "D16": 1
+     "V": 2,
+     "L2": 2
     },
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Remplacement du réseau d'adduction d'eau"
+      "language": "NL",
+      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken   "
      }
     ],
     "enterpriseCategories": [
      {
-      "categoryCode": "D16",
+      "categoryCode": "L2",
       "levels": [
-       1
+       1,
+       2
+      ]
+     },
+     {
+      "categoryCode": "V",
+      "levels": [
+       1,
+       2
       ]
      }
     ],
     "legalBasis": "D24",
-    "number": "AF 254 23474 21 (2026)",
+    "number": "A5020036/2",
     "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "AF 254 23474 21 (2026)",
+    "referenceNumber": "A5020036/2",
     "titles": [
      {
-      "language": "FR",
-      "text": "Athénée royal Verdi (AF 254 23474 21) : remplacement du réseau d'adduction d'eau"
+      "language": "NL",
+      "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart"
      }
     ]
    },
@@ -608,8 +573,8 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Plus en détail, les travaux comprennent : • Le démontage et l’évacuation des tuyaux d’alimentation d’EFS (en tout lieu, faux-plafond, vides ventilés, gaines techniques…) ; • La pose d’un nouveau réseau d’adduction d’eau (tuyauteries, calorifuges et tous les équipements nécessaires au bon fonctionnement) et son raccordement ;  • OPTION le démontage et la pose de nouveaux robinets."
+       "language": "NL",
+       "text": "A5020036/2 - Gent, Instandhouding waterhuishouding Nieuwevaart. Doel project : voor de renovatie van de collector Nieuwevaart is het toekomend afvalwater afkomstig van te verpompen. Werken:   - Instandhouding waterhuishouding: aanleg van tijdelijke pompinstallatie en bijhorende tijdelijke  persleiding (GEEN SNELKOPPELINGEN VOOR PERSLEIDING TOEGESTAAN- ENKEL vaste verbindingen met bouten en muren toegelaten) - Te verpompen  debiet : 300 l/s  (=2 x150 l/s in opstelling 2+0)  Elke pompopstelling beschikt over een eigen voeding en reserve generator. - Onderhoud, supersvisie en instandhouding van de pompinstallatie gedurende de werken. - Instaan voor beheer en goede werking van de installatie gedurende minimaal 8 kalenderweken:  2 weken voor opbouw van de pomlpinstallatie en testfase. 6 weken instandhouding, onderhoud enz… van pompinstallatie  - Bouw van 1 grote portiek over de Wondelgembrug voor persleiding.  - Aanbrengen en onderhoud van signalisatie ‘op openbaar domein’: portiek, uitstroom persleiding, verticale bebakening  langsheen persleiding. - Plaatsing en onderhoud van rioolafsluiters di 1200mm (streng na overstort). - Metsen van betonnen keermuur in overstort tot 20 cm onder overstortmuur (in 2 fasen) - Coördinatie met hoofdaannemer van de kousrenovatie. - Testfase en fijn schakeling pompinstallatie (1 week)  - Signalisatie der werken (persleiding – en uitstroom) en lokaal afsluiten pompinstallatie met herashekwerk.  - Alle andere bijhorende werken "
       }
      ],
      "reservedExecution": [
@@ -620,8 +585,8 @@
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "AF 254 23474 21 (2026) - 1"
+       "language": "NL",
+       "text": "A5020036/2 - 1"
       }
      ]
     }
@@ -630,51 +595,51 @@
     "WORKS"
    ],
    "noticeIds": [
-    "93421f31-aac3-428b-996c-ca070ee24a91"
+    "369cecbc-395b-416d-b242-0e91702b5e31"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE335"
+    "BE234"
    ],
    "organisation": {
-    "organisationId": 7122,
+    "organisationId": 4618,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Direction régionale de Liège"
+      "language": "FR",
+      "text": "Aquafin NV - Directie Projectmanagement"
      },
      {
       "language": "NL",
-      "text": "Direction régionale de Liège"
+      "text": "Aquafin NV - Directie Projectmanagement"
      },
      {
-      "language": "FR",
-      "text": "Direction régionale de Liège"
+      "language": "DE",
+      "text": "Aquafin NV - Directie Projectmanagement"
      },
      {
       "language": "EN",
-      "text": "Direction régionale de Liège"
+      "text": "Aquafin NV - Directie Projectmanagement"
      }
     ],
-    "tree": "200003.200018.2560.5245.6216.6699.7122"
+    "tree": "200004.200036.42.4618"
    },
-   "procedureId": "4252b70b-d902-4c0a-89a0-7a7850098436",
+   "procedureId": "d5456e7d-a52f-40e5-bb10-e943f46112c5",
    "publicationDate": "2026-12-24",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "AF 254 23474 21 (2026)_pub02"
+    "A5020036/2_pub02"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "69dac0a9-659d-4d01-a370-d6a1a0c2a641",
+   "publicationWorkspaceId": "82aad2f7-fb21-4977-af39-610dac62b32e",
    "publishedAt": [
-    "2026-12-24T00:00:52.259111"
+    "2026-12-24T10:52:46.015521"
    ],
-   "referenceNumber": "AF 254 23474 21 (2026)_pub02",
+   "referenceNumber": "A5020036/2_pub02",
    "sentAt": [
-    "2026-12-24T00:00:52.259111"
+    "2026-12-24T10:52:46.015521"
    ],
    "tedPublished": false
   }
