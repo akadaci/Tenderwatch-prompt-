@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301231
+  "totalCount": 301257
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -233,12 +233,12 @@
        "text": "Terminals"
       },
       {
-       "language": "DE",
-       "text": "Anschlussklemmen"
-      },
-      {
        "language": "FR",
        "text": "Bornes"
+      },
+      {
+       "language": "DE",
+       "text": "Anschlussklemmen"
       },
       {
        "language": "NL",
