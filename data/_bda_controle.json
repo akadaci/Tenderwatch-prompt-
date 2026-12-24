@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301165
+  "totalCount": 301231
  },
  "types": [
   "ACTIVE|10|['WORKS']",
@@ -26,6 +26,7 @@
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['SERVICES']",
+  "ACTIVE|30|['SUPPLIES', 'SERVICES']",
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|30|['WORKS']",
   "ACTIVE|31|['SUPPLIES']",
@@ -38,6 +39,7 @@
   "ACTIVE|38|['SERVICES']",
   "ACTIVE|38|['WORKS']",
   "ACTIVE|7|['SERVICES']",
+  "ACTIVE|7|['SUPPLIES']",
   "ACTIVE|E1|['SERVICES']",
   "ACTIVE|E1|['SUPPLIES']",
   "ACTIVE|E3|['SERVICES']",
@@ -461,11 +463,11 @@
      ],
      "titles": [
       {
-       "language": "FR",
+       "language": "NL",
        "text": "RDGB-BRU-2026-230063-333 - 1"
       },
       {
-       "language": "NL",
+       "language": "FR",
        "text": "RDGB-BRU-2026-230063-333 - 1"
       }
      ]
