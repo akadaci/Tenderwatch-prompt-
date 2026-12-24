@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T15:01:59Z",
+ "updated": "2026-12-24T17:02:18Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 96,
- "kept": 29,
+ "received": 91,
+ "kept": 27,
  "count": 404,
  "new_ids": [],
  "records": [
