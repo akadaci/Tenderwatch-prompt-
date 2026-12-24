@@ -233,12 +233,12 @@
        "text": "Terminals"
       },
       {
-       "language": "FR",
-       "text": "Bornes"
-      },
-      {
        "language": "DE",
        "text": "Anschlussklemmen"
+      },
+      {
+       "language": "FR",
+       "text": "Bornes"
       },
       {
        "language": "NL",
