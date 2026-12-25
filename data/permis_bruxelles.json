@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-25T03:01:48Z",
+ "updated": "2026-12-25T03:24:04Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 82,
- "kept": 25,
- "count": 404,
- "new_ids": [],
+ "received": 89,
+ "kept": 26,
+ "count": 405,
+ "new_ids": [
+  "nova-04/PU/2057528"
+ ],
  "records": [
   {
    "id": "nova-01/PU/2057520",
@@ -54,6 +56,22 @@
    "date_publication": "2026-12-24",
    "notes": "Autorité : Forest",
    "first_seen": "2026-12-24T13:02:27Z"
+  },
+  {
+   "id": "nova-04/PU/2057528",
+   "source_type": "Permis",
+   "nom": "Régulariser l'affectation en 4 logements aux 1er, 2e, 3e et 4e étages de l'immeuble, dans le volume existant, sans travaux (art. 330 CoBAT). Le rez-de-chaussée n'est pas compris dans la demande.",
+   "lieu": "Chaussée de Vleurgat 192, 1000 Bruxelles",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='04/PU/2057528'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-25",
+   "preuve": "Demande de permis 04/PU/2057528 reçue le 2026-12-24 (urban.brussels, service NOVA), surface projetée 680 m².",
+   "date_publication": "2026-12-24",
+   "notes": "Autorité : Bruxelles",
+   "first_seen": "2026-12-25T03:24:04Z"
   },
   {
    "id": "nova-04/PFU/2057447",
