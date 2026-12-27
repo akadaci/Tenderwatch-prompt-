@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301327
+  "totalCount": 301331
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
@@ -9,7 +9,6 @@
   "ACTIVE|16|['WORKS']",
   "ACTIVE|20|['SERVICES']",
   "ACTIVE|29|['SERVICES']",
-  "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['WORKS']",
   "ACTIVE|33|['SERVICES']",
@@ -24,83 +23,83 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50000000-5",
+     "code": "50531100-7",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Reparatie- en onderhoudsdiensten"
-      },
-      {
        "language": "DE",
-       "text": "Reparatur- und Wartungsdienste"
-      },
-      {
-       "language": "EN",
-       "text": "Repair and maintenance services"
+       "text": "Reparatur und Wartung von Kesseln"
       },
       {
        "language": "FR",
-       "text": "Services de réparation et d'entretien"
+       "text": "Services de réparation et d'entretien de chaudières"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie en onderhoud van boilers"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services of boilers"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "50000000-5",
+    "code": "50531100-7",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Reparatie- en onderhoudsdiensten"
-     },
-     {
       "language": "DE",
-      "text": "Reparatur- und Wartungsdienste"
-     },
-     {
-      "language": "EN",
-      "text": "Repair and maintenance services"
+      "text": "Reparatur und Wartung von Kesseln"
      },
      {
       "language": "FR",
-      "text": "Services de réparation et d'entretien"
+      "text": "Services de réparation et d'entretien de chaudières"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie en onderhoud van boilers"
+     },
+     {
+      "language": "EN",
+      "text": "Repair and maintenance services of boilers"
      }
     ]
    },
-   "dispatchDate": "2026-12-25",
+   "dispatchDate": "2026-12-28",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+      "text": "Le présent marché concerne la réalisation d'entretien de chaudières ainsi que le dépannage de chaudières auprès de familles domiciliées sur la Commune de Chaudfontaine dans le cadre du Plan d'Action et de Prévention en matière d'Energie (PAPE). "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0FF-6069/6549/CPAS/CB/2026-016",
+    "number": "PPP07G-3126/6873/CPAS-2026-3126",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016",
+    "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "FR",
-      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+      "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
      }
     ]
    },
-   "insertionDate": "2026-12-25",
+   "insertionDate": "2026-12-28",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
       }
      ]
     }
@@ -109,427 +108,392 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "8eea438d-46b4-4534-b4a3-c5cb91c0d620"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE328"
-   ],
-   "organisation": {
-    "organisationId": 648,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "CPAS de Tournai"
-     },
-     {
-      "language": "DE",
-      "text": "CPAS de Tournai"
-     },
-     {
-      "language": "FR",
-      "text": "CPAS de Tournai"
-     },
-     {
-      "language": "EN",
-      "text": "CPAS de Tournai"
-     }
-    ],
-    "tree": "200004.200022.648"
-   },
-   "procedureId": "94fb14b2-1731-4e0e-9895-69f791937682",
-   "publicationDate": "2026-12-25",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0FF-6069/6549/CPAS/CB/2026-016_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "61bca8db-f09c-436f-b993-c03d63fb2ea3",
-   "publishedAt": [
-    "2026-12-25T00:00:46.084257"
-   ],
-   "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016_002",
-   "sentAt": [
-    "2026-12-25T00:00:46.084257"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45259000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Reparatie en onderhoud van installaties"
-      },
-      {
-       "language": "EN",
-       "text": "Repair and maintenance of plant"
-      },
-      {
-       "language": "DE",
-       "text": "Reparatur und Wartung von Anlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Réparation et entretien d'équipements"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45259000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Reparatie en onderhoud van installaties"
-     },
-     {
-      "language": "EN",
-      "text": "Repair and maintenance of plant"
-     },
-     {
-      "language": "DE",
-      "text": "Reparatur und Wartung von Anlagen"
-     },
-     {
-      "language": "FR",
-      "text": "Réparation et entretien d'équipements"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-25",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "De firma die instaat voor het onderhoud van de liften van het merk \"Kone\" op Campus Merelbeke, heeft het onderhoudscontract opgezegd. Hierdoor dient een nieuw onderhoudscontract te worden afgesloten. De dienstverlening omvat het periodiek nazicht, het preventief en curatief onderhoud van liftinstallaties."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP01G-3588/6989/CG/2026/011\"",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP01G-3588/6989/CG/2026/011\"",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Onderhoudscontract voor liften merk KONE"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-25",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "De firma die instaat voor het onderhoud van de liften van het merk \"Kone\" op Campus Merelbeke, heeft het onderhoudscontract opgezegd. Hierdoor dient een nieuw onderhoudscontract te worden afgesloten. De dienstverlening omvat het periodiek nazicht, het preventief en curatief onderhoud van liftinstallaties."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Onderhoudscontract voor liften merk KONE"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "161af594-ac6e-455f-ab6b-ddfd5e83756f"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE234"
-   ],
-   "organisation": {
-    "organisationId": 160,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Universiteit Gent"
-     },
-     {
-      "language": "DE",
-      "text": "Universiteit Gent"
-     },
-     {
-      "language": "FR",
-      "text": "Universiteit Gent"
-     },
-     {
-      "language": "EN",
-      "text": "Universiteit Gent"
-     }
-    ],
-    "tree": "200004.200026.160"
-   },
-   "procedureId": "b4192469-c822-4227-bc1e-22787d79963e",
-   "publicationDate": "2026-12-25",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP01G-3588/6989/CG/2026/011\"_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "b2564486-a5a4-4885-8c1e-f152ae8d5131",
-   "publishedAt": [
-    "2026-12-25T00:00:46.35477"
-   ],
-   "referenceNumber": "PPP01G-3588/6989/CG/2026/011\"_002",
-   "sentAt": [
-    "2026-12-25T00:00:46.35477"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45421000-4",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Bautischlerarbeiten"
-      },
-      {
-       "language": "EN",
-       "text": "Joinery work"
-      },
-      {
-       "language": "NL",
-       "text": "Bouwtimmerwerk"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de menuiserie"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45421000-4",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Bautischlerarbeiten"
-     },
-     {
-      "language": "EN",
-      "text": "Joinery work"
-     },
-     {
-      "language": "NL",
-      "text": "Bouwtimmerwerk"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de menuiserie"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-25",
-   "dossier": {
-    "accreditations": {
-     "D20": 1
-    },
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Plus en détail, les travaux comprennent : •Retrait des menuiseries extérieures existantes ; •Fournitures et pose de nouvelles menuiseries extérieures ; •Ragréages intérieurs ; •Remplacement des tablettes de fenêtres ; •Ragréages châssis bois façade arrière"
-     }
-    ],
-    "enterpriseCategories": [
-     {
-      "categoryCode": "D20",
-      "levels": [
-       1
-      ]
-     }
-    ],
-    "legalBasis": "D24",
-    "number": "AF 264 04379-11",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "AF 264 04379-11",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Athénée Royal Princesse Elisabeth - Bloc 1 : Remplacement châssis"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-25",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Plus en détail, les travaux comprennent : •Retrait des menuiseries extérieures existantes ; •Fournitures et pose de nouvelles menuiseries extérieures ; •Ragréages intérieurs ; •Remplacement des tablettes de fenêtres ; •Ragréages châssis bois façade arrière"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Athénée Royal Princesse Elisabeth - Bloc 1 : Remplacement châssis"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "ed86c6d4-9a81-4486-b8dd-e1ebba5bab95"
+    "1909103b-4bd1-407c-93e4-44b74f424ed1"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
     "BE332"
    ],
    "organisation": {
-    "organisationId": 7122,
+    "organisationId": 10881,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Direction régionale de Liège"
-     },
-     {
-      "language": "NL",
-      "text": "Direction régionale de Liège"
-     },
-     {
       "language": "FR",
-      "text": "Direction régionale de Liège"
-     },
-     {
-      "language": "EN",
-      "text": "Direction régionale de Liège"
+      "text": "Centre Public d'Action Sociale de Chaudfontaine"
      }
     ],
-    "tree": "200003.200018.2560.5245.6216.6699.7122"
+    "tree": "200004.200022.10881"
    },
-   "procedureId": "a7448d48-8995-4290-b491-5b7eeee1b9ba",
-   "publicationDate": "2026-12-25",
+   "procedureId": "5e4219b2-f062-4a10-8dc8-7251d76daa51",
+   "publicationDate": "2026-12-28",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "AF 264 04379-11_pub02"
+    "PPP07G-3126/6873/CPAS-2026-3126_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f06d06db-b8b8-423b-b32f-da691779fae8",
+   "publicationWorkspaceId": "d5300a30-f706-4348-a23b-3ff8596a8289",
    "publishedAt": [
-    "2026-12-25T00:00:45.787825"
+    "2026-12-28T00:00:47.182295"
    ],
-   "referenceNumber": "AF 264 04379-11_pub02",
+   "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126_002",
    "sentAt": [
-    "2026-12-25T00:00:45.787825"
+    "2026-12-28T00:00:47.182295"
    ],
    "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "30192000-1",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Kantoorbenodigdheden"
+      },
+      {
+       "language": "FR",
+       "text": "Fournitures de bureau"
+      },
+      {
+       "language": "DE",
+       "text": "Bürobedarf"
+      },
+      {
+       "language": "EN",
+       "text": "Office supplies"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "30192000-1",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Kantoorbenodigdheden"
+     },
+     {
+      "language": "FR",
+      "text": "Fournitures de bureau"
+     },
+     {
+      "language": "DE",
+      "text": "Bürobedarf"
+     },
+     {
+      "language": "EN",
+      "text": "Office supplies"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-28",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Dans le cadre du présent marché, le Pouvoir Adjudicateur transmettra à l'adjudicataire les bons de commande en fonction des besoins à satisfaire. Il s'agit d'un marché à commandes successives avec une facturation régulière. Chaque facture sera payée après exécution complète de la commande concernée.  Le métré est représentatif des commandes habituelles mais le marché est étendu à l'ensemble du catalogue des fournitures disponibles chez le soumissionnaire.  Livraison :  Le Pouvoir Adjudicateur se laisse la possibilité : SOIT de demander une livraison. L’adresse de livraison sera alors précisée sur le bon de commande. Les prix renseignés au métré sont « livraison comprise ». Aucun poste de frais de livraison ne sera accepté sur les factures ; SOIT de venir enlever du matériel directement en magasin. Dans ce cas, la personne qui vient enlever doit recevoir un bordereau de livraison listant le matériel et la quantité enlevé. La facture devra être envoyée ultérieurement suivant les modalités spécifiées au point II.7 et II.8.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP07G-3118/6870/CPAS-2026-3118",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07G-3118/6870/CPAS-2026-3118",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Marché de petites fournitures dans le cadre du PAPE pour les années 2027-2028"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-28",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Marché de petites fournitures dans le cadre du PAPE pour les années 2027-2028"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Marché de petites fournitures dans le cadre du PAPE pour les années 2027-2028"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "dec3df7e-28a3-4059-aaeb-1326372d87c5"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 10881,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Centre Public d'Action Sociale de Chaudfontaine"
+     }
+    ],
+    "tree": "200004.200022.10881"
+   },
+   "procedureId": "4cce6be6-0908-4af5-85a2-81c9ea3990f3",
+   "publicationDate": "2026-12-28",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07G-3118/6870/CPAS-2026-3118_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "30f3d866-4d15-45e0-a5e8-2b4f2612a7c1",
+   "publishedAt": [
+    "2026-12-28T00:00:48.381027"
+   ],
+   "referenceNumber": "PPP07G-3118/6870/CPAS-2026-3118_002",
+   "sentAt": [
+    "2026-12-28T00:00:48.381027"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "42961100-1",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Système de contrôle des accès"
+      },
+      {
+       "language": "EN",
+       "text": "Access control system"
+      },
+      {
+       "language": "NL",
+       "text": "Toegangscontrolesysteem"
+      },
+      {
+       "language": "DE",
+       "text": "Zugangskontrollsystem"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "42961100-1",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Système de contrôle des accès"
+     },
+     {
+      "language": "EN",
+      "text": "Access control system"
+     },
+     {
+      "language": "NL",
+      "text": "Toegangscontrolesysteem"
+     },
+     {
+      "language": "DE",
+      "text": "Zugangskontrollsystem"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-28",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "mise en place d'un système de contrôle d'accès par badges pour les bâtiments du Centre"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "CPASWAVRE 2026-23",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "CPASWAVRE 2026-23",
+    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Contrat cadre pour la mise en place d'un contrôle d'accès par badges pour les bâtiments du Centre"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-28",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "mise en place d'un système de contrôle d'accès par badges aux bâtiments du Centre"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "CPASWAVRE 2026-23 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES",
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "68b2970b-4ea7-4982-8874-5b340bd37a7b"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE310"
+   ],
+   "organisation": {
+    "organisationId": 768,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "CPAS de Wavre"
+     },
+     {
+      "language": "FR",
+      "text": "CPAS de Wavre"
+     },
+     {
+      "language": "NL",
+      "text": "CPAS de Wavre"
+     },
+     {
+      "language": "EN",
+      "text": "CPAS de Wavre"
+     }
+    ],
+    "tree": "200004.200022.768"
+   },
+   "procedureId": "7a329497-bd1d-497a-83d4-ae310767af2b",
+   "publicationDate": "2026-12-28",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "CPASWAVRE 2026-23_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "406e1e32-0019-415b-8d48-ae263cb7dfd6",
+   "publishedAt": [
+    "2026-12-28T00:00:46.069426"
+   ],
+   "referenceNumber": "CPASWAVRE 2026-23_pub01",
+   "sentAt": [
+    "2026-12-28T00:00:46.069426"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-08T11:00:00"
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50000000-5",
+     "code": "50531100-7",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Reparatie- en onderhoudsdiensten"
-      },
-      {
        "language": "DE",
-       "text": "Reparatur- und Wartungsdienste"
-      },
-      {
-       "language": "EN",
-       "text": "Repair and maintenance services"
+       "text": "Reparatur und Wartung von Kesseln"
       },
       {
        "language": "FR",
-       "text": "Services de réparation et d'entretien"
+       "text": "Services de réparation et d'entretien de chaudières"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie en onderhoud van boilers"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services of boilers"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "50000000-5",
+    "code": "50531100-7",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Reparatie- en onderhoudsdiensten"
-     },
-     {
       "language": "DE",
-      "text": "Reparatur- und Wartungsdienste"
-     },
-     {
-      "language": "EN",
-      "text": "Repair and maintenance services"
+      "text": "Reparatur und Wartung von Kesseln"
      },
      {
       "language": "FR",
-      "text": "Services de réparation et d'entretien"
+      "text": "Services de réparation et d'entretien de chaudières"
+     },
+     {
+      "language": "NL",
+      "text": "Reparatie en onderhoud van boilers"
+     },
+     {
+      "language": "EN",
+      "text": "Repair and maintenance services of boilers"
      }
     ]
    },
-   "dispatchDate": "2026-12-25",
+   "dispatchDate": "2026-12-28",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+      "text": "Le présent marché concerne la réalisation d'entretien de chaudières ainsi que le dépannage de chaudières auprès de familles domiciliées sur la Commune de Chaudfontaine dans le cadre du Plan d'Action et de Prévention en matière d'Energie (PAPE). "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP0FF-6069/6549/CPAS/CB/2026-016",
+    "number": "PPP07G-3126/6873/CPAS-2026-3126",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016",
+    "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126",
     "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
     "titles": [
      {
       "language": "FR",
-      "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+      "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
      }
     ]
    },
-   "insertionDate": "2026-12-25",
+   "insertionDate": "2026-12-28",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Maintenance des installations HVAC des maisons de repos Benjamin Grugeon - Accord-cadre"
+       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
       }
      ]
     }
@@ -538,51 +502,39 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "8eea438d-46b4-4534-b4a3-c5cb91c0d620"
+    "1909103b-4bd1-407c-93e4-44b74f424ed1"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE328"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 648,
+    "organisationId": 10881,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "CPAS de Tournai"
-     },
-     {
-      "language": "DE",
-      "text": "CPAS de Tournai"
-     },
-     {
       "language": "FR",
-      "text": "CPAS de Tournai"
-     },
-     {
-      "language": "EN",
-      "text": "CPAS de Tournai"
+      "text": "Centre Public d'Action Sociale de Chaudfontaine"
      }
     ],
-    "tree": "200004.200022.648"
+    "tree": "200004.200022.10881"
    },
-   "procedureId": "94fb14b2-1731-4e0e-9895-69f791937682",
-   "publicationDate": "2026-12-25",
+   "procedureId": "5e4219b2-f062-4a10-8dc8-7251d76daa51",
+   "publicationDate": "2026-12-28",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0FF-6069/6549/CPAS/CB/2026-016_002"
+    "PPP07G-3126/6873/CPAS-2026-3126_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "61bca8db-f09c-436f-b993-c03d63fb2ea3",
+   "publicationWorkspaceId": "d5300a30-f706-4348-a23b-3ff8596a8289",
    "publishedAt": [
-    "2026-12-25T00:00:46.084257"
+    "2026-12-28T00:00:47.182295"
    ],
-   "referenceNumber": "PPP0FF-6069/6549/CPAS/CB/2026-016_002",
+   "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126_002",
    "sentAt": [
-    "2026-12-25T00:00:46.084257"
+    "2026-12-28T00:00:47.182295"
    ],
    "tedPublished": false
   }

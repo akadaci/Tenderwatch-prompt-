@@ -1,12 +1,35 @@
 {
- "updated": "2026-12-27T21:02:10Z",
+ "updated": "2026-12-27T23:01:43Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 120,
+ "received": 121,
  "kept": 58,
- "count": 5385,
- "new_ids": [],
+ "count": 5386,
+ "new_ids": [
+  "bda-785b35ef-850b-44ea-8285-637855176e23"
+ ],
  "records": [
+  {
+   "id": "bda-785b35ef-850b-44ea-8285-637855176e23",
+   "source_type": "BDA",
+   "nom": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire",
+   "lieu": "Liège",
+   "province": "Liège",
+   "mo": "Commune de Chaudfontaine",
+   "etape": 2,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/785b35ef-850b-44ea-8285-637855176e23",
+   "verif": "vérifié",
+   "verif_date": "2026-12-27",
+   "preuve": "Bulletin des Adjudications, réf. PPP07G-2900/6022/V-2025-2900 (attribution, sous-type eForms E4), publié le 2026-12-28.",
+   "date_publication": "2026-12-28",
+   "cpv": "71300000",
+   "ted_ref": "",
+   "notes": "Objet des services : Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire. Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et ",
+   "procedure": "9084bba6-0d28-41f3-ac36-a9ae0a20fece",
+   "dossier": "PPP07G-2900/6022/V-2025-2900",
+   "first_seen": "2026-12-27T23:01:43Z"
+  },
   {
    "id": "bda-b2564486-a5a4-4885-8c1e-f152ae8d5131",
    "source_type": "BDA",
