@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301331
+  "totalCount": 301375
  },
  "types": [
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
@@ -13,45 +13,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "50531100-7",
+     "code": "71300000-1",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Reparatur und Wartung von Kesseln"
-      },
-      {
-       "language": "FR",
-       "text": "Services de réparation et d'entretien de chaudières"
-      },
-      {
        "language": "NL",
-       "text": "Reparatie en onderhoud van boilers"
+       "text": "Dienstverlening door ingenieurs"
       },
       {
        "language": "EN",
-       "text": "Repair and maintenance services of boilers"
+       "text": "Engineering services"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Ingenieurbüros"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'ingénierie"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "50531100-7",
+    "code": "71300000-1",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Reparatur und Wartung von Kesseln"
-     },
-     {
-      "language": "FR",
-      "text": "Services de réparation et d'entretien de chaudières"
-     },
-     {
       "language": "NL",
-      "text": "Reparatie en onderhoud van boilers"
+      "text": "Dienstverlening door ingenieurs"
      },
      {
       "language": "EN",
-      "text": "Repair and maintenance services of boilers"
+      "text": "Engineering services"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen von Ingenieurbüros"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'ingénierie"
      }
     ]
    },
@@ -61,19 +61,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Le présent marché concerne la réalisation d'entretien de chaudières ainsi que le dépannage de chaudières auprès de familles domiciliées sur la Commune de Chaudfontaine dans le cadre du Plan d'Action et de Prévention en matière d'Energie (PAPE). "
+      "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-3126/6873/CPAS-2026-3126",
+    "number": "PPP07G-2900/6022/V-2025-2900",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "PPP07G-2900/6022/V-2025-2900",
     "titles": [
      {
       "language": "FR",
-      "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
+      "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
      }
     ]
    },
@@ -83,13 +82,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
+       "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
+       "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
       }
      ]
     }
@@ -98,39 +97,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "1909103b-4bd1-407c-93e4-44b74f424ed1"
+    "b92c8a6e-115e-4c5a-aece-d456f732170e"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
     "BE332"
    ],
    "organisation": {
-    "organisationId": 10881,
+    "organisationId": 766,
     "organisationNames": [
      {
+      "language": "DE",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "NL",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "EN",
+      "text": "Chaudfontaine"
+     },
+     {
       "language": "FR",
-      "text": "Centre Public d'Action Sociale de Chaudfontaine"
+      "text": "Commune de Chaudfontaine"
      }
     ],
-    "tree": "200004.200022.10881"
+    "tree": "200004.200021.766"
    },
-   "procedureId": "5e4219b2-f062-4a10-8dc8-7251d76daa51",
+   "procedureId": "9084bba6-0d28-41f3-ac36-a9ae0a20fece",
    "publicationDate": "2026-12-28",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-3126/6873/CPAS-2026-3126_002"
+    "PPP07G-2900/6022/V-2025-2900_001"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d5300a30-f706-4348-a23b-3ff8596a8289",
+   "publicationWorkspaceId": "785b35ef-850b-44ea-8285-637855176e23",
    "publishedAt": [
-    "2026-12-28T00:00:47.182295"
+    "2026-12-28T00:00:47.879067"
    ],
-   "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126_002",
+   "referenceNumber": "PPP07G-2900/6022/V-2025-2900_001",
    "sentAt": [
-    "2026-12-28T00:00:47.182295"
+    "2026-12-28T00:00:47.879067"
    ],
    "tedPublished": false
   },
@@ -261,152 +272,6 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "42961100-1",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Système de contrôle des accès"
-      },
-      {
-       "language": "EN",
-       "text": "Access control system"
-      },
-      {
-       "language": "NL",
-       "text": "Toegangscontrolesysteem"
-      },
-      {
-       "language": "DE",
-       "text": "Zugangskontrollsystem"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "42961100-1",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Système de contrôle des accès"
-     },
-     {
-      "language": "EN",
-      "text": "Access control system"
-     },
-     {
-      "language": "NL",
-      "text": "Toegangscontrolesysteem"
-     },
-     {
-      "language": "DE",
-      "text": "Zugangskontrollsystem"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-28",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "mise en place d'un système de contrôle d'accès par badges pour les bâtiments du Centre"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "CPASWAVRE 2026-23",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "CPASWAVRE 2026-23",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Contrat cadre pour la mise en place d'un contrôle d'accès par badges pour les bâtiments du Centre"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-28",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "mise en place d'un système de contrôle d'accès par badges aux bâtiments du Centre"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "CPASWAVRE 2026-23 - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES",
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "68b2970b-4ea7-4982-8874-5b340bd37a7b"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE310"
-   ],
-   "organisation": {
-    "organisationId": 768,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "CPAS de Wavre"
-     },
-     {
-      "language": "NL",
-      "text": "CPAS de Wavre"
-     },
-     {
-      "language": "FR",
-      "text": "CPAS de Wavre"
-     },
-     {
-      "language": "EN",
-      "text": "CPAS de Wavre"
-     }
-    ],
-    "tree": "200004.200022.768"
-   },
-   "procedureId": "7a329497-bd1d-497a-83d4-ae310767af2b",
-   "publicationDate": "2026-12-28",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "CPASWAVRE 2026-23_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "406e1e32-0019-415b-8d48-ae263cb7dfd6",
-   "publishedAt": [
-    "2026-12-28T00:00:46.069426"
-   ],
-   "referenceNumber": "CPASWAVRE 2026-23_pub01",
-   "sentAt": [
-    "2026-12-28T00:00:46.069426"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-08T11:00:00"
-  }
- ],
- "exemple_attribution": [
-  {
-   "cpvAdditionalCodes": [
-    {
      "code": "50531100-7",
      "descriptions": [
       {
@@ -525,6 +390,143 @@
    "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126_002",
    "sentAt": [
     "2026-12-28T00:00:47.182295"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "71300000-1",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Dienstverlening door ingenieurs"
+      },
+      {
+       "language": "EN",
+       "text": "Engineering services"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Ingenieurbüros"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'ingénierie"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "71300000-1",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Dienstverlening door ingenieurs"
+     },
+     {
+      "language": "EN",
+      "text": "Engineering services"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen von Ingenieurbüros"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'ingénierie"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-28",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP07G-2900/6022/V-2025-2900",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "PPP07G-2900/6022/V-2025-2900",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-28",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "b92c8a6e-115e-4c5a-aece-d456f732170e"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 766,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "NL",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "EN",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "FR",
+      "text": "Commune de Chaudfontaine"
+     }
+    ],
+    "tree": "200004.200021.766"
+   },
+   "procedureId": "9084bba6-0d28-41f3-ac36-a9ae0a20fece",
+   "publicationDate": "2026-12-28",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07G-2900/6022/V-2025-2900_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "785b35ef-850b-44ea-8285-637855176e23",
+   "publishedAt": [
+    "2026-12-28T00:00:47.879067"
+   ],
+   "referenceNumber": "PPP07G-2900/6022/V-2025-2900_001",
+   "sentAt": [
+    "2026-12-28T00:00:47.879067"
    ],
    "tedPublished": false
   }
