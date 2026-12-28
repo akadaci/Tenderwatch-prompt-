@@ -1,10 +1,11 @@
 {
  "meta": {
-  "totalCount": 301420
+  "totalCount": 301431
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
+  "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
   "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
@@ -14,6 +15,7 @@
   "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES', 'SERVICES']",
+  "ACTIVE|E4|['SUPPLIES', 'WORKS']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
  ],
@@ -21,189 +23,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71221000-3",
+     "code": "34221000-2",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Diensten door architectenbureaus voor gebouwen"
+       "text": "Mobiele containers voor bijzondere doeleinden"
       },
       {
        "language": "DE",
-       "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
+       "text": "Fahrbare Großbehälter für besondere Zwecke"
       },
       {
        "language": "FR",
-       "text": "Services d'architecte pour les bâtiments"
+       "text": "Conteneurs mobiles à usage spécifique"
       },
       {
        "language": "EN",
-       "text": "Architectural services for buildings"
+       "text": "Special-purpose mobile containers"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71221000-3",
+    "code": "44211100-3",
     "descriptions": [
-     {
-      "language": "NL",
-      "text": "Diensten door architectenbureaus voor gebouwen"
-     },
      {
       "language": "DE",
-      "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
+      "text": "Mobile, modulare Containergebäude"
      },
      {
       "language": "FR",
-      "text": "Services d'architecte pour les bâtiments"
-     },
-     {
-      "language": "EN",
-      "text": "Architectural services for buildings"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-28",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0AG-998/6034/20260032_AP",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0AG-998/6034/20260032_AP",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-28",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "fa342564-c5f9-4999-9c25-943470c066b3"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE345"
-   ],
-   "organisation": {
-    "organisationId": 7901,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Meix-devant-Virton"
-     }
-    ],
-    "tree": "200004.200021.7901"
-   },
-   "procedureId": "77b811d5-388b-4f04-8363-1816c132ed73",
-   "publicationDate": "2026-12-28",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0AG-998/6034/20260032_AP_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4aafdab6-2e7d-4214-b52d-1bd1bb5f51c4",
-   "publishedAt": [
-    "2026-12-28T08:26:46.015118"
-   ],
-   "referenceNumber": "PPP0AG-998/6034/20260032_AP_002",
-   "sentAt": [
-    "2026-12-28T08:26:46.015118"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "50000000-5",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Reparatie- en onderhoudsdiensten"
-      },
-      {
-       "language": "DE",
-       "text": "Reparatur- und Wartungsdienste"
-      },
-      {
-       "language": "EN",
-       "text": "Repair and maintenance services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de réparation et d'entretien"
-      }
-     ]
-    },
-    {
-     "code": "50421000-2",
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Services de réparation et d'entretien de matériel médical"
-      },
-      {
-       "language": "NL",
-       "text": "Reparatie en onderhoud van medische uitrusting"
-      },
-      {
-       "language": "EN",
-       "text": "Repair and maintenance services of medical equipment"
-      },
-      {
-       "language": "DE",
-       "text": "Reparatur und Wartung von medizinischen Einrichtungen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "50421000-2",
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Services de réparation et d'entretien de matériel médical"
+      "text": "Bâtiments modulaires préfabriqués"
      },
      {
       "language": "NL",
-      "text": "Reparatie en onderhoud van medische uitrusting"
+      "text": "Modulaire verplaatsbare bouwelementen"
      },
      {
       "language": "EN",
-      "text": "Repair and maintenance services of medical equipment"
-     },
-     {
-      "language": "DE",
-      "text": "Reparatur und Wartung von medizinischen Einrichtungen"
+      "text": "Modular and portable buildings"
      }
     ]
    },
@@ -213,26 +71,18 @@
     "descriptions": [
      {
       "language": "NL",
-      "text": "Onderhoud van medische installaties, medische hulpmiddelen en levering van wisselstukken en andere kleine benodigdheden"
-     },
-     {
-      "language": "FR",
-      "text": "Maintenance des installations médicales, des dispositifs médicaux et fourniture de pièces de rechange et autres petites fournitures"
+      "text": "Opdracht voor een 20 ft bijmengcontainer   Gelieve de prijs opsplitsen in 4 delen: Maken container, maken van leidingwerk, elektrische kaste, bekabelen.   Te voorzien: • 20 ft HC-container • Afwerking met isolatie • Vloer met epoxy met anti slip • Afvoerpuntje • Verlichting binnen • Dubbele deur aan de zijkant (met pushbar) • Nodige versteviging voorzien voor de 2 pompen als de opslagtank • Container wit geschilderd  • Plaatsen van alle componenten • Leidingwerk  Optioneel: o Logo van Water-link aangebracht op de container (2 kanten) o Airco-unit voor de ruimte te koelen/verwarmen  Materiaal dat door ons wordt aangeleverd: • Buffertank: l x b x h = 2000 x 1300 x 2000 mm – 5500 kg • Pompen: l x b x h = 370 x 370 x 1200 mm – 190 kg/stuk • Filter: l x b x h = 1625 x 763 x 698 mm – 261 kg • Instrumentatie • Afsluiters • Sommige componenten in stuurkast (PLC, frequentiedrives, router, …) "
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0LD-653/6259/2026/075",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP0LD-653/6259/2026/075",
+    "legalBasis": "D25",
+    "number": "PPP06P-732/6061/LR0016904",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP06P-732/6061/LR0016904",
     "titles": [
      {
       "language": "NL",
-      "text": "Onderhoud van medische installaties, medische hulpmiddelen en levering van wisselstukken en andere kleine benodigdheden"
-     },
-     {
-      "language": "FR",
-      "text": "Maintenance des installations médicales, des dispositifs médicaux et fourniture de pièces de rechange et autres petites fournitures"
+      "text": "Installatie van bijmengcontainer met leidingwerken en elektrische kast"
      }
     ]
    },
@@ -242,292 +92,13 @@
      "descriptions": [
       {
        "language": "NL",
-       "text": "Onderhoud van in hoogte verstelbare zorgbaden + levering van wisselstukken + reparatiediensten"
-      },
-      {
-       "language": "FR",
-       "text": "Maintenance des baignoires à hauteur variable de la marque Georg Krämer + fourniture de pièces de rechange + prestations de réparation"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Onderhoud van in hoogte verstelbare zorgbaden + levering van wisselstukken + reparatiediensten"
-      },
-      {
-       "language": "FR",
-       "text": "Maintenance des baignoires à hauteur variable de la marque Georg Krämer + fourniture de pièces de rechange + prestations de réparation"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Maintenance d’un soulève-personnes de la marque HOPITAL et prestations de réparation"
-      },
-      {
-       "language": "NL",
-       "text": "Onderhoud van een tillift van het merk HOPITAL en reparatiediensten"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Maintenance d’un soulève-personnes de la marque HOPITAL et prestations de réparation"
-      },
-      {
-       "language": "NL",
-       "text": "Onderhoud van een tillift van het merk HOPITAL en reparatiediensten"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Maintenance des soulève-personnes actifs (3) et passif (1) de la marque BEKA + fourniture de pièces de rechange + prestations de réparation"
-      },
-      {
-       "language": "NL",
-       "text": "Onderhoud van actieve (3) en passieve (1) tilliften van het merk BEKA + levering van wisselstukken + reparatiediensten"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Maintenance des soulève-personnes actifs (3) et passif (1) de la marque BEKA + fourniture de pièces de rechange + prestations de réparation"
-      },
-      {
-       "language": "NL",
-       "text": "Onderhoud van actieve (3) en passieve (1) tilliften van het merk BEKA + levering van wisselstukken + reparatiediensten"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Onderhoud van medische installaties en hulpmiddelen van het merk ARJO + levering van wisselstukken + reparatiediensten + levering van producten voor bedpanspoelers"
-      },
-      {
-       "language": "FR",
-       "text": "Maintenance des installations médicales et des dispositifs médicaux de la marque ARJO + fourniture de pièces de rechange + prestations de réparation + fourniture de produits pour lave-pannes"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Onderhoud van medische installaties en hulpmiddelen van het merk ARJO + levering van wisselstukken + reparatiediensten + levering van producten voor bedpanspoelers"
-      },
-      {
-       "language": "FR",
-       "text": "Maintenance des installations médicales et des dispositifs médicaux de la marque ARJO + fourniture de pièces de rechange + prestations de réparation + fourniture de produits pour lave-pannes"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Onderhoud van pompen voor wisseldrukmatrassen van het merk SAMPLI - CuroCell A4, levering van reserveonderdelen en herstellingswerken (pompen en matrassen)"
-      },
-      {
-       "language": "FR",
-       "text": "Maintenance des pompes pour matelas alternating de la marque SAMPLI - CuraCell A 4 et fourniture de pièces de rechange + prestations de réparation (pompes et matelas)"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Onderhoud van pompen voor wisseldrukmatrassen van het merk SAMPLI - CuroCell A4, levering van reserveonderdelen en herstellingswerken (pompen en matrassen)"
-      },
-      {
-       "language": "FR",
-       "text": "Maintenance des pompes pour matelas alternating de la marque SAMPLI - CuraCell A 4 et fourniture de pièces de rechange + prestations de réparation (pompes et matelas)"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "d60c6a10-3cc8-4125-9eab-45a1dcef5272"
-   ],
-   "noticeSubType": "16",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 935,
-    "organisationNames": [
-     {
-      "language": "EN",
-      "text": "CPAS Woluwe-Saint-Pierre"
-     },
-     {
-      "language": "NL",
-      "text": "OCMW Sint-Pieters-Woluwe"
-     },
-     {
-      "language": "DE",
-      "text": "CPAS Woluwe-Saint-Pierre"
-     },
-     {
-      "language": "FR",
-      "text": "CPAS Woluwe-Saint-Pierre"
-     }
-    ],
-    "tree": "200004.200022.935"
-   },
-   "procedureId": "3124b93c-5a58-425c-b379-27101c0f3214",
-   "publicationDate": "2026-12-28",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP0LD-653/6259/2026/075_001"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "fbcc5c08-a666-4348-b622-9a964fd603d2",
-   "publishedAt": [
-    "2026-12-28T07:38:45.024268"
-   ],
-   "referenceNumber": "PPP0LD-653/6259/2026/075_001",
-   "sentAt": [
-    "2026-12-28T07:38:45.024268"
-   ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-15T08:00:00"
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "37400000-2",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Sports goods and equipment"
-      },
-      {
-       "language": "NL",
-       "text": "Sportartikelen en -uitrusting"
-      },
-      {
-       "language": "FR",
-       "text": "Articles et équipements de sport"
-      },
-      {
-       "language": "DE",
-       "text": "Sportgeräte und -ausrüstungen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "37400000-2",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Sports goods and equipment"
-     },
-     {
-      "language": "NL",
-      "text": "Sportartikelen en -uitrusting"
-     },
-     {
-      "language": "FR",
-      "text": "Articles et équipements de sport"
-     },
-     {
-      "language": "DE",
-      "text": "Sportgeräte und -ausrüstungen"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-28",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Aménagement d’un espace d’activités physiques et de bien-être multigénérationnel en accès libre au jardin du fair-play à Auderghem"
-     },
-     {
-      "language": "NL",
-      "text": "Inrichting van een vrij toegankelijke multigenerationele ruimte voor lichaamsbeweging en welzijn in de Fair-Playtuin in Oudergem"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "40-2026",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "40-2026",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Aménagement d’un espace d’activités physiques et de bien-être multigénérationnel en accès libre au jardin du fair-play à Auderghem"
-     },
-     {
-      "language": "NL",
-      "text": "Inrichting van een vrij toegankelijke multigenerationele ruimte voor lichaamsbeweging en welzijn in de Fair-Playtuin in Oudergem"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-28",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Aménagement d’un espace d’activités physiques et de bien-être multigénérationnel en accès libre au jardin du fair-play à Auderghem"
-      },
-      {
-       "language": "NL",
-       "text": "Inrichting van een vrij toegankelijke multigenerationele ruimte voor lichaamsbeweging en welzijn in de Fair-Playtuin in Oudergem"
+       "text": "Opdracht voor een 20 ft bijmengcontainer   Gelieve de prijs opsplitsen in 4 delen: Maken container, maken van leidingwerk, elektrische kaste, bekabelen.   Te voorzien: • 20 ft HC-container • Afwerking met isolatie • Vloer met epoxy met anti slip • Afvoerpuntje • Verlichting binnen • Dubbele deur aan de zijkant (met pushbar) • Nodige versteviging voorzien voor de 2 pompen als de opslagtank • Container wit geschilderd  • Plaatsen van alle componenten • Leidingwerk  Optioneel: o Logo van Water-link aangebracht op de container (2 kanten) o Airco-unit voor de ruimte te koelen/verwarmen  Materiaal dat door ons wordt aangeleverd: • Buffertank: l x b x h = 2000 x 1300 x 2000 mm – 5500 kg • Pompen: l x b x h = 370 x 370 x 1200 mm – 190 kg/stuk • Filter: l x b x h = 1625 x 763 x 698 mm – 261 kg • Instrumentatie • Afsluiters • Sommige componenten in stuurkast (PLC, frequentiedrives, router, …) "
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "40-2026 - 1"
-      },
-      {
        "language": "NL",
-       "text": "40-2026 - 1"
+       "text": "Installatie van bijmengcontainer met leidingwerken en elektrische kast"
       }
      ]
     }
@@ -536,99 +107,96 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "125e8e39-09e4-459b-83c7-44df16b568c0"
+    "0902c99b-6434-4870-9f01-7d988698847a"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 51,
+    "organisationId": 245,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Auderghem "
-     },
-     {
-      "language": "NL",
-      "text": "Gemeente Oudergem "
-     },
-     {
       "language": "FR",
-      "text": "Commune d'Auderghem "
+      "text": "water-link"
      },
      {
       "language": "DE",
-      "text": "Auderghem "
+      "text": "water-link"
+     },
+     {
+      "language": "NL",
+      "text": "water-link"
+     },
+     {
+      "language": "EN",
+      "text": "water-link"
      }
     ],
-    "tree": "200004.200021.51"
+    "tree": "200004.200023.245"
    },
-   "procedureId": "19f434e8-1d7e-4464-83a8-5af4d2718d84",
+   "procedureId": "6715748c-3a78-4409-9de1-0207caeda659",
    "publicationDate": "2026-12-28",
    "publicationLanguages": [
-    "NL",
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "40-2026_pub01"
+    "PPP06P-732/6061/LR0016904_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "cdcb3f5e-9ec7-4ea1-a109-649d2bdcbbcc",
+   "publicationWorkspaceId": "d2ed150c-3900-4b39-84d7-e533e0264fbd",
    "publishedAt": [
-    "2026-12-28T08:09:46.017809"
+    "2026-12-28T09:47:45.014901"
    ],
-   "referenceNumber": "40-2026_pub01",
+   "referenceNumber": "PPP06P-732/6061/LR0016904_002",
    "sentAt": [
-    "2026-12-28T08:09:46.017809"
+    "2026-12-28T09:47:45.014901"
    ],
    "tedPublished": false
-  }
- ],
- "exemple_attribution": [
+  },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71221000-3",
+     "code": "90513600-2",
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Diensten door architectenbureaus voor gebouwen"
-      },
-      {
-       "language": "DE",
-       "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
+       "language": "EN",
+       "text": "Sludge removal services"
       },
       {
        "language": "FR",
-       "text": "Services d'architecte pour les bâtiments"
+       "text": "Services d'élimination des boues"
       },
       {
-       "language": "EN",
-       "text": "Architectural services for buildings"
+       "language": "NL",
+       "text": "Diensten voor slibverwijdering"
+      },
+      {
+       "language": "DE",
+       "text": "Schlammbeseitigung"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71221000-3",
+    "code": "90513600-2",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Diensten door architectenbureaus voor gebouwen"
-     },
-     {
-      "language": "DE",
-      "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
+      "language": "EN",
+      "text": "Sludge removal services"
      },
      {
       "language": "FR",
-      "text": "Services d'architecte pour les bâtiments"
+      "text": "Services d'élimination des boues"
      },
      {
-      "language": "EN",
-      "text": "Architectural services for buildings"
+      "language": "NL",
+      "text": "Diensten voor slibverwijdering"
+     },
+     {
+      "language": "DE",
+      "text": "Schlammbeseitigung"
      }
     ]
    },
@@ -637,19 +205,19 @@
     "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
+      "language": "NL",
+      "text": "project PMO2026_011, PRD-SPB-MST   Reinigen toevoerkanalen: betreft het reinigen van watervoerende kanalen tussen het Albertkanaal en het Controlebekken Spaarbekken Broechem.   In de overeenkomst wordt het volgende verwacht: - opstellen verwerkingsinstallatie - reinigen van de watervoerende kanalen - verwerken van het slib, vrijgekomen bij de reiniging - afvoeren van het verwerkte slib en bezorgen van de nodige verwerkingscertificaten."
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0AG-998/6034/20260032_AP",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP0AG-998/6034/20260032_AP",
+    "legalBasis": "D25",
+    "number": "PPP06P-737/6125/LR0016842",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP06P-737/6125/LR0016842",
     "titles": [
      {
-      "language": "FR",
-      "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
+      "language": "NL",
+      "text": "Reinigen toevoerkanalen en het afvoeren en verwerken van het vrijgekomen slib"
      }
     ]
    },
@@ -658,14 +226,14 @@
     {
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
+       "language": "NL",
+       "text": "project PMO2026_011, PRD-SPB-MST   Reinigen toevoerkanalen: betreft het reinigen van watervoerende kanalen tussen het Albertkanaal en het Controlebekken Spaarbekken Broechem.   In de overeenkomst wordt het volgende verwacht: - opstellen verwerkingsinstallatie - reinigen van de watervoerende kanalen - verwerken van het slib, vrijgekomen bij de reiniging - afvoeren van het verwerkte slib en bezorgen van de nodige verwerkingscertificaten."
       }
      ],
      "titles": [
       {
-       "language": "FR",
-       "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
+       "language": "NL",
+       "text": "Reinigen toevoerkanalen en het afvoeren en verwerken van het vrijgekomen slib"
       }
      ]
     }
@@ -674,39 +242,323 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "fa342564-c5f9-4999-9c25-943470c066b3"
+    "c36a2d5b-2d6d-4006-8b4a-111d350c8fe8"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE345"
+    "BE211"
    ],
    "organisation": {
-    "organisationId": 7901,
+    "organisationId": 245,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Meix-devant-Virton"
+      "text": "water-link"
+     },
+     {
+      "language": "DE",
+      "text": "water-link"
+     },
+     {
+      "language": "NL",
+      "text": "water-link"
+     },
+     {
+      "language": "EN",
+      "text": "water-link"
      }
     ],
-    "tree": "200004.200021.7901"
+    "tree": "200004.200023.245"
    },
-   "procedureId": "77b811d5-388b-4f04-8363-1816c132ed73",
+   "procedureId": "d716e7a5-a8e3-47dc-ac5e-d5c1601e83e2",
    "publicationDate": "2026-12-28",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0AG-998/6034/20260032_AP_002"
+    "PPP06P-737/6125/LR0016842_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "4aafdab6-2e7d-4214-b52d-1bd1bb5f51c4",
+   "publicationWorkspaceId": "cd718e8f-ddc5-4f19-90e3-441a74f0bedb",
    "publishedAt": [
-    "2026-12-28T08:26:46.015118"
+    "2026-12-28T09:56:46.021285"
    ],
-   "referenceNumber": "PPP0AG-998/6034/20260032_AP_002",
+   "referenceNumber": "PPP06P-737/6125/LR0016842_002",
    "sentAt": [
-    "2026-12-28T08:26:46.015118"
+    "2026-12-28T09:56:46.021285"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45213312-3",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Bouwen van parkeergarage"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction de parkings à étages"
+      },
+      {
+       "language": "DE",
+       "text": "Bau von Parkhäusern"
+      },
+      {
+       "language": "EN",
+       "text": "Car park building construction work"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45213312-3",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Bouwen van parkeergarage"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction de parkings à étages"
+     },
+     {
+      "language": "DE",
+      "text": "Bau von Parkhäusern"
+     },
+     {
+      "language": "EN",
+      "text": "Car park building construction work"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-28",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": " Het betreft het plaatsen van een fietsenstalling van ongeveer 60 fietsen, waarvan 30 elektrische fietsen.  De bodemplaat in beton, alsook de aanvoer van elektriciteit op 1 punt zal voorzien worden door Water-Link.   De inschrijver voorziet een fietsenstalling, die minstens aan volgende elementen moet voldoen: * mogelijkheid tot uitbreiding met minimale ombouwkosten * adaptief systeem voor het uitbreiden van oplaadmogelijkheden voor elektrische fietsen.  * verlichting met bewegingssensoren. * volledige omheining. * kwalitatieve fietsenbeugels"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D25",
+    "number": "PPP06P-719/5740/LR166681",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP06P-719/5740/LR166681",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Plaatsen van een fietsenstalling"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-28",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": " Het betreft het plaatsen van een fietsenstalling van ongeveer 60 fietsen, waarvan 30 elektrische fietsen.  De bodemplaat in beton, alsook de aanvoer van elektriciteit op 1 punt zal voorzien worden door Water-Link.   De inschrijver voorziet een fietsenstalling, die minstens aan volgende elementen moet voldoen: * mogelijkheid tot uitbreiding met minimale ombouwkosten * adaptief systeem voor het uitbreiden van oplaadmogelijkheden voor elektrische fietsen.  * verlichting met bewegingssensoren. * volledige omheining. * kwalitatieve fietsenbeugels"
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Plaatsen van een fietsenstalling"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "21998199-b93b-4311-9fc1-065c45bce355"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE211"
+   ],
+   "organisation": {
+    "organisationId": 245,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "water-link"
+     },
+     {
+      "language": "DE",
+      "text": "water-link"
+     },
+     {
+      "language": "NL",
+      "text": "water-link"
+     },
+     {
+      "language": "EN",
+      "text": "water-link"
+     }
+    ],
+    "tree": "200004.200023.245"
+   },
+   "procedureId": "02fab114-8338-4ecc-9b58-2fea932c306f",
+   "publicationDate": "2026-12-28",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP06P-719/5740/LR166681_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "b53d6f55-a917-468a-b27c-e0971063c328",
+   "publishedAt": [
+    "2026-12-28T09:34:45.043861"
+   ],
+   "referenceNumber": "PPP06P-719/5740/LR166681_002",
+   "sentAt": [
+    "2026-12-28T09:34:45.043861"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "34221000-2",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Mobiele containers voor bijzondere doeleinden"
+      },
+      {
+       "language": "DE",
+       "text": "Fahrbare Großbehälter für besondere Zwecke"
+      },
+      {
+       "language": "FR",
+       "text": "Conteneurs mobiles à usage spécifique"
+      },
+      {
+       "language": "EN",
+       "text": "Special-purpose mobile containers"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "44211100-3",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Mobile, modulare Containergebäude"
+     },
+     {
+      "language": "FR",
+      "text": "Bâtiments modulaires préfabriqués"
+     },
+     {
+      "language": "NL",
+      "text": "Modulaire verplaatsbare bouwelementen"
+     },
+     {
+      "language": "EN",
+      "text": "Modular and portable buildings"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-28",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Opdracht voor een 20 ft bijmengcontainer   Gelieve de prijs opsplitsen in 4 delen: Maken container, maken van leidingwerk, elektrische kaste, bekabelen.   Te voorzien: • 20 ft HC-container • Afwerking met isolatie • Vloer met epoxy met anti slip • Afvoerpuntje • Verlichting binnen • Dubbele deur aan de zijkant (met pushbar) • Nodige versteviging voorzien voor de 2 pompen als de opslagtank • Container wit geschilderd  • Plaatsen van alle componenten • Leidingwerk  Optioneel: o Logo van Water-link aangebracht op de container (2 kanten) o Airco-unit voor de ruimte te koelen/verwarmen  Materiaal dat door ons wordt aangeleverd: • Buffertank: l x b x h = 2000 x 1300 x 2000 mm – 5500 kg • Pompen: l x b x h = 370 x 370 x 1200 mm – 190 kg/stuk • Filter: l x b x h = 1625 x 763 x 698 mm – 261 kg • Instrumentatie • Afsluiters • Sommige componenten in stuurkast (PLC, frequentiedrives, router, …) "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D25",
+    "number": "PPP06P-732/6061/LR0016904",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP06P-732/6061/LR0016904",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Installatie van bijmengcontainer met leidingwerken en elektrische kast"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-28",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Opdracht voor een 20 ft bijmengcontainer   Gelieve de prijs opsplitsen in 4 delen: Maken container, maken van leidingwerk, elektrische kaste, bekabelen.   Te voorzien: • 20 ft HC-container • Afwerking met isolatie • Vloer met epoxy met anti slip • Afvoerpuntje • Verlichting binnen • Dubbele deur aan de zijkant (met pushbar) • Nodige versteviging voorzien voor de 2 pompen als de opslagtank • Container wit geschilderd  • Plaatsen van alle componenten • Leidingwerk  Optioneel: o Logo van Water-link aangebracht op de container (2 kanten) o Airco-unit voor de ruimte te koelen/verwarmen  Materiaal dat door ons wordt aangeleverd: • Buffertank: l x b x h = 2000 x 1300 x 2000 mm – 5500 kg • Pompen: l x b x h = 370 x 370 x 1200 mm – 190 kg/stuk • Filter: l x b x h = 1625 x 763 x 698 mm – 261 kg • Instrumentatie • Afsluiters • Sommige componenten in stuurkast (PLC, frequentiedrives, router, …) "
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Installatie van bijmengcontainer met leidingwerken en elektrische kast"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "0902c99b-6434-4870-9f01-7d988698847a"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE211"
+   ],
+   "organisation": {
+    "organisationId": 245,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "water-link"
+     },
+     {
+      "language": "DE",
+      "text": "water-link"
+     },
+     {
+      "language": "NL",
+      "text": "water-link"
+     },
+     {
+      "language": "EN",
+      "text": "water-link"
+     }
+    ],
+    "tree": "200004.200023.245"
+   },
+   "procedureId": "6715748c-3a78-4409-9de1-0207caeda659",
+   "publicationDate": "2026-12-28",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP06P-732/6061/LR0016904_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "d2ed150c-3900-4b39-84d7-e533e0264fbd",
+   "publishedAt": [
+    "2026-12-28T09:47:45.014901"
+   ],
+   "referenceNumber": "PPP06P-732/6061/LR0016904_002",
+   "sentAt": [
+    "2026-12-28T09:47:45.014901"
    ],
    "tedPublished": false
   }
