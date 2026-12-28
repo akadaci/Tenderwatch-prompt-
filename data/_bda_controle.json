@@ -1,11 +1,12 @@
 {
  "meta": {
-  "totalCount": 301376
+  "totalCount": 301397
  },
  "types": [
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|29|['WORKS']",
+  "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
@@ -14,45 +15,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71300000-1",
+     "code": "71221000-3",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Dienstverlening door ingenieurs"
-      },
-      {
-       "language": "EN",
-       "text": "Engineering services"
+       "text": "Diensten door architectenbureaus voor gebouwen"
       },
       {
        "language": "DE",
-       "text": "Dienstleistungen von Ingenieurbüros"
+       "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
       },
       {
        "language": "FR",
-       "text": "Services d'ingénierie"
+       "text": "Services d'architecte pour les bâtiments"
+      },
+      {
+       "language": "EN",
+       "text": "Architectural services for buildings"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71300000-1",
+    "code": "71221000-3",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Dienstverlening door ingenieurs"
-     },
-     {
-      "language": "EN",
-      "text": "Engineering services"
+      "text": "Diensten door architectenbureaus voor gebouwen"
      },
      {
       "language": "DE",
-      "text": "Dienstleistungen von Ingenieurbüros"
+      "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
      },
      {
       "language": "FR",
-      "text": "Services d'ingénierie"
+      "text": "Services d'architecte pour les bâtiments"
+     },
+     {
+      "language": "EN",
+      "text": "Architectural services for buildings"
      }
     ]
    },
@@ -62,18 +63,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
+      "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-2900/6022/V-2025-2900",
+    "number": "PPP0AG-998/6034/20260032_AP",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-2900/6022/V-2025-2900",
+    "referenceNumber": "PPP0AG-998/6034/20260032_AP",
     "titles": [
      {
       "language": "FR",
-      "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
+      "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
      }
     ]
    },
@@ -83,13 +84,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
+       "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
+       "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
       }
      ]
     }
@@ -98,96 +99,376 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "b92c8a6e-115e-4c5a-aece-d456f732170e"
+    "fa342564-c5f9-4999-9c25-943470c066b3"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE345"
    ],
    "organisation": {
-    "organisationId": 766,
+    "organisationId": 7901,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "NL",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "EN",
-      "text": "Chaudfontaine"
-     },
-     {
       "language": "FR",
-      "text": "Commune de Chaudfontaine"
+      "text": "Meix-devant-Virton"
      }
     ],
-    "tree": "200004.200021.766"
+    "tree": "200004.200021.7901"
    },
-   "procedureId": "9084bba6-0d28-41f3-ac36-a9ae0a20fece",
+   "procedureId": "77b811d5-388b-4f04-8363-1816c132ed73",
    "publicationDate": "2026-12-28",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-2900/6022/V-2025-2900_001"
+    "PPP0AG-998/6034/20260032_AP_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "785b35ef-850b-44ea-8285-637855176e23",
+   "publicationWorkspaceId": "4aafdab6-2e7d-4214-b52d-1bd1bb5f51c4",
    "publishedAt": [
-    "2026-12-28T00:00:47.879067"
+    "2026-12-28T08:26:46.015118"
    ],
-   "referenceNumber": "PPP07G-2900/6022/V-2025-2900_001",
+   "referenceNumber": "PPP0AG-998/6034/20260032_AP_002",
    "sentAt": [
-    "2026-12-28T00:00:47.879067"
+    "2026-12-28T08:26:46.015118"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "30192000-1",
+     "code": "50000000-5",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Kantoorbenodigdheden"
-      },
-      {
-       "language": "FR",
-       "text": "Fournitures de bureau"
+       "text": "Reparatie- en onderhoudsdiensten"
       },
       {
        "language": "DE",
-       "text": "Bürobedarf"
+       "text": "Reparatur- und Wartungsdienste"
       },
       {
        "language": "EN",
-       "text": "Office supplies"
+       "text": "Repair and maintenance services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien"
+      }
+     ]
+    },
+    {
+     "code": "50421000-2",
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Services de réparation et d'entretien de matériel médical"
+      },
+      {
+       "language": "NL",
+       "text": "Reparatie en onderhoud van medische uitrusting"
+      },
+      {
+       "language": "EN",
+       "text": "Repair and maintenance services of medical equipment"
+      },
+      {
+       "language": "DE",
+       "text": "Reparatur und Wartung von medizinischen Einrichtungen"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "30192000-1",
+    "code": "50421000-2",
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Kantoorbenodigdheden"
-     },
-     {
       "language": "FR",
-      "text": "Fournitures de bureau"
+      "text": "Services de réparation et d'entretien de matériel médical"
      },
      {
-      "language": "DE",
-      "text": "Bürobedarf"
+      "language": "NL",
+      "text": "Reparatie en onderhoud van medische uitrusting"
      },
      {
       "language": "EN",
-      "text": "Office supplies"
+      "text": "Repair and maintenance services of medical equipment"
+     },
+     {
+      "language": "DE",
+      "text": "Reparatur und Wartung von medizinischen Einrichtungen"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-28",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Onderhoud van medische installaties, medische hulpmiddelen en levering van wisselstukken en andere kleine benodigdheden"
+     },
+     {
+      "language": "FR",
+      "text": "Maintenance des installations médicales, des dispositifs médicaux et fourniture de pièces de rechange et autres petites fournitures"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "PPP0LD-653/6259/2026/075",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP0LD-653/6259/2026/075",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Onderhoud van medische installaties, medische hulpmiddelen en levering van wisselstukken en andere kleine benodigdheden"
+     },
+     {
+      "language": "FR",
+      "text": "Maintenance des installations médicales, des dispositifs médicaux et fourniture de pièces de rechange et autres petites fournitures"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-28",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Onderhoud van in hoogte verstelbare zorgbaden + levering van wisselstukken + reparatiediensten"
+      },
+      {
+       "language": "FR",
+       "text": "Maintenance des baignoires à hauteur variable de la marque Georg Krämer + fourniture de pièces de rechange + prestations de réparation"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Onderhoud van in hoogte verstelbare zorgbaden + levering van wisselstukken + reparatiediensten"
+      },
+      {
+       "language": "FR",
+       "text": "Maintenance des baignoires à hauteur variable de la marque Georg Krämer + fourniture de pièces de rechange + prestations de réparation"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Maintenance d’un soulève-personnes de la marque HOPITAL et prestations de réparation"
+      },
+      {
+       "language": "NL",
+       "text": "Onderhoud van een tillift van het merk HOPITAL en reparatiediensten"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Maintenance d’un soulève-personnes de la marque HOPITAL et prestations de réparation"
+      },
+      {
+       "language": "NL",
+       "text": "Onderhoud van een tillift van het merk HOPITAL en reparatiediensten"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Maintenance des soulève-personnes actifs (3) et passif (1) de la marque BEKA + fourniture de pièces de rechange + prestations de réparation"
+      },
+      {
+       "language": "NL",
+       "text": "Onderhoud van actieve (3) en passieve (1) tilliften van het merk BEKA + levering van wisselstukken + reparatiediensten"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "Maintenance des soulève-personnes actifs (3) et passif (1) de la marque BEKA + fourniture de pièces de rechange + prestations de réparation"
+      },
+      {
+       "language": "NL",
+       "text": "Onderhoud van actieve (3) en passieve (1) tilliften van het merk BEKA + levering van wisselstukken + reparatiediensten"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Onderhoud van medische installaties en hulpmiddelen van het merk ARJO + levering van wisselstukken + reparatiediensten + levering van producten voor bedpanspoelers"
+      },
+      {
+       "language": "FR",
+       "text": "Maintenance des installations médicales et des dispositifs médicaux de la marque ARJO + fourniture de pièces de rechange + prestations de réparation + fourniture de produits pour lave-pannes"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Onderhoud van medische installaties en hulpmiddelen van het merk ARJO + levering van wisselstukken + reparatiediensten + levering van producten voor bedpanspoelers"
+      },
+      {
+       "language": "FR",
+       "text": "Maintenance des installations médicales et des dispositifs médicaux de la marque ARJO + fourniture de pièces de rechange + prestations de réparation + fourniture de produits pour lave-pannes"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Onderhoud van pompen voor wisseldrukmatrassen van het merk SAMPLI - CuroCell A4, levering van reserveonderdelen en herstellingswerken (pompen en matrassen)"
+      },
+      {
+       "language": "FR",
+       "text": "Maintenance des pompes pour matelas alternating de la marque SAMPLI - CuraCell A 4 et fourniture de pièces de rechange + prestations de réparation (pompes et matelas)"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "Onderhoud van pompen voor wisseldrukmatrassen van het merk SAMPLI - CuroCell A4, levering van reserveonderdelen en herstellingswerken (pompen en matrassen)"
+      },
+      {
+       "language": "FR",
+       "text": "Maintenance des pompes pour matelas alternating de la marque SAMPLI - CuraCell A 4 et fourniture de pièces de rechange + prestations de réparation (pompes et matelas)"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "d60c6a10-3cc8-4125-9eab-45a1dcef5272"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 935,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "CPAS Woluwe-Saint-Pierre"
+     },
+     {
+      "language": "NL",
+      "text": "OCMW Sint-Pieters-Woluwe"
+     },
+     {
+      "language": "DE",
+      "text": "CPAS Woluwe-Saint-Pierre"
+     },
+     {
+      "language": "FR",
+      "text": "CPAS Woluwe-Saint-Pierre"
+     }
+    ],
+    "tree": "200004.200022.935"
+   },
+   "procedureId": "3124b93c-5a58-425c-b379-27101c0f3214",
+   "publicationDate": "2026-12-28",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP0LD-653/6259/2026/075_001"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "fbcc5c08-a666-4348-b622-9a964fd603d2",
+   "publishedAt": [
+    "2026-12-28T07:38:45.024268"
+   ],
+   "referenceNumber": "PPP0LD-653/6259/2026/075_001",
+   "sentAt": [
+    "2026-12-28T07:38:45.024268"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-15T08:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "37400000-2",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Sports goods and equipment"
+      },
+      {
+       "language": "NL",
+       "text": "Sportartikelen en -uitrusting"
+      },
+      {
+       "language": "FR",
+       "text": "Articles et équipements de sport"
+      },
+      {
+       "language": "DE",
+       "text": "Sportgeräte und -ausrüstungen"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "37400000-2",
+    "descriptions": [
+     {
+      "language": "EN",
+      "text": "Sports goods and equipment"
+     },
+     {
+      "language": "NL",
+      "text": "Sportartikelen en -uitrusting"
+     },
+     {
+      "language": "FR",
+      "text": "Articles et équipements de sport"
+     },
+     {
+      "language": "DE",
+      "text": "Sportgeräte und -ausrüstungen"
      }
     ]
    },
@@ -197,19 +478,26 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Dans le cadre du présent marché, le Pouvoir Adjudicateur transmettra à l'adjudicataire les bons de commande en fonction des besoins à satisfaire. Il s'agit d'un marché à commandes successives avec une facturation régulière. Chaque facture sera payée après exécution complète de la commande concernée.  Le métré est représentatif des commandes habituelles mais le marché est étendu à l'ensemble du catalogue des fournitures disponibles chez le soumissionnaire.  Livraison :  Le Pouvoir Adjudicateur se laisse la possibilité : SOIT de demander une livraison. L’adresse de livraison sera alors précisée sur le bon de commande. Les prix renseignés au métré sont « livraison comprise ». Aucun poste de frais de livraison ne sera accepté sur les factures ; SOIT de venir enlever du matériel directement en magasin. Dans ce cas, la personne qui vient enlever doit recevoir un bordereau de livraison listant le matériel et la quantité enlevé. La facture devra être envoyée ultérieurement suivant les modalités spécifiées au point II.7 et II.8.  "
+      "text": "Aménagement d’un espace d’activités physiques et de bien-être multigénérationnel en accès libre au jardin du fair-play à Auderghem"
+     },
+     {
+      "language": "NL",
+      "text": "Inrichting van een vrij toegankelijke multigenerationele ruimte voor lichaamsbeweging en welzijn in de Fair-Playtuin in Oudergem"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-3118/6870/CPAS-2026-3118",
+    "number": "40-2026",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3118/6870/CPAS-2026-3118",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "referenceNumber": "40-2026",
     "titles": [
      {
       "language": "FR",
-      "text": "Marché de petites fournitures dans le cadre du PAPE pour les années 2027-2028"
+      "text": "Aménagement d’un espace d’activités physiques et de bien-être multigénérationnel en accès libre au jardin du fair-play à Auderghem"
+     },
+     {
+      "language": "NL",
+      "text": "Inrichting van een vrij toegankelijke multigenerationele ruimte voor lichaamsbeweging en welzijn in de Fair-Playtuin in Oudergem"
      }
     ]
    },
@@ -219,13 +507,21 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Marché de petites fournitures dans le cadre du PAPE pour les années 2027-2028"
+       "text": "Aménagement d’un espace d’activités physiques et de bien-être multigénérationnel en accès libre au jardin du fair-play à Auderghem"
+      },
+      {
+       "language": "NL",
+       "text": "Inrichting van een vrij toegankelijke multigenerationele ruimte voor lichaamsbeweging en welzijn in de Fair-Playtuin in Oudergem"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Marché de petites fournitures dans le cadre du PAPE pour les années 2027-2028"
+       "text": "40-2026 - 1"
+      },
+      {
+       "language": "NL",
+       "text": "40-2026 - 1"
       }
      ]
     }
@@ -234,163 +530,52 @@
     "SUPPLIES"
    ],
    "noticeIds": [
-    "dec3df7e-28a3-4059-aaeb-1326372d87c5"
+    "125e8e39-09e4-459b-83c7-44df16b568c0"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 10881,
+    "organisationId": 51,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "Centre Public d'Action Sociale de Chaudfontaine"
-     }
-    ],
-    "tree": "200004.200022.10881"
-   },
-   "procedureId": "4cce6be6-0908-4af5-85a2-81c9ea3990f3",
-   "publicationDate": "2026-12-28",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP07G-3118/6870/CPAS-2026-3118_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "30f3d866-4d15-45e0-a5e8-2b4f2612a7c1",
-   "publishedAt": [
-    "2026-12-28T00:00:48.381027"
-   ],
-   "referenceNumber": "PPP07G-3118/6870/CPAS-2026-3118_002",
-   "sentAt": [
-    "2026-12-28T00:00:48.381027"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "50531100-7",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Reparatur und Wartung von Kesseln"
-      },
-      {
-       "language": "FR",
-       "text": "Services de réparation et d'entretien de chaudières"
-      },
-      {
-       "language": "NL",
-       "text": "Reparatie en onderhoud van boilers"
-      },
-      {
-       "language": "EN",
-       "text": "Repair and maintenance services of boilers"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "50531100-7",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Reparatur und Wartung von Kesseln"
-     },
-     {
-      "language": "FR",
-      "text": "Services de réparation et d'entretien de chaudières"
+      "language": "EN",
+      "text": "Auderghem "
      },
      {
       "language": "NL",
-      "text": "Reparatie en onderhoud van boilers"
+      "text": "Gemeente Oudergem "
      },
      {
-      "language": "EN",
-      "text": "Repair and maintenance services of boilers"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-28",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
       "language": "FR",
-      "text": "Le présent marché concerne la réalisation d'entretien de chaudières ainsi que le dépannage de chaudières auprès de familles domiciliées sur la Commune de Chaudfontaine dans le cadre du Plan d'Action et de Prévention en matière d'Energie (PAPE). "
+      "text": "Commune d'Auderghem "
+     },
+     {
+      "language": "DE",
+      "text": "Auderghem "
      }
     ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP07G-3126/6873/CPAS-2026-3126",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
-     }
-    ]
+    "tree": "200004.200021.51"
    },
-   "insertionDate": "2026-12-28",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Accord cadre - Marché de dépannage et d'entretien des chaudières dans le cadre du PAPE pour les années 2027-2028"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "1909103b-4bd1-407c-93e4-44b74f424ed1"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE332"
-   ],
-   "organisation": {
-    "organisationId": 10881,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Centre Public d'Action Sociale de Chaudfontaine"
-     }
-    ],
-    "tree": "200004.200022.10881"
-   },
-   "procedureId": "5e4219b2-f062-4a10-8dc8-7251d76daa51",
+   "procedureId": "19f434e8-1d7e-4464-83a8-5af4d2718d84",
    "publicationDate": "2026-12-28",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-3126/6873/CPAS-2026-3126_002"
+    "40-2026_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "d5300a30-f706-4348-a23b-3ff8596a8289",
+   "publicationWorkspaceId": "cdcb3f5e-9ec7-4ea1-a109-649d2bdcbbcc",
    "publishedAt": [
-    "2026-12-28T00:00:47.182295"
+    "2026-12-28T08:09:46.017809"
    ],
-   "referenceNumber": "PPP07G-3126/6873/CPAS-2026-3126_002",
+   "referenceNumber": "40-2026_pub01",
    "sentAt": [
-    "2026-12-28T00:00:47.182295"
+    "2026-12-28T08:09:46.017809"
    ],
    "tedPublished": false
   }
@@ -399,45 +584,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71300000-1",
+     "code": "71221000-3",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Dienstverlening door ingenieurs"
-      },
-      {
-       "language": "EN",
-       "text": "Engineering services"
+       "text": "Diensten door architectenbureaus voor gebouwen"
       },
       {
        "language": "DE",
-       "text": "Dienstleistungen von Ingenieurbüros"
+       "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
       },
       {
        "language": "FR",
-       "text": "Services d'ingénierie"
+       "text": "Services d'architecte pour les bâtiments"
+      },
+      {
+       "language": "EN",
+       "text": "Architectural services for buildings"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71300000-1",
+    "code": "71221000-3",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Dienstverlening door ingenieurs"
-     },
-     {
-      "language": "EN",
-      "text": "Engineering services"
+      "text": "Diensten door architectenbureaus voor gebouwen"
      },
      {
       "language": "DE",
-      "text": "Dienstleistungen von Ingenieurbüros"
+      "text": "Dienstleistungen von Architekturbüros bei Gebäuden"
      },
      {
       "language": "FR",
-      "text": "Services d'ingénierie"
+      "text": "Services d'architecte pour les bâtiments"
+     },
+     {
+      "language": "EN",
+      "text": "Architectural services for buildings"
      }
     ]
    },
@@ -447,18 +632,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
+      "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-2900/6022/V-2025-2900",
+    "number": "PPP0AG-998/6034/20260032_AP",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-2900/6022/V-2025-2900",
+    "referenceNumber": "PPP0AG-998/6034/20260032_AP",
     "titles": [
      {
       "language": "FR",
-      "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
+      "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
      }
     ]
    },
@@ -468,13 +653,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Objet des services :  Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire.  Le contexte et les objectifs sont décrits plus précisément au chapitre III.2. Sont annexés au présent document, deux fichiers pdf : « V-2025-2900-Dossiers photos » et « V-2025-2900-Carte ».  Commentaire :  L’auteur de projet devra proposer une offre incluant l’ensemble des compétences suivantes, le cas échéant avec éventuellement une partie en sous-traitance : - Un bureau d'architecture (architecte) ; - Un ingénieur en stabilité.  La description complète des missions confiées à l’équipe pluridisciplinaire figure dans la partie III. Description des exigences techniques.   La composition de l’équipe devra permettre de mener à bien les missions qui font partie de la mission de l’auteur de projet et sont à inclure dans ses honoraires.   Les études et travaux pour la mise en œuvre de la restauration de l’escalier et des murs du cimetière du Calvaire font partie de la mission. Les documents à fournir pour ces différentes phases sont reprises dans le présent cahier des charges.  L’équipe pourra faire appel à toutes les compétences qu'elle juge nécessaires pour la bonne exécution de l'étude et des travaux. Les honoraires inhérents à ces éventuelles compétences complémentaires doivent être compris dans les honoraires imposés au présent marché. Aucun supplément d'honoraires ne sera dès lors accordé pour une quelconque autre compétence sauf si celle-ci est spécifiquement demandée à posteriori par le pouvoir adjudicateur.   L’auteur de projet assurera également la mission de coordination des différents intervenants repris ci-dessus et des intervenants extérieurs nécessaires pour mener à bonne fin la mission qui lui sera confiée (impétrants, SPW, etc.).  Le détail des missions d’auteur de projet (architecture, stabilité et techniques spéciales) et de coordination sécurité-santé est repris au chapitre III \"Description des exigences techniques\". La réalisation de vues 3D et/ou perspectives du projet pour les différentes phases d'approbation par le Pouvoir Adjudicateur (Esquisse, avant-projet, ...) fait aussi partie de la mission.   Tranches du marché : Le Marché est divisé en tranche ferme et en tranches conditionnelles.    Tranches du marché : * TRANCHE FERME : TRANCHE DE MARCHÉ 1 - AVANT-PROJET ET ESTIMATION  Avant-projet et estimation pour : - La remise en état de l'escalier entre la rue de Ster et le cimetière du Calvaire ; - La remise en état et sécurisation des murs du cimetière. Cette tranche démarre à la notification du marché de service et s’arrête après la validation de l’avant-projet par le Collège communal.    * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 2 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 2 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 3 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (ÉTUDE COMPLÈTE ET PROCÉDURE MARCHÉ PUBLIC) Tranche de marché 3 - attenante à la mission complète d’auteur de projet (étude) en vue de la désignation d’une entreprise pour l’exécution des travaux. Cette tranche démarre une fois l’avant-projet validé par le Collège communal et s’arrête à la notification du marché de travaux.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 4 - REMISE EN ÉTAT DE L'ESCALIER ENTRE LA RUE DE STER ET LE CIMETIÈRE DU CALVAIRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 4 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  * TRANCHE CONDITIONNELLE : TRANCHE DE MARCHÉ 5 - REMISE EN ÉTAT ET SÉCURISATION DES MURS DU CIMETIÈRE (RÉPARATION ET RECONSTRUCTION - SUIVI DE CHANTIER) Tranche de marché 5 - attenante à la mission complète d'auteur de projet pour le contrôle des travaux (réparation et reconstruction - suivi de chantier) jusqu'à la réception définitive.  Un pourcentage d’honoraires unique sera utilisé pour l’ensemble du marché.  Si au moment de remettre offre, le soumissionnaire s’engage sur l’ensemble de son offre, sur toutes les tranches, le pouvoir adjudicateur, lui, ne s’engage que sur la tranche ferme. Dans le cas où le pouvoir adjudicateur ne lève pas la tranche conditionnelle, il ne devra aucun dédommagement en faveur du soumissionnaire.  Budget À titre indicatif, le budget global pour la réalisation des travaux est estimé par le Pouvoir Adjudicateur à : - « Remise en état de l’escalier entre la rue de Ster et le cimetière du Calvaire » : 247.933,88 € HTVA soit 300.000,00 € TVAC de 21% ; - « Remise en état et sécurisation des murs du cimetière » : 165.289,25 € HTVA soit 200.000,00 € TVAC de 21%.  Tout dépassement du budget global fera l’objet d’un justificatif de la part de l’auteur de projet.  Le montant des honoraires de l’auteur de projet, ainsi que la TVA y relative, ne sont pas compris dans les montants des travaux.  Ces montants constituent une donnée essentielle du marché à laquelle l’adjudicataire est tenu de se conformer dans sa mission d'auteur de projet.  Lieu de prestation du service :  Chemin partant de la rue de Ster à Vaux-Sous-Chèvremont et menant à la rue de Chèvremont. "
+       "text": "Le présent marché est un marché de services : services d’architecture, services d’ingénierie, d’aménagements urbains et d’architecture paysagère.  Il porte plus précisément sur la rénovation d’un bâtiment communal existant et son aménagement en salle de village.   La Commune de Meix-devant-Virton entend procéder au réaménagement du bâtiment dit de la Vieille Cure, situé rue Transversale, 97 à Robelmont. Ce bâtiment, actuellement mis à disposition des citoyens et des associations, doit être requalifié afin d’offrir à l’ensemble des utilisateurs un équipement assurant un accueil de qualité, présentant de bonnes performances énergétiques et répondant aux normes en vigueur en matière d’accessibilité pour les personnes à mobilité réduite (PMR).  Le financement du projet fera l’objet d’une demande d’intervention auprès du pouvoir subsidiant « Développement rural ». Dans ce cadre, l’auteur de projet désigné à l’issue de la présente procédure devra collaborer activement avec la Commune à l’élaboration des dossiers à introduire auprès du pouvoir subsidiant, dans le respect des conditions et exigences fixées par celui-ci. L’avant-projet devra être remis au plus tard pour le 31 juillet 2026. Préalablement, une réunion d’avancement intermédiaire est prévue le 02 juillet 2026 à 10h à l’administration communale. L’auteur de projet sera également chargé d’accompagner le Maître d’ouvrage dans les différentes démarches de coordination avec les partenaires et les utilisateurs du bâtiment, afin de concevoir un projet intégrant l’ensemble des besoins identifiés.  Le périmètre d’intervention concerne à la fois le bâtiment et son espace extérieur arrière, soit l’entièreté de la parcelle 268D.  La procédure choisie est celle de la procédure négociée sans publication préalable (article 42, §1er, 1°, a de la loi du 17 juin 2016). Il s’agit d’un marché à prix global (arrêté royal du 18 avril 2017, art.2, 3°).  Ce marché comporte un seul lot."
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Mission d'auteur de projet pour des travaux de restauration de l'escalier et des murs du cimetière du Calvaire"
+       "text": "PCDR - Rénovation du bâtiment de la Vieille Cure à Robelmont - Auteur de projet"
       }
      ]
     }
@@ -483,51 +668,39 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "b92c8a6e-115e-4c5a-aece-d456f732170e"
+    "fa342564-c5f9-4999-9c25-943470c066b3"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE345"
    ],
    "organisation": {
-    "organisationId": 766,
+    "organisationId": 7901,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "NL",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "EN",
-      "text": "Chaudfontaine"
-     },
-     {
       "language": "FR",
-      "text": "Commune de Chaudfontaine"
+      "text": "Meix-devant-Virton"
      }
     ],
-    "tree": "200004.200021.766"
+    "tree": "200004.200021.7901"
    },
-   "procedureId": "9084bba6-0d28-41f3-ac36-a9ae0a20fece",
+   "procedureId": "77b811d5-388b-4f04-8363-1816c132ed73",
    "publicationDate": "2026-12-28",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-2900/6022/V-2025-2900_001"
+    "PPP0AG-998/6034/20260032_AP_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "785b35ef-850b-44ea-8285-637855176e23",
+   "publicationWorkspaceId": "4aafdab6-2e7d-4214-b52d-1bd1bb5f51c4",
    "publishedAt": [
-    "2026-12-28T00:00:47.879067"
+    "2026-12-28T08:26:46.015118"
    ],
-   "referenceNumber": "PPP07G-2900/6022/V-2025-2900_001",
+   "referenceNumber": "PPP0AG-998/6034/20260032_AP_002",
    "sentAt": [
-    "2026-12-28T00:00:47.879067"
+    "2026-12-28T08:26:46.015118"
    ],
    "tedPublished": false
   }
