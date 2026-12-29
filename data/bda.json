@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-29T07:01:46Z",
+ "updated": "2026-12-29T09:01:37Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 140,
- "kept": 47,
- "count": 5429,
- "new_ids": [],
+ "received": 145,
+ "kept": 48,
+ "count": 5430,
+ "new_ids": [
+  "bda-f9761c8c-1b02-40cd-bd22-2039fbbedabd"
+ ],
  "records": [
   {
    "id": "bda-c695cdea-2b2f-460d-b8ae-5444986c2070",
@@ -216,6 +218,27 @@
    "procedure": "6a5c0a49-15a5-44d8-b15d-a73a2b9b252a",
    "dossier": "S1364/P2",
    "first_seen": "2026-12-29T04:58:01Z"
+  },
+  {
+   "id": "bda-f9761c8c-1b02-40cd-bd22-2039fbbedabd",
+   "source_type": "BDA",
+   "nom": "Techniques Spéciales - Logistique",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "C.H.U. Tivoli",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/f9761c8c-1b02-40cd-bd22-2039fbbedabd",
+   "verif": "vérifié",
+   "verif_date": "2026-12-29",
+   "preuve": "Bulletin des Adjudications, réf. 20261228 - Endoscope - Lot 2 (avis de marché, sous-type eForms 16), publié le 2026-12-29.",
+   "date_publication": "2026-12-29",
+   "cpv": "45000000",
+   "ted_ref": "",
+   "notes": "Le présent marché de travaux s'inscrit dans le projet de rénovation du service d'Endoscopie 3B-3C (Tripode – AP1 – ADJ5). Ce projet est divisé en six lots, qui font chacun l'objet d'un marché et d'une procédure de passation distincts. Le présent cahier spécial des charges porte exclusivement sur le ",
+   "procedure": "d9c95852-2269-4254-97ea-e21fc36f1d95",
+   "dossier": "20261228 - Endoscope - Lot 2",
+   "first_seen": "2026-12-29T09:01:37Z"
   },
   {
    "id": "bda-785b35ef-850b-44ea-8285-637855176e23",
