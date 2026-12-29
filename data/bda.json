@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-29T15:01:46Z",
+ "updated": "2026-12-29T17:01:48Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 213,
- "kept": 76,
- "count": 5455,
+ "received": 216,
+ "kept": 78,
+ "count": 5457,
  "new_ids": [
-  "bda-f50c5105-b543-4a93-a835-a0939de5b463",
-  "bda-57c0c01d-66d1-4eb3-ad89-096220864a07",
-  "bda-c414541c-d082-4f27-b37a-580243df7835"
+  "bda-b4830ba2-19cd-4ec2-878c-7b13c79d0da1",
+  "bda-436dc0c2-bff8-484c-a342-eae1489e1eed"
  ],
  "records": [
   {
@@ -829,6 +828,48 @@
    "procedure": "0305869f-56ef-49fe-833b-a9ac2455879f",
    "dossier": "PPP0IV-2099/6525/61024/01/G005",
    "first_seen": "2026-12-29T15:01:46Z"
+  },
+  {
+   "id": "bda-b4830ba2-19cd-4ec2-878c-7b13c79d0da1",
+   "source_type": "BDA",
+   "nom": "Restauration de la tour romane de l'Eglise Saint Michel de Gerpinnes",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Gerpinnes",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/b4830ba2-19cd-4ec2-878c-7b13c79d0da1",
+   "verif": "vérifié",
+   "verif_date": "2026-12-29",
+   "preuve": "Bulletin des Adjudications, réf. PPP05B-1073/4077/20211073 (attribution, sous-type eForms E4), publié le 2026-12-29.",
+   "date_publication": "2026-12-29",
+   "cpv": "45453100,45454000,51511200",
+   "ted_ref": "",
+   "notes": "Restauration de la tour romane de l'Eglise Saint Michel de Gerpinnes",
+   "procedure": "2e1c0a5a-212b-4954-ae8c-c94a41546ad5",
+   "dossier": "PPP05B-1073/4077/20211073",
+   "first_seen": "2026-12-29T17:01:48Z"
+  },
+  {
+   "id": "bda-436dc0c2-bff8-484c-a342-eae1489e1eed",
+   "source_type": "BDA",
+   "nom": "Renovatie Ontmoetingscentrum Meensel-Kiezegem",
+   "lieu": "Brabant flamand",
+   "province": "Brabant flamand",
+   "mo": "Tielt-Winge",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/436dc0c2-bff8-484c-a342-eae1489e1eed",
+   "verif": "vérifié",
+   "verif_date": "2026-12-29",
+   "preuve": "Bulletin des Adjudications, réf. PPP0IT-1088/6308/2026/954 (avis de marché, sous-type eForms 16), publié le 2026-12-29.",
+   "date_publication": "2026-12-29",
+   "cpv": "45000000,45262700,45210000",
+   "ted_ref": "",
+   "notes": "Renovatie Ontmoetingscentrum Meensel-Kiezegem",
+   "procedure": "23ce3711-254f-410b-b326-bf7b126b27f6",
+   "dossier": "PPP0IT-1088/6308/2026/954",
+   "first_seen": "2026-12-29T17:01:48Z"
   },
   {
    "id": "bda-785b35ef-850b-44ea-8285-637855176e23",

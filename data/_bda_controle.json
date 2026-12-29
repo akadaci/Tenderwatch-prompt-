@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301575
+  "totalCount": 301577
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
@@ -18,8 +18,10 @@
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
+  "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
+  "ACTIVE|E4|['SERVICES', 'WORKS']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES', 'SERVICES']",
   "ACTIVE|E4|['SUPPLIES', 'WORKS']",
