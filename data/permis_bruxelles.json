@@ -1,12 +1,47 @@
 {
- "updated": "2026-12-29T11:01:47Z",
+ "updated": "2026-12-29T13:01:46Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 23,
- "kept": 1,
- "count": 406,
- "new_ids": [],
+ "received": 26,
+ "kept": 3,
+ "count": 408,
+ "new_ids": [
+  "nova-19/PU/2057635",
+  "nova-10/PU/2057623"
+ ],
  "records": [
+  {
+   "id": "nova-19/PU/2057635",
+   "source_type": "Permis",
+   "nom": "modifier le permis DB396/2022 sur le lot 2 (901 m²) : maintien en bureaux du lot 2.1, avec isolation ; construction d'un entrepôt-atelier de 135 m² sans étage (lot 2.2), en remplacement de l'ancien en",
+   "lieu": "Rue Longue 164, 1150 Woluwe-Saint-Pierre",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='19/PU/2057635'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-29",
+   "preuve": "Demande de permis 19/PU/2057635 reçue le 2026-12-28 (urban.brussels, service NOVA), surface projetée 251 m².",
+   "date_publication": "2026-12-28",
+   "notes": "Autorité : Woluwe-Saint-Pierre",
+   "first_seen": "2026-12-29T13:01:46Z"
+  },
+  {
+   "id": "nova-10/PU/2057623",
+   "source_type": "Permis",
+   "nom": "ADAPTATION APRES CONSTRUCTION D'UN IMMEUBLE DE RAPPORT AVEC UN REZ COMMERCIAL, UN APPARTEMENT 1CH AU +01 ET UN DUPLEX 3CH AU +02/03",
+   "lieu": "Rue Léon Theodor 241, 1090 Jette",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='10/PU/2057623'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-29",
+   "preuve": "Demande de permis 10/PU/2057623 reçue le 2026-12-28 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-28",
+   "notes": "Autorité : Jette",
+   "first_seen": "2026-12-29T13:01:46Z"
+  },
   {
    "id": "nova-07/PU/2057564",
    "source_type": "Permis",
