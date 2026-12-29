@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301511
+  "totalCount": 301544
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
@@ -17,6 +17,7 @@
   "ACTIVE|30|['SUPPLIES', 'WORKS']",
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|33|['SERVICES']",
+  "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|E3|['SUPPLIES']",
   "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES']",
@@ -29,66 +30,75 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "77310000-6",
+     "code": "45000000-7",
      "descriptions": [
       {
-       "language": "FR",
-       "text": "Réalisation et entretien d'espaces verts"
-      },
-      {
-       "language": "EN",
-       "text": "Planting and maintenance services of green areas"
-      },
-      {
        "language": "DE",
-       "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+       "text": "Bauarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de construction"
       },
       {
        "language": "NL",
-       "text": "Beplanten en onderhouden van groengebieden"
+       "text": "Bouwwerkzaamheden"
+      },
+      {
+       "language": "EN",
+       "text": "Construction work"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "77310000-6",
+    "code": "45000000-7",
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Réalisation et entretien d'espaces verts"
-     },
-     {
-      "language": "EN",
-      "text": "Planting and maintenance services of green areas"
-     },
-     {
       "language": "DE",
-      "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+      "text": "Bauarbeiten"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
      },
      {
       "language": "NL",
-      "text": "Beplanten en onderhouden van groengebieden"
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
      }
     ]
    },
    "dispatchDate": "2026-12-29",
    "dossier": {
-    "accreditations": {},
+    "accreditations": {
+     "D29": 1
+    },
     "descriptions": [
      {
       "language": "FR",
-      "text": "La taille d'entretien a pour but de maintenir la forme des arbres, en boules, en cylindres, etc ... et d'empêcher leur développement excessif. La forme des arbres est à respecter, la taille tient compte de la spécificité de chaque essence.  Rues concernées : - rue Léon Namêche à GEMBLOUX : 54 arbres en boules et 44 arbustes - quartier François Bovesse à GEMBLOUX : 18 charmes et 18 arbustes"
+      "text": "Le présent marché de travaux s'inscrit dans le projet de rénovation du service d'Endoscopie 3B-3C (Tripode – AP1 – ADJ5). Ce projet est divisé en six lots, qui font chacun l'objet d'un marché et d'une procédure de passation distincts. Le présent cahier spécial des charges porte exclusivement sur le lot 4 : - Lot 4 – Chapes et revêtements de sol. Les travaux des autres lots (lots 1, 2, 3, 5, 6) font l'objet de marchés distincts et ne relèvent pas du présent marché. L'ensemble des travaux des lots 1 à 6 est réalisé en deux phases successives et coordonnées, dans un hôpital en fonctionnement : phase I (aile 3B), précédée de la réalisation de deux sas, puis phase II (aile 3C). Le détail des travaux énuméré ci-dessus est repris dans les clauses techniques et le métré récapitulatif annexé au cahier spécial des charges. Il est expressément stipulé que l'adjudicataire doit exécuter les travaux suivant les règles de l'art. Les lieux d'exécution sont définis dans les documents d'exécution. Les accès au chantier sont les suivants : en phase I, exclusivement par l'extérieur, au départ du niveau +1, via un lift et un escalier de chantier placés en façade, mis en place et entretenus par le lot 2 ; en phase II, par l'intérieur de l'hôpital (entrée pompiers niveau 1B côté aile C, monte-charge de l'aile D), avec obligation d'utiliser des chariots bâchés approuvés par l'adjudicateur en dehors de la zone de chantier. L'implantation de principe des installations de chantier figure au plan d'installation de chantier joint au cahier spécial des charges ; ce plan est mis à jour sur la base des installations définitives et soumis à l'approbation de la Direction des Travaux. La logistique commune du chantier (lift et escalier de chantier, sanitaires, zone conteneurs au niveau +1, ouverture et fermeture du chantier, état des lieux par phase) est assurée par l'adjudicataire du lot 2. L'adjudicataire du présent lot l'utilise selon les modalités fixées par le fonctionnaire dirigeant."
      }
     ],
-    "enterpriseCategories": [],
+    "enterpriseCategories": [
+     {
+      "categoryCode": "D29",
+      "levels": [
+       1
+      ]
+     }
+    ],
     "legalBasis": "D24",
-    "number": "PPP05V-2722/6359/ID 2722 - PMAU/PDEL",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP05V-2722/6359/ID 2722 - PMAU/PDEL",
+    "number": "20261228 - Endoscopie - Lot 4",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "20261228 - Endoscopie - Lot 4",
     "titles": [
      {
       "language": "FR",
-      "text": "Entretien des arbres et arbustes rue Léon Namèche et quartier François Bovesse à GEMBLOUX (années 2027 - 2030)"
+      "text": "Chapes et revêtements de sol "
      }
     ]
    },
@@ -98,13 +108,177 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "La taille d'entretien a pour but de maintenir la forme des arbres, en boules, en cylindres, etc ... et d'empêcher leur développement excessif. La forme des arbres est à respecter, la taille tient compte de la spécificité de chaque essence.  Rues concernées : - rue Léon Namêche à GEMBLOUX : 54 arbres en boules et 44 arbustes - quartier François Bovesse à GEMBLOUX : 18 charmes et 18 arbustes"
+       "text": "Le présent marché de travaux s'inscrit dans le projet de rénovation du service d'Endoscopie 3B-3C (Tripode – AP1 – ADJ5). Ce projet est divisé en six lots, qui font chacun l'objet d'un marché et d'une procédure de passation distincts. Le présent cahier spécial des charges porte exclusivement sur le lot 4 : - Lot 4 – Chapes et revêtements de sol. Les travaux des autres lots (lots 1, 2, 3, 5, 6) font l'objet de marchés distincts et ne relèvent pas du présent marché. L'ensemble des travaux des lots 1 à 6 est réalisé en deux phases successives et coordonnées, dans un hôpital en fonctionnement : phase I (aile 3B), précédée de la réalisation de deux sas, puis phase II (aile 3C). Le détail des travaux énuméré ci-dessus est repris dans les clauses techniques et le métré récapitulatif annexé au cahier spécial des charges. Il est expressément stipulé que l'adjudicataire doit exécuter les travaux suivant les règles de l'art. Les lieux d'exécution sont définis dans les documents d'exécution. Les accès au chantier sont les suivants : en phase I, exclusivement par l'extérieur, au départ du niveau +1, via un lift et un escalier de chantier placés en façade, mis en place et entretenus par le lot 2 ; en phase II, par l'intérieur de l'hôpital (entrée pompiers niveau 1B côté aile C, monte-charge de l'aile D), avec obligation d'utiliser des chariots bâchés approuvés par l'adjudicateur en dehors de la zone de chantier. L'implantation de principe des installations de chantier figure au plan d'installation de chantier joint au cahier spécial des charges ; ce plan est mis à jour sur la base des installations définitives et soumis à l'approbation de la Direction des Travaux. La logistique commune du chantier (lift et escalier de chantier, sanitaires, zone conteneurs au niveau +1, ouverture et fermeture du chantier, état des lieux par phase) est assurée par l'adjudicataire du lot 2. L'adjudicataire du présent lot l'utilise selon les modalités fixées par le fonctionnaire dirigeant."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Entretien des arbres et arbustes rue Léon Namèche et quartier François Bovesse à GEMBLOUX (années 2027 - 2030)"
+       "text": "20261228 - Endoscopie - Lot 4 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "76440998-394d-441e-ad0a-83cabf7865aa"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE329"
+   ],
+   "organisation": {
+    "organisationId": 907,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "C.H.U. Tivoli"
+     },
+     {
+      "language": "DE",
+      "text": "C.H.U. Tivoli"
+     },
+     {
+      "language": "EN",
+      "text": "C.H.U. Tivoli"
+     },
+     {
+      "language": "NL",
+      "text": "C.H.U. Tivoli"
+     }
+    ],
+    "tree": "200004.200027.907"
+   },
+   "procedureId": "b52f8469-ac31-4389-9af3-29685ebc444d",
+   "publicationDate": "2026-12-29",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "20261228 - Endoscopie - Lot 4_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "58c5330f-24dd-4121-af9f-13af2b433887",
+   "publishedAt": [
+    "2026-12-29T11:01:45.024732"
+   ],
+   "referenceNumber": "20261228 - Endoscopie - Lot 4_pub01",
+   "sentAt": [
+    "2026-12-29T11:01:45.024732"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-11T12:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "71200000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Dienstverlening op het gebied van architectuur en dergelijke"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Architekturbüros"
+      },
+      {
+       "language": "EN",
+       "text": "Architectural and related services"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'architecture"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "71000000-8",
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection"
+     },
+     {
+      "language": "EN",
+      "text": "Architectural, construction, engineering and inspection services"
+     },
+     {
+      "language": "NL",
+      "text": "Dienstverlening op het gebied van architectuur, bouwkunde, civiele techniek en inspectie"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen von Architektur-, Konstruktions- und Ingenieurbüros und Prüfstellen"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-29",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Vossenplein, 5, 6, 7 en 8 : Volledige opdracht van ontwerper, in een geïntegreerd multidisciplinair bureau : van architectuur, engineering en coördinatie van veiligheid en gezondheid, EPB adviseur/certificeerder/expert"
+     },
+     {
+      "language": "FR",
+      "text": "Place du Jeu de Balle 5, 6,7 et 8 : Mission complète d’auteur de projet en bureau intégré pluridisciplinaire : mission complète d’architecture, d’ingénierie, de coordination sécurité santé et de conseiller/certificateur/expert PEB"
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "12294",
+    "procurementProcedureType": "NEG_W_CALL_24",
+    "referenceNumber": "12294",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Vossenplein, 5, 6, 7 en 8 : Volledige opdracht van ontwerper, in een geïntegreerd multidisciplinair bureau : van architectuur, engineering en coördinatie van veiligheid en gezondheid, EPB adviseur/certificeerder/expert"
+     },
+     {
+      "language": "FR",
+      "text": "Place du Jeu de Balle 5, 6,7 et 8 : Mission complète d’auteur de projet en bureau intégré pluridisciplinaire : mission complète d’architecture, d’ingénierie, de coordination sécurité santé et de conseiller/certificateur/expert PEB"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-10",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "-"
+      },
+      {
+       "language": "NL",
+       "text": "-"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "12294 - 1"
+      },
+      {
+       "language": "NL",
+       "text": "12294 - 1"
       }
      ]
     }
@@ -113,96 +287,101 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "5c0fee00-68f1-4714-a25a-e79d71815adf"
+    "f5c1198a-12bb-40b3-9aae-872d4ab80fe5",
+    "c12d9b5c-8d77-4e47-a784-8abd8b0d903c"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE352"
+    "BE"
    ],
    "organisation": {
-    "organisationId": 266,
+    "organisationId": 546,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Gembloux"
-     },
-     {
       "language": "NL",
-      "text": "Gembloux"
+      "text": "OCMW Brussel"
      },
      {
       "language": "FR",
-      "text": "Gembloux"
+      "text": "CPAS Bruxelles"
      },
      {
       "language": "EN",
-      "text": "Gembloux"
+      "text": "CPAS Bruxelles"
+     },
+     {
+      "language": "DE",
+      "text": "CPAS de Bruxelles"
      }
     ],
-    "tree": "200004.200021.266"
+    "tree": "200004.200022.546"
    },
-   "procedureId": "ed880687-4ae2-4fa4-85f3-5b931d5650f0",
+   "procedureId": "9bd79c39-9b1d-4629-9ac3-569b0deba186",
    "publicationDate": "2026-12-29",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP05V-2722/6359/ID 2722 - PMAU/PDEL_002"
+    "12294_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ff1dabe3-d306-47f2-8fda-4f5d0d5231b0",
+   "publicationWorkspaceId": "23b8c885-354b-46e0-b580-48262d2ef961",
    "publishedAt": [
-    "2026-12-29T00:00:46.935675"
+    "2026-12-29T10:49:45.020074",
+    "2026-12-10T11:23:46.013978"
    ],
-   "referenceNumber": "PPP05V-2722/6359/ID 2722 - PMAU/PDEL_002",
+   "referenceNumber": "12294_pub01",
    "sentAt": [
-    "2026-12-29T00:00:46.935675"
+    "2026-12-29T10:49:45.020074",
+    "2026-12-10T11:23:46.013978"
    ],
-   "tedPublished": false
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-25T14:00:00"
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "15000000-8",
+     "code": "72000000-5",
      "descriptions": [
       {
-       "language": "EN",
-       "text": "Food, beverages, tobacco and related products"
-      },
-      {
        "language": "FR",
-       "text": "Produits alimentaires, boissons, tabac et produits connexes"
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       },
       {
        "language": "DE",
-       "text": "Nahrungsmittel, Getränke, Tabak und zugehörige Erzeugnisse"
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
       },
       {
        "language": "NL",
-       "text": "Voeding, dranken, tabak en aanverwante producten"
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "15000000-8",
+    "code": "72000000-5",
     "descriptions": [
      {
-      "language": "EN",
-      "text": "Food, beverages, tobacco and related products"
-     },
-     {
       "language": "FR",
-      "text": "Produits alimentaires, boissons, tabac et produits connexes"
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      },
      {
       "language": "DE",
-      "text": "Nahrungsmittel, Getränke, Tabak und zugehörige Erzeugnisse"
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
      },
      {
       "language": "NL",
-      "text": "Voeding, dranken, tabak en aanverwante producten"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
      }
     ]
    },
@@ -212,19 +391,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Accord-Cadre 2027-2030 : Boissons - Marché conjoint ville/CPAS"
+      "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP078-2030/6128/20262030",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP078-2030/6128/20262030",
-    "specialPurchasingTechnique": "FRAMEWORK_AGREEMENT",
+    "legalBasis": "D25",
+    "number": "PPP1E2-3076/6001/2026103-S",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP1E2-3076/6001/2026103-S",
     "titles": [
      {
       "language": "FR",
-      "text": "Accord-Cadre 2027-2030 : Boissons - Marché conjoint ville/CPAS"
+      "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
      }
     ]
    },
@@ -234,229 +412,66 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Accord-Cadre 2027-2030 : Boissons - Marché conjoint ville/CPAS"
+       "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Accord-Cadre 2027-2030 : Boissons - Marché conjoint ville/CPAS"
+       "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "SERVICES"
    ],
    "noticeIds": [
-    "6a77ddb3-8758-4511-8c1a-befc05dcc793"
+    "4d619012-ac6b-4495-aba6-af327dfbf25f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE328"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 392,
+    "organisationId": 4917,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Péruwelz"
-     },
-     {
       "language": "DE",
-      "text": "Péruwelz"
-     },
-     {
-      "language": "FR",
-      "text": "Ville de Péruwelz"
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
      },
      {
       "language": "NL",
-      "text": "Péruwelz"
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
+     },
+     {
+      "language": "FR",
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
+     },
+     {
+      "language": "EN",
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
      }
     ],
-    "tree": "200004.200021.392"
+    "tree": "200004.200023.1548.4917"
    },
-   "procedureId": "282c1b02-5b0e-4733-89ee-1bf0426094d6",
+   "procedureId": "9eaa5bc1-3d4b-4471-b7b6-e0b973a0e3a0",
    "publicationDate": "2026-12-29",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP078-2030/6128/20262030_002"
+    "PPP1E2-3076/6001/2026103-S_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "25b21837-5e4a-4801-b369-eab5f64bdaa4",
+   "publicationWorkspaceId": "8adbfe6b-3d75-48f4-9cd6-2bf42e776cc3",
    "publishedAt": [
-    "2026-12-29T00:00:48.340545"
+    "2026-12-29T10:50:45.020173"
    ],
-   "referenceNumber": "PPP078-2030/6128/20262030_002",
+   "referenceNumber": "PPP1E2-3076/6001/2026103-S_002",
    "sentAt": [
-    "2026-12-29T00:00:48.340545"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "09100000-0",
-     "descriptions": [
-      {
-       "language": "DE",
-       "text": "Brennstoffe"
-      },
-      {
-       "language": "FR",
-       "text": "Combustibles"
-      },
-      {
-       "language": "EN",
-       "text": "Fuels"
-      },
-      {
-       "language": "NL",
-       "text": "Brandstoffen"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "09100000-0",
-    "descriptions": [
-     {
-      "language": "DE",
-      "text": "Brennstoffe"
-     },
-     {
-      "language": "FR",
-      "text": "Combustibles"
-     },
-     {
-      "language": "EN",
-      "text": "Fuels"
-     },
-     {
-      "language": "NL",
-      "text": "Brandstoffen"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-29",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Leveren van brandstoffen voor gemeentelijke voertuigen"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP015-1410/6136/STE/2027/003",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP015-1410/6136/STE/2027/003",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Leveren van brandstoffen voor gemeentelijke voertuigen"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-29",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "CNG voor voertuigen - afgehaald 6.000 liter"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "CNG voor voertuigen afgehaald"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Dit perceel omvat het leveren van brandstoffen voor de gemeentelijke voertuigen - afgehaald bij een tankstation van de leverancier  (ongeveer 1 000 liter per jaar) "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Brandstoffen voor voertuigen - afgehaald"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Dit perceel omvat het leveren van brandstoffen voor de gemeentelijke voertuigen - geleverd (ongeveer 24.000 liter per jaar + 3.000 liter rode diesel)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Brandstof voor voertuigen - geleverd"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "84e3ca88-e7ca-4c42-a731-08d61168bdff"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE236"
-   ],
-   "organisation": {
-    "organisationId": 195,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Stekene"
-     },
-     {
-      "language": "EN",
-      "text": "Stekene"
-     },
-     {
-      "language": "NL",
-      "text": "Stekene"
-     },
-     {
-      "language": "DE",
-      "text": "Gemeentebestuur Stekene"
-     }
-    ],
-    "tree": "200004.200021.195"
-   },
-   "procedureId": "27401b9d-c792-405a-b340-c1831a9af44c",
-   "publicationDate": "2026-12-29",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP015-1410/6136/STE/2027/003_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "04b4cfbf-09de-4ba5-a8b2-20230a70bec0",
-   "publishedAt": [
-    "2026-12-29T00:00:49.487692"
-   ],
-   "referenceNumber": "PPP015-1410/6136/STE/2027/003_002",
-   "sentAt": [
-    "2026-12-29T00:00:49.487692"
+    "2026-12-29T10:50:45.020173"
    ],
    "tedPublished": false
   }
@@ -465,45 +480,45 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "77310000-6",
+     "code": "72000000-5",
      "descriptions": [
       {
        "language": "FR",
-       "text": "Réalisation et entretien d'espaces verts"
-      },
-      {
-       "language": "EN",
-       "text": "Planting and maintenance services of green areas"
+       "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
       },
       {
        "language": "DE",
-       "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+       "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+      },
+      {
+       "language": "EN",
+       "text": "IT services: consulting, software development, Internet and support"
       },
       {
        "language": "NL",
-       "text": "Beplanten en onderhouden van groengebieden"
+       "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "77310000-6",
+    "code": "72000000-5",
     "descriptions": [
      {
       "language": "FR",
-      "text": "Réalisation et entretien d'espaces verts"
-     },
-     {
-      "language": "EN",
-      "text": "Planting and maintenance services of green areas"
+      "text": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui"
      },
      {
       "language": "DE",
-      "text": "Anpflanzungs- und Pflegearbeiten an Grünflächen"
+      "text": "IT-Dienste: Beratung, Software-Entwicklung, Internet und Hilfestellung"
+     },
+     {
+      "language": "EN",
+      "text": "IT services: consulting, software development, Internet and support"
      },
      {
       "language": "NL",
-      "text": "Beplanten en onderhouden van groengebieden"
+      "text": "IT-diensten: adviezen, softwareontwikkeling, internet en ondersteuning"
      }
     ]
    },
@@ -513,18 +528,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "La taille d'entretien a pour but de maintenir la forme des arbres, en boules, en cylindres, etc ... et d'empêcher leur développement excessif. La forme des arbres est à respecter, la taille tient compte de la spécificité de chaque essence.  Rues concernées : - rue Léon Namêche à GEMBLOUX : 54 arbres en boules et 44 arbustes - quartier François Bovesse à GEMBLOUX : 18 charmes et 18 arbustes"
+      "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
      }
     ],
     "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP05V-2722/6359/ID 2722 - PMAU/PDEL",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP05V-2722/6359/ID 2722 - PMAU/PDEL",
+    "legalBasis": "D25",
+    "number": "PPP1E2-3076/6001/2026103-S",
+    "procurementProcedureType": "NEG_WO_CALL_25",
+    "referenceNumber": "PPP1E2-3076/6001/2026103-S",
     "titles": [
      {
       "language": "FR",
-      "text": "Entretien des arbres et arbustes rue Léon Namèche et quartier François Bovesse à GEMBLOUX (années 2027 - 2030)"
+      "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
      }
     ]
    },
@@ -534,13 +549,13 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "La taille d'entretien a pour but de maintenir la forme des arbres, en boules, en cylindres, etc ... et d'empêcher leur développement excessif. La forme des arbres est à respecter, la taille tient compte de la spécificité de chaque essence.  Rues concernées : - rue Léon Namêche à GEMBLOUX : 54 arbres en boules et 44 arbustes - quartier François Bovesse à GEMBLOUX : 18 charmes et 18 arbustes"
+       "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Entretien des arbres et arbustes rue Léon Namèche et quartier François Bovesse à GEMBLOUX (années 2027 - 2030)"
+       "text": "CET AVIS EST UN AVIS D'ATTRIBUTION DU MARCHE : Services de veille technologique et de conseil stratégique en matière d'IT et de digitalisation"
       }
      ]
     }
@@ -549,51 +564,51 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "5c0fee00-68f1-4714-a25a-e79d71815adf"
+    "4d619012-ac6b-4495-aba6-af327dfbf25f"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE352"
+    "BE332"
    ],
    "organisation": {
-    "organisationId": 266,
+    "organisationId": 4917,
     "organisationNames": [
      {
       "language": "DE",
-      "text": "Gembloux"
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
      },
      {
       "language": "NL",
-      "text": "Gembloux"
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
      },
      {
       "language": "FR",
-      "text": "Gembloux"
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
      },
      {
       "language": "EN",
-      "text": "Gembloux"
+      "text": "RESA Innovation et Technologie SA en son nom et pour compte de RESA SA Intercommunale"
      }
     ],
-    "tree": "200004.200021.266"
+    "tree": "200004.200023.1548.4917"
    },
-   "procedureId": "ed880687-4ae2-4fa4-85f3-5b931d5650f0",
+   "procedureId": "9eaa5bc1-3d4b-4471-b7b6-e0b973a0e3a0",
    "publicationDate": "2026-12-29",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP05V-2722/6359/ID 2722 - PMAU/PDEL_002"
+    "PPP1E2-3076/6001/2026103-S_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ff1dabe3-d306-47f2-8fda-4f5d0d5231b0",
+   "publicationWorkspaceId": "8adbfe6b-3d75-48f4-9cd6-2bf42e776cc3",
    "publishedAt": [
-    "2026-12-29T00:00:46.935675"
+    "2026-12-29T10:50:45.020173"
    ],
-   "referenceNumber": "PPP05V-2722/6359/ID 2722 - PMAU/PDEL_002",
+   "referenceNumber": "PPP1E2-3076/6001/2026103-S_002",
    "sentAt": [
-    "2026-12-29T00:00:46.935675"
+    "2026-12-29T10:50:45.020173"
    ],
    "tedPublished": false
   }
