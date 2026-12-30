@@ -1,11 +1,14 @@
 {
- "updated": "2026-12-30T13:01:46Z",
+ "updated": "2026-12-30T15:02:06Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 284,
- "kept": 98,
- "count": 5474,
- "new_ids": [],
+ "received": 292,
+ "kept": 100,
+ "count": 5476,
+ "new_ids": [
+  "bda-a862e9ab-69fe-4f3e-9727-5764351cece6",
+  "bda-3bbfe7a5-abcf-406c-b0bb-a0ca2bb81265"
+ ],
  "records": [
   {
    "id": "bda-8ebb1771-f6b9-4cd9-bfe1-9a84b5f063a7",
@@ -447,6 +450,48 @@
    "procedure": "23ce3711-254f-410b-b326-bf7b126b27f6",
    "dossier": "PPP0IT-1088/6308/2026/954",
    "first_seen": "2026-12-29T17:01:48Z"
+  },
+  {
+   "id": "bda-a862e9ab-69fe-4f3e-9727-5764351cece6",
+   "source_type": "BDA",
+   "nom": "Raamovereenkomst aanstellen bouwtechnisch coördinator 2027 met stilzwijgende verlenging voor 2028, 2029 & 2030",
+   "lieu": "Limbourg",
+   "province": "Limbourg",
+   "mo": "Maasmechelen",
+   "etape": 1,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/a862e9ab-69fe-4f3e-9727-5764351cece6",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. PPP00M-5515/6481/26/374 (avis de marché, sous-type eForms 16), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "71000000",
+   "ted_ref": "",
+   "notes": "De komende jaren staan voor de Gemeente en het OCMW Maasmechelen verschillende bouw- en verbouwingsprojecten op de planning. Om de dienst patrimonium hierbij te ondersteunen bij een gebrek aan capaciteit, wordt een raamovereenkomst voor bouwtechnische coördinatie in de markt gezet. Wanneer meerdere ",
+   "procedure": "0cb32641-e6c5-4258-bc73-b888c895300e",
+   "dossier": "PPP00M-5515/6481/26/374",
+   "first_seen": "2026-12-30T15:02:06Z"
+  },
+  {
+   "id": "bda-3bbfe7a5-abcf-406c-b0bb-a0ca2bb81265",
+   "source_type": "BDA",
+   "nom": "Remplacement des menuiseries extérieures du Département Techniques",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Fontaine-L'Evêque",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/3bbfe7a5-abcf-406c-b0bb-a0ca2bb81265",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. PPP0F2-731/6159/2026-731 (attribution, sous-type eForms E4), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "45421000",
+   "ted_ref": "",
+   "notes": "Remplacement des menuiseries extérieures du Département Techniques",
+   "procedure": "a7856615-beae-40e9-b657-5a2d908c997e",
+   "dossier": "PPP0F2-731/6159/2026-731",
+   "first_seen": "2026-12-30T15:02:06Z"
   },
   {
    "id": "bda-c695cdea-2b2f-460d-b8ae-5444986c2070",
