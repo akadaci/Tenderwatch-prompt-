@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:53:33Z",
+ "updated": "2026-12-30T11:01:34Z",
  "source": "TED API v3",
  "fields": [
   "publication-number",
@@ -20,8 +20,8 @@
   "organisation-city-buyer"
  ],
  "days_back": 3,
- "received": 234,
- "kept": 61,
+ "received": 164,
+ "kept": 43,
  "count": 1946,
  "new_ids": [],
  "records": [

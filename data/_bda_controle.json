@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301618
+  "totalCount": 301630
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
@@ -30,282 +30,6 @@
   "ACTIVE|E4|['WORKS']"
  ],
  "exemples": [
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "71314300-5",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Advies inzake efficiënt energiegebruik"
-      },
-      {
-       "language": "DE",
-       "text": "Beratung im Bereich Energieeinsparung"
-      },
-      {
-       "language": "FR",
-       "text": "Services de conseil en rendement énergétique"
-      },
-      {
-       "language": "EN",
-       "text": "Energy-efficiency consultancy services"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "71314300-5",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Advies inzake efficiënt energiegebruik"
-     },
-     {
-      "language": "DE",
-      "text": "Beratung im Bereich Energieeinsparung"
-     },
-     {
-      "language": "FR",
-      "text": "Services de conseil en rendement énergétique"
-     },
-     {
-      "language": "EN",
-      "text": "Energy-efficiency consultancy services"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-30",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP093-3383/6434/MS-PNSPP/26-3383",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP093-3383/6434/MS-PNSPP/26-3383",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-30",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
-      }
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "f2b5244a-622b-476b-b506-d2808f0d38b2"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE341"
-   ],
-   "organisation": {
-    "organisationId": 5462,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "DE",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "FR",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "EN",
-      "text": "Administration Communale de la Ville d'Arlon"
-     }
-    ],
-    "tree": "200004.200021.272.5462"
-   },
-   "procedureId": "44c10ba4-596b-4ac6-b561-8a9f36b7d1b7",
-   "publicationDate": "2026-12-30",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP093-3383/6434/MS-PNSPP/26-3383_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8ebb1771-f6b9-4cd9-bfe1-9a84b5f063a7",
-   "publishedAt": [
-    "2026-12-30T00:00:45.299173"
-   ],
-   "referenceNumber": "PPP093-3383/6434/MS-PNSPP/26-3383_002",
-   "sentAt": [
-    "2026-12-30T00:00:45.299173"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45454100-5",
-     "descriptions": [
-      {
-       "language": "EN",
-       "text": "Restoration work"
-      },
-      {
-       "language": "DE",
-       "text": "Mit Instandsetzungsarbeiten verbundene Arbeiten"
-      },
-      {
-       "language": "NL",
-       "text": "Restauratiewerkzaamheden"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux de réfection"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45454100-5",
-    "descriptions": [
-     {
-      "language": "EN",
-      "text": "Restoration work"
-     },
-     {
-      "language": "DE",
-      "text": "Mit Instandsetzungsarbeiten verbundene Arbeiten"
-     },
-     {
-      "language": "NL",
-      "text": "Restauratiewerkzaamheden"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux de réfection"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-30",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Entretien extraordinaire de voies de liaison en 2026 - Rues de Thiaumont (Heinsch) et de la Follmillen (Viville)"
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP093-3364/6336/MT-PO/26-3364",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP093-3364/6336/MT-PO/26-3364",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Entretien extraordinaire de voies de liaison en 2026 - Rues de Thiaumont (Heinsch) et de la Follmillen (Viville)"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-30",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Entretien extraordinaire de voies de liaison en 2026 - Rues de Thiaumont (Heinsch) et de la Follmillen (Viville)"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "Entretien extraordinaire de voies de liaison en 2026 - Rues de Thiaumont (Heinsch) et de la Follmillen (Viville)"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "WORKS"
-   ],
-   "noticeIds": [
-    "f25215d0-6b67-426a-adb8-a885381ba853"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE341"
-   ],
-   "organisation": {
-    "organisationId": 5462,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "DE",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "NL",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "EN",
-      "text": "Administration Communale de la Ville d'Arlon"
-     }
-    ],
-    "tree": "200004.200021.272.5462"
-   },
-   "procedureId": "24b9ae98-b2ed-4325-a15e-b2bbe139a8eb",
-   "publicationDate": "2026-12-30",
-   "publicationLanguages": [
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP093-3364/6336/MT-PO/26-3364_004"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "9ffc3085-e83b-42f5-ace2-9ff073a9b888",
-   "publishedAt": [
-    "2026-12-30T00:00:45.016534"
-   ],
-   "referenceNumber": "PPP093-3364/6336/MT-PO/26-3364_004",
-   "sentAt": [
-    "2026-12-30T00:00:45.016534"
-   ],
-   "tedPublished": false
-  },
   {
    "cpvAdditionalCodes": [
     {
@@ -457,51 +181,49 @@
     "2026-12-30T09:13:45.015962"
    ],
    "tedPublished": false
-  }
- ],
- "exemple_attribution": [
+  },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71314300-5",
+     "code": "45316000-5",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Advies inzake efficiënt energiegebruik"
-      },
-      {
-       "language": "DE",
-       "text": "Beratung im Bereich Energieeinsparung"
-      },
-      {
-       "language": "FR",
-       "text": "Services de conseil en rendement énergétique"
+       "text": "Installeren van verlichting en signaleringssystemen"
       },
       {
        "language": "EN",
-       "text": "Energy-efficiency consultancy services"
+       "text": "Installation work of illumination and signalling systems"
+      },
+      {
+       "language": "DE",
+       "text": "Installation von Beleuchtungs- und Signalanlagen"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux d'installation de systèmes d'illumination et de signalisation"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71314300-5",
+    "code": "45316000-5",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Advies inzake efficiënt energiegebruik"
-     },
-     {
-      "language": "DE",
-      "text": "Beratung im Bereich Energieeinsparung"
-     },
-     {
-      "language": "FR",
-      "text": "Services de conseil en rendement énergétique"
+      "text": "Installeren van verlichting en signaleringssystemen"
      },
      {
       "language": "EN",
-      "text": "Energy-efficiency consultancy services"
+      "text": "Installation work of illumination and signalling systems"
+     },
+     {
+      "language": "DE",
+      "text": "Installation von Beleuchtungs- und Signalanlagen"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux d'installation de systèmes d'illumination et de signalisation"
      }
     ]
    },
@@ -511,18 +233,18 @@
     "descriptions": [
      {
       "language": "FR",
-      "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
+      "text": "comprends, la remise en état du coffret de commande le câblage, la fourniture et la pose des luminaires. (y compris la réception par un organisme agréé)"
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP093-3383/6434/MS-PNSPP/26-3383",
+    "number": "PPP07G-3128/6922/V-2026-3128",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP093-3383/6434/MS-PNSPP/26-3383",
+    "referenceNumber": "PPP07G-3128/6922/V-2026-3128",
     "titles": [
      {
       "language": "FR",
-      "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
+      "text": "Eclairage du pont du casino"
      }
     ]
    },
@@ -532,13 +254,154 @@
      "descriptions": [
       {
        "language": "FR",
-       "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
+       "text": "comprends, la remise en état du coffret de commande le câblage, la fourniture et la pose des luminaires. (y compris la réception par un organisme agréé)"
       }
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Service d'accompagnement des citoyens à la rénovation énergétique des bâtiments résidentiels en 2027 (2028 et 2029)"
+       "text": "Eclairage du pont du casino"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "247a08e3-69ae-40d3-a823-4d13bb68d9c4"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE332"
+   ],
+   "organisation": {
+    "organisationId": 766,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "NL",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "EN",
+      "text": "Chaudfontaine"
+     },
+     {
+      "language": "FR",
+      "text": "Commune de Chaudfontaine"
+     }
+    ],
+    "tree": "200004.200021.766"
+   },
+   "procedureId": "45e3d8b1-bb86-4c32-ac30-4c23c4f26e88",
+   "publicationDate": "2026-12-30",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "PPP07G-3128/6922/V-2026-3128_002"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "f642f222-5ba2-46e2-a572-19678eb4fc1c",
+   "publishedAt": [
+    "2026-12-30T08:48:45.017009"
+   ],
+   "referenceNumber": "PPP07G-3128/6922/V-2026-3128_002",
+   "sentAt": [
+    "2026-12-30T08:48:45.017009"
+   ],
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "71220000-6",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Maken van bouwkundige ontwerpen"
+      },
+      {
+       "language": "EN",
+       "text": "Architectural design services"
+      },
+      {
+       "language": "FR",
+       "text": "Services de création architecturale"
+      },
+      {
+       "language": "DE",
+       "text": "Architekturentwurf"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "71220000-6",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Maken van bouwkundige ontwerpen"
+     },
+     {
+      "language": "EN",
+      "text": "Architectural design services"
+     },
+     {
+      "language": "FR",
+      "text": "Services de création architecturale"
+     },
+     {
+      "language": "DE",
+      "text": "Architekturentwurf"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-30",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "De opdracht omvat de studie voor de vernieuwing van de het volledige wegprofiel van de Lange Lostraat tussen de Diestsesteenweg en het kruispunt met de Koning Albertlaan, Panoramalaan op het grondgebied Bierbeek. "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "2026-49-OD",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "2026-49-OD",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Ontwerp wegeniswerken in de Lange Lostraat tussen de Diestsesteenweg tot en met het kruispunt met de Koning Albertlaan-Panoramalaan - Aanstellen ontwerper"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-02",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "De opdracht omvat de studie voor de vernieuwing van de het volledige wegprofiel van de Lange Lostraat tussen de Diestsesteenweg en het kruispunt met de Koning Albertlaan, Panoramalaan op het grondgebied Bierbeek. "
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "2026-49-OD - 1"
       }
      ]
     }
@@ -547,51 +410,209 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "f2b5244a-622b-476b-b506-d2808f0d38b2"
+    "0e9883d4-8009-42ef-8173-4e3bdba5216b",
+    "69b603db-b69a-4881-8dfa-1eeb6bbba4c8"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "16",
    "nutsCodes": [
-    "BE341"
+    "BE242"
    ],
    "organisation": {
-    "organisationId": 5462,
+    "organisationId": 194,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
-      "language": "DE",
-      "text": "Administration Communale de la Ville d'Arlon"
-     },
-     {
       "language": "FR",
-      "text": "Administration Communale de la Ville d'Arlon"
+      "text": "Leuven"
+     },
+     {
+      "language": "NL",
+      "text": "Leuven"
      },
      {
       "language": "EN",
-      "text": "Administration Communale de la Ville d'Arlon"
+      "text": "Leuven"
+     },
+     {
+      "language": "DE",
+      "text": "Leuven"
      }
     ],
-    "tree": "200004.200021.272.5462"
+    "tree": "200004.200021.194"
    },
-   "procedureId": "44c10ba4-596b-4ac6-b561-8a9f36b7d1b7",
+   "procedureId": "1e7ecf17-636d-474f-a608-b9c499624f21",
    "publicationDate": "2026-12-30",
    "publicationLanguages": [
-    "FR"
+    "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP093-3383/6434/MS-PNSPP/26-3383_002"
+    "2026-49-OD_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8ebb1771-f6b9-4cd9-bfe1-9a84b5f063a7",
+   "publicationWorkspaceId": "ee0e9c8c-3c83-422b-a44d-ba57795ed070",
    "publishedAt": [
-    "2026-12-30T00:00:45.299173"
+    "2026-12-02T15:55:45.013526",
+    "2026-12-30T08:27:45.018312"
    ],
-   "referenceNumber": "PPP093-3383/6434/MS-PNSPP/26-3383_002",
+   "referenceNumber": "2026-49-OD_pub01",
    "sentAt": [
-    "2026-12-30T00:00:45.299173"
+    "2026-12-02T15:55:45.013526",
+    "2026-12-30T08:27:45.018312"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-01-19T11:00:00"
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "31600000-2",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Elektrische uitrusting"
+      },
+      {
+       "language": "FR",
+       "text": "Matériel électrique"
+      },
+      {
+       "language": "DE",
+       "text": "Elektrische Ausrüstung"
+      },
+      {
+       "language": "EN",
+       "text": "Electrical equipment and apparatus"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "31600000-2",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Elektrische uitrusting"
+     },
+     {
+      "language": "FR",
+      "text": "Matériel électrique"
+     },
+     {
+      "language": "DE",
+      "text": "Elektrische Ausrüstung"
+     },
+     {
+      "language": "EN",
+      "text": "Electrical equipment and apparatus"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-30",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
+     },
+     {
+      "language": "FR",
+      "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "26/007 BIS BAT",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "26/007 BIS BAT",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Fourniture de matériel  électrique pour travaux en régie"
+     },
+     {
+      "language": "NL",
+      "text": "Levering van  elektriciteitsmaterialen  voor werken in regie"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-30",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
+      },
+      {
+       "language": "FR",
+       "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "26/007 BIS BAT - 1"
+      },
+      {
+       "language": "FR",
+       "text": "26/007 BIS BAT - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SUPPLIES"
+   ],
+   "noticeIds": [
+    "63d944b0-f8ba-45b0-ad6d-cb1c4c1913fa"
+   ],
+   "noticeSubType": "E4",
+   "nutsCodes": [
+    "BE100"
+   ],
+   "organisation": {
+    "organisationId": 473,
+    "organisationNames": [
+     {
+      "language": "NL",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "DE",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "FR",
+      "text": "Anderlecht"
+     },
+     {
+      "language": "EN",
+      "text": "Anderlecht"
+     }
+    ],
+    "tree": "200004.200021.473"
+   },
+   "procedureId": "ecbfaf5b-4cd8-48b3-bc40-9961fcfd6e0a",
+   "publicationDate": "2026-12-30",
+   "publicationLanguages": [
+    "NL",
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "26/007 BIS BAT_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "8c71f20c-ca7c-4a59-bb28-08fa7ffe645f",
+   "publishedAt": [
+    "2026-12-30T09:13:45.015962"
+   ],
+   "referenceNumber": "26/007 BIS BAT_pub01",
+   "sentAt": [
+    "2026-12-30T09:13:45.015962"
    ],
    "tedPublished": false
   }
