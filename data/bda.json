@@ -1,12 +1,35 @@
 {
- "updated": "2026-12-30T21:01:50Z",
+ "updated": "2026-12-30T23:01:36Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 296,
- "kept": 104,
- "count": 5480,
- "new_ids": [],
+ "received": 299,
+ "kept": 105,
+ "count": 5481,
+ "new_ids": [
+  "bda-00fd0a62-b581-4f4b-961b-c539aa6c122f"
+ ],
  "records": [
+  {
+   "id": "bda-00fd0a62-b581-4f4b-961b-c539aa6c122f",
+   "source_type": "BDA",
+   "nom": "Marché de travaux relatif à la mise en conformité des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provinc",
+   "lieu": "Brabant wallon",
+   "province": "Brabant wallon",
+   "mo": "Province du Brabant wallon",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/00fd0a62-b581-4f4b-961b-c539aa6c122f",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. PPP0HJ-824/5351/PBW 25_003 (attribution, sous-type eForms E4), publié le 2026-12-31.",
+   "date_publication": "2026-12-31",
+   "cpv": "45315600",
+   "ted_ref": "",
+   "notes": "Marché de travaux relatif à la mise en conformité ou au remplacement des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignem",
+   "procedure": "15ddff4b-dbab-46cd-92b4-6a6bede940d8",
+   "dossier": "PPP0HJ-824/5351/PBW 25_003",
+   "first_seen": "2026-12-30T23:01:36Z"
+  },
   {
    "id": "bda-8ebb1771-f6b9-4cd9-bfe1-9a84b5f063a7",
    "source_type": "BDA",

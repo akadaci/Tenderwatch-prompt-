@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301650
+  "totalCount": 301654
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
@@ -35,234 +35,128 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "31600000-2",
+     "code": "45315600-4",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Elektrische uitrusting"
-      },
-      {
-       "language": "FR",
-       "text": "Matériel électrique"
-      },
-      {
-       "language": "DE",
-       "text": "Elektrische Ausrüstung"
+       "text": "Laagspanningsinstallaties"
       },
       {
        "language": "EN",
-       "text": "Electrical equipment and apparatus"
+       "text": "Low-voltage installation work"
+      },
+      {
+       "language": "DE",
+       "text": "Niederspannungsarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Installations basse tension"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "31600000-2",
+    "code": "45315600-4",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Elektrische uitrusting"
-     },
-     {
-      "language": "FR",
-      "text": "Matériel électrique"
-     },
-     {
-      "language": "DE",
-      "text": "Elektrische Ausrüstung"
+      "text": "Laagspanningsinstallaties"
      },
      {
       "language": "EN",
-      "text": "Electrical equipment and apparatus"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-30",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
-     },
-     {
-      "language": "FR",
-      "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "26/007 BIS BAT",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "26/007 BIS BAT",
-    "titles": [
-     {
-      "language": "FR",
-      "text": "Fourniture de matériel  électrique pour travaux en régie"
-     },
-     {
-      "language": "NL",
-      "text": "Levering van  elektriciteitsmaterialen  voor werken in regie"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-30",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
-      },
-      {
-       "language": "FR",
-       "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "26/007 BIS BAT - 1"
-      },
-      {
-       "language": "FR",
-       "text": "26/007 BIS BAT - 1"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SUPPLIES"
-   ],
-   "noticeIds": [
-    "63d944b0-f8ba-45b0-ad6d-cb1c4c1913fa"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE100"
-   ],
-   "organisation": {
-    "organisationId": 473,
-    "organisationNames": [
-     {
-      "language": "NL",
-      "text": "Anderlecht"
+      "text": "Low-voltage installation work"
      },
      {
       "language": "DE",
-      "text": "Anderlecht"
+      "text": "Niederspannungsarbeiten"
      },
      {
       "language": "FR",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "EN",
-      "text": "Anderlecht"
-     }
-    ],
-    "tree": "200004.200021.473"
-   },
-   "procedureId": "ecbfaf5b-4cd8-48b3-bc40-9961fcfd6e0a",
-   "publicationDate": "2026-12-30",
-   "publicationLanguages": [
-    "NL",
-    "FR"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "26/007 BIS BAT_pub01"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8c71f20c-ca7c-4a59-bb28-08fa7ffe645f",
-   "publishedAt": [
-    "2026-12-30T09:13:45.015962"
-   ],
-   "referenceNumber": "26/007 BIS BAT_pub01",
-   "sentAt": [
-    "2026-12-30T09:13:45.015962"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45316000-5",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Installeren van verlichting en signaleringssystemen"
-      },
-      {
-       "language": "EN",
-       "text": "Installation work of illumination and signalling systems"
-      },
-      {
-       "language": "DE",
-       "text": "Installation von Beleuchtungs- und Signalanlagen"
-      },
-      {
-       "language": "FR",
-       "text": "Travaux d'installation de systèmes d'illumination et de signalisation"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45316000-5",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Installeren van verlichting en signaleringssystemen"
-     },
-     {
-      "language": "EN",
-      "text": "Installation work of illumination and signalling systems"
-     },
-     {
-      "language": "DE",
-      "text": "Installation von Beleuchtungs- und Signalanlagen"
-     },
-     {
-      "language": "FR",
-      "text": "Travaux d'installation de systèmes d'illumination et de signalisation"
+      "text": "Installations basse tension"
      }
     ]
    },
-   "dispatchDate": "2026-12-30",
+   "dispatchDate": "2026-12-31",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "FR",
-      "text": "comprends, la remise en état du coffret de commande le câblage, la fourniture et la pose des luminaires. (y compris la réception par un organisme agréé)"
+      "text": "Marché de travaux relatif à la mise en conformité ou au remplacement des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignement Secondaire (IPES) de Wavre, et l'Institut Provincial d'Enseignement Technique (IPET) de Nivelles (pack 7).  Le marché est divisé en trois (3) lots comme suit :  - Lot 1 « CPAR de La Hulpe (HUL_STN_020) ».  Lieu d’exécution : CPAR de La Hulpe - HUL_STN_020 - Site, rue Saint-Nicolas 17, 1310 La Hulpe.   Commentaire : Ce lot concerne la mise en conformité de 52 tableaux divisionnaires (TD) basse tension. Il concerne également le renouvellement de l’alimentation électrique du site à savoir le remplacement du câble BT ORES et l’éventuel renforcement du compteur, ainsi que le remplacement du câble BT qui alimente les TD extérieurs se trouvant sur le site.  - Lot 2 « IPES de Tubize (TUB_MONS_008) ».  Lieu d’exécution : IPES de Tubize - TUB_MONS_008 - Site, chaussée de Mons 243, 1480 Tubize.  Commentaire : Ce lot concerne la mise en conformité de 54 tableaux divisionnaires (TD) basse tension.  - Lot 3 « IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012) ».  Lieux d’exécution : 1. IPES de Wavre - WAV_BOHY_006_002 – Laboratoires, avenue Benoît Bohy 51, 1300 Wavre. 2. IPET de Nivelles - NIV_PAR_010_010 - Bâtiments 6-7-8 (cuisines), Rue du Paradis, 79a à 1400 Nivelles 3. IPET de Nivelles - NIV_PAR_010_011 - Bâtiment 9 (internat filles), Rue du Paradis, 79a à 1400 Nivelles 4. IPET de Nivelles - NIV_PAR_010_012 - Bâtiment 10 (internat garçons), Rue du Paradis, 79a à 1400 Nivelles.  Commentaire : Ce lot concerne la mise en conformité de 11 tableaux divisionnaires (TD) basse tension pour l'IPES de Wavre et de 33 pour l'IPET de Nivelles - NIV_PAR_010_010, NIV_PAR_010_011, NIV_PAR_010_012 - , soit un total de 44 tableaux divisionnaires (TD) basse tension pour ce lot.  Les tableaux divisionnaires (TD) visés par le présent marché sont dûment identifiés dans les annexes et métré récapitulatif joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point.  Remarques importantes :  1. Le pouvoir adjudicateur attire l’attention du soumissionnaire sur le fait que les bâtiments concernés par les travaux sont des établissements en activité. Il est donc nécessaire de planifier les travaux, et notamment les coupures de courant, qui devront être effectués, en concertation avec l’institution et le fonctionnaire dirigeant ou son délégué. La planification concertée, qui tiendra compte des contraintes visées dans le présent cahier des charges, est importante pour les institutions scolaires (lots 2 et 3) et primordiale pour le CPAR de La Hulpe (lot 1). Le CPAR de La Hulpe est un guichet unique sur le territoire brabançon wallon en matière d’analyses et de conseils agricoles, horticoles et environnementaux, au service des citoyens, des services publics et des professionnels du secteur. Ce centre réalise tout au long de l’année des analyses de sol, d'eaux, de produits agricoles, etc., et la moindre interruption d'électricité réduit à néant tout le travail d'analyse effectué en amont et encore en cours au moment de la coupure de même qu’elle pourrait endommager les appareils d’analyse.  2. Pour le lot 1 « CPAR de La Hulpe (HUL_STN_020) », il est à noter que l’ensemble des travaux et prestations nécessaires à l’exécution du marché ne pourront se faire uniquement que suivant les modalités et horaires suivants :     Bâtiment 020_002 (laboratoires d’analyses) : les vendredis, samedis, dimanches, lundis et jours fériés ;   TGBT alimentant les deux (2) bâtiments nomenclaturés 020_002 (laboratoires d’analyses) et 020_001 (bâtiment administratif) : les vendredis, samedis, dimanches, lundis et jours fériés ;   Bâtiment 020_001 (bâtiment administratif) : aucune restriction, sauf en ce qui concerne le TGBT visé ci-dessus ;   Le reste du site : aucune restriction.  Par ailleurs, l’exécution sur site visée dans la deuxième étape d’exécution du marché, définie au point III.2.2 « Etape n°2 couvrant les phases de commande et de livraison des fournitures, phase de fabrication des armoires ou platines, et phase d’installation et de raccordement des armoires ou platines (remplacement des tableaux) ou d’installation et de raccordement du nouveau matériel dans les tableaux existants (mise en conformité des tableaux) » du cahier des charges, ne peut être réalisée qu’entre le 1er avril et le 15 octobre de l’année d’exécution.  Enfin, l'adjudicataire confirme à l'institution et au fonctionnaire dirigeant ou son délégué les dates et heures précises de chaque intervention ainsi que son objet, au plus tard deux (2) semaines avant ladite intervention.   Les travaux et prestations, dont certains impliquent une coupure d’électricité, doivent donc être planifiés et répartis en fonction de ces contraintes spécifiques, ce qui peut avoir un impact sur le délai d’exécution global du marché.  3. Pour les lots 2 et 3, il est à noter que les coupures d’électricité nécessaires à l’exécution du marché (principalement pour les repérages, les installations et raccordements des armoires ou platines, les inspections et les réceptions par un SECT) ne pourront se faire uniquement que suivant les modalités et horaires suivants :  - Lot 2 « IPES de Tubize (TUB_MONS_008) » :   en-dehors des heures de cours, c’est-à-dire du lundi au vendredi avant 8h et après 16h30, le mercredi de 13h à 17h, durant les week-ends et jours fériés ainsi que pendant les congés scolaires de la Fédération Wallonie-Bruxelles ;   - Lot 3 « IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012) » :    IPES de Wavre - WAV_BOHY_006_002 – Laboratoires : en-dehors des heures de cours, c’est-à-dire du lundi au vendredi avant 8h et apr..."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP07G-3128/6922/V-2026-3128",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP07G-3128/6922/V-2026-3128",
+    "number": "PPP0HJ-824/5351/PBW 25_003",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0HJ-824/5351/PBW 25_003",
     "titles": [
      {
       "language": "FR",
-      "text": "Eclairage du pont du casino"
+      "text": "Marché de travaux relatif à la mise en conformité des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignement Secondaire (IPES) de Wavre et l'Institut Provincial d'Enseignement Technique (IPET) de Nivelles (pack 7)."
      }
     ]
    },
-   "insertionDate": "2026-12-30",
+   "insertionDate": "2026-12-31",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "comprends, la remise en état du coffret de commande le câblage, la fourniture et la pose des luminaires. (y compris la réception par un organisme agréé)"
+       "text": "Ce lot concerne la mise en conformité de 52 installations basse tension dûment identifiées dans les annexes et métré joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "Eclairage du pont du casino"
+       "text": "CPAR de La Hulpe (HUL_STN_020)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Ce lot concerne la mise en conformité de 54 installations basse tension dûment identifiées dans les annexes et métré joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "IPES de Tubize (TUB_MONS_008)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012)"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012)"
       }
      ]
     }
@@ -271,127 +165,127 @@
     "WORKS"
    ],
    "noticeIds": [
-    "247a08e3-69ae-40d3-a823-4d13bb68d9c4"
+    "394c916c-d22b-4872-bae9-5c137bf61a03"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE332"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 766,
+    "organisationId": 571,
     "organisationNames": [
      {
-      "language": "DE",
-      "text": "Chaudfontaine"
-     },
-     {
-      "language": "NL",
-      "text": "Chaudfontaine"
-     },
-     {
       "language": "EN",
-      "text": "Chaudfontaine"
+      "text": "Province du Brabant wallon"
      },
      {
       "language": "FR",
-      "text": "Commune de Chaudfontaine"
+      "text": "Province du Brabant wallon"
+     },
+     {
+      "language": "DE",
+      "text": "Province du Brabant wallon"
+     },
+     {
+      "language": "NL",
+      "text": "Province du Brabant wallon"
      }
     ],
-    "tree": "200004.200021.766"
+    "tree": "200004.200020.571"
    },
-   "procedureId": "45e3d8b1-bb86-4c32-ac30-4c23c4f26e88",
-   "publicationDate": "2026-12-30",
+   "procedureId": "15ddff4b-dbab-46cd-92b4-6a6bede940d8",
+   "publicationDate": "2026-12-31",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP07G-3128/6922/V-2026-3128_002"
+    "PPP0HJ-824/5351/PBW 25_003_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "f642f222-5ba2-46e2-a572-19678eb4fc1c",
+   "publicationWorkspaceId": "00fd0a62-b581-4f4b-961b-c539aa6c122f",
    "publishedAt": [
-    "2026-12-30T08:48:45.017009"
+    "2026-12-31T00:00:46.812984"
    ],
-   "referenceNumber": "PPP07G-3128/6922/V-2026-3128_002",
+   "referenceNumber": "PPP0HJ-824/5351/PBW 25_003_003",
    "sentAt": [
-    "2026-12-30T08:48:45.017009"
+    "2026-12-31T00:00:46.812984"
    ],
    "tedPublished": false
   },
   {
    "cpvAdditionalCodes": [
     {
-     "code": "71220000-6",
+     "code": "79300000-7",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Maken van bouwkundige ontwerpen"
+       "text": "Markt- en economieonderzoek, enquêtes en statistieken"
       },
       {
        "language": "EN",
-       "text": "Architectural design services"
-      },
-      {
-       "language": "FR",
-       "text": "Services de création architecturale"
+       "text": "Market and economic research, polling and statistics"
       },
       {
        "language": "DE",
-       "text": "Architekturentwurf"
+       "text": "Markt- und Wirtschaftsforschung, Umfragen und Statistiken"
+      },
+      {
+       "language": "FR",
+       "text": "Études de marché et recherche économique, sondages et statistiques"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "71220000-6",
+    "code": "79300000-7",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Maken van bouwkundige ontwerpen"
+      "text": "Markt- en economieonderzoek, enquêtes en statistieken"
      },
      {
       "language": "EN",
-      "text": "Architectural design services"
-     },
-     {
-      "language": "FR",
-      "text": "Services de création architecturale"
+      "text": "Market and economic research, polling and statistics"
      },
      {
       "language": "DE",
-      "text": "Architekturentwurf"
+      "text": "Markt- und Wirtschaftsforschung, Umfragen und Statistiken"
+     },
+     {
+      "language": "FR",
+      "text": "Études de marché et recherche économique, sondages et statistiques"
      }
     ]
    },
-   "dispatchDate": "2026-12-30",
+   "dispatchDate": "2026-12-31",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
       "language": "NL",
-      "text": "De opdracht omvat de studie voor de vernieuwing van de het volledige wegprofiel van de Lange Lostraat tussen de Diestsesteenweg en het kruispunt met de Koning Albertlaan, Panoramalaan op het grondgebied Bierbeek. "
+      "text": "VITO schrijft een aanbesteding uit om een ondernemer te selecteren dat gespecialiseerd is in deliberatieve democratie en dat belast wordt met de volledige organisatie en begeleiding van deze burgeroverleg. Het contract omvat alle diensten die nodig zijn voor de samenstelling van het panel, het ontwerpen van de pedagogische sessies, het voorbereiden van de logistiek en de begeleiding ervan, en het opstellen van op te leveren documentatie."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "2026-49-OD",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "2026-49-OD",
+    "number": "PPP04G-1358/6638/1358",
+    "procurementProcedureType": "S_NEG_W_CALL_24_81",
+    "referenceNumber": "PPP04G-1358/6638/1358",
     "titles": [
      {
       "language": "NL",
-      "text": "Ontwerp wegeniswerken in de Lange Lostraat tussen de Diestsesteenweg tot en met het kruispunt met de Koning Albertlaan-Panoramalaan - Aanstellen ontwerper"
+      "text": "Organisatie van een Burgerraad voor de studie van socio-pychologische factoren in het kader van de ondersteuning van het klimaatbeleid tot 2050"
      }
     ]
    },
-   "insertionDate": "2026-12-02",
+   "insertionDate": "2026-12-31",
    "lots": [
     {
      "descriptions": [
       {
        "language": "NL",
-       "text": "De opdracht omvat de studie voor de vernieuwing van de het volledige wegprofiel van de Lange Lostraat tussen de Diestsesteenweg en het kruispunt met de Koning Albertlaan, Panoramalaan op het grondgebied Bierbeek. "
+       "text": "VITO schrijft een aanbesteding uit om een ondernemer te selecteren dat gespecialiseerd is in deliberatieve democratie en dat belast wordt met de volledige organisatie en begeleiding van deze burgeroverleg. Het contract omvat alle diensten die nodig zijn voor de samenstelling van het panel, het ontwerpen van de pedagogische sessies, het voorbereiden van de logistiek en de begeleiding ervan, en het opstellen van op te leveren documentatie."
       }
      ],
      "reservedExecution": [
@@ -403,7 +297,7 @@
      "titles": [
       {
        "language": "NL",
-       "text": "2026-49-OD - 1"
+       "text": "Organisatie van een Burgerraad voor de studie van socio-pychologische factoren in het kader van de ondersteuning van het klimaatbeleid tot 2050"
       }
      ]
     }
@@ -412,209 +306,369 @@
     "SERVICES"
    ],
    "noticeIds": [
-    "0e9883d4-8009-42ef-8173-4e3bdba5216b",
-    "69b603db-b69a-4881-8dfa-1eeb6bbba4c8"
+    "0a77093c-c434-4a5c-912f-00049502e549"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE242"
+    "BE213"
    ],
    "organisation": {
-    "organisationId": 194,
+    "organisationId": 5690,
     "organisationNames": [
      {
       "language": "FR",
-      "text": "Leuven"
-     },
-     {
-      "language": "NL",
-      "text": "Leuven"
-     },
-     {
-      "language": "EN",
-      "text": "Leuven"
+      "text": "VITO"
      },
      {
       "language": "DE",
-      "text": "Leuven"
+      "text": "VITO"
+     },
+     {
+      "language": "NL",
+      "text": "VITO"
+     },
+     {
+      "language": "EN",
+      "text": "VITO"
      }
     ],
-    "tree": "200004.200021.194"
+    "tree": "200003.200015.73.4641.5690"
    },
-   "procedureId": "1e7ecf17-636d-474f-a608-b9c499624f21",
-   "publicationDate": "2026-12-30",
+   "procedureId": "6f6a0e99-8470-4ebd-942e-e73c508ab183",
+   "publicationDate": "2026-12-31",
    "publicationLanguages": [
     "NL"
    ],
    "publicationReferenceNumbersBDA": [
-    "2026-49-OD_pub01"
+    "PPP04G-1358/6638/1358_002"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "ee0e9c8c-3c83-422b-a44d-ba57795ed070",
+   "publicationWorkspaceId": "18cebaa4-81d5-4f98-a41d-c170c219bd03",
    "publishedAt": [
-    "2026-12-02T15:55:45.013526",
-    "2026-12-30T08:27:45.018312"
+    "2026-12-31T00:00:46.084569"
    ],
-   "referenceNumber": "2026-49-OD_pub01",
+   "referenceNumber": "PPP04G-1358/6638/1358_002",
    "sentAt": [
-    "2026-12-02T15:55:45.013526",
-    "2026-12-30T08:27:45.018312"
+    "2026-12-31T00:00:46.084569"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-01-19T11:00:00"
+   "tedPublished": false
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "79400000-8",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Adviezen inzake bedrijfsvoering en management, en aanverwante diensten"
+      },
+      {
+       "language": "FR",
+       "text": "Conseil en affaires et en gestion et services connexes"
+      },
+      {
+       "language": "DE",
+       "text": "Unternehmens- und Managementberatung und zugehörige Dienste"
+      },
+      {
+       "language": "EN",
+       "text": "Business and management consultancy and related services"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "79400000-8",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Adviezen inzake bedrijfsvoering en management, en aanverwante diensten"
+     },
+     {
+      "language": "FR",
+      "text": "Conseil en affaires et en gestion et services connexes"
+     },
+     {
+      "language": "DE",
+      "text": "Unternehmens- und Managementberatung und zugehörige Dienste"
+     },
+     {
+      "language": "EN",
+      "text": "Business and management consultancy and related services"
+     }
+    ]
+   },
+   "dispatchDate": "2026-12-31",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Deze studieopdracht heeft betrekking op het ontwerpen, testen en evalueren van een pilootproject gedragsinzichten ‘Bodemzorg’.      De bodem vormt de basis voor onder meer waterinfiltratie, verkoeling, biodiversiteit, bodemleven en een klimaatrobuuste leefomgeving. Ook particuliere tuinen en andere private buitenruimten kunnen hieraan bijdragen. Bodemzorg speelt vandaag echter nog onvoldoende mee in de keuzes die burgers maken bij de aanleg, heraanleg, het gebruik en het onderhoud van hun tuin, voortuin, oprit, terras of koer.      De opdracht onderzoekt hoe burgers kunnen worden gestimuleerd en ondersteund om bodemvriendelijk te handelen. Binnen een concrete wijkcontext in Vlaanderen wordt minstens één relevant en meetbaar doelgedrag geselecteerd en wordt minstens één passende gedragsinterventie ontwikkeld, uitgevoerd en geëvalueerd.   "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "DKBUZA/TAR/2026/01",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "DKBUZA/TAR/2026/01",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Studie pilootproject gedragsinzichten Bodemzorg"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-31",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Studie pilootproject gedragsinzichten Bodemzorg "
+      }
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "DKBUZA/TAR/2026/01 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "5ca539cf-4fa3-41a0-985b-7ccecd751f88"
+   ],
+   "noticeSubType": "33",
+   "nutsCodes": [
+    "BE"
+   ],
+   "organisation": {
+    "organisationId": 5682,
+    "organisationNames": [
+     {
+      "language": "EN",
+      "text": "Departement Kanselarij en Buitenlandse Zaken"
+     },
+     {
+      "language": "DE",
+      "text": "Departement Kanselarij en Buitenlandse Zaken"
+     },
+     {
+      "language": "FR",
+      "text": "Departement Kanselarij en Buitenlandse Zaken"
+     },
+     {
+      "language": "NL",
+      "text": "Departement Kanselarij en Buitenlandse Zaken"
+     }
+    ],
+    "tree": "200003.200015.73.4640.5682"
+   },
+   "procedureId": "a5db959c-0b30-4a27-91f4-87ca572fcc02",
+   "publicationDate": "2026-12-31",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "DKBUZA/TAR/2026/01_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "cd17447f-550c-4cb3-ac60-43b5408c7477",
+   "publishedAt": [
+    "2026-12-31T00:00:45.049956"
+   ],
+   "referenceNumber": "DKBUZA/TAR/2026/01_pub01",
+   "sentAt": [
+    "2026-12-31T00:00:45.049956"
+   ],
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
   {
    "cpvAdditionalCodes": [
     {
-     "code": "31600000-2",
+     "code": "45315600-4",
      "descriptions": [
       {
        "language": "NL",
-       "text": "Elektrische uitrusting"
-      },
-      {
-       "language": "FR",
-       "text": "Matériel électrique"
-      },
-      {
-       "language": "DE",
-       "text": "Elektrische Ausrüstung"
+       "text": "Laagspanningsinstallaties"
       },
       {
        "language": "EN",
-       "text": "Electrical equipment and apparatus"
+       "text": "Low-voltage installation work"
+      },
+      {
+       "language": "DE",
+       "text": "Niederspannungsarbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Installations basse tension"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "31600000-2",
+    "code": "45315600-4",
     "descriptions": [
      {
       "language": "NL",
-      "text": "Elektrische uitrusting"
-     },
-     {
-      "language": "FR",
-      "text": "Matériel électrique"
-     },
-     {
-      "language": "DE",
-      "text": "Elektrische Ausrüstung"
+      "text": "Laagspanningsinstallaties"
      },
      {
       "language": "EN",
-      "text": "Electrical equipment and apparatus"
+      "text": "Low-voltage installation work"
+     },
+     {
+      "language": "DE",
+      "text": "Niederspannungsarbeiten"
+     },
+     {
+      "language": "FR",
+      "text": "Installations basse tension"
      }
     ]
    },
-   "dispatchDate": "2026-12-30",
+   "dispatchDate": "2026-12-31",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
-     },
-     {
       "language": "FR",
-      "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
+      "text": "Marché de travaux relatif à la mise en conformité ou au remplacement des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignement Secondaire (IPES) de Wavre, et l'Institut Provincial d'Enseignement Technique (IPET) de Nivelles (pack 7).  Le marché est divisé en trois (3) lots comme suit :  - Lot 1 « CPAR de La Hulpe (HUL_STN_020) ».  Lieu d’exécution : CPAR de La Hulpe - HUL_STN_020 - Site, rue Saint-Nicolas 17, 1310 La Hulpe.   Commentaire : Ce lot concerne la mise en conformité de 52 tableaux divisionnaires (TD) basse tension. Il concerne également le renouvellement de l’alimentation électrique du site à savoir le remplacement du câble BT ORES et l’éventuel renforcement du compteur, ainsi que le remplacement du câble BT qui alimente les TD extérieurs se trouvant sur le site.  - Lot 2 « IPES de Tubize (TUB_MONS_008) ».  Lieu d’exécution : IPES de Tubize - TUB_MONS_008 - Site, chaussée de Mons 243, 1480 Tubize.  Commentaire : Ce lot concerne la mise en conformité de 54 tableaux divisionnaires (TD) basse tension.  - Lot 3 « IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012) ».  Lieux d’exécution : 1. IPES de Wavre - WAV_BOHY_006_002 – Laboratoires, avenue Benoît Bohy 51, 1300 Wavre. 2. IPET de Nivelles - NIV_PAR_010_010 - Bâtiments 6-7-8 (cuisines), Rue du Paradis, 79a à 1400 Nivelles 3. IPET de Nivelles - NIV_PAR_010_011 - Bâtiment 9 (internat filles), Rue du Paradis, 79a à 1400 Nivelles 4. IPET de Nivelles - NIV_PAR_010_012 - Bâtiment 10 (internat garçons), Rue du Paradis, 79a à 1400 Nivelles.  Commentaire : Ce lot concerne la mise en conformité de 11 tableaux divisionnaires (TD) basse tension pour l'IPES de Wavre et de 33 pour l'IPET de Nivelles - NIV_PAR_010_010, NIV_PAR_010_011, NIV_PAR_010_012 - , soit un total de 44 tableaux divisionnaires (TD) basse tension pour ce lot.  Les tableaux divisionnaires (TD) visés par le présent marché sont dûment identifiés dans les annexes et métré récapitulatif joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point.  Remarques importantes :  1. Le pouvoir adjudicateur attire l’attention du soumissionnaire sur le fait que les bâtiments concernés par les travaux sont des établissements en activité. Il est donc nécessaire de planifier les travaux, et notamment les coupures de courant, qui devront être effectués, en concertation avec l’institution et le fonctionnaire dirigeant ou son délégué. La planification concertée, qui tiendra compte des contraintes visées dans le présent cahier des charges, est importante pour les institutions scolaires (lots 2 et 3) et primordiale pour le CPAR de La Hulpe (lot 1). Le CPAR de La Hulpe est un guichet unique sur le territoire brabançon wallon en matière d’analyses et de conseils agricoles, horticoles et environnementaux, au service des citoyens, des services publics et des professionnels du secteur. Ce centre réalise tout au long de l’année des analyses de sol, d'eaux, de produits agricoles, etc., et la moindre interruption d'électricité réduit à néant tout le travail d'analyse effectué en amont et encore en cours au moment de la coupure de même qu’elle pourrait endommager les appareils d’analyse.  2. Pour le lot 1 « CPAR de La Hulpe (HUL_STN_020) », il est à noter que l’ensemble des travaux et prestations nécessaires à l’exécution du marché ne pourront se faire uniquement que suivant les modalités et horaires suivants :     Bâtiment 020_002 (laboratoires d’analyses) : les vendredis, samedis, dimanches, lundis et jours fériés ;   TGBT alimentant les deux (2) bâtiments nomenclaturés 020_002 (laboratoires d’analyses) et 020_001 (bâtiment administratif) : les vendredis, samedis, dimanches, lundis et jours fériés ;   Bâtiment 020_001 (bâtiment administratif) : aucune restriction, sauf en ce qui concerne le TGBT visé ci-dessus ;   Le reste du site : aucune restriction.  Par ailleurs, l’exécution sur site visée dans la deuxième étape d’exécution du marché, définie au point III.2.2 « Etape n°2 couvrant les phases de commande et de livraison des fournitures, phase de fabrication des armoires ou platines, et phase d’installation et de raccordement des armoires ou platines (remplacement des tableaux) ou d’installation et de raccordement du nouveau matériel dans les tableaux existants (mise en conformité des tableaux) » du cahier des charges, ne peut être réalisée qu’entre le 1er avril et le 15 octobre de l’année d’exécution.  Enfin, l'adjudicataire confirme à l'institution et au fonctionnaire dirigeant ou son délégué les dates et heures précises de chaque intervention ainsi que son objet, au plus tard deux (2) semaines avant ladite intervention.   Les travaux et prestations, dont certains impliquent une coupure d’électricité, doivent donc être planifiés et répartis en fonction de ces contraintes spécifiques, ce qui peut avoir un impact sur le délai d’exécution global du marché.  3. Pour les lots 2 et 3, il est à noter que les coupures d’électricité nécessaires à l’exécution du marché (principalement pour les repérages, les installations et raccordements des armoires ou platines, les inspections et les réceptions par un SECT) ne pourront se faire uniquement que suivant les modalités et horaires suivants :  - Lot 2 « IPES de Tubize (TUB_MONS_008) » :   en-dehors des heures de cours, c’est-à-dire du lundi au vendredi avant 8h et après 16h30, le mercredi de 13h à 17h, durant les week-ends et jours fériés ainsi que pendant les congés scolaires de la Fédération Wallonie-Bruxelles ;   - Lot 3 « IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012) » :    IPES de Wavre - WAV_BOHY_006_002 – Laboratoires : en-dehors des heures de cours, c’est-à-dire du lundi au vendredi avant 8h et apr..."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "26/007 BIS BAT",
-    "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "26/007 BIS BAT",
+    "number": "PPP0HJ-824/5351/PBW 25_003",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "PPP0HJ-824/5351/PBW 25_003",
     "titles": [
      {
       "language": "FR",
-      "text": "Fourniture de matériel  électrique pour travaux en régie"
-     },
-     {
-      "language": "NL",
-      "text": "Levering van  elektriciteitsmaterialen  voor werken in regie"
+      "text": "Marché de travaux relatif à la mise en conformité des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignement Secondaire (IPES) de Wavre et l'Institut Provincial d'Enseignement Technique (IPET) de Nivelles (pack 7)."
      }
     ]
    },
-   "insertionDate": "2026-12-30",
+   "insertionDate": "2026-12-31",
    "lots": [
     {
      "descriptions": [
       {
-       "language": "NL",
-       "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
-      },
-      {
        "language": "FR",
-       "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
+       "text": "Ce lot concerne la mise en conformité de 52 installations basse tension dûment identifiées dans les annexes et métré joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point."
       }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
      ],
      "titles": [
       {
-       "language": "NL",
-       "text": "26/007 BIS BAT - 1"
-      },
+       "language": "FR",
+       "text": "CPAR de La Hulpe (HUL_STN_020)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
       {
        "language": "FR",
-       "text": "26/007 BIS BAT - 1"
+       "text": "Ce lot concerne la mise en conformité de 54 installations basse tension dûment identifiées dans les annexes et métré joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point."
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "IPES de Tubize (TUB_MONS_008)"
+      }
+     ]
+    },
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012)"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012)"
       }
      ]
     }
    ],
    "natures": [
-    "SUPPLIES"
+    "WORKS"
    ],
    "noticeIds": [
-    "63d944b0-f8ba-45b0-ad6d-cb1c4c1913fa"
+    "394c916c-d22b-4872-bae9-5c137bf61a03"
    ],
    "noticeSubType": "E4",
    "nutsCodes": [
-    "BE100"
+    "BE310"
    ],
    "organisation": {
-    "organisationId": 473,
+    "organisationId": 571,
     "organisationNames": [
      {
-      "language": "NL",
-      "text": "Anderlecht"
-     },
-     {
-      "language": "DE",
-      "text": "Anderlecht"
+      "language": "EN",
+      "text": "Province du Brabant wallon"
      },
      {
       "language": "FR",
-      "text": "Anderlecht"
+      "text": "Province du Brabant wallon"
      },
      {
-      "language": "EN",
-      "text": "Anderlecht"
+      "language": "DE",
+      "text": "Province du Brabant wallon"
+     },
+     {
+      "language": "NL",
+      "text": "Province du Brabant wallon"
      }
     ],
-    "tree": "200004.200021.473"
+    "tree": "200004.200020.571"
    },
-   "procedureId": "ecbfaf5b-4cd8-48b3-bc40-9961fcfd6e0a",
-   "publicationDate": "2026-12-30",
+   "procedureId": "15ddff4b-dbab-46cd-92b4-6a6bede940d8",
+   "publicationDate": "2026-12-31",
    "publicationLanguages": [
-    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "26/007 BIS BAT_pub01"
+    "PPP0HJ-824/5351/PBW 25_003_003"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "8c71f20c-ca7c-4a59-bb28-08fa7ffe645f",
+   "publicationWorkspaceId": "00fd0a62-b581-4f4b-961b-c539aa6c122f",
    "publishedAt": [
-    "2026-12-30T09:13:45.015962"
+    "2026-12-31T00:00:46.812984"
    ],
-   "referenceNumber": "26/007 BIS BAT_pub01",
+   "referenceNumber": "PPP0HJ-824/5351/PBW 25_003_003",
    "sentAt": [
-    "2026-12-30T09:13:45.015962"
+    "2026-12-31T00:00:46.812984"
    ],
    "tedPublished": false
   }
