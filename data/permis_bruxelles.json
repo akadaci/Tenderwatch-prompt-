@@ -1,12 +1,31 @@
 {
- "updated": "2026-12-30T03:01:41Z",
+ "updated": "2026-12-30T05:01:40Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 23,
- "kept": 2,
- "count": 408,
- "new_ids": [],
+ "received": 30,
+ "kept": 4,
+ "count": 410,
+ "new_ids": [
+  "nova-16/PU/2057698",
+  "nova-15/PU/2057569"
+ ],
  "records": [
+  {
+   "id": "nova-16/PU/2057698",
+   "source_type": "Permis",
+   "nom": "Permis d'urbanisme privé",
+   "lieu": "Parvis Chantecler 10b, 1180 Uccle",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='16/PU/2057698'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Demande de permis 16/PU/2057698 reçue le 2026-12-29 (urban.brussels, service NOVA), surface projetée 1111 m².",
+   "date_publication": "2026-12-29",
+   "notes": "Autorité : Uccle",
+   "first_seen": "2026-12-30T05:01:40Z"
+  },
   {
    "id": "nova-19/PU/2057635",
    "source_type": "Permis",
@@ -38,6 +57,22 @@
    "date_publication": "2026-12-28",
    "notes": "Autorité : Jette",
    "first_seen": "2026-12-29T13:01:46Z"
+  },
+  {
+   "id": "nova-15/PU/2057569",
+   "source_type": "Permis",
+   "nom": "Régularisation des affectations existantes : activité artisanale de fourniture et pose de menuiseries extérieures avec stockage, sans fabrication, espace commercial avec showroom et parking couvert in",
+   "lieu": "Rue Masui 139, 1030 Schaerbeek",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='15/PU/2057569'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Demande de permis 15/PU/2057569 reçue le 2026-12-27 (urban.brussels, service NOVA), surface projetée 530 m².",
+   "date_publication": "2026-12-27",
+   "notes": "Autorité : Schaerbeek",
+   "first_seen": "2026-12-30T05:01:40Z"
   },
   {
    "id": "nova-07/PU/2057564",
