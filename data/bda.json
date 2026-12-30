@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T18:02:14Z",
+ "updated": "2026-12-30T19:01:52Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 295,
- "kept": 103,
- "count": 5479,
+ "received": 296,
+ "kept": 104,
+ "count": 5480,
  "new_ids": [
-  "bda-d233368a-cfb6-4dc2-a320-be8f7f0881ff"
+  "bda-c4050b7b-e2e9-4a86-9e42-1ff1665e88f8"
  ],
  "records": [
   {
@@ -554,6 +554,27 @@
    "procedure": "0d4904ea-a821-41da-8e72-3d1d0b8d9664",
    "dossier": "Ecole Saint-Joseph - Central alarme et detection incendie",
    "first_seen": "2026-12-30T18:02:14Z"
+  },
+  {
+   "id": "bda-c4050b7b-e2e9-4a86-9e42-1ff1665e88f8",
+   "source_type": "BDA",
+   "nom": "Marché de travaux - Saint-Joseph Ohain - Renovation deux sites scolaires",
+   "lieu": "Brabant wallon",
+   "province": "Brabant wallon",
+   "mo": "Ecole mixte primaire et gardienne libre subventionée dite Ecole Saint-Joseph à Ohain- ASBL",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/c4050b7b-e2e9-4a86-9e42-1ff1665e88f8",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. 20250818 - Saint-Joseph Ohain - Renovation deux sites scolaires (attribution, sous-type eForms 29), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "45000000,45261000,45421000,45310000,45431000,45400000,45262660,45214000",
+   "ted_ref": "",
+   "notes": "Le présent marché de travaux, a pour objet tous fournitures, transports, main d’oeuvre et tous moyens nécessaires à l’exécution des travaux suivants : Rénovation, amélioration des chemins d’évacuation d’incendie et des techniques",
+   "procedure": "01156cc4-3b8c-4ecd-8cdb-a11a5ae168fb",
+   "dossier": "20250818 - Saint-Joseph Ohain - Renovation deux sites scolaires",
+   "first_seen": "2026-12-30T19:01:52Z"
   },
   {
    "id": "bda-c695cdea-2b2f-460d-b8ae-5444986c2070",
