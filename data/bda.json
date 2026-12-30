@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-30T17:01:42Z",
+ "updated": "2026-12-30T18:02:14Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 294,
- "kept": 102,
- "count": 5478,
+ "received": 295,
+ "kept": 103,
+ "count": 5479,
  "new_ids": [
-  "bda-d814dc1f-5c44-4ef4-95a1-bf171906df40",
-  "bda-df9496a8-4c7d-4bc2-bd9f-5159a9d13e5a"
+  "bda-d233368a-cfb6-4dc2-a320-be8f7f0881ff"
  ],
  "records": [
   {
@@ -534,6 +533,27 @@
    "procedure": "840284b4-e982-4884-9618-81efb2522ccf",
    "dossier": "CSC 26/044 BAT",
    "first_seen": "2026-12-30T17:01:42Z"
+  },
+  {
+   "id": "bda-d233368a-cfb6-4dc2-a320-be8f7f0881ff",
+   "source_type": "BDA",
+   "nom": "Saint-Joseph - Central alarme et detection incendie",
+   "lieu": "Brabant wallon",
+   "province": "Brabant wallon",
+   "mo": "Ecole mixte primaire et gardienne libre subventionée dite Ecole Saint-Joseph à Ohain- ASBL",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/d233368a-cfb6-4dc2-a320-be8f7f0881ff",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. Ecole Saint-Joseph - Central alarme et detection incendie (attribution, sous-type eForms E4), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "45312100",
+   "ted_ref": "",
+   "notes": "Remplacer la centrale d'alarme actuelle dans les bâtiments de première et maternelle par un sysème d'alarme et détection incendie conforme",
+   "procedure": "0d4904ea-a821-41da-8e72-3d1d0b8d9664",
+   "dossier": "Ecole Saint-Joseph - Central alarme et detection incendie",
+   "first_seen": "2026-12-30T18:02:14Z"
   },
   {
    "id": "bda-c695cdea-2b2f-460d-b8ae-5444986c2070",
