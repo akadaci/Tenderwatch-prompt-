@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301609
+  "totalCount": 301612
  },
  "types": [
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
@@ -127,7 +127,7 @@
     "organisationId": 5462,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Administration Communale de la Ville d'Arlon"
      },
      {
@@ -135,7 +135,7 @@
       "text": "Administration Communale de la Ville d'Arlon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Administration Communale de la Ville d'Arlon"
      },
      {
@@ -309,153 +309,154 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "45000000-7",
+     "code": "31600000-2",
      "descriptions": [
       {
-       "language": "DE",
-       "text": "Bauarbeiten"
+       "language": "NL",
+       "text": "Elektrische uitrusting"
       },
       {
        "language": "FR",
-       "text": "Travaux de construction"
+       "text": "Matériel électrique"
       },
       {
-       "language": "NL",
-       "text": "Bouwwerkzaamheden"
+       "language": "DE",
+       "text": "Elektrische Ausrüstung"
       },
       {
        "language": "EN",
-       "text": "Construction work"
+       "text": "Electrical equipment and apparatus"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "45000000-7",
+    "code": "31600000-2",
     "descriptions": [
      {
-      "language": "DE",
-      "text": "Bauarbeiten"
+      "language": "NL",
+      "text": "Elektrische uitrusting"
      },
      {
       "language": "FR",
-      "text": "Travaux de construction"
+      "text": "Matériel électrique"
      },
      {
-      "language": "NL",
-      "text": "Bouwwerkzaamheden"
+      "language": "DE",
+      "text": "Elektrische Ausrüstung"
      },
      {
       "language": "EN",
-      "text": "Construction work"
+      "text": "Electrical equipment and apparatus"
      }
     ]
    },
-   "dispatchDate": "2026-12-29",
+   "dispatchDate": "2026-12-30",
    "dossier": {
-    "accreditations": {
-     "D29": 1
-    },
+    "accreditations": {},
     "descriptions": [
      {
-      "language": "FR",
-      "text": "Le présent marché de travaux s'inscrit dans le projet de rénovation du service d'Endoscopie 3B-3C (Tripode – AP1 – ADJ5). Ce projet est divisé en six lots, qui font chacun l'objet d'un marché et d'une procédure de passation distincts. Le présent cahier spécial des charges porte exclusivement sur le lot 4 : - Lot 4 – Chapes et revêtements de sol. Les travaux des autres lots (lots 1, 2, 3, 5, 6) font l'objet de marchés distincts et ne relèvent pas du présent marché. L'ensemble des travaux des lots 1 à 6 est réalisé en deux phases successives et coordonnées, dans un hôpital en fonctionnement : phase I (aile 3B), précédée de la réalisation de deux sas, puis phase II (aile 3C). Le détail des travaux énuméré ci-dessus est repris dans les clauses techniques et le métré récapitulatif annexé au cahier spécial des charges. Il est expressément stipulé que l'adjudicataire doit exécuter les travaux suivant les règles de l'art. Les lieux d'exécution sont définis dans les documents d'exécution. Les accès au chantier sont les suivants : en phase I, exclusivement par l'extérieur, au départ du niveau +1, via un lift et un escalier de chantier placés en façade, mis en place et entretenus par le lot 2 ; en phase II, par l'intérieur de l'hôpital (entrée pompiers niveau 1B côté aile C, monte-charge de l'aile D), avec obligation d'utiliser des chariots bâchés approuvés par l'adjudicateur en dehors de la zone de chantier. L'implantation de principe des installations de chantier figure au plan d'installation de chantier joint au cahier spécial des charges ; ce plan est mis à jour sur la base des installations définitives et soumis à l'approbation de la Direction des Travaux. La logistique commune du chantier (lift et escalier de chantier, sanitaires, zone conteneurs au niveau +1, ouverture et fermeture du chantier, état des lieux par phase) est assurée par l'adjudicataire du lot 2. L'adjudicataire du présent lot l'utilise selon les modalités fixées par le fonctionnaire dirigeant."
-     }
-    ],
-    "enterpriseCategories": [
+      "language": "NL",
+      "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
+     },
      {
-      "categoryCode": "D29",
-      "levels": [
-       1
-      ]
+      "language": "FR",
+      "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
      }
     ],
+    "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "20261228 - Endoscopie - Lot 4",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "20261228 - Endoscopie - Lot 4",
+    "number": "26/007 BIS BAT",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "26/007 BIS BAT",
     "titles": [
      {
       "language": "FR",
-      "text": "Chapes et revêtements de sol "
+      "text": "Fourniture de matériel  électrique pour travaux en régie"
+     },
+     {
+      "language": "NL",
+      "text": "Levering van  elektriciteitsmaterialen  voor werken in regie"
      }
     ]
    },
-   "insertionDate": "2026-12-29",
+   "insertionDate": "2026-12-30",
    "lots": [
     {
      "descriptions": [
       {
+       "language": "NL",
+       "text": "Voorwerp van de leveringen: het leveren van elektriciteitsmaterialen volgens inventaris.      De duur van de opdracht bedraagt 1 jaar vanaf de sluiting van de opdracht. Deze opdracht is 1 keer  verlengbaar en duurt dus maximum 2 jaar conform artikel 57 van de Wet van 17 juni 2016.      De aanbestedende overheid doet een beroep of de zogenoemde \"stockopdracht\" omdat zij noch de  behoeften, noch het tijdstip waarop die zich zullen voordoen nauwkeurig kan bepalen.      De opdracht zal dus worden uitgevoerd op basis van gedeeltelijke bestellingen naargelang de  behoeften van de aanbestedende overheid. De maximale hoeveelheden die tijdens de loop van de  opdracht kunnen worden geplaatst, zijn ter informatie vermeld in V.H. in de samenvattende meetstaat  zonder dat deze hoeveelheden vertegenwoordigen die een vaste verbintenis vanwege de aanbesteder  zouden inhouden.      Dit heeft als gevolg dat als de opdrachtgever er geen meer nodig heeft, hij zich het recht behoudt  geen bestelling meer te plaatsen tijdens de periode van deze opdracht. Bij bestellingen van kleinere  hoeveelheden kan de opdrachtnemer in geen geval aanspraak maken op een schadevergoeding      De inschrijver wordt per aangetekende brief in kennis gesteld van de gunning van de opdracht. Elke  bestelling zal de omvang bepalen van de uit te voeren leveringen.      Leveringsplaats: Dienst Gebouwen en Huisvesting, Transvaalstraat 21 te 1070 Anderlecht, of afhaling  door een gemandateerd lid van het personeel in uw magazijnen. "
+      },
+      {
        "language": "FR",
-       "text": "Le présent marché de travaux s'inscrit dans le projet de rénovation du service d'Endoscopie 3B-3C (Tripode – AP1 – ADJ5). Ce projet est divisé en six lots, qui font chacun l'objet d'un marché et d'une procédure de passation distincts. Le présent cahier spécial des charges porte exclusivement sur le lot 4 : - Lot 4 – Chapes et revêtements de sol. Les travaux des autres lots (lots 1, 2, 3, 5, 6) font l'objet de marchés distincts et ne relèvent pas du présent marché. L'ensemble des travaux des lots 1 à 6 est réalisé en deux phases successives et coordonnées, dans un hôpital en fonctionnement : phase I (aile 3B), précédée de la réalisation de deux sas, puis phase II (aile 3C). Le détail des travaux énuméré ci-dessus est repris dans les clauses techniques et le métré récapitulatif annexé au cahier spécial des charges. Il est expressément stipulé que l'adjudicataire doit exécuter les travaux suivant les règles de l'art. Les lieux d'exécution sont définis dans les documents d'exécution. Les accès au chantier sont les suivants : en phase I, exclusivement par l'extérieur, au départ du niveau +1, via un lift et un escalier de chantier placés en façade, mis en place et entretenus par le lot 2 ; en phase II, par l'intérieur de l'hôpital (entrée pompiers niveau 1B côté aile C, monte-charge de l'aile D), avec obligation d'utiliser des chariots bâchés approuvés par l'adjudicateur en dehors de la zone de chantier. L'implantation de principe des installations de chantier figure au plan d'installation de chantier joint au cahier spécial des charges ; ce plan est mis à jour sur la base des installations définitives et soumis à l'approbation de la Direction des Travaux. La logistique commune du chantier (lift et escalier de chantier, sanitaires, zone conteneurs au niveau +1, ouverture et fermeture du chantier, état des lieux par phase) est assurée par l'adjudicataire du lot 2. L'adjudicataire du présent lot l'utilise selon les modalités fixées par le fonctionnaire dirigeant."
+       "text": "Objet des fournitures : fourniture de matériel électrique suivant inventaire      La durée du marché est de 1 an à partir de la conclusion du marché et reconductible 1 fois, soit une  durée totale de marché maximum de 2 ans et ce conformément à l’article 57 de la Loi du 17 juin  2016.      Le pouvoir adjudicateur recourt à la technique dite « stock » car il n’est pas à même de déterminer ses  besoins avec précision, ni le moment où ceux-ci se présenteront.      Le marché sera donc exécuté sur base de commandes partielles suivant les besoins du pouvoir  adjudicateur.  Les quantités maximales qui pourraient être commandées durant la durée du marché sont  précisées à titre indicatif en QP dans le métré récapitulatif sans que ces quantités ne représentent pour  autant des quantités faisant l’objet d’un engagement ferme de la part de l’adjudicateur.      Ceci a pour conséquence que si l'adjudicateur n'en avait plus besoin, il se confère le droit de ne plus  engager de commande durant la période prévue par ledit marché. La commande de quantités inférieures  ne pourra en aucun cas donner lieu à des indemnités dans le chef de l’adjudicataire.      L’attribution du marché sera notifiée par lettre recommandée. Chaque commande déterminera l’étendue  des fournitures à livrer.      Lieu de livraison: Administration communale d'Anderlecht, rue du Transvaal 21 à 1070 Anderlecht ou  à enlever par un membre du personnel mandaté dans vos magasins. "
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
+       "language": "NL",
+       "text": "26/007 BIS BAT - 1"
+      },
+      {
        "language": "FR",
-       "text": "20261228 - Endoscopie - Lot 4 - 1"
+       "text": "26/007 BIS BAT - 1"
       }
      ]
     }
    ],
    "natures": [
-    "WORKS"
+    "SUPPLIES"
    ],
    "noticeIds": [
-    "76440998-394d-441e-ad0a-83cabf7865aa"
+    "63d944b0-f8ba-45b0-ad6d-cb1c4c1913fa"
    ],
-   "noticeSubType": "16",
+   "noticeSubType": "E4",
    "nutsCodes": [
-    "BE329"
+    "BE100"
    ],
    "organisation": {
-    "organisationId": 907,
+    "organisationId": 473,
     "organisationNames": [
      {
-      "language": "FR",
-      "text": "C.H.U. Tivoli"
+      "language": "NL",
+      "text": "Anderlecht"
      },
      {
       "language": "DE",
-      "text": "C.H.U. Tivoli"
+      "text": "Anderlecht"
+     },
+     {
+      "language": "FR",
+      "text": "Anderlecht"
      },
      {
       "language": "EN",
-      "text": "C.H.U. Tivoli"
-     },
-     {
-      "language": "NL",
-      "text": "C.H.U. Tivoli"
+      "text": "Anderlecht"
      }
     ],
-    "tree": "200004.200027.907"
+    "tree": "200004.200021.473"
    },
-   "procedureId": "b52f8469-ac31-4389-9af3-29685ebc444d",
-   "publicationDate": "2026-12-29",
+   "procedureId": "ecbfaf5b-4cd8-48b3-bc40-9961fcfd6e0a",
+   "publicationDate": "2026-12-30",
    "publicationLanguages": [
+    "NL",
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "20261228 - Endoscopie - Lot 4_pub01"
+    "26/007 BIS BAT_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "58c5330f-24dd-4121-af9f-13af2b433887",
+   "publicationWorkspaceId": "8c71f20c-ca7c-4a59-bb28-08fa7ffe645f",
    "publishedAt": [
-    "2026-12-29T11:01:45.024732"
+    "2026-12-30T09:13:45.015962"
    ],
-   "referenceNumber": "20261228 - Endoscopie - Lot 4_pub01",
+   "referenceNumber": "26/007 BIS BAT_pub01",
    "sentAt": [
-    "2026-12-29T11:01:45.024732"
+    "2026-12-30T09:13:45.015962"
    ],
-   "tedPublished": false,
-   "vaultSubmissionDeadline": "2027-02-11T12:00:00"
+   "tedPublished": false
   }
  ],
  "exemple_attribution": [
@@ -556,7 +557,7 @@
     "organisationId": 5462,
     "organisationNames": [
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Administration Communale de la Ville d'Arlon"
      },
      {
@@ -564,7 +565,7 @@
       "text": "Administration Communale de la Ville d'Arlon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Administration Communale de la Ville d'Arlon"
      },
      {
