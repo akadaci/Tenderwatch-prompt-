@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T15:02:06Z",
+ "updated": "2026-12-30T17:01:42Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 292,
- "kept": 100,
- "count": 5476,
+ "received": 294,
+ "kept": 102,
+ "count": 5478,
  "new_ids": [
-  "bda-a862e9ab-69fe-4f3e-9727-5764351cece6",
-  "bda-3bbfe7a5-abcf-406c-b0bb-a0ca2bb81265"
+  "bda-d814dc1f-5c44-4ef4-95a1-bf171906df40",
+  "bda-df9496a8-4c7d-4bc2-bd9f-5159a9d13e5a"
  ],
  "records": [
   {
@@ -492,6 +492,48 @@
    "procedure": "a7856615-beae-40e9-b657-5a2d908c997e",
    "dossier": "PPP0F2-731/6159/2026-731",
    "first_seen": "2026-12-30T15:02:06Z"
+  },
+  {
+   "id": "bda-d814dc1f-5c44-4ef4-95a1-bf171906df40",
+   "source_type": "BDA",
+   "nom": "Travaux de remise en peinture des façades extérieures de l'église de Maissin",
+   "lieu": "Luxembourg (prov.)",
+   "province": "Luxembourg (prov.)",
+   "mo": "Paliseul",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/d814dc1f-5c44-4ef4-95a1-bf171906df40",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. PPP0AS-1786/6152/831-2026 (attribution, sous-type eForms E4), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "45442100",
+   "ted_ref": "",
+   "notes": "Travaux de remise en peinture des façades extérieures de l'église de Maissin",
+   "procedure": "834c7dc7-4d68-4df4-8031-37487958ab28",
+   "dossier": "PPP0AS-1786/6152/831-2026",
+   "first_seen": "2026-12-30T17:01:42Z"
+  },
+  {
+   "id": "bda-df9496a8-4c7d-4bc2-bd9f-5159a9d13e5a",
+   "source_type": "BDA",
+   "nom": "Aménagement d’un local sanitaire à l’école d’enseignement spécialisé « Les Acacias » Place Séverine 1 à 1070 Anderlecht.",
+   "lieu": "Bruxelles",
+   "province": "Bruxelles",
+   "mo": "Anderlecht",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/df9496a8-4c7d-4bc2-bd9f-5159a9d13e5a",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. CSC 26/044 BAT (attribution, sous-type eForms E4), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "45330000",
+   "ted_ref": "",
+   "notes": "Aménagement d’un local sanitaire à l’école d’enseignement spécialisé « Les Acacias » à 1070 Anderlecht",
+   "procedure": "840284b4-e982-4884-9618-81efb2522ccf",
+   "dossier": "CSC 26/044 BAT",
+   "first_seen": "2026-12-30T17:01:42Z"
   },
   {
    "id": "bda-c695cdea-2b2f-460d-b8ae-5444986c2070",
