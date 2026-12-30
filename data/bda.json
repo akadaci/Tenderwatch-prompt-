@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-30T11:01:48Z",
+ "updated": "2026-12-30T13:01:46Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 276,
+ "received": 284,
  "kept": 98,
  "count": 5474,
- "new_ids": [
-  "bda-1f0f8e7f-42ac-4d8c-9c9f-59906edc96c1",
-  "bda-622086ee-092d-4017-a4cf-50b3a055a654",
-  "bda-d68476d6-7400-48b1-8703-05df964dea5b",
-  "bda-b9f8bbfc-47ac-4751-a4c3-d652b90e19c3",
-  "bda-bfe2846c-6ebc-455f-8d0d-91f0e39517fc"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "bda-8ebb1771-f6b9-4cd9-bfe1-9a84b5f063a7",
@@ -432,6 +426,27 @@
    "procedure": "aa9bd0e0-1c18-4dd1-b943-667e9e715fbd",
    "dossier": "PPP0OQ-2783/6708/2023/0488/02",
    "first_seen": "2026-12-30T11:01:48Z"
+  },
+  {
+   "id": "bda-436dc0c2-bff8-484c-a342-eae1489e1eed",
+   "source_type": "BDA",
+   "nom": "Renovatie Ontmoetingscentrum Meensel-Kiezegem",
+   "lieu": "Brabant flamand",
+   "province": "Brabant flamand",
+   "mo": "Tielt-Winge",
+   "etape": 4,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/436dc0c2-bff8-484c-a342-eae1489e1eed",
+   "verif": "vérifié",
+   "verif_date": "2026-12-30",
+   "preuve": "Bulletin des Adjudications, réf. PPP0IT-1088/6308/2026/954 (avis de marché, sous-type eForms 16), publié le 2026-12-30.",
+   "date_publication": "2026-12-30",
+   "cpv": "45000000,45262700,45210000",
+   "ted_ref": "",
+   "notes": "Renovatie Ontmoetingscentrum Meensel-Kiezegem",
+   "procedure": "23ce3711-254f-410b-b326-bf7b126b27f6",
+   "dossier": "PPP0IT-1088/6308/2026/954",
+   "first_seen": "2026-12-29T17:01:48Z"
   },
   {
    "id": "bda-c695cdea-2b2f-460d-b8ae-5444986c2070",
@@ -1271,27 +1286,6 @@
    "notes": "Restauration de la tour romane de l'Eglise Saint Michel de Gerpinnes",
    "procedure": "2e1c0a5a-212b-4954-ae8c-c94a41546ad5",
    "dossier": "PPP05B-1073/4077/20211073",
-   "first_seen": "2026-12-29T17:01:48Z"
-  },
-  {
-   "id": "bda-436dc0c2-bff8-484c-a342-eae1489e1eed",
-   "source_type": "BDA",
-   "nom": "Renovatie Ontmoetingscentrum Meensel-Kiezegem",
-   "lieu": "Brabant flamand",
-   "province": "Brabant flamand",
-   "mo": "Tielt-Winge",
-   "etape": 4,
-   "sur_ted": false,
-   "source": "https://www.publicprocurement.be/publication-workspaces/436dc0c2-bff8-484c-a342-eae1489e1eed",
-   "verif": "vérifié",
-   "verif_date": "2026-12-30",
-   "preuve": "Bulletin des Adjudications, réf. PPP0IT-1088/6308/2026/954 (avis de marché, sous-type eForms 16), publié le 2026-12-29.",
-   "date_publication": "2026-12-29",
-   "cpv": "45000000,45262700,45210000",
-   "ted_ref": "",
-   "notes": "Renovatie Ontmoetingscentrum Meensel-Kiezegem",
-   "procedure": "23ce3711-254f-410b-b326-bf7b126b27f6",
-   "dossier": "PPP0IT-1088/6308/2026/954",
    "first_seen": "2026-12-29T17:01:48Z"
   },
   {

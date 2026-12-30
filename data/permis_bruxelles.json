@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T11:01:53Z",
+ "updated": "2026-12-30T13:01:51Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 30,
+ "received": 32,
  "kept": 4,
  "count": 410,
  "new_ids": [],
@@ -10,7 +10,7 @@
   {
    "id": "nova-16/PU/2057698",
    "source_type": "Permis",
-   "nom": "Permis d'urbanisme privé",
+   "nom": "refermer au rez-de-chaussée un espace sous bâtiment afin de créer un bureau supplémentaire pour un(e) assistant(e) social(e)",
    "lieu": "Parvis Chantecler 10b, 1180 Uccle",
    "type": "Permis d'urbanisme privé",
    "mo": "",
