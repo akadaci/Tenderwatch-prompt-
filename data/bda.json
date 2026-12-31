@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T11:02:22Z",
+ "updated": "2026-12-31T13:01:53Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
- "received": 330,
- "kept": 111,
- "count": 5486,
+ "received": 334,
+ "kept": 113,
+ "count": 5488,
  "new_ids": [
-  "bda-e9c5751c-7696-45b4-8304-0f86393afdb8",
-  "bda-6fa229a8-6b46-4de4-8110-54e9c5dbf605"
+  "bda-1056b816-52ec-4ea1-a5ee-50e11d4d2e88",
+  "bda-59e41955-40c4-482f-9856-473a36a98f78"
  ],
  "records": [
   {
@@ -156,6 +156,48 @@
    "procedure": "6f49bedc-2c42-41db-856c-bcb4d59aefda",
    "dossier": "PPP09F-1606/6020/2026-004",
    "first_seen": "2026-12-31T11:02:22Z"
+  },
+  {
+   "id": "bda-1056b816-52ec-4ea1-a5ee-50e11d4d2e88",
+   "source_type": "BDA",
+   "nom": "Travaux de marquage routier par entreprise externe dans l'entité de la Ville de CHIMAY - N ° projet 20260088",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Chimay",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/1056b816-52ec-4ea1-a5ee-50e11d4d2e88",
+   "verif": "vérifié",
+   "verif_date": "2026-12-31",
+   "preuve": "Bulletin des Adjudications, réf. PPP09F-1653/6070/2026-048 (attribution, sous-type eForms E4), publié le 2026-12-31.",
+   "date_publication": "2026-12-31",
+   "cpv": "45233221",
+   "ted_ref": "",
+   "notes": "Travaux de marquage routier par entreprise externe dans l'entité de la Ville de CHIMAY - N ° projet 20260088",
+   "procedure": "684a1d1a-72d0-43d2-bdb9-5517ae17a5f9",
+   "dossier": "PPP09F-1653/6070/2026-048",
+   "first_seen": "2026-12-31T13:01:53Z"
+  },
+  {
+   "id": "bda-59e41955-40c4-482f-9856-473a36a98f78",
+   "source_type": "BDA",
+   "nom": "Travaux de tarmac 2026 - Fourniture et pose d'asphalte sur le territoire de la Ville de CHIMAY",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Chimay",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/59e41955-40c4-482f-9856-473a36a98f78",
+   "verif": "vérifié",
+   "verif_date": "2026-12-31",
+   "preuve": "Bulletin des Adjudications, réf. PPP09F-2304/6109/2026-077 (attribution, sous-type eForms E4), publié le 2026-12-31.",
+   "date_publication": "2026-12-31",
+   "cpv": "45233140",
+   "ted_ref": "",
+   "notes": "Travaux de tarmac 2026 - Fourniture et pose d'asphalte sur le territoire de la Ville de CHIMAY",
+   "procedure": "82374ea9-8e38-4958-8833-cadba4951ade",
+   "dossier": "PPP09F-2304/6109/2026-077",
+   "first_seen": "2026-12-31T13:01:53Z"
   },
   {
    "id": "bda-8ebb1771-f6b9-4cd9-bfe1-9a84b5f063a7",
