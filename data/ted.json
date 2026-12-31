@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:01:24Z",
+ "updated": "2026-12-31T05:01:32Z",
  "source": "TED API v3",
  "fields": [
   "publication-number",
@@ -23,11 +23,7 @@
  "received": 190,
  "kept": 46,
  "count": 1949,
- "new_ids": [
-  "ted-911770-2026",
-  "ted-911843-2026",
-  "ted-912439-2026"
- ],
+ "new_ids": [],
  "records": [
   {
    "id": "ted-911770-2026",

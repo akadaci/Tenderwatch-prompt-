@@ -1,8 +1,10 @@
 {
  "meta": {
-  "totalCount": 301654
+  "totalCount": 301675
  },
  "types": [
+  "ACTIVE|10|['SUPPLIES', 'WORKS']",
+  "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES', 'SERVICES']",
@@ -15,8 +17,10 @@
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['SERVICES']",
+  "ACTIVE|30|['SUPPLIES', 'SERVICES']",
   "ACTIVE|30|['SUPPLIES', 'WORKS']",
   "ACTIVE|30|['SUPPLIES']",
+  "ACTIVE|30|['WORKS']",
   "ACTIVE|33|['SERVICES', 'SUPPLIES']",
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
@@ -179,7 +183,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Province du Brabant wallon"
      },
      {
@@ -187,7 +191,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Province du Brabant wallon"
      }
     ],
@@ -316,11 +320,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
@@ -638,7 +642,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Province du Brabant wallon"
      },
      {
@@ -646,7 +650,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Province du Brabant wallon"
      }
     ],

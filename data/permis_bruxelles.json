@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-31T03:01:40Z",
+ "updated": "2026-12-31T05:01:50Z",
  "source": "urban.brussels NOVA (WFS)",
  "days_back": 3,
- "received": 27,
- "kept": 3,
- "count": 410,
- "new_ids": [],
+ "received": 34,
+ "kept": 4,
+ "count": 411,
+ "new_ids": [
+  "nova-07/PU/2057763"
+ ],
  "records": [
+  {
+   "id": "nova-07/PU/2057763",
+   "source_type": "Permis",
+   "nom": "Création de Studios (4) pour hébergement touristique dans un immeuble de commerce",
+   "lieu": "Avenue Wielemans Ceuppens 96, 1190 Forest",
+   "type": "Permis d'urbanisme privé",
+   "mo": "",
+   "etape": 1,
+   "source": "https://geoservices-vector.irisnet.be/geoserver/Nova/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=Nova:PlanningPermits&outputFormat=application/json&cql_filter=novaReference='07/PU/2057763'",
+   "verif": "vérifié",
+   "verif_date": "2026-12-31",
+   "preuve": "Demande de permis 07/PU/2057763 reçue le 2026-12-30 (urban.brussels, service NOVA).",
+   "date_publication": "2026-12-30",
+   "notes": "Autorité : Forest",
+   "first_seen": "2026-12-31T05:01:50Z"
+  },
   {
    "id": "nova-16/PU/2057698",
    "source_type": "Permis",
