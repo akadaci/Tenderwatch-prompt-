@@ -5,20 +5,15 @@
  "types": [
   "ACTIVE|10|['SUPPLIES', 'WORKS']",
   "ACTIVE|10|['SUPPLIES']",
-  "ACTIVE|16|['SERVICES', 'SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
-  "ACTIVE|16|['SUPPLIES', 'SERVICES']",
   "ACTIVE|16|['SUPPLIES']",
   "ACTIVE|16|['WORKS']",
-  "ACTIVE|17|['SUPPLIES']",
   "ACTIVE|17|['WORKS']",
-  "ACTIVE|21|['SERVICES']",
   "ACTIVE|29|['SERVICES']",
   "ACTIVE|29|['SUPPLIES']",
   "ACTIVE|29|['WORKS']",
   "ACTIVE|30|['SERVICES']",
   "ACTIVE|30|['SUPPLIES', 'SERVICES']",
-  "ACTIVE|30|['SUPPLIES', 'WORKS']",
   "ACTIVE|30|['SUPPLIES']",
   "ACTIVE|30|['WORKS']",
   "ACTIVE|33|['SERVICES', 'SUPPLIES']",
@@ -27,11 +22,8 @@
   "ACTIVE|34|['SERVICES']",
   "ACTIVE|E3|['SERVICES']",
   "ACTIVE|E3|['SUPPLIES']",
-  "ACTIVE|E4|['SERVICES', 'SUPPLIES']",
   "ACTIVE|E4|['SERVICES', 'WORKS']",
   "ACTIVE|E4|['SERVICES']",
-  "ACTIVE|E4|['SUPPLIES', 'SERVICES']",
-  "ACTIVE|E4|['SUPPLIES', 'WORKS']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
  ],
@@ -133,11 +125,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
@@ -318,7 +310,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Province du Brabant wallon"
      },
      {
@@ -326,7 +318,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Province du Brabant wallon"
      }
     ],
@@ -455,11 +447,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
@@ -592,11 +584,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
