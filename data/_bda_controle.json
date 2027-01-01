@@ -310,7 +310,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Province du Brabant wallon"
      },
      {
@@ -318,7 +318,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Province du Brabant wallon"
      }
     ],
@@ -447,11 +447,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
