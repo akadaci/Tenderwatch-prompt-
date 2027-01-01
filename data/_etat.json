@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:01:29Z",
+ "updated": "2027-01-01T07:02:00Z",
  "days_back": 3,
  "sources": {
   "TED": {
@@ -14,7 +14,7 @@
   },
   "Permis Bruxelles": {
    "ok": true,
-   "new": 1,
+   "new": 0,
    "echecs_suite": 0
   }
  },
