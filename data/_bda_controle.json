@@ -27,6 +27,175 @@
   {
    "cpvAdditionalCodes": [
     {
+     "code": "71200000-0",
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Dienstverlening op het gebied van architectuur en dergelijke"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Architekturbüros"
+      },
+      {
+       "language": "EN",
+       "text": "Architectural and related services"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'architecture"
+      }
+     ]
+    },
+    {
+     "code": "71240000-2",
+     "descriptions": [
+      {
+       "language": "EN",
+       "text": "Architectural, engineering and planning services"
+      },
+      {
+       "language": "DE",
+       "text": "Dienstleistungen von Architektur- und Ingenieurbüros sowie planungsbezogene Leistungen"
+      },
+      {
+       "language": "FR",
+       "text": "Services d'architecture, d'ingénierie et de planification"
+      },
+      {
+       "language": "NL",
+       "text": "Dienstverlening op het gebied van architectuur, bouwkunde en planning"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "71200000-0",
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Dienstverlening op het gebied van architectuur en dergelijke"
+     },
+     {
+      "language": "DE",
+      "text": "Dienstleistungen von Architekturbüros"
+     },
+     {
+      "language": "EN",
+      "text": "Architectural and related services"
+     },
+     {
+      "language": "FR",
+      "text": "Services d'architecture"
+     }
+    ]
+   },
+   "dispatchDate": "2027-01-02",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "NL",
+      "text": "Met het oog op een optimale en duurzame verankering in de Zonhovense gemeenschap wenst Katholiek Basisonderwijs Zonhoven de infrastructuur van Vrije Lagere School De Zonnewijzer te optimaliseren. Het voorwerp omvat de volledige architectuuropdracht (studie, ontwerp, stedenbouwkundige  en andere vergunningsaanvragen, aanbestedingsdossier en werfopvolging) voor de realisatie van een multifunctioneel centrum en een polyvalente zaal. Deze wordt aangevuld met de opdracht stabiliteit, speciale technieken, veiligheidscoördinatie en EPB.  "
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "AANVLDZ_2026",
+    "procurementProcedureType": "OPEN",
+    "referenceNumber": "AANVLDZ_2026",
+    "titles": [
+     {
+      "language": "NL",
+      "text": "Aanstelling van een architect voor een studie- en ontwerpopdracht betreffende de nieuwbouw van een multifunctioneel centrum en een polyvalente zaal, ten gunste van de Vrije Lagere School De Zonnewijzer"
+     }
+    ]
+   },
+   "insertionDate": "2026-12-01",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "NL",
+       "text": "Aanstelling van een architect voor een studie- en ontwerpopdracht betreffende de nieuwbouw van een multifunctioneel centrum en een polyvalente zaal, ten gunste van de Vrije Lagere School De Zonnewijzer                              (vestiging Kleine Hemmenweg 2, 3520 Zonhoven)"
+      }
+     ],
+     "reservedExecution": [
+      "NO"
+     ],
+     "reservedParticipation": [
+      "NONE"
+     ],
+     "titles": [
+      {
+       "language": "NL",
+       "text": "AANVLDZ_2026 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "SERVICES"
+   ],
+   "noticeIds": [
+    "4949472c-1669-42d8-8a8a-86cd289c7e03",
+    "d9739c65-6c3a-4acf-a244-baaf909e113f",
+    "79630ff7-7c32-4a53-b04b-c7c33367c428"
+   ],
+   "noticeSubType": "16",
+   "nutsCodes": [
+    "BE224"
+   ],
+   "organisation": {
+    "organisationId": 4257,
+    "organisationNames": [
+     {
+      "language": "DE",
+      "text": "Katholieke Basisscholen Zonhoven"
+     },
+     {
+      "language": "FR",
+      "text": "Katholieke Basisscholen Zonhoven"
+     },
+     {
+      "language": "NL",
+      "text": "Katholieke Basisscholen Zonhoven"
+     },
+     {
+      "language": "EN",
+      "text": "Katholieke Basisscholen Zonhoven"
+     }
+    ],
+    "tree": "200004.200026.4257"
+   },
+   "procedureId": "c4df5fd8-6ee6-4b4d-9c2e-a271fb4ac388",
+   "publicationDate": "2027-01-02",
+   "publicationLanguages": [
+    "NL"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "AANVLDZ_2026_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "72104c4b-ff65-41c6-8a63-c22e6ec28284",
+   "publishedAt": [
+    "2026-12-01T10:30:45.371018",
+    "2026-12-15T09:53:45.018509",
+    "2027-01-02T10:37:45.018639"
+   ],
+   "referenceNumber": "AANVLDZ_2026_pub01",
+   "sentAt": [
+    "2026-12-01T10:30:45.371018",
+    "2026-12-15T09:53:45.018509",
+    "2027-01-02T10:37:45.018639"
+   ],
+   "tedPublished": false,
+   "vaultSubmissionDeadline": "2027-02-25T11:00:00"
+  },
+  {
+   "cpvAdditionalCodes": [
+    {
      "code": "79952000-2",
      "descriptions": [
       {
@@ -121,11 +290,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
@@ -306,7 +475,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "NL",
+      "language": "FR",
       "text": "Province du Brabant wallon"
      },
      {
@@ -314,7 +483,7 @@
       "text": "Province du Brabant wallon"
      },
      {
-      "language": "FR",
+      "language": "NL",
       "text": "Province du Brabant wallon"
      }
     ],
@@ -337,147 +506,6 @@
    "referenceNumber": "PPP0HJ-824/5351/PBW 25_003_003",
    "sentAt": [
     "2026-12-31T00:00:46.812984"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "79300000-7",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Markt- en economieonderzoek, enquêtes en statistieken"
-      },
-      {
-       "language": "EN",
-       "text": "Market and economic research, polling and statistics"
-      },
-      {
-       "language": "DE",
-       "text": "Markt- und Wirtschaftsforschung, Umfragen und Statistiken"
-      },
-      {
-       "language": "FR",
-       "text": "Études de marché et recherche économique, sondages et statistiques"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "79300000-7",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Markt- en economieonderzoek, enquêtes en statistieken"
-     },
-     {
-      "language": "EN",
-      "text": "Market and economic research, polling and statistics"
-     },
-     {
-      "language": "DE",
-      "text": "Markt- und Wirtschaftsforschung, Umfragen und Statistiken"
-     },
-     {
-      "language": "FR",
-      "text": "Études de marché et recherche économique, sondages et statistiques"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-31",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "VITO schrijft een aanbesteding uit om een ondernemer te selecteren dat gespecialiseerd is in deliberatieve democratie en dat belast wordt met de volledige organisatie en begeleiding van deze burgeroverleg. Het contract omvat alle diensten die nodig zijn voor de samenstelling van het panel, het ontwerpen van de pedagogische sessies, het voorbereiden van de logistiek en de begeleiding ervan, en het opstellen van op te leveren documentatie."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP04G-1358/6638/1358",
-    "procurementProcedureType": "S_NEG_W_CALL_24_81",
-    "referenceNumber": "PPP04G-1358/6638/1358",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "Organisatie van een Burgerraad voor de studie van socio-pychologische factoren in het kader van de ondersteuning van het klimaatbeleid tot 2050"
-     }
-    ]
-   },
-   "insertionDate": "2026-12-31",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "VITO schrijft een aanbesteding uit om een ondernemer te selecteren dat gespecialiseerd is in deliberatieve democratie en dat belast wordt met de volledige organisatie en begeleiding van deze burgeroverleg. Het contract omvat alle diensten die nodig zijn voor de samenstelling van het panel, het ontwerpen van de pedagogische sessies, het voorbereiden van de logistiek en de begeleiding ervan, en het opstellen van op te leveren documentatie."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "Organisatie van een Burgerraad voor de studie van socio-pychologische factoren in het kader van de ondersteuning van het klimaatbeleid tot 2050"
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "0a77093c-c434-4a5c-912f-00049502e549"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE213"
-   ],
-   "organisation": {
-    "organisationId": 5690,
-    "organisationNames": [
-     {
-      "language": "DE",
-      "text": "VITO"
-     },
-     {
-      "language": "FR",
-      "text": "VITO"
-     },
-     {
-      "language": "NL",
-      "text": "VITO"
-     },
-     {
-      "language": "EN",
-      "text": "VITO"
-     }
-    ],
-    "tree": "200003.200015.73.4641.5690"
-   },
-   "procedureId": "6f6a0e99-8470-4ebd-942e-e73c508ab183",
-   "publicationDate": "2026-12-31",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP04G-1358/6638/1358_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "18cebaa4-81d5-4f98-a41d-c170c219bd03",
-   "publishedAt": [
-    "2026-12-31T00:00:46.084569"
-   ],
-   "referenceNumber": "PPP04G-1358/6638/1358_002",
-   "sentAt": [
-    "2026-12-31T00:00:46.084569"
    ],
    "tedPublished": false
   }
@@ -580,11 +608,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
