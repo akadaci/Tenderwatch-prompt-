@@ -1,11 +1,13 @@
 {
- "updated": "2027-01-02T13:01:26Z",
+ "updated": "2027-01-02T15:01:31Z",
  "source": "Bulletin des Adjudications (e-Procurement)",
  "days_back": 3,
  "received": 91,
  "kept": 30,
- "count": 5488,
- "new_ids": [],
+ "count": 5489,
+ "new_ids": [
+  "bda-1dedbe2c-cb66-4644-8059-ea86aaafdf64"
+ ],
  "records": [
   {
    "id": "bda-72104c4b-ff65-41c6-8a63-c22e6ec28284",
@@ -27,6 +29,27 @@
    "procedure": "c4df5fd8-6ee6-4b4d-9c2e-a271fb4ac388",
    "dossier": "AANVLDZ_2026",
    "first_seen": "2026-12-01T11:01:44Z"
+  },
+  {
+   "id": "bda-1dedbe2c-cb66-4644-8059-ea86aaafdf64",
+   "source_type": "BDA",
+   "nom": "Démolition / reconstruction de la toiture de la chaufferie",
+   "lieu": "Hainaut",
+   "province": "Hainaut",
+   "mo": "Association pour l'Enseignement libre catholique primaire et maternel de et à Soignies",
+   "etape": 5,
+   "sur_ted": false,
+   "source": "https://www.publicprocurement.be/publication-workspaces/1dedbe2c-cb66-4644-8059-ea86aaafdf64",
+   "verif": "vérifié",
+   "verif_date": "2027-01-02",
+   "preuve": "Bulletin des Adjudications, réf. 2026/ NEUFV / toit C / PM001 (attribution, sous-type eForms 29), publié le 2027-01-02.",
+   "date_publication": "2027-01-02",
+   "cpv": "45000000,45261000",
+   "ted_ref": "",
+   "notes": "Le marché vise la rénovation partielle de l’Ecole Primaire Libre de Neufvilles. La rénovation vise essentiellement : • La démolition et la reconstruction de la toiture couvrant la chaufferie et le bureau du rez de chaussée et un grenier au rez+1 (petit bâtiment annexe à droite du volume principal qu",
+   "procedure": "1a73a54d-f332-46b9-b7ec-c6aa701e4a55",
+   "dossier": "2026/ NEUFV / toit C / PM001",
+   "first_seen": "2027-01-02T15:01:31Z"
   },
   {
    "id": "bda-00fd0a62-b581-4f4b-961b-c539aa6c122f",

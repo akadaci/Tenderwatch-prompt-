@@ -1,6 +1,6 @@
 {
  "meta": {
-  "totalCount": 301688
+  "totalCount": 301689
  },
  "types": [
   "ACTIVE|10|['SUPPLIES']",
@@ -196,263 +196,82 @@
   {
    "cpvAdditionalCodes": [
     {
-     "code": "79952000-2",
+     "code": "45261000-4",
      "descriptions": [
       {
        "language": "DE",
-       "text": "Event-Organisation"
-      },
-      {
-       "language": "EN",
-       "text": "Event services"
+       "text": "Errichtung von Dachstühlen sowie Dachdeckarbeiten und zugehörige Arbeiten"
       },
       {
        "language": "FR",
-       "text": "Services d'organisation d'événements"
+       "text": "Travaux de charpente et de couverture et travaux connexes"
+      },
+      {
+       "language": "EN",
+       "text": "Erection and related works of roof frames and coverings"
       },
       {
        "language": "NL",
-       "text": "Diensten voor het organiseren van evenementen"
+       "text": "Installatie- en aanverwante werkzaamheden voor dakconstructies en -bedekking"
       }
      ]
     }
    ],
    "cpvMainCode": {
-    "code": "79952000-2",
+    "code": "45000000-7",
     "descriptions": [
      {
       "language": "DE",
-      "text": "Event-Organisation"
-     },
-     {
-      "language": "EN",
-      "text": "Event services"
+      "text": "Bauarbeiten"
      },
      {
       "language": "FR",
-      "text": "Services d'organisation d'événements"
+      "text": "Travaux de construction"
      },
      {
       "language": "NL",
-      "text": "Diensten voor het organiseren van evenementen"
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
      }
     ]
    },
-   "dispatchDate": "2027-01-01",
+   "dispatchDate": "2027-01-02",
    "dossier": {
     "accreditations": {},
     "descriptions": [
      {
-      "language": "NL",
-      "text": "EVENTORGANISATIE: “WHAT’S NEXT MATERINEX 2027\""
+      "language": "FR",
+      "text": "Le marché vise la rénovation partielle de l’Ecole Primaire Libre de Neufvilles. La rénovation vise essentiellement : • La démolition et la reconstruction de la toiture couvrant la chaufferie et le bureau du rez de chaussée et un grenier au rez+1 (petit bâtiment annexe à droite du volume principal quand on regarde les bâtiment depuis la rue Godimont) Le marché comporte 1 seul lot :1. Toiture de 62 m²."
      }
     ],
     "enterpriseCategories": [],
     "legalBasis": "D24",
-    "number": "PPP04G-1379/6628/1379 MATERINEX",
+    "number": "2026/ NEUFV / toit C / PM001",
     "procurementProcedureType": "NEG_WO_CALL_24",
-    "referenceNumber": "PPP04G-1379/6628/1379 MATERINEX",
-    "titles": [
-     {
-      "language": "NL",
-      "text": "EVENTORGANISATIE: “WHAT’S NEXT MATERINEX 2027\""
-     }
-    ]
-   },
-   "insertionDate": "2027-01-01",
-   "lots": [
-    {
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "EVENTORGANISATIE: “WHAT’S NEXT MATERINEX 2027\""
-      }
-     ],
-     "titles": [
-      {
-       "language": "NL",
-       "text": "EVENTORGANISATIE: “WHAT’S NEXT MATERINEX 2027\""
-      }
-     ]
-    }
-   ],
-   "natures": [
-    "SERVICES"
-   ],
-   "noticeIds": [
-    "4d6656ba-11e2-4c35-b2b8-a2ad73c293f2"
-   ],
-   "noticeSubType": "E4",
-   "nutsCodes": [
-    "BE213"
-   ],
-   "organisation": {
-    "organisationId": 5690,
-    "organisationNames": [
-     {
-      "language": "FR",
-      "text": "VITO"
-     },
-     {
-      "language": "DE",
-      "text": "VITO"
-     },
-     {
-      "language": "NL",
-      "text": "VITO"
-     },
-     {
-      "language": "EN",
-      "text": "VITO"
-     }
-    ],
-    "tree": "200003.200015.73.4641.5690"
-   },
-   "procedureId": "ccd6da6f-24a6-4b64-8263-e335bd307093",
-   "publicationDate": "2027-01-01",
-   "publicationLanguages": [
-    "NL"
-   ],
-   "publicationReferenceNumbersBDA": [
-    "PPP04G-1379/6628/1379 MATERINEX_002"
-   ],
-   "publicationReferenceNumbersTED": [],
-   "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "7a0b03af-f504-45b5-bb4e-d4ba5747eb4b",
-   "publishedAt": [
-    "2027-01-01T00:00:45.026287"
-   ],
-   "referenceNumber": "PPP04G-1379/6628/1379 MATERINEX_002",
-   "sentAt": [
-    "2027-01-01T00:00:45.026287"
-   ],
-   "tedPublished": false
-  },
-  {
-   "cpvAdditionalCodes": [
-    {
-     "code": "45315600-4",
-     "descriptions": [
-      {
-       "language": "NL",
-       "text": "Laagspanningsinstallaties"
-      },
-      {
-       "language": "EN",
-       "text": "Low-voltage installation work"
-      },
-      {
-       "language": "DE",
-       "text": "Niederspannungsarbeiten"
-      },
-      {
-       "language": "FR",
-       "text": "Installations basse tension"
-      }
-     ]
-    }
-   ],
-   "cpvMainCode": {
-    "code": "45315600-4",
-    "descriptions": [
-     {
-      "language": "NL",
-      "text": "Laagspanningsinstallaties"
-     },
-     {
-      "language": "EN",
-      "text": "Low-voltage installation work"
-     },
-     {
-      "language": "DE",
-      "text": "Niederspannungsarbeiten"
-     },
-     {
-      "language": "FR",
-      "text": "Installations basse tension"
-     }
-    ]
-   },
-   "dispatchDate": "2026-12-31",
-   "dossier": {
-    "accreditations": {},
-    "descriptions": [
-     {
-      "language": "FR",
-      "text": "Marché de travaux relatif à la mise en conformité ou au remplacement des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignement Secondaire (IPES) de Wavre, et l'Institut Provincial d'Enseignement Technique (IPET) de Nivelles (pack 7).  Le marché est divisé en trois (3) lots comme suit :  - Lot 1 « CPAR de La Hulpe (HUL_STN_020) ».  Lieu d’exécution : CPAR de La Hulpe - HUL_STN_020 - Site, rue Saint-Nicolas 17, 1310 La Hulpe.   Commentaire : Ce lot concerne la mise en conformité de 52 tableaux divisionnaires (TD) basse tension. Il concerne également le renouvellement de l’alimentation électrique du site à savoir le remplacement du câble BT ORES et l’éventuel renforcement du compteur, ainsi que le remplacement du câble BT qui alimente les TD extérieurs se trouvant sur le site.  - Lot 2 « IPES de Tubize (TUB_MONS_008) ».  Lieu d’exécution : IPES de Tubize - TUB_MONS_008 - Site, chaussée de Mons 243, 1480 Tubize.  Commentaire : Ce lot concerne la mise en conformité de 54 tableaux divisionnaires (TD) basse tension.  - Lot 3 « IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012) ».  Lieux d’exécution : 1. IPES de Wavre - WAV_BOHY_006_002 – Laboratoires, avenue Benoît Bohy 51, 1300 Wavre. 2. IPET de Nivelles - NIV_PAR_010_010 - Bâtiments 6-7-8 (cuisines), Rue du Paradis, 79a à 1400 Nivelles 3. IPET de Nivelles - NIV_PAR_010_011 - Bâtiment 9 (internat filles), Rue du Paradis, 79a à 1400 Nivelles 4. IPET de Nivelles - NIV_PAR_010_012 - Bâtiment 10 (internat garçons), Rue du Paradis, 79a à 1400 Nivelles.  Commentaire : Ce lot concerne la mise en conformité de 11 tableaux divisionnaires (TD) basse tension pour l'IPES de Wavre et de 33 pour l'IPET de Nivelles - NIV_PAR_010_010, NIV_PAR_010_011, NIV_PAR_010_012 - , soit un total de 44 tableaux divisionnaires (TD) basse tension pour ce lot.  Les tableaux divisionnaires (TD) visés par le présent marché sont dûment identifiés dans les annexes et métré récapitulatif joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point.  Remarques importantes :  1. Le pouvoir adjudicateur attire l’attention du soumissionnaire sur le fait que les bâtiments concernés par les travaux sont des établissements en activité. Il est donc nécessaire de planifier les travaux, et notamment les coupures de courant, qui devront être effectués, en concertation avec l’institution et le fonctionnaire dirigeant ou son délégué. La planification concertée, qui tiendra compte des contraintes visées dans le présent cahier des charges, est importante pour les institutions scolaires (lots 2 et 3) et primordiale pour le CPAR de La Hulpe (lot 1). Le CPAR de La Hulpe est un guichet unique sur le territoire brabançon wallon en matière d’analyses et de conseils agricoles, horticoles et environnementaux, au service des citoyens, des services publics et des professionnels du secteur. Ce centre réalise tout au long de l’année des analyses de sol, d'eaux, de produits agricoles, etc., et la moindre interruption d'électricité réduit à néant tout le travail d'analyse effectué en amont et encore en cours au moment de la coupure de même qu’elle pourrait endommager les appareils d’analyse.  2. Pour le lot 1 « CPAR de La Hulpe (HUL_STN_020) », il est à noter que l’ensemble des travaux et prestations nécessaires à l’exécution du marché ne pourront se faire uniquement que suivant les modalités et horaires suivants :     Bâtiment 020_002 (laboratoires d’analyses) : les vendredis, samedis, dimanches, lundis et jours fériés ;   TGBT alimentant les deux (2) bâtiments nomenclaturés 020_002 (laboratoires d’analyses) et 020_001 (bâtiment administratif) : les vendredis, samedis, dimanches, lundis et jours fériés ;   Bâtiment 020_001 (bâtiment administratif) : aucune restriction, sauf en ce qui concerne le TGBT visé ci-dessus ;   Le reste du site : aucune restriction.  Par ailleurs, l’exécution sur site visée dans la deuxième étape d’exécution du marché, définie au point III.2.2 « Etape n°2 couvrant les phases de commande et de livraison des fournitures, phase de fabrication des armoires ou platines, et phase d’installation et de raccordement des armoires ou platines (remplacement des tableaux) ou d’installation et de raccordement du nouveau matériel dans les tableaux existants (mise en conformité des tableaux) » du cahier des charges, ne peut être réalisée qu’entre le 1er avril et le 15 octobre de l’année d’exécution.  Enfin, l'adjudicataire confirme à l'institution et au fonctionnaire dirigeant ou son délégué les dates et heures précises de chaque intervention ainsi que son objet, au plus tard deux (2) semaines avant ladite intervention.   Les travaux et prestations, dont certains impliquent une coupure d’électricité, doivent donc être planifiés et répartis en fonction de ces contraintes spécifiques, ce qui peut avoir un impact sur le délai d’exécution global du marché.  3. Pour les lots 2 et 3, il est à noter que les coupures d’électricité nécessaires à l’exécution du marché (principalement pour les repérages, les installations et raccordements des armoires ou platines, les inspections et les réceptions par un SECT) ne pourront se faire uniquement que suivant les modalités et horaires suivants :  - Lot 2 « IPES de Tubize (TUB_MONS_008) » :   en-dehors des heures de cours, c’est-à-dire du lundi au vendredi avant 8h et après 16h30, le mercredi de 13h à 17h, durant les week-ends et jours fériés ainsi que pendant les congés scolaires de la Fédération Wallonie-Bruxelles ;   - Lot 3 « IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012) » :    IPES de Wavre - WAV_BOHY_006_002 – Laboratoires : en-dehors des heures de cours, c’est-à-dire du lundi au vendredi avant 8h et apr..."
-     }
-    ],
-    "enterpriseCategories": [],
-    "legalBasis": "D24",
-    "number": "PPP0HJ-824/5351/PBW 25_003",
-    "procurementProcedureType": "OPEN",
-    "referenceNumber": "PPP0HJ-824/5351/PBW 25_003",
+    "referenceNumber": "2026/ NEUFV / toit C / PM001",
     "titles": [
      {
       "language": "FR",
-      "text": "Marché de travaux relatif à la mise en conformité des tableaux électriques basse tension provinciaux pour le Centre provincial de l'agriculture et de la ruralité (CPAR) de La Hulpe, l'Institut Provincial d'Enseignement Secondaire (IPES) de Tubize, l'Institut Provincial d'Enseignement Secondaire (IPES) de Wavre et l'Institut Provincial d'Enseignement Technique (IPET) de Nivelles (pack 7)."
+      "text": "Démolition / reconstruction de la toiture de la chaufferie"
      }
     ]
    },
-   "insertionDate": "2026-12-31",
+   "insertionDate": "2027-01-02",
    "lots": [
     {
      "descriptions": [
       {
        "language": "FR",
-       "text": "Ce lot concerne la mise en conformité de 52 installations basse tension dûment identifiées dans les annexes et métré joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point."
+       "text": "Toiture"
       }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
      ],
      "titles": [
       {
        "language": "FR",
-       "text": "CPAR de La Hulpe (HUL_STN_020)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "Ce lot concerne la mise en conformité de 54 installations basse tension dûment identifiées dans les annexes et métré joints au présent cahier des charges, qui sont considérés comme faisant parties intégrantes du présent point."
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "IPES de Tubize (TUB_MONS_008)"
-      }
-     ]
-    },
-    {
-     "descriptions": [
-      {
-       "language": "FR",
-       "text": "IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012)"
-      }
-     ],
-     "reservedExecution": [
-      "NO"
-     ],
-     "reservedParticipation": [
-      "NONE"
-     ],
-     "titles": [
-      {
-       "language": "FR",
-       "text": "IPES de Wavre (WAV_BOHY_006_002) et IPET de Nivelles (NIV_PAR_010_010, 010_011, 010_012)"
+       "text": "2026/ NEUFV / toit C / PM001 - 1"
       }
      ]
     }
@@ -461,56 +280,42 @@
     "WORKS"
    ],
    "noticeIds": [
-    "394c916c-d22b-4872-bae9-5c137bf61a03"
+    "2fc503a8-2db0-44fd-860f-5525b07f0d49"
    ],
-   "noticeSubType": "E4",
+   "noticeSubType": "29",
    "nutsCodes": [
-    "BE310"
+    "BE32C"
    ],
    "organisation": {
-    "organisationId": 571,
+    "organisationId": 59893,
     "organisationNames": [
      {
-      "language": "EN",
-      "text": "Province du Brabant wallon"
-     },
-     {
       "language": "FR",
-      "text": "Province du Brabant wallon"
-     },
-     {
-      "language": "DE",
-      "text": "Province du Brabant wallon"
-     },
-     {
-      "language": "NL",
-      "text": "Province du Brabant wallon"
+      "text": "Association pour l'Enseignement libre catholique primaire et maternel de et à Soignies"
      }
     ],
-    "tree": "200004.200020.571"
+    "tree": "200004.200026.3202.59893"
    },
-   "procedureId": "15ddff4b-dbab-46cd-92b4-6a6bede940d8",
-   "publicationDate": "2026-12-31",
+   "procedureId": "1a73a54d-f332-46b9-b7ec-c6aa701e4a55",
+   "publicationDate": "2027-01-02",
    "publicationLanguages": [
     "FR"
    ],
    "publicationReferenceNumbersBDA": [
-    "PPP0HJ-824/5351/PBW 25_003_003"
+    "2026/ NEUFV / toit C / PM001_pub01"
    ],
    "publicationReferenceNumbersTED": [],
    "publicationType": "ACTIVE",
-   "publicationWorkspaceId": "00fd0a62-b581-4f4b-961b-c539aa6c122f",
+   "publicationWorkspaceId": "1dedbe2c-cb66-4644-8059-ea86aaafdf64",
    "publishedAt": [
-    "2026-12-31T00:00:46.812984"
+    "2027-01-02T14:07:45.055277"
    ],
-   "referenceNumber": "PPP0HJ-824/5351/PBW 25_003_003",
+   "referenceNumber": "2026/ NEUFV / toit C / PM001_pub01",
    "sentAt": [
-    "2026-12-31T00:00:46.812984"
+    "2027-01-02T14:07:45.055277"
    ],
    "tedPublished": false
-  }
- ],
- "exemple_attribution": [
+  },
   {
    "cpvAdditionalCodes": [
     {
@@ -608,11 +413,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
@@ -643,6 +448,131 @@
    "referenceNumber": "PPP04G-1379/6628/1379 MATERINEX_002",
    "sentAt": [
     "2027-01-01T00:00:45.026287"
+   ],
+   "tedPublished": false
+  }
+ ],
+ "exemple_attribution": [
+  {
+   "cpvAdditionalCodes": [
+    {
+     "code": "45261000-4",
+     "descriptions": [
+      {
+       "language": "DE",
+       "text": "Errichtung von Dachstühlen sowie Dachdeckarbeiten und zugehörige Arbeiten"
+      },
+      {
+       "language": "FR",
+       "text": "Travaux de charpente et de couverture et travaux connexes"
+      },
+      {
+       "language": "EN",
+       "text": "Erection and related works of roof frames and coverings"
+      },
+      {
+       "language": "NL",
+       "text": "Installatie- en aanverwante werkzaamheden voor dakconstructies en -bedekking"
+      }
+     ]
+    }
+   ],
+   "cpvMainCode": {
+    "code": "45000000-7",
+    "descriptions": [
+     {
+      "language": "DE",
+      "text": "Bauarbeiten"
+     },
+     {
+      "language": "FR",
+      "text": "Travaux de construction"
+     },
+     {
+      "language": "NL",
+      "text": "Bouwwerkzaamheden"
+     },
+     {
+      "language": "EN",
+      "text": "Construction work"
+     }
+    ]
+   },
+   "dispatchDate": "2027-01-02",
+   "dossier": {
+    "accreditations": {},
+    "descriptions": [
+     {
+      "language": "FR",
+      "text": "Le marché vise la rénovation partielle de l’Ecole Primaire Libre de Neufvilles. La rénovation vise essentiellement : • La démolition et la reconstruction de la toiture couvrant la chaufferie et le bureau du rez de chaussée et un grenier au rez+1 (petit bâtiment annexe à droite du volume principal quand on regarde les bâtiment depuis la rue Godimont) Le marché comporte 1 seul lot :1. Toiture de 62 m²."
+     }
+    ],
+    "enterpriseCategories": [],
+    "legalBasis": "D24",
+    "number": "2026/ NEUFV / toit C / PM001",
+    "procurementProcedureType": "NEG_WO_CALL_24",
+    "referenceNumber": "2026/ NEUFV / toit C / PM001",
+    "titles": [
+     {
+      "language": "FR",
+      "text": "Démolition / reconstruction de la toiture de la chaufferie"
+     }
+    ]
+   },
+   "insertionDate": "2027-01-02",
+   "lots": [
+    {
+     "descriptions": [
+      {
+       "language": "FR",
+       "text": "Toiture"
+      }
+     ],
+     "titles": [
+      {
+       "language": "FR",
+       "text": "2026/ NEUFV / toit C / PM001 - 1"
+      }
+     ]
+    }
+   ],
+   "natures": [
+    "WORKS"
+   ],
+   "noticeIds": [
+    "2fc503a8-2db0-44fd-860f-5525b07f0d49"
+   ],
+   "noticeSubType": "29",
+   "nutsCodes": [
+    "BE32C"
+   ],
+   "organisation": {
+    "organisationId": 59893,
+    "organisationNames": [
+     {
+      "language": "FR",
+      "text": "Association pour l'Enseignement libre catholique primaire et maternel de et à Soignies"
+     }
+    ],
+    "tree": "200004.200026.3202.59893"
+   },
+   "procedureId": "1a73a54d-f332-46b9-b7ec-c6aa701e4a55",
+   "publicationDate": "2027-01-02",
+   "publicationLanguages": [
+    "FR"
+   ],
+   "publicationReferenceNumbersBDA": [
+    "2026/ NEUFV / toit C / PM001_pub01"
+   ],
+   "publicationReferenceNumbersTED": [],
+   "publicationType": "ACTIVE",
+   "publicationWorkspaceId": "1dedbe2c-cb66-4644-8059-ea86aaafdf64",
+   "publishedAt": [
+    "2027-01-02T14:07:45.055277"
+   ],
+   "referenceNumber": "2026/ NEUFV / toit C / PM001_pub01",
+   "sentAt": [
+    "2027-01-02T14:07:45.055277"
    ],
    "tedPublished": false
   }
