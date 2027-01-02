@@ -3,7 +3,6 @@
   "totalCount": 301688
  },
  "types": [
-  "ACTIVE|10|['SUPPLIES', 'WORKS']",
   "ACTIVE|10|['SUPPLIES']",
   "ACTIVE|16|['SERVICES']",
   "ACTIVE|16|['SUPPLIES']",
@@ -20,9 +19,6 @@
   "ACTIVE|33|['SERVICES']",
   "ACTIVE|33|['SUPPLIES']",
   "ACTIVE|34|['SERVICES']",
-  "ACTIVE|E3|['SERVICES']",
-  "ACTIVE|E3|['SUPPLIES']",
-  "ACTIVE|E4|['SERVICES', 'WORKS']",
   "ACTIVE|E4|['SERVICES']",
   "ACTIVE|E4|['SUPPLIES']",
   "ACTIVE|E4|['WORKS']"
@@ -125,11 +121,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
@@ -447,11 +443,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
@@ -584,11 +580,11 @@
     "organisationId": 5690,
     "organisationNames": [
      {
-      "language": "DE",
+      "language": "FR",
       "text": "VITO"
      },
      {
-      "language": "FR",
+      "language": "DE",
       "text": "VITO"
      },
      {
